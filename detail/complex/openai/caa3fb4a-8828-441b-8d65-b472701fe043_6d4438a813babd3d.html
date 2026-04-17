@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>caa3fb4a-8828-441b-8d65-b472701fe043_6d4438a813babd3d — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>cartoon campfire with logs below flames</h1>
+<p style="color:#8b949e;font-size:12px">Model: openai | Tier: complex | ID: caa3fb4a-8828-441b-8d65-b472701fe043_6d4438a813babd3d | 8 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.538</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.538</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.934</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.356</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.643</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.905</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/caa3fb4a-8828-441b-8d65-b472701fe043_6d4438a813babd3d/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">campfire</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">logs below flames</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">logs below flames</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.506</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.625</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.639</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">campfire</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.506</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.179</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.175</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#3498db">logs below flames</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.531</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.041</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#3498db">logs below flames</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.525</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.040</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#3498db">logs below flames</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.524</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">campfire</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.544</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">campfire</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.574</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:59px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">campfire</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:59px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.593</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">campfire</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.027</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">logs below f</span><div style="background:#3498db;width:54px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"&gt;
+  &lt;!--
+    Step-by-step analysis (from the description):
+    1) Transparent background: no background rectangle is drawn.
+    2) Main subject: a stylized campfire with a cartoon look.
+    3) Flames: predominantly warm muted red outer flame, with a lighter creamy-yellow inner flame.
+    4) Outlines: thin, dark outline around the flames (and consistent line style).
+    5) Base: six uniform, rounded dark gray shapes arranged horizontally under the flames,
+       representing logs/stones that form the campfire base.
+  --&gt;
+
+  &lt;defs&gt;
+    &lt;style&gt;
+      .outline { stroke:#1f1f1f; stroke-width:6; stroke-linejoin:round; stroke-linecap:round; }
+    &lt;/style&gt;
+  &lt;/defs&gt;
+
+  &lt;!-- Flames --&gt;
+  &lt;!-- Outer flame (muted red) --&gt;
+  &lt;path class="outline" fill="#d45a55"
+        d="M256 78
+           C230 118, 198 150, 190 198
+           C182 246, 206 286, 236 306
+           C222 274, 230 248, 248 228
+           C268 206, 270 176, 256 150
+           C286 180, 314 208, 304 244
+           C296 274, 274 300, 256 312
+           C300 304, 340 268, 338 214
+           C336 156, 296 122, 256 78 Z"/&gt;
+
+  &lt;!-- Inner flame (creamy yellow) --&gt;
+  &lt;path class="outline" fill="#f3e2b5"
+        d="M256 170
+           C240 194, 226 214, 226 240
+           C226 270, 246 292, 256 300
+           C266 292, 286 270, 286 240
+           C286 214, 272 194, 256 170 Z"/&gt;
+
+  &lt;!-- Campfire base: six rounded dark gray stones/logs --&gt;
+  &lt;g class="outline" fill="#4b4b4b"&gt;
+    &lt;!-- Arrange evenly in a row --&gt;
+    &lt;rect x="86"  y="360" width="62" height="44" rx="22" ry="22"/&gt;
+    &lt;rect x="154" y="360" width="62" height="44" rx="22" ry="22"/&gt;
+    &lt;rect x="222" y="360" width="62" height="44" rx="22" ry="22"/&gt;
+    &lt;rect x="290" y="360" width="62" height="44" rx="22" ry="22"/&gt;
+    &lt;rect x="358" y="360" width="62" height="44" rx="22" ry="22"/&gt;
+    &lt;rect x="426" y="360" width="62" height="44" rx="22" ry="22"/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/caa3fb4a-8828-441b-8d65-b472701fe043_6d4438a813babd3d';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" class=\"outline\" fill=\"#d45a55\" d=\"M256 78            C230 118, 198 150, 190 198            C182 246, 206 286, 236 306            C222 274, 230 248, 248 228            C268 206, 270 176, 256 150            C286 180, 314 208, 304 244            C296 274, 274 300, 256 312            C300 304, 340 268, 338 214            C336 156, 296 122, 256 78 Z\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" class=\"outline\" fill=\"#f3e2b5\" d=\"M256 170            C240 194, 226 214, 226 240            C226 270, 246 292, 256 300            C266 292, 286 270, 286 240            C286 214, 272 194, 256 170 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"86\" y=\"360\" width=\"62\" height=\"44\" rx=\"22\" ry=\"22\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"154\" y=\"360\" width=\"62\" height=\"44\" rx=\"22\" ry=\"22\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"222\" y=\"360\" width=\"62\" height=\"44\" rx=\"22\" ry=\"22\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"290\" y=\"360\" width=\"62\" height=\"44\" rx=\"22\" ry=\"22\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"358\" y=\"360\" width=\"62\" height=\"44\" rx=\"22\" ry=\"22\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"426\" y=\"360\" width=\"62\" height=\"44\" rx=\"22\" ry=\"22\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>df15ae1c-d219-449f-b27b-c908c615af70_3aca8a9b5c9e602d — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>purple flower with yellow center and leaves</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: df15ae1c-d219-449f-b27b-c908c615af70_3aca8a9b5c9e602d | 7 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.900</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">0.984</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.915</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.037</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.682</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.847</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.950</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/df15ae1c-d219-449f-b27b-c908c615af70_3aca8a9b5c9e602d/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">purple five-petal flower</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">yellow circular center</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">light pink petal outline</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">curved green stem</span>: <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#9b59b6;font-weight:bold">left green leaf</span>: <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">curved green stem</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.684</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">purple five-</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow circu</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">light pink p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved green</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">left green l</span><div style="background:#9b59b6;width:36px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.450</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">left green leaf</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.988</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">purple five-</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow circu</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">light pink p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved green</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">left green l</span><div style="background:#9b59b6;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.203</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">left green leaf</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.991</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">purple five-</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow circu</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">light pink p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved green</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">left green l</span><div style="background:#9b59b6;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.167</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">purple five-petal fl</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:95px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.959</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">purple five-</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.757</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow circu</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">light pink p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.018</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved green</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">left green l</span><div style="background:#9b59b6;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">light pink petal out</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:87px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.871</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">purple five-</span><div style="background:#e74c3c;width:11px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.146</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow circu</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">light pink p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.982</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved green</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">left green l</span><div style="background:#9b59b6;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow circular cent</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:92px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.925</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">purple five-</span><div style="background:#e74c3c;width:6px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.080</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow circu</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.985</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">light pink p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved green</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">left green l</span><div style="background:#9b59b6;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">left green leaf</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.990</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">purple five-</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow circu</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">light pink p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved green</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">left green l</span><div style="background:#9b59b6;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.180</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-0.6 -0.5 79.4 131.5" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="5534" width="69.09410861321257px" height="115.50686850233106px"&gt;&lt;g id="__id0_sst14ley8d"&gt;&lt;path d="M35.85,51.01c11.04,17.55,16.49,38.2,15.45,58.93c-0.23,4.53-0.71,8.65-1.51,13.01c1.61,0,3.21,0,4.82,0 c-2.14-6.65-5.44-12.79-9.8-18.25c-4.04-5.06-9.23-9.66-15.69-11.18c-1.48-0.35-3.29,0.72-3.16,2.41 c0.73,10.16,5.11,20.26,13.28,26.59c3.39,2.63,7.24,4.53,11.36,5.71c3.1,0.89,4.42-3.94,1.33-4.82c-7.7-2.2-13.88-7.39-17.46-14.53 c-1.27-2.54-2.18-5.29-2.8-8.13c-0.13-0.58-0.24-1.17-0.34-1.75c-0.05-0.26-0.08-0.53-0.13-0.79c-0.12-0.74,0.02,0.19-0.04-0.23 c-0.08-0.68-0.15-1.36-0.2-2.04c-1.05,0.8-2.11,1.61-3.16,2.41c5.65,1.32,9.97,5.48,13.49,9.89c3.79,4.76,6.66,10.26,8.51,16.04 c0.7,2.17,4.35,2.58,4.82,0c3.89-21.22,1.31-43.18-7.52-62.88c-2-4.46-4.32-8.77-6.92-12.91C38.45,45.77,34.13,48.28,35.85,51.01 L35.85,51.01z" style="fill: rgb(158, 184, 109);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;g id="__id1_sst14ley8d"&gt;&lt;path d="M68.75,125.2c-4.9,3.31-11.53,3.89-16.94,1.48l0.52-0.29c3.91-5.51,8.04-11.22,14.04-14.31 c2.86-1.47,6.01-2.27,9.17-2.84c0.19-0.04,0.4-0.07,0.57,0.03c0.25,0.14,0.3,0.47,0.31,0.76C76.65,115.94,73.65,121.88,68.75,125.2 z" style="fill: rgb(158, 184, 109);"/&gt;&lt;/g&gt;&lt;g id="__id2_sst14ley8d"&gt;&lt;path d="M67.8,123.58c-4.4,2.9-10.16,3.59-15.05,1.48c0,1.08,0,2.16,0,3.24c1.46-0.82,2.31-2.55,3.29-3.88 c1.17-1.59,2.39-3.15,3.71-4.62c2.61-2.9,5.64-5.46,9.31-6.9c1.02-0.4,2.06-0.73,3.12-1.01c0.9-0.24,2.17-0.29,2.99-0.68 c0.89-0.05,0.68-0.44-0.63-1.18c0.01,0.25,0.01,0.5,0.01,0.75c0,0.5-0.03,1.01-0.08,1.5c-0.09,0.83-0.26,1.66-0.49,2.46 C73.01,118.29,70.83,121.48,67.8,123.58c-1.97,1.37-0.1,4.62,1.89,3.24c2.91-2.02,5.29-4.73,6.76-7.97 c0.75-1.64,1.31-3.34,1.59-5.13c0.24-1.58,0.74-4-0.27-5.39c-1.22-1.68-3.66-0.75-5.31-0.37c-2.01,0.47-3.97,1.1-5.85,1.94 c-3.37,1.5-6.31,3.85-8.83,6.52c-1.44,1.52-2.74,3.16-4.01,4.82c-0.65,0.85-1.28,1.71-1.9,2.58c-0.25,0.35-0.65,0.74-0.81,1.14 c-0.04,0.05-0.08,0.11-0.12,0.16c0.4-0.3,0.49-0.38,0.27-0.25c-0.06-0.01-0.29,0.16-0.35,0.19c-1.13,0.63-1.32,2.67,0,3.24 c6.11,2.64,13.22,2.21,18.83-1.48C71.7,125.5,69.83,122.25,67.8,123.58z" style="fill: rgb(158, 184, 109);"/&gt;&lt;/g&gt;&lt;/g&gt;&lt;g&gt;&lt;g id="__id3_sst14ley8d"&gt;&lt;path d="M15.03,20.72c1.25-1.21-1.64-4.25-1.12-8.7c0.36-3.09,2.12-5.3,2.92-6.16c2.79-3.03,8.21-5.36,13.45-3.03 c4.5,2.01,7.37,7.15,6.73,12.03c1.21-1.11,3.74-3.14,7.52-4.04c1.73-0.41,4.52-1.08,7.69,0.1c0.8,0.3,4.99,1.86,6.43,6.29 c1.27,3.9-0.52,7.26-0.85,7.84c-2.62,4.66-7.92,5.21-8.41,5.26c0.3,0.18,7.43,4.79,6.96,12.33c-0.05,0.77-0.36,5.74-4.31,8.35 c-3.83,2.53-9.6,1.86-13.96-1.97c-1.25,4.84-4.89,8.64-9.54,9.83c-5.53,1.41-12.01-0.99-14.68-6.41c-3.1-6.3,0.95-12.56,1.13-12.83 c-3.63,0.32-7.69,0.51-10.46-1.86c-1.86-1.59-2.76-4.13-2.67-6.58c0.13-3.59,1.83-6.06,2.44-6.83c0.64-0.8,2.57-3.23,5.65-3.77 C12.74,20.1,14.16,21.56,15.03,20.72z" style="fill: rgb(193, 142, 183);"/&gt;&lt;/g&gt;&lt;g id="__id4_sst14ley8d"&gt;&lt;path d="M16.36,22.04c2.13-2.4-0.48-5.74-0.62-8.42c-0.18-3.29,1.7-6.38,4.42-8.13c3.36-2.15,7.73-2.42,11.03,0.03 c2.91,2.16,4.34,5.78,3.93,9.34c-0.2,1.73,2.12,2.31,3.2,1.33c2.14-1.94,4.69-3.13,7.5-3.74c1.57-0.34,3.2-0.45,4.77-0.06 c0.51,0.13,1,0.29,1.49,0.49c-0.34-0.13-0.04-0.02,0.11,0.05c0.24,0.12,0.47,0.23,0.71,0.36c2.36,1.29,4.16,3.54,4.3,6.31 c0.13,2.54-0.86,4.99-2.78,6.66c-0.94,0.82-2.09,1.4-3.27,1.77c-0.46,0.14-0.93,0.25-1.4,0.35c-0.15,0.03-0.76,0.12-0.12,0.03 c-0.09,0.01-0.17,0.02-0.26,0.03c-1.81,0.17-2.6,2.45-0.95,3.49c0.09,0.06,0.17,0.11,0.26,0.17c0.13,0.1,0.72,0.54,0.41,0.3 c0.66,0.53,1.29,1.1,1.88,1.71c1.61,1.68,2.84,3.69,3.33,5.98c0.43,2.04,0.19,3.51-0.38,5.28c-0.79,2.44-2.57,4.35-5.09,5 c-3.34,0.86-6.89-0.5-9.43-2.67c-1.05-0.9-2.74-0.61-3.13,0.83c-0.93,3.41-3.15,6.37-6.4,7.88c-2.97,1.38-6.64,1.29-9.57-0.16 c-3.37-1.66-5.69-4.89-5.74-8.72c-0.03-2.41,0.71-4.95,2.04-6.97c0.75-1.13-0.22-2.94-1.62-2.82c-3.04,0.26-6.99,0.72-9.42-1.57 c-2.37-2.23-2.2-6.06-0.92-8.81c0.24-0.51,0.53-0.99,0.83-1.46c0.05-0.09,0.45-0.62,0.15-0.23c0.1-0.13,0.2-0.25,0.3-0.37 c0.75-0.88,1.56-1.67,2.57-2.24c1.29-0.72,2.67-0.85,4.08-0.52C14.01,22.89,15.14,23.02,16.36,22.04c0.79-0.64,0.65-1.98,0-2.65 c-0.77-0.79-1.87-0.63-2.65,0c0.77-0.21,0.94-0.3,0.51-0.28c0.16,0.02,0.12,0.01-0.14-0.04c-0.36-0.07-0.71-0.18-1.06-0.24 c-1.05-0.2-2.07-0.26-3.14-0.1C8,19,6.33,19.85,4.88,21.06c-2.1,1.74-3.64,4.18-4.38,6.8c-1.14,4.01-0.39,8.75,2.99,11.48 c3.23,2.61,7.57,2.51,11.49,2.17c-0.54-0.94-1.08-1.88-1.62-2.82C9.86,44,9.94,51.37,14.16,56.24c4.57,5.27,12.93,6.4,18.82,2.76 c3.45-2.13,5.85-5.58,6.91-9.46c-1.04,0.28-2.09,0.55-3.13,0.83c2.97,2.54,6.77,4.27,10.76,3.99c3.66-0.25,6.97-2.1,8.86-5.3 c3.05-5.16,2.13-11.53-1.47-16.14c-1.27-1.62-2.82-3.12-4.56-4.22c-0.32,1.16-0.63,2.33-0.95,3.49 c5.99-0.55,10.88-4.98,11.52-11.03c0.82-7.74-6.69-13.54-13.98-12.68c-4.21,0.5-8.11,2.19-11.25,5.05 c1.07,0.44,2.13,0.88,3.2,1.33c0.84-7.31-4.81-14.19-12.11-14.82c-6.55-0.57-13.38,4.3-14.57,10.85c-0.37,2.02-0.21,4.03,0.37,6 c0.22,0.74,0.5,1.46,0.72,2.2c0.05,0.15,0.09,0.67,0.2,0.77c0.2,0.19-0.05-0.15,0.01-0.11c-0.06-0.04,0.21-0.36,0.21-0.37 C12.11,21.19,14.75,23.85,16.36,22.04z" style="fill: rgb(251, 212, 213);"/&gt;&lt;/g&gt;&lt;/g&gt;&lt;g id="__id5_sst14ley8d"&gt;&lt;path d="M31.97,23.17c-0.6,0.1-3.89,0.73-5.82,3.83c-0.34,0.54-2.19,3.53-0.89,6.79c1.01,2.54,3.67,4.25,6.39,4.38 s5.42-1.21,7.18-3.29c0.2-0.24,3.66-4.67,1.44-8.59C38.47,23.13,34.38,22.75,31.97,23.17z" style="fill: rgb(248, 243, 187);"/&gt;&lt;/g&gt;&lt;g id="__id6_sst14ley8d"&gt;&lt;path d="M31.27,98.9c-1.46,0.99,0.69,7.39,3.67,12.19c4.82,7.77,12.99,13.31,14.62,11.96c1.29-1.08-1.57-6.45-3.14-9.41 c-1.06-1.99-3.55-6.27-8.29-10.48C35.67,100.98,32.44,98.11,31.27,98.9z" style="fill: rgb(158, 184, 109);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/df15ae1c-d219-449f-b27b-c908c615af70_3aca8a9b5c9e602d';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M35.85,51.01c11.04,17.55,16.49,38.2,15.45,58.93c-0.23,4.53-0.71,8.65-1.51,13.01c1.61,0,3.21,0,4.82,0 c-2.14-6.65-5.44-12.79-9.8-18.25c-4.04-5.06-9.23-9.66-15.69-11.18c-1.48-0.35-3.29,0.72-3.16,2.41 c0.73,10.16,5.11,20.26,13.28,26.59c3.39,2.63,7.24,4.53,11.36,5.71c3.1,0.89,4.42-3.94,1.33-4.82c-7.7-2.2-13.88-7.39-17.46-14.53 c-1.27-2.54-2.18-5.29-2.8-8.13c-0.13-0.58-0.24-1.17-0.34-1.75c-0.05-0.26-0.08-0.53-0.13-0.79c-0.12-0.74,0.02,0.19-0.04-0.23 c-0.08-0.68-0.15-1.36-0.2-2.04c-1.05,0.8-2.11,1.61-3.16,2.41c5.65,1.32,9.97,5.48,13.49,9.89c3.79,4.76,6.66,10.26,8.51,16.04 c0.7,2.17,4.35,2.58,4.82,0c3.89-21.22,1.31-43.18-7.52-62.88c-2-4.46-4.32-8.77-6.92-12.91C38.45,45.77,34.13,48.28,35.85,51.01 L35.85,51.01z\" style=\"fill: rgb(158, 184, 109);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M68.75,125.2c-4.9,3.31-11.53,3.89-16.94,1.48l0.52-0.29c3.91-5.51,8.04-11.22,14.04-14.31 c2.86-1.47,6.01-2.27,9.17-2.84c0.19-0.04,0.4-0.07,0.57,0.03c0.25,0.14,0.3,0.47,0.31,0.76C76.65,115.94,73.65,121.88,68.75,125.2 z\" style=\"fill: rgb(158, 184, 109);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M67.8,123.58c-4.4,2.9-10.16,3.59-15.05,1.48c0,1.08,0,2.16,0,3.24c1.46-0.82,2.31-2.55,3.29-3.88 c1.17-1.59,2.39-3.15,3.71-4.62c2.61-2.9,5.64-5.46,9.31-6.9c1.02-0.4,2.06-0.73,3.12-1.01c0.9-0.24,2.17-0.29,2.99-0.68 c0.89-0.05,0.68-0.44-0.63-1.18c0.01,0.25,0.01,0.5,0.01,0.75c0,0.5-0.03,1.01-0.08,1.5c-0.09,0.83-0.26,1.66-0.49,2.46 C73.01,118.29,70.83,121.48,67.8,123.58c-1.97,1.37-0.1,4.62,1.89,3.24c2.91-2.02,5.29-4.73,6.76-7.97 c0.75-1.64,1.31-3.34,1.59-5.13c0.24-1.58,0.74-4-0.27-5.39c-1.22-1.68-3.66-0.75-5.31-0.37c-2.01,0.47-3.97,1.1-5.85,1.94 c-3.37,1.5-6.31,3.85-8.83,6.52c-1.44,1.52-2.74,3.16-4.01,4.82c-0.65,0.85-1.28,1.71-1.9,2.58c-0.25,0.35-0.65,0.74-0.81,1.14 c-0.04,0.05-0.08,0.11-0.12,0.16c0.4-0.3,0.49-0.38,0.27-0.25c-0.06-0.01-0.29,0.16-0.35,0.19c-1.13,0.63-1.32,2.67,0,3.24 c6.11,2.64,13.22,2.21,18.83-1.48C71.7,125.5,69.83,122.25,67.8,123.58z\" style=\"fill: rgb(158, 184, 109);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M15.03,20.72c1.25-1.21-1.64-4.25-1.12-8.7c0.36-3.09,2.12-5.3,2.92-6.16c2.79-3.03,8.21-5.36,13.45-3.03 c4.5,2.01,7.37,7.15,6.73,12.03c1.21-1.11,3.74-3.14,7.52-4.04c1.73-0.41,4.52-1.08,7.69,0.1c0.8,0.3,4.99,1.86,6.43,6.29 c1.27,3.9-0.52,7.26-0.85,7.84c-2.62,4.66-7.92,5.21-8.41,5.26c0.3,0.18,7.43,4.79,6.96,12.33c-0.05,0.77-0.36,5.74-4.31,8.35 c-3.83,2.53-9.6,1.86-13.96-1.97c-1.25,4.84-4.89,8.64-9.54,9.83c-5.53,1.41-12.01-0.99-14.68-6.41c-3.1-6.3,0.95-12.56,1.13-12.83 c-3.63,0.32-7.69,0.51-10.46-1.86c-1.86-1.59-2.76-4.13-2.67-6.58c0.13-3.59,1.83-6.06,2.44-6.83c0.64-0.8,2.57-3.23,5.65-3.77 C12.74,20.1,14.16,21.56,15.03,20.72z\" style=\"fill: rgb(193, 142, 183);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M16.36,22.04c2.13-2.4-0.48-5.74-0.62-8.42c-0.18-3.29,1.7-6.38,4.42-8.13c3.36-2.15,7.73-2.42,11.03,0.03 c2.91,2.16,4.34,5.78,3.93,9.34c-0.2,1.73,2.12,2.31,3.2,1.33c2.14-1.94,4.69-3.13,7.5-3.74c1.57-0.34,3.2-0.45,4.77-0.06 c0.51,0.13,1,0.29,1.49,0.49c-0.34-0.13-0.04-0.02,0.11,0.05c0.24,0.12,0.47,0.23,0.71,0.36c2.36,1.29,4.16,3.54,4.3,6.31 c0.13,2.54-0.86,4.99-2.78,6.66c-0.94,0.82-2.09,1.4-3.27,1.77c-0.46,0.14-0.93,0.25-1.4,0.35c-0.15,0.03-0.76,0.12-0.12,0.03 c-0.09,0.01-0.17,0.02-0.26,0.03c-1.81,0.17-2.6,2.45-0.95,3.49c0.09,0.06,0.17,0.11,0.26,0.17c0.13,0.1,0.72,0.54,0.41,0.3 c0.66,0.53,1.29,1.1,1.88,1.71c1.61,1.68,2.84,3.69,3.33,5.98c0.43,2.04,0.19,3.51-0.38,5.28c-0.79,2.44-2.57,4.35-5.09,5 c-3.34,0.86-6.89-0.5-9.43-2.67c-1.05-0.9-2.74-0.61-3.13,0.83c-0.93,3.41-3.15,6.37-6.4,7.88c-2.97,1.38-6.64,1.29-9.57-0.16 c-3.37-1.66-5.69-4.89-5.74-8.72c-0.03-2.41,0.71-4.95,2.04-6.97c0.75-1.13-0.22-2.94-1.62-2.82c-3.04,0.26-6.99,0.72-9.42-1.57 c-2.37-2.23-2.2-6.06-0.92-8.81c0.24-0.51,0.53-0.99,0.83-1.46c0.05-0.09,0.45-0.62,0.15-0.23c0.1-0.13,0.2-0.25,0.3-0.37 c0.75-0.88,1.56-1.67,2.57-2.24c1.29-0.72,2.67-0.85,4.08-0.52C14.01,22.89,15.14,23.02,16.36,22.04c0.79-0.64,0.65-1.98,0-2.65 c-0.77-0.79-1.87-0.63-2.65,0c0.77-0.21,0.94-0.3,0.51-0.28c0.16,0.02,0.12,0.01-0.14-0.04c-0.36-0.07-0.71-0.18-1.06-0.24 c-1.05-0.2-2.07-0.26-3.14-0.1C8,19,6.33,19.85,4.88,21.06c-2.1,1.74-3.64,4.18-4.38,6.8c-1.14,4.01-0.39,8.75,2.99,11.48 c3.23,2.61,7.57,2.51,11.49,2.17c-0.54-0.94-1.08-1.88-1.62-2.82C9.86,44,9.94,51.37,14.16,56.24c4.57,5.27,12.93,6.4,18.82,2.76 c3.45-2.13,5.85-5.58,6.91-9.46c-1.04,0.28-2.09,0.55-3.13,0.83c2.97,2.54,6.77,4.27,10.76,3.99c3.66-0.25,6.97-2.1,8.86-5.3 c3.05-5.16,2.13-11.53-1.47-16.14c-1.27-1.62-2.82-3.12-4.56-4.22c-0.32,1.16-0.63,2.33-0.95,3.49 c5.99-0.55,10.88-4.98,11.52-11.03c0.82-7.74-6.69-13.54-13.98-12.68c-4.21,0.5-8.11,2.19-11.25,5.05 c1.07,0.44,2.13,0.88,3.2,1.33c0.84-7.31-4.81-14.19-12.11-14.82c-6.55-0.57-13.38,4.3-14.57,10.85c-0.37,2.02-0.21,4.03,0.37,6 c0.22,0.74,0.5,1.46,0.72,2.2c0.05,0.15,0.09,0.67,0.2,0.77c0.2,0.19-0.05-0.15,0.01-0.11c-0.06-0.04,0.21-0.36,0.21-0.37 C12.11,21.19,14.75,23.85,16.36,22.04z\" style=\"fill: rgb(251, 212, 213);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M31.97,23.17c-0.6,0.1-3.89,0.73-5.82,3.83c-0.34,0.54-2.19,3.53-0.89,6.79c1.01,2.54,3.67,4.25,6.39,4.38 s5.42-1.21,7.18-3.29c0.2-0.24,3.66-4.67,1.44-8.59C38.47,23.13,34.38,22.75,31.97,23.17z\" style=\"fill: rgb(248, 243, 187);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M31.27,98.9c-1.46,0.99,0.69,7.39,3.67,12.19c4.82,7.77,12.99,13.31,14.62,11.96c1.29-1.08-1.57-6.45-3.14-9.41 c-1.06-1.99-3.55-6.27-8.29-10.48C35.67,100.98,32.44,98.11,31.27,98.9z\" style=\"fill: rgb(158, 184, 109);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

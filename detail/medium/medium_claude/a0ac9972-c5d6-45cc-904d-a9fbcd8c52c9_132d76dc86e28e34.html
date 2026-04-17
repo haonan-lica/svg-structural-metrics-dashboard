@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>a0ac9972-c5d6-45cc-904d-a9fbcd8c52c9_132d76dc86e28e34 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>intertwined foliage, olive and lime green</h1>
+<p style="color:#8b949e;font-size:12px">Model: medium_claude | Tier: medium | ID: a0ac9972-c5d6-45cc-904d-a9fbcd8c52c9_132d76dc86e28e34 | 38 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.273</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.273</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.426</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.003</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.543</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.977</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_claude/a0ac9972-c5d6-45cc-904d-a9fbcd8c52c9_132d76dc86e28e34/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">central lime green leaf bunch</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">rightmost light green spiky foliage</span>: </div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">lower-left olive green leaf pair</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">lower-right dark green leaf cluster</span>: <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">central lime green l</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:34px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.341</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.043</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:59px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.049</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:36px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.367</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:61px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:63px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:13px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:39px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.393</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:45px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.267</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.040</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.042</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.044</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.039</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.270</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.259</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.038</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.040</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.040</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.263</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.260</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.267</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.264</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.038</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.039</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.041</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:27px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.271</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.264</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.027</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.268</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.040</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.040</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.042</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.263</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.269</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.039</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.039</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.042</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.258</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.027</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.262</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.269</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.266</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:27px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.274</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.259</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.268</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.018</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:27px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.272</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.267</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.265</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.262</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.257</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.267</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.038</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.039</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.041</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:27px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.272</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.258</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.027</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.263</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:27px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.272</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.027</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.268</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">lower-right dark gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.258</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.258</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.259</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.263</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.012</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">rightmost li</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.012</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">lower-left o</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-right </span><div style="background:#f39c12;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.012</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200"&gt;
+  &lt;!-- Background --&gt;
+  &lt;rect width="800" height="200" fill="white"/&gt;
+  
+  &lt;!-- Main stems --&gt;
+  &lt;path d="M50 100 Q150 80 250 100 Q350 120 450 100 Q550 80 650 100 Q700 110 750 100" 
+        stroke="#5a6b4a" stroke-width="2" fill="none"/&gt;
+  &lt;path d="M30 110 Q130 130 230 110 Q330 90 430 110 Q530 130 630 110 Q700 100 770 115" 
+        stroke="#7a9a5a" stroke-width="1.5" fill="none"/&gt;
+  &lt;path d="M80 95 Q180 115 280 95 Q380 75 480 95 Q580 115 680 95 Q720 88 760 92" 
+        stroke="#5a6b4a" stroke-width="1.5" fill="none"/&gt;
+  
+  &lt;!-- Darker olive leaves (left section) --&gt;
+  &lt;path d="M60 90 L45 60 L55 70 L50 45 L65 65 L70 40 L75 68 L85 50 L80 75 L95 65 L70 90 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M100 115 L85 140 L95 130 L90 155 L105 135 L110 160 L115 132 L125 150 L120 125 L135 135 L110 115 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M140 85 L125 55 L135 65 L130 40 L145 60 L150 35 L155 63 L165 45 L160 70 L175 60 L150 85 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Lighter lime leaves (left section) --&gt;
+  &lt;path d="M80 105 L60 125 L75 118 L65 140 L85 120 L80 145 L95 122 L100 145 L100 118 L115 130 L90 105 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M120 95 L140 70 L130 80 L145 55 L125 78 L135 50 L118 75 L110 55 L115 80 L100 65 L120 95 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Darker olive leaves (middle-left section) --&gt;
+  &lt;path d="M180 110 L165 135 L175 125 L170 150 L185 130 L190 155 L195 127 L205 145 L200 120 L215 130 L190 110 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M220 80 L205 50 L215 60 L210 35 L225 55 L230 30 L235 58 L245 40 L240 65 L255 55 L230 80 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Lighter lime leaves (middle-left section) --&gt;
+  &lt;path d="M200 100 L185 75 L195 85 L190 60 L205 80 L210 55 L215 83 L225 65 L220 90 L235 80 L210 100 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M250 105 L235 130 L245 120 L240 145 L255 125 L260 150 L265 122 L275 140 L270 115 L285 125 L260 105 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Darker olive leaves (center section) --&gt;
+  &lt;path d="M300 95 L285 65 L295 75 L290 50 L305 70 L310 45 L315 73 L325 55 L320 80 L335 70 L310 95 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M340 115 L325 140 L335 130 L330 155 L345 135 L350 160 L355 132 L365 150 L360 125 L375 135 L350 115 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M380 85 L365 55 L375 65 L370 40 L385 60 L390 35 L395 63 L405 45 L400 70 L415 60 L390 85 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Lighter lime leaves (center section) --&gt;
+  &lt;path d="M320 105 L305 130 L315 120 L310 145 L325 125 L330 150 L335 122 L345 140 L340 115 L355 125 L330 105 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M360 95 L375 70 L365 80 L380 55 L358 78 L368 50 L352 75 L345 55 L350 80 L335 65 L360 95 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M400 110 L385 135 L395 125 L390 150 L405 130 L410 155 L415 127 L425 145 L420 120 L435 130 L410 110 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Darker olive leaves (middle-right section) --&gt;
+  &lt;path d="M440 90 L425 60 L435 70 L430 45 L445 65 L450 40 L455 68 L465 50 L460 75 L475 65 L450 90 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M480 115 L465 140 L475 130 L470 155 L485 135 L490 160 L495 132 L505 150 L500 125 L515 135 L490 115 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Lighter lime leaves (middle-right section) --&gt;
+  &lt;path d="M460 100 L445 75 L455 85 L450 60 L465 80 L470 55 L475 83 L485 65 L480 90 L495 80 L470 100 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M510 95 L525 70 L515 80 L530 55 L508 78 L518 50 L502 75 L495 55 L500 80 L485 65 L510 95 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Darker olive leaves (right section) --&gt;
+  &lt;path d="M540 105 L525 130 L535 120 L530 145 L545 125 L550 150 L555 122 L565 140 L560 115 L575 125 L550 105 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M580 85 L565 55 L575 65 L570 40 L585 60 L590 35 L595 63 L605 45 L600 70 L615 60 L590 85 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M620 110 L605 135 L615 125 L610 150 L625 130 L630 155 L635 127 L645 145 L640 120 L655 130 L630 110 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Lighter lime leaves (right section) --&gt;
+  &lt;path d="M560 95 L545 70 L555 80 L550 55 L565 75 L570 50 L575 78 L585 60 L580 85 L595 75 L570 95 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M600 100 L585 125 L595 115 L590 140 L605 120 L610 145 L615 117 L625 135 L620 110 L635 120 L610 100 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Darker olive leaves (far right section) --&gt;
+  &lt;path d="M660 90 L645 60 L655 70 L650 45 L665 65 L670 40 L675 68 L685 50 L680 75 L695 65 L670 90 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M700 115 L685 140 L695 130 L690 155 L705 135 L710 160 L715 132 L725 150 L720 125 L735 135 L710 115 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Lighter lime leaves (far right section) --&gt;
+  &lt;path d="M680 105 L665 130 L675 120 L670 145 L685 125 L690 150 L695 122 L705 140 L700 115 L715 125 L690 105 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M720 90 L735 65 L725 75 L740 50 L718 73 L728 45 L712 70 L705 50 L710 75 L695 60 L720 90 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M750 100 L735 75 L745 85 L740 60 L755 80 L760 55 L765 83 L775 65 L770 90 L785 80 L760 100 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  
+  &lt;!-- Additional small accent leaves --&gt;
+  &lt;path d="M170 95 L160 80 L168 85 L163 70 L172 82 L178 68 L180 85 L188 75 L183 88 L193 82 L175 95 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M270 110 L258 125 L267 118 L262 135 L273 122 L278 138 L282 120 L290 132 L285 115 L297 123 L277 110 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M420 85 L408 70 L417 77 L412 60 L423 74 L428 58 L432 76 L440 65 L435 80 L447 72 L425 85 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+  &lt;path d="M530 110 L518 125 L527 118 L522 135 L533 122 L538 138 L542 120 L550 132 L545 115 L557 123 L537 110 Z" 
+        fill="#8fb35a" stroke="#6a8a45" stroke-width="0.5"/&gt;
+  &lt;path d="M640 85 L628 70 L637 77 L632 60 L643 74 L648 58 L652 76 L660 65 L655 80 L667 72 L645 85 Z" 
+        fill="#5a6b4a" stroke="#3d4a35" stroke-width="0.5"/&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_claude/a0ac9972-c5d6-45cc-904d-a9fbcd8c52c9_132d76dc86e28e34';
+const elemCodes = ["<rect xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"200\" fill=\"white\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M50 100 Q150 80 250 100 Q350 120 450 100 Q550 80 650 100 Q700 110 750 100\" stroke=\"#5a6b4a\" stroke-width=\"2\" fill=\"none\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M30 110 Q130 130 230 110 Q330 90 430 110 Q530 130 630 110 Q700 100 770 115\" stroke=\"#7a9a5a\" stroke-width=\"1.5\" fill=\"none\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M80 95 Q180 115 280 95 Q380 75 480 95 Q580 115 680 95 Q720 88 760 92\" stroke=\"#5a6b4a\" stroke-width=\"1.5\" fill=\"none\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M60 90 L45 60 L55 70 L50 45 L65 65 L70 40 L75 68 L85 50 L80 75 L95 65 L70 90 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M100 115 L85 140 L95 130 L90 155 L105 135 L110 160 L115 132 L125 150 L120 125 L135 135 L110 115 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M140 85 L125 55 L135 65 L130 40 L145 60 L150 35 L155 63 L165 45 L160 70 L175 60 L150 85 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M80 105 L60 125 L75 118 L65 140 L85 120 L80 145 L95 122 L100 145 L100 118 L115 130 L90 105 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M120 95 L140 70 L130 80 L145 55 L125 78 L135 50 L118 75 L110 55 L115 80 L100 65 L120 95 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M180 110 L165 135 L175 125 L170 150 L185 130 L190 155 L195 127 L205 145 L200 120 L215 130 L190 110 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M220 80 L205 50 L215 60 L210 35 L225 55 L230 30 L235 58 L245 40 L240 65 L255 55 L230 80 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M200 100 L185 75 L195 85 L190 60 L205 80 L210 55 L215 83 L225 65 L220 90 L235 80 L210 100 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M250 105 L235 130 L245 120 L240 145 L255 125 L260 150 L265 122 L275 140 L270 115 L285 125 L260 105 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M300 95 L285 65 L295 75 L290 50 L305 70 L310 45 L315 73 L325 55 L320 80 L335 70 L310 95 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M340 115 L325 140 L335 130 L330 155 L345 135 L350 160 L355 132 L365 150 L360 125 L375 135 L350 115 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M380 85 L365 55 L375 65 L370 40 L385 60 L390 35 L395 63 L405 45 L400 70 L415 60 L390 85 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M320 105 L305 130 L315 120 L310 145 L325 125 L330 150 L335 122 L345 140 L340 115 L355 125 L330 105 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M360 95 L375 70 L365 80 L380 55 L358 78 L368 50 L352 75 L345 55 L350 80 L335 65 L360 95 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M400 110 L385 135 L395 125 L390 150 L405 130 L410 155 L415 127 L425 145 L420 120 L435 130 L410 110 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M440 90 L425 60 L435 70 L430 45 L445 65 L450 40 L455 68 L465 50 L460 75 L475 65 L450 90 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M480 115 L465 140 L475 130 L470 155 L485 135 L490 160 L495 132 L505 150 L500 125 L515 135 L490 115 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M460 100 L445 75 L455 85 L450 60 L465 80 L470 55 L475 83 L485 65 L480 90 L495 80 L470 100 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M510 95 L525 70 L515 80 L530 55 L508 78 L518 50 L502 75 L495 55 L500 80 L485 65 L510 95 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M540 105 L525 130 L535 120 L530 145 L545 125 L550 150 L555 122 L565 140 L560 115 L575 125 L550 105 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M580 85 L565 55 L575 65 L570 40 L585 60 L590 35 L595 63 L605 45 L600 70 L615 60 L590 85 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M620 110 L605 135 L615 125 L610 150 L625 130 L630 155 L635 127 L645 145 L640 120 L655 130 L630 110 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M560 95 L545 70 L555 80 L550 55 L565 75 L570 50 L575 78 L585 60 L580 85 L595 75 L570 95 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M600 100 L585 125 L595 115 L590 140 L605 120 L610 145 L615 117 L625 135 L620 110 L635 120 L610 100 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M660 90 L645 60 L655 70 L650 45 L665 65 L670 40 L675 68 L685 50 L680 75 L695 65 L670 90 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M700 115 L685 140 L695 130 L690 155 L705 135 L710 160 L715 132 L725 150 L720 125 L735 135 L710 115 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M680 105 L665 130 L675 120 L670 145 L685 125 L690 150 L695 122 L705 140 L700 115 L715 125 L690 105 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M720 90 L735 65 L725 75 L740 50 L718 73 L728 45 L712 70 L705 50 L710 75 L695 60 L720 90 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M750 100 L735 75 L745 85 L740 60 L755 80 L760 55 L765 83 L775 65 L770 90 L785 80 L760 100 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M170 95 L160 80 L168 85 L163 70 L172 82 L178 68 L180 85 L188 75 L183 88 L193 82 L175 95 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M270 110 L258 125 L267 118 L262 135 L273 122 L278 138 L282 120 L290 132 L285 115 L297 123 L277 110 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M420 85 L408 70 L417 77 L412 60 L423 74 L428 58 L432 76 L440 65 L435 80 L447 72 L425 85 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M530 110 L518 125 L527 118 L522 135 L533 122 L538 138 L542 120 L550 132 L545 115 L557 123 L537 110 Z\" fill=\"#8fb35a\" stroke=\"#6a8a45\" stroke-width=\"0.5\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M640 85 L628 70 L637 77 L632 60 L643 74 L648 58 L652 76 L660 65 L655 80 L667 72 L645 85 Z\" fill=\"#5a6b4a\" stroke=\"#3d4a35\" stroke-width=\"0.5\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

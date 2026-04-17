@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>2ecf566b-da1e-43c8-9b88-0c99ebc80150_8f7aa9e44c062cd4 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>scattered coral heart doodles</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: 2ecf566b-da1e-43c8-9b88-0c99ebc80150_8f7aa9e44c062cd4 | 15 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.567</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.567</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.256</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.037</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.657</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.944</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/2ecf566b-da1e-43c8-9b88-0c99ebc80150_8f7aa9e44c062cd4/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">small bottom-right coral heart</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">medium left-side coral heart</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">small bottom-left coral heart</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">medium bottom-center coral heart</span>: <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">medium left-side cor</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.265</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">medium bottom-center</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.577</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.140</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.192</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">medium bottom-center</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.577</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.137</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.187</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:48px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.480</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.397</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:36px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.183</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.247</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">small bottom-left co</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:44px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.445</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.283</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:22px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.130</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.471</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:29px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.175</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">small bottom-left co</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:44px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.442</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.178</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:22px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.081</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.292</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:30px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.111</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">small bottom-left co</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:44px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.445</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.142</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:21px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.065</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.237</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:30px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.089</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">small bottom-right c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">small bottom</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">medium left-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">small bottom</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">medium botto</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-2.1 -16.6 504.7 472.3" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="5472" width="169.85323274977657px" height="158.7355666061548px"&gt;&lt;g&gt;&lt;g id="__id0_sigd1kqio"&gt;&lt;path d="M258.6,229.4c5.2-8.6,3.7-19.3,4.2-29c0.5-10.4,1.6-20.7,3.5-30.9c3.7-19.3,10.7-37.5,17.2-56.1 c9.8-28.1,21.5-65.4,4.3-93.2C265.1-16.6,211.5,2.6,191.5,32c-7.6,11.2-11.4,27-7.8,40.3c-28-12-68.2-4.5-85.4,20.1 c-11.2,16-7.5,37.8,4.6,52.3c15,17.9,41.6,18.3,62.7,22.9c30.5,6.7,55.8,27.6,76.6,49.9c0.4,4.2,1.4,8.2,3.6,11.9 C248.5,234.3,255.7,234.3,258.6,229.4z M198.7,159.5c-9.7-4.5-19.6-8.3-30.1-10.4c-10.1-2.1-20.4-3.3-30.4-5.9 c-8.4-2.2-17.6-5.2-22.7-12.7c-3.8-5.6-6.5-13-5.3-19.9c2.3-13.1,17-19.9,28.4-23.2c16.2-4.8,35.2-5.2,50.9,2 c1.8,0.8,3.7,0.6,5.3-0.1c0.7,0.5,1.3,1,2,1.4c2.9,1.8,6.3-1.2,5.5-4.2c-2.1-8.3-5.4-16.1-5.1-24.8c0.3-7.1,3-13.6,7-19.4 c8.6-12.4,22.7-21.4,37.5-24.2c13.2-2.5,26.1,1.2,32.1,14c12.2,25.9-2.7,59.3-11.9,83.7c-6.9,18.3-13.7,36.6-16.7,56 c-1,6.2-1.7,12.5-2.2,18.7C230.9,177.2,214.7,167,198.7,159.5z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id1_sigd1kqio"&gt;&lt;path d="M303.9,218.2c-0.4,1.4-0.7,2.8-0.7,4.3c-0.2,5.6,5.6,9.8,10.9,8.3c6.9-2,11.3-7.7,18.4-10.7 c7.8-3.3,16.2-5.1,24.4-7c17-3.9,35.3-6.8,50.4-16.1c16-9.8,22.7-26.3,19.5-44.7c-3.2-18.5-19-27.7-36.9-24.3 c-9.9,1.9-20.1,7-27.9,14.3c1.6-23.8-8.9-58.5-30.3-51.5c-16.9,5.6-22.3,33.1-24,47.9c-3,25.4,1.5,51.9-4.7,76.8 C302.7,216.6,303.2,217.6,303.9,218.2z M331.3,107.7c1.8-2.5,3.5-5.2,6.6-4c3.8,1.6,6.2,9.1,7.3,12.5c2.1,6.2,3.2,12.7,3.5,19.2 c0.3,6.9-2.2,14.5-1.3,21.1c0.2,1.6,1.1,3.2,2.4,4.2c-0.1,0.4-0.3,0.8-0.4,1.2c-0.9,3.1,3.6,6.2,5.8,3.4 c8.5-10.5,21.4-19.5,34.9-22c13.9-2.6,20.6,5.9,19.8,19.5c-0.7,12.8-11.3,19.1-22.4,22.9c-14.6,5-29.9,7-44.8,10.5 c-8.6,2-22.4,5.4-31.2,12.1c4.7-14.4,6-29.3,6.8-44.5C319.2,145.4,320.2,123.3,331.3,107.7z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id2_sigd1kqio"&gt;&lt;path d="M191.4,276.9c4.1-2.4,8.4-4.7,12.9-6.3c4.6-1.6,9.3-2.2,13.5-4.5c5.2-2.8,4-11-1.6-12.5 c-0.4-0.1-0.8-0.2-1.2-0.3c-3.6-9.1-11.7-17.1-18.5-24c-7.7-7.9-16.5-15.1-25.7-21.3c-17.1-11.6-38.7-20.6-59.7-19.3 c-13.1,0.8-27.4,5.6-34.4,17.5c-5.8,9.9-4.2,22.1,3.1,30.7c5.6,6.6,14.6,11.5,24.1,13.6c-4.7,3.3-8.8,7.2-11.3,10.1 c-8.1,9.3-12.8,22.5-7.5,34.4c6.1,13.6,22.6,17.8,36.3,17.2c17.2-0.8,32.1-9.3,45.9-18.9C175.4,287.8,183.1,281.9,191.4,276.9z M120.6,296.2c-12.8,0.5-24.9-4.1-20.6-18.5c1.8-6.1,5.2-11.8,9.6-16.4c4.2-4.4,11.2-6.6,15.2-10.9c1-0.3,2-0.6,3-1 c4.6-1.8,5.2-8.3,0-9.9c-11.9-3.7-31.3-1.5-38-14.9c-4.1-8.1,2.6-15.3,10.8-18.1c18.3-6.3,40.7,1.4,56.6,10.4 c10.3,5.8,19.5,13,28.7,20.2c6.8,5.3,14.7,12.1,23,15.7c-14.4,0.7-30.1,12.7-40.6,20.1C154.2,283.1,138.8,295.6,120.6,296.2z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id3_sigd1kqio"&gt;&lt;path d="M383.4,292.1c-19.3-0.1-35.6,10.6-50,23c-0.2-25.3-12.8-52.9-38.3-58.7c-15.1-3.4-27.7,5.9-34.1,19 c-11.8,24-8.3,49,0.5,73.2c5.5,15,10.7,29.6,13.1,45.5c1.9,12.1,3.2,23.9,6.7,35.4c-0.5,0.9-1,1.9-1.4,2.9 c-3.8,8.4,5.9,17,13.2,10.2c7.9-7.4,15-15.4,23.6-22.1c8.5-6.7,17.9-12.1,26.9-18.1c18.1-12.2,37.5-22.5,53.6-37.5 c12.5-11.6,23.9-28.3,22-46.2C417.1,300.5,400.3,292.2,383.4,292.1z M404,325.5c-2.1,16-17.1,28-29.4,36.6 c-15.5,10.8-32.6,18.6-48.6,28.5c-12.8,7.9-27.8,17.1-38,29.2c-1.7-17.5-2.2-35.2-7-52.3c-6.6-23.2-19.2-45.1-14-69.9 c2.3-10.6,7.3-28.1,20.6-28.9c10.6-0.7,19.4,9.3,24.2,17.5c8.2,14.2,9.2,31,4.1,46.5c-2.4,7.4,7.3,12.1,12.5,7.3 c13.8-12.9,29.5-29.4,49.1-32.4C390.3,305.6,406.1,309.9,404,325.5z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id4_sigd1kqio"&gt;&lt;path d="M238,434.7c-6.9-12.1-10-23.6-10.2-37.5c-0.2-12.6,1.3-25.2,0.7-37.9c-0.7-16.7-5.3-45.4-24.3-51.9 c-13.4-4.6-24.7,6.4-29.7,17.8c-5.4,12.1-6.2,27.6-0.5,39.9c-11.4-1.8-25.6,1.7-33.6,6.4c-16,9.5-16.1,27.8-7,42.5 c10,16.1,28,19.9,45.6,21.3c8.5,0.7,17,0.9,25.3,2.9c8.5,2.1,14.1,6.9,20.5,12.6c5.5,4.9,13.7,0.5,12.8-6.6 C239.5,441.8,240.1,438.4,238,434.7z M202.6,419.2c-14.7-2.1-31.3,0.1-45.3-5.4c-10.1-4-22-20.2-11.2-29.4c4.7-4,11.5-5.8,17.5-6.6 c6.8-0.9,14,1,20.6-0.4c2.8-0.6,4-4.4,2.4-6.6c2.1-5-3.5-13.5-4.1-18.6c-0.7-6.2,0.1-12.8,2.4-18.6c2.8-7,10.6-18.5,18.1-10 c12.7,14.5,9.6,39.8,8.1,57.3c-1.2,13.4-1.7,27.4,1.3,40.4C209.1,420.3,205.8,419.7,202.6,419.2z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id5_sigd1kqio"&gt;&lt;path d="M68.8,377.3c-2.9-14.2-1.2-28.9-1.8-43.3c-0.5-13.1-1.9-29.9-15.4-36.2c-13.4-6.2-24.4,1.4-25.5,15.6 c-0.7,8.9,1.8,18.4,5.6,26.8c-8.8-1.3-18.4,0-25,5.7c-8.7,7.6-8.8,21.9-0.7,30.3c6.9,7.1,19.3,8.7,28.6,10.2 c7.2,1.1,18.8,4.3,26.9,1.7c1.7-0.4,3.3-1.3,4.6-2.6c0.1-0.1,0.2-0.1,0.2-0.2c0.5-0.5,0.9-1,1.3-1.6 C68.7,381.8,69.2,379.6,68.8,377.3z M19.3,363.7C19.3,363.7,19.3,363.8,19.3,363.7C19.4,363.8,19.3,363.7,19.3,363.7z M24.1,365.3 c-1-0.3-5-2-4.9-1.6c-0.4-0.6-1.9-3.1-1.3-4.6c2.2-5.5,16.2-5,20.6-4.8c6.2,0.3,7.5-7.2,3.8-10.7c-2.3-8.3-2.4-18-1.5-26.5 c0.2-1.8,0.5-3.4,1-5.1c0.2-0.7,0.7-1.1,0.9-1.2c1.6,0,4.5,3,5.4,4.8c4.9,9.7,3,24.4,2.7,34.8c-0.2,6-0.9,12.6-0.6,19.1 c-1.5-0.1-2.9-0.1-4.3-0.3C38.6,368.5,31.2,367.3,24.1,365.3z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id6_sigd1kqio"&gt;&lt;path d="M495,254.2c-5.3-6.3-12.5-10.1-20.3-11.7c3.5-4.4,5.8-9.5,5.4-15.5c-0.7-11.3-12.1-16.1-22.2-15.6 c-10.8,0.6-20,10-26.9,17.5c-6.5,7-12.5,14.6-17.5,22.7c-8.5-1.9-14.2,12.3-5.6,16c13.6,6,27.8,10.6,42.1,14.4 c13.5,3.6,27.7,6.9,40.8-0.3C501.7,275.7,502.6,263.3,495,254.2z M473,272.2c-10-0.8-20.6-5.6-29.9-9.2c-7.5-2.9-14.9-5.9-22.4-8.8 c8.4-10.9,18-22.2,29.1-29.4c5.1-3.3,15.7-6.7,19.9,0.1c4.1,6.8-5.5,15.2-10.9,17.2c-7,2.7-4.2,12.1,3.1,11.1 c8.5-1.2,19.8,2,24.5,9.8C491.4,271.4,478.7,272.6,473,272.2z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/2ecf566b-da1e-43c8-9b88-0c99ebc80150_8f7aa9e44c062cd4';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M258.6,229.4c5.2-8.6,3.7-19.3,4.2-29c0.5-10.4,1.6-20.7,3.5-30.9c3.7-19.3,10.7-37.5,17.2-56.1 c9.8-28.1,21.5-65.4,4.3-93.2C265.1-16.6,211.5,2.6,191.5,32c-7.6,11.2-11.4,27-7.8,40.3c-28-12-68.2-4.5-85.4,20.1 c-11.2,16-7.5,37.8,4.6,52.3c15,17.9,41.6,18.3,62.7,22.9c30.5,6.7,55.8,27.6,76.6,49.9c0.4,4.2,1.4,8.2,3.6,11.9 C248.5,234.3,255.7,234.3,258.6,229.4z M198.7,159.5c-9.7-4.5-19.6-8.3-30.1-10.4c-10.1-2.1-20.4-3.3-30.4-5.9 c-8.4-2.2-17.6-5.2-22.7-12.7c-3.8-5.6-6.5-13-5.3-19.9c2.3-13.1,17-19.9,28.4-23.2c16.2-4.8,35.2-5.2,50.9,2 c1.8,0.8,3.7,0.6,5.3-0.1c0.7,0.5,1.3,1,2,1.4c2.9,1.8,6.3-1.2,5.5-4.2c-2.1-8.3-5.4-16.1-5.1-24.8c0.3-7.1,3-13.6,7-19.4 c8.6-12.4,22.7-21.4,37.5-24.2c13.2-2.5,26.1,1.2,32.1,14c12.2,25.9-2.7,59.3-11.9,83.7c-6.9,18.3-13.7,36.6-16.7,56 c-1,6.2-1.7,12.5-2.2,18.7C230.9,177.2,214.7,167,198.7,159.5z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M303.9,218.2c-0.4,1.4-0.7,2.8-0.7,4.3c-0.2,5.6,5.6,9.8,10.9,8.3c6.9-2,11.3-7.7,18.4-10.7 c7.8-3.3,16.2-5.1,24.4-7c17-3.9,35.3-6.8,50.4-16.1c16-9.8,22.7-26.3,19.5-44.7c-3.2-18.5-19-27.7-36.9-24.3 c-9.9,1.9-20.1,7-27.9,14.3c1.6-23.8-8.9-58.5-30.3-51.5c-16.9,5.6-22.3,33.1-24,47.9c-3,25.4,1.5,51.9-4.7,76.8 C302.7,216.6,303.2,217.6,303.9,218.2z M331.3,107.7c1.8-2.5,3.5-5.2,6.6-4c3.8,1.6,6.2,9.1,7.3,12.5c2.1,6.2,3.2,12.7,3.5,19.2 c0.3,6.9-2.2,14.5-1.3,21.1c0.2,1.6,1.1,3.2,2.4,4.2c-0.1,0.4-0.3,0.8-0.4,1.2c-0.9,3.1,3.6,6.2,5.8,3.4 c8.5-10.5,21.4-19.5,34.9-22c13.9-2.6,20.6,5.9,19.8,19.5c-0.7,12.8-11.3,19.1-22.4,22.9c-14.6,5-29.9,7-44.8,10.5 c-8.6,2-22.4,5.4-31.2,12.1c4.7-14.4,6-29.3,6.8-44.5C319.2,145.4,320.2,123.3,331.3,107.7z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M191.4,276.9c4.1-2.4,8.4-4.7,12.9-6.3c4.6-1.6,9.3-2.2,13.5-4.5c5.2-2.8,4-11-1.6-12.5 c-0.4-0.1-0.8-0.2-1.2-0.3c-3.6-9.1-11.7-17.1-18.5-24c-7.7-7.9-16.5-15.1-25.7-21.3c-17.1-11.6-38.7-20.6-59.7-19.3 c-13.1,0.8-27.4,5.6-34.4,17.5c-5.8,9.9-4.2,22.1,3.1,30.7c5.6,6.6,14.6,11.5,24.1,13.6c-4.7,3.3-8.8,7.2-11.3,10.1 c-8.1,9.3-12.8,22.5-7.5,34.4c6.1,13.6,22.6,17.8,36.3,17.2c17.2-0.8,32.1-9.3,45.9-18.9C175.4,287.8,183.1,281.9,191.4,276.9z M120.6,296.2c-12.8,0.5-24.9-4.1-20.6-18.5c1.8-6.1,5.2-11.8,9.6-16.4c4.2-4.4,11.2-6.6,15.2-10.9c1-0.3,2-0.6,3-1 c4.6-1.8,5.2-8.3,0-9.9c-11.9-3.7-31.3-1.5-38-14.9c-4.1-8.1,2.6-15.3,10.8-18.1c18.3-6.3,40.7,1.4,56.6,10.4 c10.3,5.8,19.5,13,28.7,20.2c6.8,5.3,14.7,12.1,23,15.7c-14.4,0.7-30.1,12.7-40.6,20.1C154.2,283.1,138.8,295.6,120.6,296.2z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M383.4,292.1c-19.3-0.1-35.6,10.6-50,23c-0.2-25.3-12.8-52.9-38.3-58.7c-15.1-3.4-27.7,5.9-34.1,19 c-11.8,24-8.3,49,0.5,73.2c5.5,15,10.7,29.6,13.1,45.5c1.9,12.1,3.2,23.9,6.7,35.4c-0.5,0.9-1,1.9-1.4,2.9 c-3.8,8.4,5.9,17,13.2,10.2c7.9-7.4,15-15.4,23.6-22.1c8.5-6.7,17.9-12.1,26.9-18.1c18.1-12.2,37.5-22.5,53.6-37.5 c12.5-11.6,23.9-28.3,22-46.2C417.1,300.5,400.3,292.2,383.4,292.1z M404,325.5c-2.1,16-17.1,28-29.4,36.6 c-15.5,10.8-32.6,18.6-48.6,28.5c-12.8,7.9-27.8,17.1-38,29.2c-1.7-17.5-2.2-35.2-7-52.3c-6.6-23.2-19.2-45.1-14-69.9 c2.3-10.6,7.3-28.1,20.6-28.9c10.6-0.7,19.4,9.3,24.2,17.5c8.2,14.2,9.2,31,4.1,46.5c-2.4,7.4,7.3,12.1,12.5,7.3 c13.8-12.9,29.5-29.4,49.1-32.4C390.3,305.6,406.1,309.9,404,325.5z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M238,434.7c-6.9-12.1-10-23.6-10.2-37.5c-0.2-12.6,1.3-25.2,0.7-37.9c-0.7-16.7-5.3-45.4-24.3-51.9 c-13.4-4.6-24.7,6.4-29.7,17.8c-5.4,12.1-6.2,27.6-0.5,39.9c-11.4-1.8-25.6,1.7-33.6,6.4c-16,9.5-16.1,27.8-7,42.5 c10,16.1,28,19.9,45.6,21.3c8.5,0.7,17,0.9,25.3,2.9c8.5,2.1,14.1,6.9,20.5,12.6c5.5,4.9,13.7,0.5,12.8-6.6 C239.5,441.8,240.1,438.4,238,434.7z M202.6,419.2c-14.7-2.1-31.3,0.1-45.3-5.4c-10.1-4-22-20.2-11.2-29.4c4.7-4,11.5-5.8,17.5-6.6 c6.8-0.9,14,1,20.6-0.4c2.8-0.6,4-4.4,2.4-6.6c2.1-5-3.5-13.5-4.1-18.6c-0.7-6.2,0.1-12.8,2.4-18.6c2.8-7,10.6-18.5,18.1-10 c12.7,14.5,9.6,39.8,8.1,57.3c-1.2,13.4-1.7,27.4,1.3,40.4C209.1,420.3,205.8,419.7,202.6,419.2z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M68.8,377.3c-2.9-14.2-1.2-28.9-1.8-43.3c-0.5-13.1-1.9-29.9-15.4-36.2c-13.4-6.2-24.4,1.4-25.5,15.6 c-0.7,8.9,1.8,18.4,5.6,26.8c-8.8-1.3-18.4,0-25,5.7c-8.7,7.6-8.8,21.9-0.7,30.3c6.9,7.1,19.3,8.7,28.6,10.2 c7.2,1.1,18.8,4.3,26.9,1.7c1.7-0.4,3.3-1.3,4.6-2.6c0.1-0.1,0.2-0.1,0.2-0.2c0.5-0.5,0.9-1,1.3-1.6 C68.7,381.8,69.2,379.6,68.8,377.3z M19.3,363.7C19.3,363.7,19.3,363.8,19.3,363.7C19.4,363.8,19.3,363.7,19.3,363.7z M24.1,365.3 c-1-0.3-5-2-4.9-1.6c-0.4-0.6-1.9-3.1-1.3-4.6c2.2-5.5,16.2-5,20.6-4.8c6.2,0.3,7.5-7.2,3.8-10.7c-2.3-8.3-2.4-18-1.5-26.5 c0.2-1.8,0.5-3.4,1-5.1c0.2-0.7,0.7-1.1,0.9-1.2c1.6,0,4.5,3,5.4,4.8c4.9,9.7,3,24.4,2.7,34.8c-0.2,6-0.9,12.6-0.6,19.1 c-1.5-0.1-2.9-0.1-4.3-0.3C38.6,368.5,31.2,367.3,24.1,365.3z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M495,254.2c-5.3-6.3-12.5-10.1-20.3-11.7c3.5-4.4,5.8-9.5,5.4-15.5c-0.7-11.3-12.1-16.1-22.2-15.6 c-10.8,0.6-20,10-26.9,17.5c-6.5,7-12.5,14.6-17.5,22.7c-8.5-1.9-14.2,12.3-5.6,16c13.6,6,27.8,10.6,42.1,14.4 c13.5,3.6,27.7,6.9,40.8-0.3C501.7,275.7,502.6,263.3,495,254.2z M473,272.2c-10-0.8-20.6-5.6-29.9-9.2c-7.5-2.9-14.9-5.9-22.4-8.8 c8.4-10.9,18-22.2,29.1-29.4c5.1-3.3,15.7-6.7,19.9,0.1c4.1,6.8-5.5,15.2-10.9,17.2c-7,2.7-4.2,12.1,3.1,11.1 c8.5-1.2,19.8,2,24.5,9.8C491.4,271.4,478.7,272.6,473,272.2z\" style=\"fill: rgb(255, 87, 87);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

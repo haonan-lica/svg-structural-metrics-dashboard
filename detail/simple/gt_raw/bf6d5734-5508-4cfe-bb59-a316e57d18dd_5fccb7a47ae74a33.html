@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>bf6d5734-5508-4cfe-bb59-a316e57d18dd_5fccb7a47ae74a33 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>dark blue-gray axe icon</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: simple | ID: bf6d5734-5508-4cfe-bb59-a316e57d18dd_5fccb7a47ae74a33 | 1 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.250</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.250</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.250</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/simple_assets/gt_raw/bf6d5734-5508-4cfe-bb59-a316e57d18dd_5fccb7a47ae74a33/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">central dark blue-gray axe shaft</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">bottom-left dark blue-gray handle tip</span>: </div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">upper-center dark blue-gray axe poll</span>: </div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">lower-center dark blue-gray shaft curve</span>: </div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">central dark blue-gr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.250</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central dark</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-center</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">lower-center</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="666.6 349.2 1130.8 1754.1" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="1740" width="22.578529099704564px" height="35.00547147241018px"&gt;&lt;g id="__id1_st0chlq152"&gt;&lt;path d="M 1738.863281 536.90625 C 1734.851562 535.460938 1730.671875 534.714844 1726.386719 534.546875 C 1598.859375 510.957031 1469.964844 494.710938 1340.605469 485.472656 L 1357.507812 422.464844 C 1362.722656 403.042969 1351.171875 383.109375 1331.828125 377.960938 L 1244.066406 354.4375 C 1224.675781 349.195312 1203.9375 360.5 1197.789062 379.585938 L 1166.15625 477.355469 C 1132.746094 476.660156 1099.316406 476.285156 1065.90625 476.542969 C 1045.847656 476.722656 1026.996094 493.175781 1023.835938 512.96875 C 1005.578125 627.980469 994.15625 699.765625 975.871094 814.75 C 972.679688 834.570312 985.339844 856.375 1004.066406 863.679688 C 1015.199219 868.003906 1025.847656 872.621094 1036.859375 876.984375 L 672.734375 2002.402344 C 666.550781 2021.480469 677.265625 2041.191406 696.617188 2046.402344 L 889.648438 2098.121094 C 909.0625 2103.320312 921.191406 2091.601562 919.417969 2071.601562 C 914.949219 2020.769531 915.335938 1914.671875 960.664062 1745.601562 C 1000.726562 1596.0625 1041.378906 1506.28125 1076.355469 1439.472656 C 1085.675781 1421.722656 1097.777344 1391.722656 1102.988281 1372.3125 L 1215.507812 952.328125 C 1320.488281 999.15625 1423.367188 1049.324219 1527.875 1105.832031 C 1530.777344 1108.207031 1533.863281 1110.089844 1537.28125 1111.316406 C 1586.691406 1129.148438 1675.042969 1017.789062 1735.171875 860.90625 C 1795.292969 703.957031 1797.304688 557.980469 1738.863281 536.90625" style="fill: rgb(37, 59, 73);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/simple_assets/gt_raw/bf6d5734-5508-4cfe-bb59-a316e57d18dd_5fccb7a47ae74a33';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M 1738.863281 536.90625 C 1734.851562 535.460938 1730.671875 534.714844 1726.386719 534.546875 C 1598.859375 510.957031 1469.964844 494.710938 1340.605469 485.472656 L 1357.507812 422.464844 C 1362.722656 403.042969 1351.171875 383.109375 1331.828125 377.960938 L 1244.066406 354.4375 C 1224.675781 349.195312 1203.9375 360.5 1197.789062 379.585938 L 1166.15625 477.355469 C 1132.746094 476.660156 1099.316406 476.285156 1065.90625 476.542969 C 1045.847656 476.722656 1026.996094 493.175781 1023.835938 512.96875 C 1005.578125 627.980469 994.15625 699.765625 975.871094 814.75 C 972.679688 834.570312 985.339844 856.375 1004.066406 863.679688 C 1015.199219 868.003906 1025.847656 872.621094 1036.859375 876.984375 L 672.734375 2002.402344 C 666.550781 2021.480469 677.265625 2041.191406 696.617188 2046.402344 L 889.648438 2098.121094 C 909.0625 2103.320312 921.191406 2091.601562 919.417969 2071.601562 C 914.949219 2020.769531 915.335938 1914.671875 960.664062 1745.601562 C 1000.726562 1596.0625 1041.378906 1506.28125 1076.355469 1439.472656 C 1085.675781 1421.722656 1097.777344 1391.722656 1102.988281 1372.3125 L 1215.507812 952.328125 C 1320.488281 999.15625 1423.367188 1049.324219 1527.875 1105.832031 C 1530.777344 1108.207031 1533.863281 1110.089844 1537.28125 1111.316406 C 1586.691406 1129.148438 1675.042969 1017.789062 1735.171875 860.90625 C 1795.292969 703.957031 1797.304688 557.980469 1738.863281 536.90625\" style=\"fill: rgb(37, 59, 73);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>c42d9427-c27d-43b8-8b87-21dedcbed1f8_5dc8d545504c8d2f — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>teal banner with curved notches</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: complex | ID: c42d9427-c27d-43b8-8b87-21dedcbed1f8_5dc8d545504c8d2f | 57 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.532</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.532</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.456</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.071</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.574</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.935</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/c42d9427-c27d-43b8-8b87-21dedcbed1f8_5dc8d545504c8d2f/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button><button class="view-btn" onclick="showElem(39)" id="btn-39">E39</button><button class="view-btn" onclick="showElem(40)" id="btn-40">E40</button><button class="view-btn" onclick="showElem(41)" id="btn-41">E41</button><button class="view-btn" onclick="showElem(42)" id="btn-42">E42</button><button class="view-btn" onclick="showElem(43)" id="btn-43">E43</button><button class="view-btn" onclick="showElem(44)" id="btn-44">E44</button><button class="view-btn" onclick="showElem(45)" id="btn-45">E45</button><button class="view-btn" onclick="showElem(46)" id="btn-46">E46</button><button class="view-btn" onclick="showElem(47)" id="btn-47">E47</button><button class="view-btn" onclick="showElem(48)" id="btn-48">E48</button><button class="view-btn" onclick="showElem(49)" id="btn-49">E49</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">top horizontal edge</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(39)">39</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(40)">40</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(42)">42</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(43)">43</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(45)">45</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(49)">49</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(50)">50</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(51)">51</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(52)">52</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(53)">53</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(54)">54</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(55)">55</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">central teal body</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(47)">47</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(48)">48</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">upper-left pointed tip</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(41)">41</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(44)">44</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(46)">46</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(56)">56</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">central teal body</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.558</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:31px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.240</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.599</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:31px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.235</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">central teal body</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:46px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.466</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.232</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.400</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:45px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.226</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.530</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.520</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.512</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.018</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">central teal body</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:92px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.926</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.508</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.521</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.579</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.530</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.553</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.578</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.515</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.558</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.539</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.535</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.528</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:58px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.580</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.502</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.568</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:57px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.553</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.511</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:58px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.585</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.018</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:58px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.580</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:57px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.568</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:61px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.012</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.510</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.070</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.068</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">central teal body</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:92px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.927</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.509</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.510</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="39"
+            onmouseenter="showElem(39)" onmouseleave="showFull()"
+            onclick="toggleElem(39)">
+            <td>39</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.518</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div></td>
+        </tr><tr class="elem-row" data-idx="40"
+            onmouseenter="showElem(40)" onmouseleave="showFull()"
+            onclick="toggleElem(40)">
+            <td>40</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="41"
+            onmouseenter="showElem(41)" onmouseleave="showFull()"
+            onclick="toggleElem(41)">
+            <td>41</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.549</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:65px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr><tr class="elem-row" data-idx="42"
+            onmouseenter="showElem(42)" onmouseleave="showFull()"
+            onclick="toggleElem(42)">
+            <td>42</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.539</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div></td>
+        </tr><tr class="elem-row" data-idx="43"
+            onmouseenter="showElem(43)" onmouseleave="showFull()"
+            onclick="toggleElem(43)">
+            <td>43</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="44"
+            onmouseenter="showElem(44)" onmouseleave="showFull()"
+            onclick="toggleElem(44)">
+            <td>44</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.512</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div></td>
+        </tr><tr class="elem-row" data-idx="45"
+            onmouseenter="showElem(45)" onmouseleave="showFull()"
+            onclick="toggleElem(45)">
+            <td>45</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.051</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.051</span></div></td>
+        </tr><tr class="elem-row" data-idx="46"
+            onmouseenter="showElem(46)" onmouseleave="showFull()"
+            onclick="toggleElem(46)">
+            <td>46</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.519</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="47"
+            onmouseenter="showElem(47)" onmouseleave="showFull()"
+            onclick="toggleElem(47)">
+            <td>47</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">central teal body</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:91px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.918</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="48"
+            onmouseenter="showElem(48)" onmouseleave="showFull()"
+            onclick="toggleElem(48)">
+            <td>48</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">central teal body</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:86px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.863</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="49"
+            onmouseenter="showElem(49)" onmouseleave="showFull()"
+            onclick="toggleElem(49)">
+            <td>49</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="50"
+            onmouseenter="showElem(50)" onmouseleave="showFull()"
+            onclick="toggleElem(50)">
+            <td>50</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="51"
+            onmouseenter="showElem(51)" onmouseleave="showFull()"
+            onclick="toggleElem(51)">
+            <td>51</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="52"
+            onmouseenter="showElem(52)" onmouseleave="showFull()"
+            onclick="toggleElem(52)">
+            <td>52</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.639</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:45px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div></td>
+        </tr><tr class="elem-row" data-idx="53"
+            onmouseenter="showElem(53)" onmouseleave="showFull()"
+            onclick="toggleElem(53)">
+            <td>53</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.513</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.050</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.048</span></div></td>
+        </tr><tr class="elem-row" data-idx="54"
+            onmouseenter="showElem(54)" onmouseleave="showFull()"
+            onclick="toggleElem(54)">
+            <td>54</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="55"
+            onmouseenter="showElem(55)" onmouseleave="showFull()"
+            onclick="toggleElem(55)">
+            <td>55</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top horizontal edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="56"
+            onmouseenter="showElem(56)" onmouseleave="showFull()"
+            onclick="toggleElem(56)">
+            <td>56</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">upper-left pointed t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.504</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top horizont</span><div style="background:#e74c3c;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central teal</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">upper-left p</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="34.163" height="10.56" style="fill:#000" viewBox="-0.3 -0.1 488.6 151.6"&gt;&lt;path d="M460.64 75.69c-.29 1.71.1 3.34.5 4.95 1.38 5.6 2.81 11.2 4.85 16.6 1.94 5.13 4.11 10.17 6.1 15.28 3.62 9.31 7.41 18.57 10.16 28.2.41 1.45.88 2.88 1.4 4.29.36.99-.01 1.36-.96 1.43-4.16.31-8.32.65-12.48.95-5.91.43-11.83.87-17.74 1.26-8.49.57-16.97 1.23-25.47 1.62-15.65.72-31.32 1.2-46.99.96-14.48-.22-28.96-.55-43.43-1.24-9.15-.43-18.32-.63-27.46-1.14-29.04-1.6-58.08-.46-87.13-.48-24.63-.01-49.26.43-73.89-.24-15.83-.43-31.66-.74-47.48-1.3-11.16-.39-22.31-1.03-33.45-1.75-8.9-.58-17.79-1.14-26.68-1.79-6.03-.44-12.06-.99-18.05-1.83-6.18-.86-12.37-1.71-18.28-3.87-3.14-1.14-4.49-2.8-4.06-5.11.23-1.24.58-2.46 1.16-3.59 2.4-4.66 5.26-9.04 8.3-13.31 10.94-15.39 22.24-30.56 32.4-46.52 1.15-1.81 2.04-3.78 3.14-5.63 1.58-2.68 1-5.23-.27-7.79-3.14-6.32-6.76-12.39-10.11-18.6-3.85-7.15-7.3-14.47-10.24-22.04-.2-.53-.46-1.04-.75-1.52-.67-1.14-.29-1.88 1.05-1.89 3.69-.03 7.33-.56 10.99-.94 3.78-.4 7.57-.69 11.35-1.03 1.62-.18 3.24-.34 4.86-.47s3.25-.23 4.88-.27c2.88-.25 5.76-.55 8.65-.75 6.98-.48 13.95-.95 20.93-1.35 7.23-.42 14.46-.85 21.69-1.1 14.39-.5 28.79-.84 43.18-1.31 11-.35 21.99-.77 32.99-1.21 11.08-.43 22.15-1 33.23-1.37C240.8 1.02 264.06.34 287.34.11c24.43-.24 48.86-.07 73.28.24 14.23.18 28.46.7 42.69 1.16 10.34.33 20.68.81 31.02 1.23 12.1.49 24.2.9 36.29 1.49 5.27.26 10.54.5 15.81.48 1.1-.01 1.42.49 1.52 1.42.27 2.54-.3 4.97-1.16 7.31-3.41 9.32-7.83 18.21-11.78 27.3-3.4 7.82-7.07 15.52-10.7 23.24-1.73 3.73-2.99 7.63-3.67 11.71" style="fill:#24b2b1"/&gt;&lt;path d="M486.45 4.71c-5.28.02-10.54-.22-15.81-.48-12.09-.6-24.19-1.01-36.29-1.49-10.34-.42-20.68-.89-31.02-1.23-14.23-.46-28.46-.98-42.69-1.16-24.43-.31-48.85-.48-73.28-.24-23.28.23-46.55.91-69.81 1.68-11.08.36-22.15.93-33.23 1.37-11 .43-21.99.85-32.99 1.21-14.39.46-28.79.81-43.18 1.31-7.23.25-14.46.68-21.69 1.1-6.98.4-13.96.87-20.93 1.35-2.89.2-5.76.5-8.65.75-.5.48-.01.83.19 1.18 1.19 2.13 1.16 4.24-.21 6.25-1.36 1.99-3.22 3.07-5.73 2.84-2.45-.22-4.42-2.22-4.5-4.69-.05-1.64-.04-3.27.52-4.84-3.78.34-7.57.63-11.35 1.03-3.66.38-7.3.91-10.99.94-1.34.01-1.72.75-1.05 1.89.29.49.54 1 .75 1.52 2.94 7.57 6.38 14.9 10.24 22.04 3.35 6.21 6.97 12.28 10.11 18.6 1.27 2.56 1.85 5.11.27 7.79-1.09 1.85-1.98 3.82-3.14 5.63C31.8 85.02 20.5 100.19 9.54 115.59c-3.04 4.27-5.9 8.65-8.3 13.31-.58 1.13-.93 2.35-1.16 3.59-.42 2.3.92 3.96 4.06 5.11 5.91 2.15 12.1 3 18.28 3.87 5.99.84 12.02 1.39 18.05 1.83 8.89.65 17.79 1.21 26.68 1.79 11.14.73 22.29 1.36 33.45 1.75 15.82.56 31.65.86 47.48 1.3 24.63.67 49.26.23 73.89.24 29.04.01 58.09-1.12 87.13.48 9.15.5 18.31.7 27.46 1.14 14.47.69 28.95 1.02 43.43 1.24 15.68.24 31.34-.24 46.99-.96 8.5-.39 16.98-1.05 25.47-1.62 5.92-.4 11.83-.83 17.74-1.26 4.16-.3 8.32-.64 12.48-.95.95-.07 1.32-.44.96-1.43-.51-1.41-.98-2.85-1.4-4.29-2.75-9.63-6.54-18.88-10.16-28.2-1.99-5.11-4.15-10.15-6.1-15.28-2.05-5.4-3.47-11-4.85-16.6-.4-1.61-.78-3.24-.5-4.95.68-4.08 1.94-7.98 3.69-11.71 3.63-7.72 7.3-15.42 10.7-23.24 3.95-9.09 8.37-17.98 11.78-27.3.86-2.34 1.43-4.77 1.16-7.31-.08-.94-.4-1.43-1.5-1.43M37.97 134c-3.19.02-5.7-2.43-5.77-5.61-.06-3.04 2.62-5.73 5.69-5.73 3.16.01 5.73 2.53 5.75 5.65.01 3.15-2.51 5.67-5.67 5.69m13.08-59.03c-2.78-.03-5.07-2.33-5.07-5.09 0-3.13 2.97-6 6.26-5.71 3.09.26 5.01 2.16 5.1 5.23.1 3.04-2.91 5.6-6.29 5.57M78.78 104c-3.26 0-6.19-2.68-6.07-5.83.1-2.75 2.03-5.37 5.46-5.22 3.26.01 5.4 2.62 5.39 6.55 0 2.35-2.29 4.5-4.78 4.5m5.02-58.85c-3.23-.03-6.02-2.81-5.96-5.95.06-3.21 2.81-5.86 6.07-5.84 3.33.02 5.95 2.61 5.95 5.89-.01 3.32-2.67 5.92-6.06 5.9m34.16-37.31c2.76.02 5.52 3.02 5.48 5.94-.04 2.51-2.06 4.42-4.64 4.39-2.96-.04-5.45-2.81-5.4-6.01.04-2.44 2.04-4.33 4.56-4.32M121.89 134c-1.69 1.7-4.1 1.88-6 .41-2.93-2.26-2.95-7.23-.01-9.45 1.45-1.09 3.08-1.29 4.75-.49 1.61.77 2.43 2.13 2.6 3.88.05.49.01.98.01 1.79.1 1.25-.19 2.69-1.35 3.86m-2.38-56.27c-2.94.01-5.56-2.56-5.52-5.4.05-2.77 2.59-5.28 5.39-5.31 2.88-.03 5.33 2.46 5.32 5.43-.01 2.83-2.41 5.27-5.19 5.28m29.47-38.19c.02-3.44 2.74-6.17 6.16-6.16a6.13 6.13 0 0 1 6.14 6.18c-.01 3.46-2.69 6.11-6.16 6.11-3.48-.01-6.15-2.67-6.14-6.13m10.12 63.98c-3.17-.04-5.46-2.63-5.45-6.15.01-3.24 2.39-5.66 5.51-5.63 3.17.04 5.35 2.38 5.33 5.75-.02 3.51-2.31 6.08-5.39 6.03m35.53-94.26c.16-2.69 2.43-5.15 4.93-4.98 3.56.25 5.59 3.05 5.88 6.57-.04 2.63-2.5 4.96-5.21 4.82-3.22-.19-5.79-3.09-5.6-6.41m2.86 66.16c-.35-.46-.68-.95-.94-1.46-.44-.85-.7-1.78-.67-2.81-.03-1.84.73-3.46 2.04-4.58.79-.67 1.77-1.16 2.91-1.41 2.39-.53 5 .89 6.04 3.35.58 1.38.49 2.79-.15 4.15-.9 1.94-2.09 3.58-4.3 4.22-1.85.55-3.76.08-4.93-1.46m7.63 59.25c-3.16-.05-5.63-2.6-5.6-5.78.03-3.22 2.62-5.8 5.79-5.74 3.07.06 5.58 2.63 5.57 5.71-.01 3.22-2.63 5.86-5.76 5.81m33-98.6c.02-2.76 2.25-4.95 5.03-4.94 3.08.01 6.04 2.61 6.03 5.3 0 2.83-2.42 5.04-5.51 5.05-3.24 0-5.58-2.28-5.55-5.41m8.05 68.69c-3.03-.01-5.56-2.53-5.56-5.52.01-2.5 2.35-4.77 4.96-4.79 2.76-.02 5.53 2.74 5.53 5.51 0 2.75-2.12 4.82-4.93 4.8m35.28-99.14c2.92 0 5.31 2.51 5.3 5.58-.01 2.6-1.95 4.49-4.61 4.5-2.72.01-5.19-2.66-5.2-5.61-.02-2.49 1.98-4.47 4.51-4.47m-.78 62.28c3.5-.01 6.06 2.5 6.06 5.96 0 3.28-2.68 5.9-6.03 5.91-3.37.01-6.18-2.75-6.13-5.99.06-3.28 2.74-5.87 6.1-5.88m2.46 63.51c-2.71.56-5.45-.81-6.46-3.25-.7-1.7-.66-3.41-.04-5.13.67-1.85 1.97-3 3.91-3.28 1.9-.27 3.43.51 4.56 2.04 1.04 1.41 1.64 2.99 1.63 4.77.02 2.6-1.3 4.37-3.6 4.85m28.19-95.38c.03-3.12 2.53-5.65 5.6-5.65 3.27 0 6.42 3.36 6.4 6.83-.02 3.01-2.43 5.28-5.6 5.27-3.46-.02-6.44-3.02-6.4-6.45m15.9 70.19c-3.11 0-5.81-2.67-5.83-5.75-.01-3.04 2.56-5.56 5.68-5.55 3.2.01 5.6 2.47 5.59 5.71-.01 3.15-2.39 5.59-5.44 5.59m31.44-98.23c.01-2.69 2.14-4.81 4.82-4.8 2.95.01 5.53 2.86 5.5 6.06-.03 2.57-1.94 4.28-4.79 4.26-3.35-.02-5.54-2.22-5.53-5.52m13.45 58.43c3.14-.01 5.49 2.26 5.49 5.3 0 3.24-2.35 5.56-5.65 5.58-3.13.01-5.63-2.36-5.65-5.37-.01-3.07 2.56-5.51 5.81-5.51m.96 68.96c-2.83-.01-5.24-2.64-5.26-5.72-.02-3.3 2.65-6.15 5.76-6.15 3.22 0 5.97 2.67 5.95 5.79-.02 3.02-3.28 6.09-6.45 6.08m25.59-99.72c.08-2.48 2.11-4.48 4.58-4.52 2.4-.04 5.44 2.37 5.94 4.7.63 2.92-1.66 5.44-4.9 5.42-3.34-.03-5.72-2.4-5.62-5.6m14.92 69.06c-3.13-.1-6.06-3.09-6.03-6.17.03-2.81 2.54-5.37 5.21-5.31 3.35.08 6.33 2.99 6.3 6.15-.03 2.85-2.66 5.42-5.48 5.33m20.21-94.32c-.13-2.9 2.23-5.07 4.8-5.18 2.86-.12 5.3 2.63 5.28 5.77-.02 2.76-2.14 4.92-4.85 4.95-2.8.03-5.23-2.55-5.23-5.54m8.55 60.13c-.01-2.99 2.07-5.07 5.07-5.08 3.42-.01 5.81 2.03 5.81 4.96 0 2.9-2.54 5.34-5.57 5.36-2.92.02-5.3-2.33-5.31-5.24m13.61 54.08c-.65 2.31-2.18 3.7-4.55 4.1-3.56.6-7.33-2.61-7.35-6.21 0-2.04.84-3.63 2.6-4.69 1.81-1.08 3.66-1.09 5.46 0 .87.53 1.74 1.09 2.5 1.77 1.53 1.36 1.88 3.1 1.34 5.03" style="fill:#24b2b1"/&gt;&lt;path d="M274.57 73.78c.06-3.28 2.75-5.87 6.1-5.88 3.5-.01 6.06 2.5 6.06 5.96 0 3.28-2.68 5.9-6.03 5.91-3.37.01-6.19-2.75-6.13-5.99m-72.15 3.11c2.21-.64 3.4-2.28 4.3-4.22.63-1.36.73-2.77.15-4.15-1.04-2.46-3.66-3.88-6.04-3.35-1.14.25-2.12.74-2.91 1.41-1.31 1.12-2.06 2.74-2.04 4.58-.03 1.03.23 1.95.67 2.81.26.51.58 1 .94 1.46 1.17 1.53 3.08 2 4.93 1.46m169.53.4c3.3-.01 5.66-2.33 5.65-5.58 0-3.04-2.35-5.3-5.49-5.3-3.25.01-5.82 2.45-5.8 5.5.01 3.02 2.51 5.39 5.64 5.38M52.24 64.16c-3.29-.28-6.26 2.59-6.26 5.71 0 2.77 2.29 5.07 5.07 5.09 3.37.03 6.39-2.53 6.29-5.58-.09-3.06-2.01-4.95-5.1-5.22m67.14 2.86c-2.8.03-5.34 2.53-5.39 5.31-.05 2.84 2.57 5.41 5.52 5.4 2.78-.01 5.18-2.45 5.19-5.27.01-2.97-2.43-5.47-5.32-5.44m333.84 3.39c0-2.92-2.39-4.97-5.81-4.96-3 .01-5.08 2.09-5.07 5.08.01 2.91 2.39 5.26 5.31 5.24 3.03-.02 5.57-2.46 5.57-5.36M454.61 119.58c1.53 1.36 1.88 3.1 1.33 5.03-.65 2.31-2.18 3.7-4.55 4.1-3.56.6-7.33-2.61-7.35-6.21 0-2.04.84-3.63 2.6-4.69 1.81-1.08 3.66-1.09 5.46 0 .89.53 1.76 1.1 2.51 1.77m-81.04 3.92c-3.11 0-5.78 2.85-5.76 6.15.02 3.09 2.43 5.71 5.26 5.72 3.17.01 6.43-3.06 6.45-6.08.01-3.12-2.73-5.79-5.95-5.79m-168.27-.34c-3.16-.06-5.76 2.52-5.79 5.74-.03 3.18 2.44 5.73 5.6 5.78 3.13.05 5.74-2.59 5.75-5.81.02-3.09-2.49-5.66-5.56-5.71m-167.41-.5c-3.08-.01-5.75 2.69-5.69 5.73.06 3.18 2.58 5.63 5.77 5.61 3.17-.02 5.68-2.54 5.67-5.69-.01-3.12-2.58-5.64-5.75-5.65m242.66-2.9c-1.94.28-3.24 1.43-3.91 3.28-.63 1.72-.67 3.43.04 5.13 1 2.44 3.75 3.81 6.46 3.25 2.29-.48 3.61-2.25 3.61-4.84.01-1.78-.59-3.36-1.63-4.77-1.14-1.55-2.66-2.32-4.57-2.05m-157.32 8.59c-.17-1.75-.99-3.11-2.6-3.88-1.66-.8-3.29-.6-4.75.49-2.94 2.21-2.92 7.18.01 9.45 1.9 1.47 4.31 1.3 6-.41 1.16-1.17 1.45-2.61 1.34-3.86 0-.81.04-1.3 0-1.79m31.89-82.69c-3.48 0-6.15-2.66-6.13-6.12.02-3.44 2.74-6.17 6.16-6.16a6.13 6.13 0 0 1 6.14 6.18c-.02 3.45-2.7 6.1-6.17 6.1m168.2-8.45c.02-3.47-3.13-6.83-6.4-6.83-3.06 0-5.56 2.52-5.6 5.65-.04 3.44 2.94 6.44 6.4 6.45 3.17 0 5.58-2.26 5.6-5.27M83.9 33.35c-3.26-.02-6.01 2.63-6.07 5.84-.06 3.14 2.73 5.93 5.96 5.95 3.39.03 6.05-2.57 6.06-5.91 0-3.27-2.62-5.86-5.95-5.88m165.28 3.08c0-2.7-2.95-5.3-6.03-5.3-2.78-.01-5.01 2.18-5.03 4.94-.02 3.13 2.32 5.41 5.55 5.41 3.09 0 5.51-2.21 5.51-5.05m160-.59c-.5-2.33-3.54-4.73-5.94-4.7-2.47.04-4.5 2.04-4.58 4.52-.1 3.2 2.28 5.58 5.62 5.6 3.25.02 5.53-2.51 4.9-5.42M47.13 9.61c1.62-.18 3.24-.34 4.86-.47s3.25-.23 4.88-.27c-.5.48-.01.83.19 1.18 1.19 2.13 1.16 4.24-.21 6.25-1.36 1.99-3.22 3.07-5.73 2.84-2.45-.22-4.42-2.22-4.5-4.69-.06-1.64-.05-3.27.51-4.84m112.03 82.13c-3.12-.04-5.49 2.39-5.51 5.63-.01 3.52 2.28 6.11 5.45 6.15 3.08.04 5.37-2.52 5.39-6.03.01-3.37-2.16-5.71-5.33-5.75m253.61 1.51c-2.67-.06-5.18 2.49-5.21 5.31-.03 3.08 2.89 6.07 6.03 6.17 2.82.09 5.45-2.48 5.48-5.33.02-3.17-2.96-6.07-6.3-6.15m-85.7 1.67c-3.12-.01-5.69 2.5-5.68 5.55.01 3.08 2.71 5.75 5.83 5.75 3.05 0 5.43-2.44 5.44-5.58.01-3.25-2.39-5.71-5.59-5.72M200.23 15.66c2.71.15 5.16-2.18 5.21-4.82-.29-3.52-2.31-6.32-5.88-6.57-2.5-.18-4.77 2.28-4.93 4.98-.19 3.33 2.38 6.23 5.6 6.41M78.17 92.95c-3.43-.15-5.36 2.47-5.46 5.22-.12 3.15 2.81 5.83 6.07 5.83 2.49 0 4.78-2.15 4.79-4.5 0-3.93-2.14-6.54-5.4-6.55m290.81-83.7c.03-3.2-2.55-6.05-5.5-6.06-2.68-.01-4.8 2.11-4.82 4.8-.02 3.3 2.18 5.49 5.53 5.52 2.85.02 4.76-1.69 4.79-4.26m74.88 1.73c.02-3.14-2.41-5.89-5.28-5.77-2.57.11-4.93 2.28-4.8 5.18 0 3 2.42 5.57 5.22 5.54 2.73-.03 4.85-2.19 4.86-4.95M245.57 94.46c-2.61.02-4.95 2.28-4.96 4.79-.01 2.99 2.53 5.51 5.56 5.52 2.81.01 4.93-2.06 4.93-4.8 0-2.78-2.77-5.53-5.53-5.51M118.79 18.17c2.58.03 4.6-1.88 4.64-4.39.05-2.92-2.72-5.92-5.48-5.94-2.52-.02-4.52 1.88-4.56 4.32-.05 3.2 2.44 5.97 5.4 6.01m163.34-2.47c2.66-.01 4.6-1.91 4.61-4.5.01-3.07-2.37-5.58-5.3-5.58-2.53 0-4.53 1.98-4.52 4.47.02 2.95 2.5 5.62 5.21 5.61" style="fill:#24b2b1"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/c42d9427-c27d-43b8-8b87-21dedcbed1f8_5dc8d545504c8d2f';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M460.64 75.69c-.29 1.71.1 3.34.5 4.95 1.38 5.6 2.81 11.2 4.85 16.6 1.94 5.13 4.11 10.17 6.1 15.28 3.62 9.31 7.41 18.57 10.16 28.2.41 1.45.88 2.88 1.4 4.29.36.99-.01 1.36-.96 1.43-4.16.31-8.32.65-12.48.95-5.91.43-11.83.87-17.74 1.26-8.49.57-16.97 1.23-25.47 1.62-15.65.72-31.32 1.2-46.99.96-14.48-.22-28.96-.55-43.43-1.24-9.15-.43-18.32-.63-27.46-1.14-29.04-1.6-58.08-.46-87.13-.48-24.63-.01-49.26.43-73.89-.24-15.83-.43-31.66-.74-47.48-1.3-11.16-.39-22.31-1.03-33.45-1.75-8.9-.58-17.79-1.14-26.68-1.79-6.03-.44-12.06-.99-18.05-1.83-6.18-.86-12.37-1.71-18.28-3.87-3.14-1.14-4.49-2.8-4.06-5.11.23-1.24.58-2.46 1.16-3.59 2.4-4.66 5.26-9.04 8.3-13.31 10.94-15.39 22.24-30.56 32.4-46.52 1.15-1.81 2.04-3.78 3.14-5.63 1.58-2.68 1-5.23-.27-7.79-3.14-6.32-6.76-12.39-10.11-18.6-3.85-7.15-7.3-14.47-10.24-22.04-.2-.53-.46-1.04-.75-1.52-.67-1.14-.29-1.88 1.05-1.89 3.69-.03 7.33-.56 10.99-.94 3.78-.4 7.57-.69 11.35-1.03 1.62-.18 3.24-.34 4.86-.47s3.25-.23 4.88-.27c2.88-.25 5.76-.55 8.65-.75 6.98-.48 13.95-.95 20.93-1.35 7.23-.42 14.46-.85 21.69-1.1 14.39-.5 28.79-.84 43.18-1.31 11-.35 21.99-.77 32.99-1.21 11.08-.43 22.15-1 33.23-1.37C240.8 1.02 264.06.34 287.34.11c24.43-.24 48.86-.07 73.28.24 14.23.18 28.46.7 42.69 1.16 10.34.33 20.68.81 31.02 1.23 12.1.49 24.2.9 36.29 1.49 5.27.26 10.54.5 15.81.48 1.1-.01 1.42.49 1.52 1.42.27 2.54-.3 4.97-1.16 7.31-3.41 9.32-7.83 18.21-11.78 27.3-3.4 7.82-7.07 15.52-10.7 23.24-1.73 3.73-2.99 7.63-3.67 11.71\" style=\"fill:#24b2b1\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M486.45 4.71c-5.28.02-10.54-.22-15.81-.48-12.09-.6-24.19-1.01-36.29-1.49-10.34-.42-20.68-.89-31.02-1.23-14.23-.46-28.46-.98-42.69-1.16-24.43-.31-48.85-.48-73.28-.24-23.28.23-46.55.91-69.81 1.68-11.08.36-22.15.93-33.23 1.37-11 .43-21.99.85-32.99 1.21-14.39.46-28.79.81-43.18 1.31-7.23.25-14.46.68-21.69 1.1-6.98.4-13.96.87-20.93 1.35-2.89.2-5.76.5-8.65.75-.5.48-.01.83.19 1.18 1.19 2.13 1.16 4.24-.21 6.25-1.36 1.99-3.22 3.07-5.73 2.84-2.45-.22-4.42-2.22-4.5-4.69-.05-1.64-.04-3.27.52-4.84-3.78.34-7.57.63-11.35 1.03-3.66.38-7.3.91-10.99.94-1.34.01-1.72.75-1.05 1.89.29.49.54 1 .75 1.52 2.94 7.57 6.38 14.9 10.24 22.04 3.35 6.21 6.97 12.28 10.11 18.6 1.27 2.56 1.85 5.11.27 7.79-1.09 1.85-1.98 3.82-3.14 5.63C31.8 85.02 20.5 100.19 9.54 115.59c-3.04 4.27-5.9 8.65-8.3 13.31-.58 1.13-.93 2.35-1.16 3.59-.42 2.3.92 3.96 4.06 5.11 5.91 2.15 12.1 3 18.28 3.87 5.99.84 12.02 1.39 18.05 1.83 8.89.65 17.79 1.21 26.68 1.79 11.14.73 22.29 1.36 33.45 1.75 15.82.56 31.65.86 47.48 1.3 24.63.67 49.26.23 73.89.24 29.04.01 58.09-1.12 87.13.48 9.15.5 18.31.7 27.46 1.14 14.47.69 28.95 1.02 43.43 1.24 15.68.24 31.34-.24 46.99-.96 8.5-.39 16.98-1.05 25.47-1.62 5.92-.4 11.83-.83 17.74-1.26 4.16-.3 8.32-.64 12.48-.95.95-.07 1.32-.44.96-1.43-.51-1.41-.98-2.85-1.4-4.29-2.75-9.63-6.54-18.88-10.16-28.2-1.99-5.11-4.15-10.15-6.1-15.28-2.05-5.4-3.47-11-4.85-16.6-.4-1.61-.78-3.24-.5-4.95.68-4.08 1.94-7.98 3.69-11.71 3.63-7.72 7.3-15.42 10.7-23.24 3.95-9.09 8.37-17.98 11.78-27.3.86-2.34 1.43-4.77 1.16-7.31-.08-.94-.4-1.43-1.5-1.43M37.97 134c-3.19.02-5.7-2.43-5.77-5.61-.06-3.04 2.62-5.73 5.69-5.73 3.16.01 5.73 2.53 5.75 5.65.01 3.15-2.51 5.67-5.67 5.69m13.08-59.03c-2.78-.03-5.07-2.33-5.07-5.09 0-3.13 2.97-6 6.26-5.71 3.09.26 5.01 2.16 5.1 5.23.1 3.04-2.91 5.6-6.29 5.57M78.78 104c-3.26 0-6.19-2.68-6.07-5.83.1-2.75 2.03-5.37 5.46-5.22 3.26.01 5.4 2.62 5.39 6.55 0 2.35-2.29 4.5-4.78 4.5m5.02-58.85c-3.23-.03-6.02-2.81-5.96-5.95.06-3.21 2.81-5.86 6.07-5.84 3.33.02 5.95 2.61 5.95 5.89-.01 3.32-2.67 5.92-6.06 5.9m34.16-37.31c2.76.02 5.52 3.02 5.48 5.94-.04 2.51-2.06 4.42-4.64 4.39-2.96-.04-5.45-2.81-5.4-6.01.04-2.44 2.04-4.33 4.56-4.32M121.89 134c-1.69 1.7-4.1 1.88-6 .41-2.93-2.26-2.95-7.23-.01-9.45 1.45-1.09 3.08-1.29 4.75-.49 1.61.77 2.43 2.13 2.6 3.88.05.49.01.98.01 1.79.1 1.25-.19 2.69-1.35 3.86m-2.38-56.27c-2.94.01-5.56-2.56-5.52-5.4.05-2.77 2.59-5.28 5.39-5.31 2.88-.03 5.33 2.46 5.32 5.43-.01 2.83-2.41 5.27-5.19 5.28m29.47-38.19c.02-3.44 2.74-6.17 6.16-6.16a6.13 6.13 0 0 1 6.14 6.18c-.01 3.46-2.69 6.11-6.16 6.11-3.48-.01-6.15-2.67-6.14-6.13m10.12 63.98c-3.17-.04-5.46-2.63-5.45-6.15.01-3.24 2.39-5.66 5.51-5.63 3.17.04 5.35 2.38 5.33 5.75-.02 3.51-2.31 6.08-5.39 6.03m35.53-94.26c.16-2.69 2.43-5.15 4.93-4.98 3.56.25 5.59 3.05 5.88 6.57-.04 2.63-2.5 4.96-5.21 4.82-3.22-.19-5.79-3.09-5.6-6.41m2.86 66.16c-.35-.46-.68-.95-.94-1.46-.44-.85-.7-1.78-.67-2.81-.03-1.84.73-3.46 2.04-4.58.79-.67 1.77-1.16 2.91-1.41 2.39-.53 5 .89 6.04 3.35.58 1.38.49 2.79-.15 4.15-.9 1.94-2.09 3.58-4.3 4.22-1.85.55-3.76.08-4.93-1.46m7.63 59.25c-3.16-.05-5.63-2.6-5.6-5.78.03-3.22 2.62-5.8 5.79-5.74 3.07.06 5.58 2.63 5.57 5.71-.01 3.22-2.63 5.86-5.76 5.81m33-98.6c.02-2.76 2.25-4.95 5.03-4.94 3.08.01 6.04 2.61 6.03 5.3 0 2.83-2.42 5.04-5.51 5.05-3.24 0-5.58-2.28-5.55-5.41m8.05 68.69c-3.03-.01-5.56-2.53-5.56-5.52.01-2.5 2.35-4.77 4.96-4.79 2.76-.02 5.53 2.74 5.53 5.51 0 2.75-2.12 4.82-4.93 4.8m35.28-99.14c2.92 0 5.31 2.51 5.3 5.58-.01 2.6-1.95 4.49-4.61 4.5-2.72.01-5.19-2.66-5.2-5.61-.02-2.49 1.98-4.47 4.51-4.47m-.78 62.28c3.5-.01 6.06 2.5 6.06 5.96 0 3.28-2.68 5.9-6.03 5.91-3.37.01-6.18-2.75-6.13-5.99.06-3.28 2.74-5.87 6.1-5.88m2.46 63.51c-2.71.56-5.45-.81-6.46-3.25-.7-1.7-.66-3.41-.04-5.13.67-1.85 1.97-3 3.91-3.28 1.9-.27 3.43.51 4.56 2.04 1.04 1.41 1.64 2.99 1.63 4.77.02 2.6-1.3 4.37-3.6 4.85m28.19-95.38c.03-3.12 2.53-5.65 5.6-5.65 3.27 0 6.42 3.36 6.4 6.83-.02 3.01-2.43 5.28-5.6 5.27-3.46-.02-6.44-3.02-6.4-6.45m15.9 70.19c-3.11 0-5.81-2.67-5.83-5.75-.01-3.04 2.56-5.56 5.68-5.55 3.2.01 5.6 2.47 5.59 5.71-.01 3.15-2.39 5.59-5.44 5.59m31.44-98.23c.01-2.69 2.14-4.81 4.82-4.8 2.95.01 5.53 2.86 5.5 6.06-.03 2.57-1.94 4.28-4.79 4.26-3.35-.02-5.54-2.22-5.53-5.52m13.45 58.43c3.14-.01 5.49 2.26 5.49 5.3 0 3.24-2.35 5.56-5.65 5.58-3.13.01-5.63-2.36-5.65-5.37-.01-3.07 2.56-5.51 5.81-5.51m.96 68.96c-2.83-.01-5.24-2.64-5.26-5.72-.02-3.3 2.65-6.15 5.76-6.15 3.22 0 5.97 2.67 5.95 5.79-.02 3.02-3.28 6.09-6.45 6.08m25.59-99.72c.08-2.48 2.11-4.48 4.58-4.52 2.4-.04 5.44 2.37 5.94 4.7.63 2.92-1.66 5.44-4.9 5.42-3.34-.03-5.72-2.4-5.62-5.6m14.92 69.06c-3.13-.1-6.06-3.09-6.03-6.17.03-2.81 2.54-5.37 5.21-5.31 3.35.08 6.33 2.99 6.3 6.15-.03 2.85-2.66 5.42-5.48 5.33m20.21-94.32c-.13-2.9 2.23-5.07 4.8-5.18 2.86-.12 5.3 2.63 5.28 5.77-.02 2.76-2.14 4.92-4.85 4.95-2.8.03-5.23-2.55-5.23-5.54m8.55 60.13c-.01-2.99 2.07-5.07 5.07-5.08 3.42-.01 5.81 2.03 5.81 4.96 0 2.9-2.54 5.34-5.57 5.36-2.92.02-5.3-2.33-5.31-5.24m13.61 54.08c-.65 2.31-2.18 3.7-4.55 4.1-3.56.6-7.33-2.61-7.35-6.21 0-2.04.84-3.63 2.6-4.69 1.81-1.08 3.66-1.09 5.46 0 .87.53 1.74 1.09 2.5 1.77 1.53 1.36 1.88 3.1 1.34 5.03\" style=\"fill:#24b2b1\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M274.57 73.78c.06-3.28 2.75-5.87 6.1-5.88 3.5-.01 6.06 2.5 6.06 5.96 0 3.28-2.68 5.9-6.03 5.91-3.37.01-6.19-2.75-6.13-5.99m-72.15 3.11c2.21-.64 3.4-2.28 4.3-4.22.63-1.36.73-2.77.15-4.15-1.04-2.46-3.66-3.88-6.04-3.35-1.14.25-2.12.74-2.91 1.41-1.31 1.12-2.06 2.74-2.04 4.58-.03 1.03.23 1.95.67 2.81.26.51.58 1 .94 1.46 1.17 1.53 3.08 2 4.93 1.46m169.53.4c3.3-.01 5.66-2.33 5.65-5.58 0-3.04-2.35-5.3-5.49-5.3-3.25.01-5.82 2.45-5.8 5.5.01 3.02 2.51 5.39 5.64 5.38M52.24 64.16c-3.29-.28-6.26 2.59-6.26 5.71 0 2.77 2.29 5.07 5.07 5.09 3.37.03 6.39-2.53 6.29-5.58-.09-3.06-2.01-4.95-5.1-5.22m67.14 2.86c-2.8.03-5.34 2.53-5.39 5.31-.05 2.84 2.57 5.41 5.52 5.4 2.78-.01 5.18-2.45 5.19-5.27.01-2.97-2.43-5.47-5.32-5.44m333.84 3.39c0-2.92-2.39-4.97-5.81-4.96-3 .01-5.08 2.09-5.07 5.08.01 2.91 2.39 5.26 5.31 5.24 3.03-.02 5.57-2.46 5.57-5.36M454.61 119.58c1.53 1.36 1.88 3.1 1.33 5.03-.65 2.31-2.18 3.7-4.55 4.1-3.56.6-7.33-2.61-7.35-6.21 0-2.04.84-3.63 2.6-4.69 1.81-1.08 3.66-1.09 5.46 0 .89.53 1.76 1.1 2.51 1.77m-81.04 3.92c-3.11 0-5.78 2.85-5.76 6.15.02 3.09 2.43 5.71 5.26 5.72 3.17.01 6.43-3.06 6.45-6.08.01-3.12-2.73-5.79-5.95-5.79m-168.27-.34c-3.16-.06-5.76 2.52-5.79 5.74-.03 3.18 2.44 5.73 5.6 5.78 3.13.05 5.74-2.59 5.75-5.81.02-3.09-2.49-5.66-5.56-5.71m-167.41-.5c-3.08-.01-5.75 2.69-5.69 5.73.06 3.18 2.58 5.63 5.77 5.61 3.17-.02 5.68-2.54 5.67-5.69-.01-3.12-2.58-5.64-5.75-5.65m242.66-2.9c-1.94.28-3.24 1.43-3.91 3.28-.63 1.72-.67 3.43.04 5.13 1 2.44 3.75 3.81 6.46 3.25 2.29-.48 3.61-2.25 3.61-4.84.01-1.78-.59-3.36-1.63-4.77-1.14-1.55-2.66-2.32-4.57-2.05m-157.32 8.59c-.17-1.75-.99-3.11-2.6-3.88-1.66-.8-3.29-.6-4.75.49-2.94 2.21-2.92 7.18.01 9.45 1.9 1.47 4.31 1.3 6-.41 1.16-1.17 1.45-2.61 1.34-3.86 0-.81.04-1.3 0-1.79m31.89-82.69c-3.48 0-6.15-2.66-6.13-6.12.02-3.44 2.74-6.17 6.16-6.16a6.13 6.13 0 0 1 6.14 6.18c-.02 3.45-2.7 6.1-6.17 6.1m168.2-8.45c.02-3.47-3.13-6.83-6.4-6.83-3.06 0-5.56 2.52-5.6 5.65-.04 3.44 2.94 6.44 6.4 6.45 3.17 0 5.58-2.26 5.6-5.27M83.9 33.35c-3.26-.02-6.01 2.63-6.07 5.84-.06 3.14 2.73 5.93 5.96 5.95 3.39.03 6.05-2.57 6.06-5.91 0-3.27-2.62-5.86-5.95-5.88m165.28 3.08c0-2.7-2.95-5.3-6.03-5.3-2.78-.01-5.01 2.18-5.03 4.94-.02 3.13 2.32 5.41 5.55 5.41 3.09 0 5.51-2.21 5.51-5.05m160-.59c-.5-2.33-3.54-4.73-5.94-4.7-2.47.04-4.5 2.04-4.58 4.52-.1 3.2 2.28 5.58 5.62 5.6 3.25.02 5.53-2.51 4.9-5.42M47.13 9.61c1.62-.18 3.24-.34 4.86-.47s3.25-.23 4.88-.27c-.5.48-.01.83.19 1.18 1.19 2.13 1.16 4.24-.21 6.25-1.36 1.99-3.22 3.07-5.73 2.84-2.45-.22-4.42-2.22-4.5-4.69-.06-1.64-.05-3.27.51-4.84m112.03 82.13c-3.12-.04-5.49 2.39-5.51 5.63-.01 3.52 2.28 6.11 5.45 6.15 3.08.04 5.37-2.52 5.39-6.03.01-3.37-2.16-5.71-5.33-5.75m253.61 1.51c-2.67-.06-5.18 2.49-5.21 5.31-.03 3.08 2.89 6.07 6.03 6.17 2.82.09 5.45-2.48 5.48-5.33.02-3.17-2.96-6.07-6.3-6.15m-85.7 1.67c-3.12-.01-5.69 2.5-5.68 5.55.01 3.08 2.71 5.75 5.83 5.75 3.05 0 5.43-2.44 5.44-5.58.01-3.25-2.39-5.71-5.59-5.72M200.23 15.66c2.71.15 5.16-2.18 5.21-4.82-.29-3.52-2.31-6.32-5.88-6.57-2.5-.18-4.77 2.28-4.93 4.98-.19 3.33 2.38 6.23 5.6 6.41M78.17 92.95c-3.43-.15-5.36 2.47-5.46 5.22-.12 3.15 2.81 5.83 6.07 5.83 2.49 0 4.78-2.15 4.79-4.5 0-3.93-2.14-6.54-5.4-6.55m290.81-83.7c.03-3.2-2.55-6.05-5.5-6.06-2.68-.01-4.8 2.11-4.82 4.8-.02 3.3 2.18 5.49 5.53 5.52 2.85.02 4.76-1.69 4.79-4.26m74.88 1.73c.02-3.14-2.41-5.89-5.28-5.77-2.57.11-4.93 2.28-4.8 5.18 0 3 2.42 5.57 5.22 5.54 2.73-.03 4.85-2.19 4.86-4.95M245.57 94.46c-2.61.02-4.95 2.28-4.96 4.79-.01 2.99 2.53 5.51 5.56 5.52 2.81.01 4.93-2.06 4.93-4.8 0-2.78-2.77-5.53-5.53-5.51M118.79 18.17c2.58.03 4.6-1.88 4.64-4.39.05-2.92-2.72-5.92-5.48-5.94-2.52-.02-4.52 1.88-4.56 4.32-.05 3.2 2.44 5.97 5.4 6.01m163.34-2.47c2.66-.01 4.6-1.91 4.61-4.5.01-3.07-2.37-5.58-5.3-5.58-2.53 0-4.53 1.98-4.52 4.47.02 2.95 2.5 5.62 5.21 5.61\" style=\"fill:#24b2b1\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>0b6e35e5-e85d-4195-ac3f-bf9923d1e568_d574f82e5c82e92b — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>teal mosque silhouette with dome and minarets</h1>
+<p style="color:#8b949e;font-size:12px">Model: openai | Tier: complex | ID: 0b6e35e5-e85d-4195-ac3f-bf9923d1e568_d574f82e5c82e92b | 57 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.734</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.734</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.116</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.138</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.649</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.942</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/0b6e35e5-e85d-4195-ac3f-bf9923d1e568_d574f82e5c82e92b/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button><button class="view-btn" onclick="showElem(39)" id="btn-39">E39</button><button class="view-btn" onclick="showElem(40)" id="btn-40">E40</button><button class="view-btn" onclick="showElem(41)" id="btn-41">E41</button><button class="view-btn" onclick="showElem(42)" id="btn-42">E42</button><button class="view-btn" onclick="showElem(43)" id="btn-43">E43</button><button class="view-btn" onclick="showElem(44)" id="btn-44">E44</button><button class="view-btn" onclick="showElem(45)" id="btn-45">E45</button><button class="view-btn" onclick="showElem(46)" id="btn-46">E46</button><button class="view-btn" onclick="showElem(47)" id="btn-47">E47</button><button class="view-btn" onclick="showElem(48)" id="btn-48">E48</button><button class="view-btn" onclick="showElem(49)" id="btn-49">E49</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">teal mosque silhouette</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(41)">41</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(44)">44</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(45)">45</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(46)">46</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(47)">47</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(48)">48</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(49)">49</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(50)">50</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(51)">51</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(52)">52</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(53)">53</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(54)">54</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(55)">55</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(56)">56</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">dome</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(42)">42</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(43)">43</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">minarets</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(39)">39</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(40)">40</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.351</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.181</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">dome</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:74px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.746</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:27px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.016</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.047</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">dome</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:74px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.749</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:26px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.017</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.051</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">dome</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:75px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.760</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:25px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.157</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.495</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:84px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.849</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:86px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.865</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:12px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.985</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:91px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.911</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:6px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.190</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.543</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:51px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.541</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:52px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.047</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.831</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.142</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.542</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:51px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.541</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:52px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:80px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.801</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.832</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.142</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.543</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:51px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.537</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:53px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.822</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.189</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.543</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:51px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.540</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:52px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.047</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="39"
+            onmouseenter="showElem(39)" onmouseleave="showFull()"
+            onclick="toggleElem(39)">
+            <td>39</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="40"
+            onmouseenter="showElem(40)" onmouseleave="showFull()"
+            onclick="toggleElem(40)">
+            <td>40</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">minarets</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.834</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="41"
+            onmouseenter="showElem(41)" onmouseleave="showFull()"
+            onclick="toggleElem(41)">
+            <td>41</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="42"
+            onmouseenter="showElem(42)" onmouseleave="showFull()"
+            onclick="toggleElem(42)">
+            <td>42</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">dome</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:76px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.766</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.112</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="43"
+            onmouseenter="showElem(43)" onmouseleave="showFull()"
+            onclick="toggleElem(43)">
+            <td>43</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">dome</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:76px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.762</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.112</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="44"
+            onmouseenter="showElem(44)" onmouseleave="showFull()"
+            onclick="toggleElem(44)">
+            <td>44</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.990</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="45"
+            onmouseenter="showElem(45)" onmouseleave="showFull()"
+            onclick="toggleElem(45)">
+            <td>45</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:79px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.794</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="46"
+            onmouseenter="showElem(46)" onmouseleave="showFull()"
+            onclick="toggleElem(46)">
+            <td>46</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:96px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.967</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="47"
+            onmouseenter="showElem(47)" onmouseleave="showFull()"
+            onclick="toggleElem(47)">
+            <td>47</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.890</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="48"
+            onmouseenter="showElem(48)" onmouseleave="showFull()"
+            onclick="toggleElem(48)">
+            <td>48</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:81px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.816</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="49"
+            onmouseenter="showElem(49)" onmouseleave="showFull()"
+            onclick="toggleElem(49)">
+            <td>49</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:81px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.816</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="50"
+            onmouseenter="showElem(50)" onmouseleave="showFull()"
+            onclick="toggleElem(50)">
+            <td>50</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.839</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="51"
+            onmouseenter="showElem(51)" onmouseleave="showFull()"
+            onclick="toggleElem(51)">
+            <td>51</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:81px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.816</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="52"
+            onmouseenter="showElem(52)" onmouseleave="showFull()"
+            onclick="toggleElem(52)">
+            <td>52</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.890</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="53"
+            onmouseenter="showElem(53)" onmouseleave="showFull()"
+            onclick="toggleElem(53)">
+            <td>53</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:94px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.947</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="54"
+            onmouseenter="showElem(54)" onmouseleave="showFull()"
+            onclick="toggleElem(54)">
+            <td>54</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:79px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.794</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="55"
+            onmouseenter="showElem(55)" onmouseleave="showFull()"
+            onclick="toggleElem(55)">
+            <td>55</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:94px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.940</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="56"
+            onmouseenter="showElem(56)" onmouseleave="showFull()"
+            onclick="toggleElem(56)">
+            <td>56</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">teal mosque silhouet</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:79px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.794</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">teal mosque </span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">dome</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">minarets</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="Stylized mosque silhouette with central dome and minarets in dark teal on white background"&gt;
+  &lt;!-- Background --&gt;
+  &lt;rect width="100%" height="100%" fill="#ffffff"/&gt;
+
+  &lt;!-- Step-by-step analysis (from the description)
+       1) White, clean background with a single-color silhouette foreground.
+       2) A central, prominent dome (largest) sits in the middle of the mosque.
+       3) The dome is topped with a crescent moon finial.
+       4) Multiple minarets rise on both sides (tall, slender towers with small caps).
+       5) Smaller domes flank the central dome to emphasize Islamic architectural rhythm.
+       6) Flat, illustrative look: no gradients, minimal detail, crisp shapes. --&gt;
+
+  &lt;!-- Mosque silhouette --&gt;
+  &lt;g fill="#0b2f3a"&gt;
+    &lt;!-- Base platform --&gt;
+    &lt;rect x="90" y="380" width="720" height="70" rx="6"/&gt;
+
+    &lt;!-- Central main body --&gt;
+    &lt;rect x="260" y="250" width="380" height="130"/&gt;
+
+    &lt;!-- Arched doorway cutouts (white negative space) --&gt;
+    &lt;g fill="#ffffff"&gt;
+      &lt;path d="M420 380 V315
+               C420 295 435 280 450 280
+               C465 280 480 295 480 315
+               V380 Z"/&gt;
+      &lt;path d="M320 380 V330
+               C320 315 332 303 346 303
+               C360 303 372 315 372 330
+               V380 Z"/&gt;
+      &lt;path d="M528 380 V330
+               C528 315 540 303 554 303
+               C568 303 580 315 580 330
+               V380 Z"/&gt;
+    &lt;/g&gt;
+
+    &lt;!-- Small domes (left and right of central dome) --&gt;
+    &lt;path d="M250 250
+             C250 215 282 188 320 188
+             C358 188 390 215 390 250
+             L390 250 L250 250 Z"/&gt;
+    &lt;rect x="270" y="250" width="100" height="28"/&gt;
+
+    &lt;path d="M510 250
+             C510 215 542 188 580 188
+             C618 188 650 215 650 250
+             L650 250 L510 250 Z"/&gt;
+    &lt;rect x="530" y="250" width="100" height="28"/&gt;
+
+    &lt;!-- Central dome --&gt;
+    &lt;path d="M310 250
+             C310 170 370 110 450 110
+             C530 110 590 170 590 250
+             L590 250 L310 250 Z"/&gt;
+    &lt;!-- Dome base band --&gt;
+    &lt;rect x="330" y="250" width="240" height="34"/&gt;
+
+    &lt;!-- Crescent finial above central dome --&gt;
+    &lt;!-- Stem --&gt;
+    &lt;rect x="446" y="78" width="8" height="36"/&gt;
+    &lt;!-- Crescent (constructed as two circles: outer dark, inner white to carve) --&gt;
+    &lt;circle cx="450" cy="62" r="22" fill="#0b2f3a"/&gt;
+    &lt;circle cx="458" cy="60" r="18" fill="#ffffff"/&gt;
+    &lt;!-- Small dot/ornament --&gt;
+    &lt;circle cx="438" cy="40" r="5" fill="#0b2f3a"/&gt;
+
+    &lt;!-- Minarets --&gt;
+    &lt;!-- Far left minaret --&gt;
+    &lt;g&gt;
+      &lt;rect x="130" y="155" width="40" height="225"/&gt;
+      &lt;rect x="122" y="140" width="56" height="20"/&gt;
+      &lt;path d="M120 140
+               C128 120 142 108 150 108
+               C158 108 172 120 180 140 Z"/&gt;
+      &lt;rect x="138" y="190" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="138" y="230" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="138" y="270" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="138" y="310" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+    &lt;/g&gt;
+
+    &lt;!-- Left inner minaret --&gt;
+    &lt;g&gt;
+      &lt;rect x="200" y="195" width="34" height="185"/&gt;
+      &lt;rect x="194" y="182" width="46" height="16"/&gt;
+      &lt;path d="M192 182
+               C198 166 209 156 217 156
+               C225 156 236 166 242 182 Z"/&gt;
+      &lt;rect x="208" y="230" width="18" height="9" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="208" y="265" width="18" height="9" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="208" y="300" width="18" height="9" fill="#ffffff" opacity="0.35"/&gt;
+    &lt;/g&gt;
+
+    &lt;!-- Right inner minaret --&gt;
+    &lt;g&gt;
+      &lt;rect x="666" y="195" width="34" height="185"/&gt;
+      &lt;rect x="660" y="182" width="46" height="16"/&gt;
+      &lt;path d="M658 182
+               C664 166 675 156 683 156
+               C691 156 702 166 708 182 Z"/&gt;
+      &lt;rect x="674" y="230" width="18" height="9" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="674" y="265" width="18" height="9" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="674" y="300" width="18" height="9" fill="#ffffff" opacity="0.35"/&gt;
+    &lt;/g&gt;
+
+    &lt;!-- Far right minaret --&gt;
+    &lt;g&gt;
+      &lt;rect x="730" y="155" width="40" height="225"/&gt;
+      &lt;rect x="722" y="140" width="56" height="20"/&gt;
+      &lt;path d="M720 140
+               C728 120 742 108 750 108
+               C758 108 772 120 780 140 Z"/&gt;
+      &lt;rect x="738" y="190" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="738" y="230" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="738" y="270" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+      &lt;rect x="738" y="310" width="24" height="10" fill="#ffffff" opacity="0.35"/&gt;
+    &lt;/g&gt;
+
+    &lt;!-- Small side domes near edges --&gt;
+    &lt;path d="M120 380
+             V330
+             C120 305 145 285 175 285
+             C205 285 230 305 230 330
+             V380 Z"/&gt;
+    &lt;path d="M670 380
+             V330
+             C670 305 695 285 725 285
+             C755 285 780 305 780 330
+             V380 Z"/&gt;
+
+    &lt;!-- Roofline accents (simple crenellation) --&gt;
+    &lt;g&gt;
+      &lt;rect x="260" y="240" width="380" height="12"/&gt;
+      &lt;rect x="270" y="228" width="18" height="12"/&gt;
+      &lt;rect x="300" y="228" width="18" height="12"/&gt;
+      &lt;rect x="330" y="228" width="18" height="12"/&gt;
+      &lt;rect x="360" y="228" width="18" height="12"/&gt;
+      &lt;rect x="390" y="228" width="18" height="12"/&gt;
+      &lt;rect x="420" y="228" width="18" height="12"/&gt;
+      &lt;rect x="450" y="228" width="18" height="12"/&gt;
+      &lt;rect x="480" y="228" width="18" height="12"/&gt;
+      &lt;rect x="510" y="228" width="18" height="12"/&gt;
+      &lt;rect x="540" y="228" width="18" height="12"/&gt;
+      &lt;rect x="570" y="228" width="18" height="12"/&gt;
+      &lt;rect x="600" y="228" width="18" height="12"/&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/0b6e35e5-e85d-4195-ac3f-bf9923d1e568_d574f82e5c82e92b';
+const elemCodes = ["<rect xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" fill=\"#ffffff\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"90\" y=\"380\" width=\"720\" height=\"70\" rx=\"6\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"260\" y=\"250\" width=\"380\" height=\"130\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M420 380 V315                C420 295 435 280 450 280                C465 280 480 295 480 315                V380 Z\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M320 380 V330                C320 315 332 303 346 303                C360 303 372 315 372 330                V380 Z\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M528 380 V330                C528 315 540 303 554 303                C568 303 580 315 580 330                V380 Z\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M250 250              C250 215 282 188 320 188              C358 188 390 215 390 250              L390 250 L250 250 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"270\" y=\"250\" width=\"100\" height=\"28\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M510 250              C510 215 542 188 580 188              C618 188 650 215 650 250              L650 250 L510 250 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"530\" y=\"250\" width=\"100\" height=\"28\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M310 250              C310 170 370 110 450 110              C530 110 590 170 590 250              L590 250 L310 250 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"330\" y=\"250\" width=\"240\" height=\"34\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"446\" y=\"78\" width=\"8\" height=\"36\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"450\" cy=\"62\" r=\"22\" fill=\"#0b2f3a\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"458\" cy=\"60\" r=\"18\" fill=\"#ffffff\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"438\" cy=\"40\" r=\"5\" fill=\"#0b2f3a\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"130\" y=\"155\" width=\"40\" height=\"225\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"122\" y=\"140\" width=\"56\" height=\"20\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M120 140                C128 120 142 108 150 108                C158 108 172 120 180 140 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"138\" y=\"190\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"138\" y=\"230\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"138\" y=\"270\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"138\" y=\"310\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"200\" y=\"195\" width=\"34\" height=\"185\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"194\" y=\"182\" width=\"46\" height=\"16\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M192 182                C198 166 209 156 217 156                C225 156 236 166 242 182 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"208\" y=\"230\" width=\"18\" height=\"9\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"208\" y=\"265\" width=\"18\" height=\"9\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"208\" y=\"300\" width=\"18\" height=\"9\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"666\" y=\"195\" width=\"34\" height=\"185\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"660\" y=\"182\" width=\"46\" height=\"16\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M658 182                C664 166 675 156 683 156                C691 156 702 166 708 182 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"674\" y=\"230\" width=\"18\" height=\"9\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"674\" y=\"265\" width=\"18\" height=\"9\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"674\" y=\"300\" width=\"18\" height=\"9\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"730\" y=\"155\" width=\"40\" height=\"225\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"722\" y=\"140\" width=\"56\" height=\"20\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M720 140                C728 120 742 108 750 108                C758 108 772 120 780 140 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"738\" y=\"190\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"738\" y=\"230\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"738\" y=\"270\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"738\" y=\"310\" width=\"24\" height=\"10\" fill=\"#ffffff\" opacity=\"0.35\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M120 380              V330              C120 305 145 285 175 285              C205 285 230 305 230 330              V380 Z\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M670 380              V330              C670 305 695 285 725 285              C755 285 780 305 780 330              V380 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"260\" y=\"240\" width=\"380\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"270\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"300\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"330\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"360\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"390\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"420\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"450\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"480\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"510\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"540\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"570\" y=\"228\" width=\"18\" height=\"12\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"600\" y=\"228\" width=\"18\" height=\"12\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

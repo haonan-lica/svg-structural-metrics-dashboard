@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>98260907-9ea2-4d9d-bf88-150c6701da68_f762b0238742d645 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>torn brown rectangle against transparent background</h1>
+<p style="color:#8b949e;font-size:12px">Model: medium_vtracer | Tier: medium | ID: 98260907-9ea2-4d9d-bf88-150c6701da68_f762b0238742d645 | 3 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.500</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.500</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.500</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/98260907-9ea2-4d9d-bf88-150c6701da68_f762b0238742d645/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">left torn edge</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">right torn edge</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">left torn edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left torn ed</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right torn e</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">left torn edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left torn ed</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right torn e</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">right torn edge</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left torn ed</span><div style="background:#e74c3c;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right torn e</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!-- Generator: visioncortex VTracer 0.6.4 --&gt;
+&lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="512" height="512"&gt;
+&lt;path d="M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z " fill="#FEFEFE" transform="translate(0,0)"/&gt;
+&lt;path d="M0 0 C0.33 0 0.66 0 1 0 C1 104.28 1 208.56 1 316 C-167.96 316 -336.92 316 -511 316 C-511 212.05 -511 108.1 -511 1 C-507 6 -507 6 -507 8 C-505.68 8.66 -504.36 9.32 -503 10 C-503 12.64 -503 15.28 -503 18 C-502.237 18.248 -501.474 18.495 -500.688 18.75 C-497.684 20.147 -496.51 21.064 -495 24 C-495.201 27.338 -495.649 28.657 -498.066 31.02 C-498.89 31.611 -499.714 32.203 -500.562 32.812 C-501.389 33.417 -502.215 34.022 -503.066 34.645 C-503.704 35.092 -504.343 35.539 -505 36 C-504.686 39.21 -504.37 40.645 -502.004 42.914 C-501.198 43.479 -500.393 44.043 -499.562 44.625 C-496.634 46.703 -495.022 47.967 -493 51 C-492.79 55.198 -492.941 58.671 -493.688 62.812 C-493.791 63.864 -493.894 64.916 -494 66 C-492.604 67.646 -492.604 67.646 -491 69 C-490.5 71.438 -490.5 71.438 -491 74 C-494.546 77.761 -498.129 78.647 -503 80 C-505.09 81.087 -505.09 81.087 -506 83 C-506.159 86.41 -505.533 88.352 -503.363 90.992 C-502.103 92.347 -500.815 93.675 -499.496 94.973 C-497.621 97.514 -497.549 98.909 -498 102 C-498.681 102.536 -499.361 103.072 -500.062 103.625 C-502.285 105.815 -502.285 105.815 -501.902 108.52 C-501.638 110.435 -501.328 112.346 -500.969 114.246 C-501.011 117.951 -502.644 119.255 -505 122 C-456.473 122.052 -407.945 121.918 -359.418 121.806 C-346.997 121.778 -334.576 121.75 -322.155 121.722 C-300.017 121.673 -277.879 121.623 -255.741 121.573 C-234.277 121.524 -212.813 121.475 -191.349 121.427 C-190.684 121.426 -190.019 121.424 -189.333 121.423 C-181.986 121.406 -174.639 121.39 -167.292 121.373 C-112.195 121.25 -57.097 121.125 -2 121 C-2.634 120.215 -3.268 119.43 -3.922 118.621 C-8.257 113.154 -8.125 109.64 -7.777 102.777 C-7.728 99.979 -7.728 99.979 -9.465 98.293 C-9.971 97.866 -10.478 97.44 -11 97 C-11.625 94.375 -11.625 94.375 -11 91 C-9.268 88.61 -7.425 86.424 -5.434 84.246 C-3.73 82.067 -3.73 82.067 -4.18 79.328 C-5.234 76.335 -6.254 75.559 -9 74 C-9.99 73.691 -10.98 73.381 -12 73.062 C-15.344 71.878 -16.939 70.885 -19 68 C-18.838 64.608 -18.417 63.417 -16 61 C-16.281 58.66 -16.625 56.327 -17 54 C-17.543 49.598 -17.434 46.692 -15 42.812 C-12.294 39.951 -9.109 38.056 -5.672 36.176 C-3.677 35.02 -3.677 35.02 -3 32 C-3.681 31.794 -4.361 31.588 -5.062 31.375 C-8.97 29.546 -11.839 26.897 -15 24 C-14.938 21.875 -14.938 21.875 -14 19 C-12.34 17.543 -12.34 17.543 -10.375 16.062 C-8.455 14.636 -8.455 14.636 -7 13 C-6.882 9.69 -6.882 9.69 -8 7 C-6.855 6.103 -6.855 6.103 -5.688 5.188 C-3.088 3.148 -3.088 3.148 -1.25 1.25 C-0.837 0.838 -0.425 0.425 0 0 Z " fill="#FEFEFE" transform="translate(511,196)"/&gt;
+&lt;path d="M0 0 C5.881 0.004 11.762 0.003 17.643 0.002 C27.797 0.002 37.95 0.005 48.104 0.01 C58.736 0.016 69.367 0.02 79.999 0.021 C80.996 0.021 80.996 0.021 82.013 0.021 C85.39 0.022 88.767 0.022 92.144 0.022 C115.97 0.024 139.796 0.031 163.621 0.041 C186.746 0.05 209.871 0.057 232.995 0.061 C233.71 0.061 234.425 0.061 235.161 0.062 C242.339 0.063 249.518 0.064 256.696 0.065 C271.315 0.068 285.933 0.071 300.552 0.074 C301.224 0.074 301.896 0.074 302.588 0.074 C347.343 0.083 392.098 0.099 436.853 0.116 C435.724 3.968 435.128 5.853 432.165 8.679 C431.021 9.885 431.021 9.885 429.853 11.116 C429.903 13.876 429.903 13.876 430.853 16.116 C430.112 16.679 430.112 16.679 429.357 17.253 C428.716 17.765 428.075 18.276 427.415 18.804 C426.777 19.302 426.139 19.801 425.482 20.315 C423.483 22.525 423.206 24.2 422.853 27.116 C424.31 28.264 425.768 29.409 427.228 30.554 C428.04 31.192 428.852 31.83 429.689 32.487 C431.747 34.138 431.747 34.138 433.853 35.116 C433.53 38.112 433.014 38.984 430.638 40.932 C429.74 41.509 428.841 42.085 427.915 42.679 C424.717 44.745 422.99 45.91 420.853 49.116 C420.643 53.314 420.794 56.787 421.54 60.929 C421.643 61.98 421.747 63.032 421.853 64.116 C420.853 65.116 419.853 66.116 418.853 67.116 C419.088 70.761 419.088 70.761 419.853 74.116 C420.528 74.286 421.204 74.456 421.9 74.632 C431.532 77.249 431.532 77.249 433.853 81.116 C433.998 84.383 433.523 86.298 431.435 88.847 C430.892 89.43 430.349 90.014 429.79 90.616 C427.478 93.128 426.895 93.871 426.29 97.366 C426.565 100.144 426.565 100.144 428.396 101.432 C429.853 103.116 429.853 103.116 429.97 105.753 C429.89 106.76 429.81 107.766 429.728 108.804 C429.539 115.046 431.084 118.297 434.853 123.116 C435.183 123.776 435.513 124.436 435.853 125.116 C379.317 125.244 322.782 125.372 266.246 125.498 C259.541 125.513 252.836 125.528 246.131 125.543 C245.131 125.546 245.131 125.546 244.11 125.548 C221.948 125.598 199.786 125.648 177.625 125.698 C155.506 125.748 133.387 125.798 111.267 125.847 C98.874 125.875 86.48 125.902 74.086 125.931 C-26.465 126.161 -26.465 126.161 -69.147 126.116 C-68.488 125.185 -67.828 124.254 -67.149 123.294 C-64.87 119.676 -64.865 118.575 -65.647 114.491 C-66.049 111.6 -66.049 111.6 -66.147 109.116 C-64.21 106.741 -64.21 106.741 -62.147 105.116 C-61.635 102.76 -61.635 102.76 -62.147 100.116 C-64.079 97.411 -66.253 95.068 -68.495 92.616 C-70.147 90.116 -70.147 90.116 -70.026 87.44 C-68.771 84.122 -67.131 82.997 -64.147 81.116 C-61.826 80.408 -59.493 79.736 -57.147 79.116 C-54.917 77.294 -54.917 77.294 -54.835 74.679 C-54.866 72.056 -54.866 72.056 -56.71 70.741 C-57.184 70.205 -57.658 69.669 -58.147 69.116 C-57.835 65.929 -57.835 65.929 -57.147 62.116 C-56.716 58.061 -56.634 54.985 -58.772 51.366 C-61.381 48.895 -64.112 47.03 -67.147 45.116 C-67.807 44.456 -68.467 43.796 -69.147 43.116 C-69.021 39.769 -68.494 38.455 -66.081 36.097 C-65.257 35.505 -64.433 34.913 -63.585 34.304 C-62.345 33.397 -62.345 33.397 -61.081 32.472 C-60.443 32.024 -59.805 31.577 -59.147 31.116 C-59.178 28.249 -59.178 28.249 -60.147 25.116 C-61.137 24.477 -62.127 23.837 -63.147 23.179 C-64.137 22.498 -65.127 21.817 -66.147 21.116 C-66.499 18.785 -66.83 16.452 -67.147 14.116 C-68.559 12.228 -70.076 10.622 -71.772 8.987 C-73.613 6.482 -73.711 4.155 -74.147 1.116 C-49.432 0.003 -24.736 -0.023 0 0 Z " fill="#D2BAAC" transform="translate(74.14714670181274,192.88393437862396)"/&gt;
+&lt;/svg&gt;
+</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/98260907-9ea2-4d9d-bf88-150c6701da68_f762b0238742d645';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(0,0)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.33 0 0.66 0 1 0 C1 104.28 1 208.56 1 316 C-167.96 316 -336.92 316 -511 316 C-511 212.05 -511 108.1 -511 1 C-507 6 -507 6 -507 8 C-505.68 8.66 -504.36 9.32 -503 10 C-503 12.64 -503 15.28 -503 18 C-502.237 18.248 -501.474 18.495 -500.688 18.75 C-497.684 20.147 -496.51 21.064 -495 24 C-495.201 27.338 -495.649 28.657 -498.066 31.02 C-498.89 31.611 -499.714 32.203 -500.562 32.812 C-501.389 33.417 -502.215 34.022 -503.066 34.645 C-503.704 35.092 -504.343 35.539 -505 36 C-504.686 39.21 -504.37 40.645 -502.004 42.914 C-501.198 43.479 -500.393 44.043 -499.562 44.625 C-496.634 46.703 -495.022 47.967 -493 51 C-492.79 55.198 -492.941 58.671 -493.688 62.812 C-493.791 63.864 -493.894 64.916 -494 66 C-492.604 67.646 -492.604 67.646 -491 69 C-490.5 71.438 -490.5 71.438 -491 74 C-494.546 77.761 -498.129 78.647 -503 80 C-505.09 81.087 -505.09 81.087 -506 83 C-506.159 86.41 -505.533 88.352 -503.363 90.992 C-502.103 92.347 -500.815 93.675 -499.496 94.973 C-497.621 97.514 -497.549 98.909 -498 102 C-498.681 102.536 -499.361 103.072 -500.062 103.625 C-502.285 105.815 -502.285 105.815 -501.902 108.52 C-501.638 110.435 -501.328 112.346 -500.969 114.246 C-501.011 117.951 -502.644 119.255 -505 122 C-456.473 122.052 -407.945 121.918 -359.418 121.806 C-346.997 121.778 -334.576 121.75 -322.155 121.722 C-300.017 121.673 -277.879 121.623 -255.741 121.573 C-234.277 121.524 -212.813 121.475 -191.349 121.427 C-190.684 121.426 -190.019 121.424 -189.333 121.423 C-181.986 121.406 -174.639 121.39 -167.292 121.373 C-112.195 121.25 -57.097 121.125 -2 121 C-2.634 120.215 -3.268 119.43 -3.922 118.621 C-8.257 113.154 -8.125 109.64 -7.777 102.777 C-7.728 99.979 -7.728 99.979 -9.465 98.293 C-9.971 97.866 -10.478 97.44 -11 97 C-11.625 94.375 -11.625 94.375 -11 91 C-9.268 88.61 -7.425 86.424 -5.434 84.246 C-3.73 82.067 -3.73 82.067 -4.18 79.328 C-5.234 76.335 -6.254 75.559 -9 74 C-9.99 73.691 -10.98 73.381 -12 73.062 C-15.344 71.878 -16.939 70.885 -19 68 C-18.838 64.608 -18.417 63.417 -16 61 C-16.281 58.66 -16.625 56.327 -17 54 C-17.543 49.598 -17.434 46.692 -15 42.812 C-12.294 39.951 -9.109 38.056 -5.672 36.176 C-3.677 35.02 -3.677 35.02 -3 32 C-3.681 31.794 -4.361 31.588 -5.062 31.375 C-8.97 29.546 -11.839 26.897 -15 24 C-14.938 21.875 -14.938 21.875 -14 19 C-12.34 17.543 -12.34 17.543 -10.375 16.062 C-8.455 14.636 -8.455 14.636 -7 13 C-6.882 9.69 -6.882 9.69 -8 7 C-6.855 6.103 -6.855 6.103 -5.688 5.188 C-3.088 3.148 -3.088 3.148 -1.25 1.25 C-0.837 0.838 -0.425 0.425 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(511,196)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.881 0.004 11.762 0.003 17.643 0.002 C27.797 0.002 37.95 0.005 48.104 0.01 C58.736 0.016 69.367 0.02 79.999 0.021 C80.996 0.021 80.996 0.021 82.013 0.021 C85.39 0.022 88.767 0.022 92.144 0.022 C115.97 0.024 139.796 0.031 163.621 0.041 C186.746 0.05 209.871 0.057 232.995 0.061 C233.71 0.061 234.425 0.061 235.161 0.062 C242.339 0.063 249.518 0.064 256.696 0.065 C271.315 0.068 285.933 0.071 300.552 0.074 C301.224 0.074 301.896 0.074 302.588 0.074 C347.343 0.083 392.098 0.099 436.853 0.116 C435.724 3.968 435.128 5.853 432.165 8.679 C431.021 9.885 431.021 9.885 429.853 11.116 C429.903 13.876 429.903 13.876 430.853 16.116 C430.112 16.679 430.112 16.679 429.357 17.253 C428.716 17.765 428.075 18.276 427.415 18.804 C426.777 19.302 426.139 19.801 425.482 20.315 C423.483 22.525 423.206 24.2 422.853 27.116 C424.31 28.264 425.768 29.409 427.228 30.554 C428.04 31.192 428.852 31.83 429.689 32.487 C431.747 34.138 431.747 34.138 433.853 35.116 C433.53 38.112 433.014 38.984 430.638 40.932 C429.74 41.509 428.841 42.085 427.915 42.679 C424.717 44.745 422.99 45.91 420.853 49.116 C420.643 53.314 420.794 56.787 421.54 60.929 C421.643 61.98 421.747 63.032 421.853 64.116 C420.853 65.116 419.853 66.116 418.853 67.116 C419.088 70.761 419.088 70.761 419.853 74.116 C420.528 74.286 421.204 74.456 421.9 74.632 C431.532 77.249 431.532 77.249 433.853 81.116 C433.998 84.383 433.523 86.298 431.435 88.847 C430.892 89.43 430.349 90.014 429.79 90.616 C427.478 93.128 426.895 93.871 426.29 97.366 C426.565 100.144 426.565 100.144 428.396 101.432 C429.853 103.116 429.853 103.116 429.97 105.753 C429.89 106.76 429.81 107.766 429.728 108.804 C429.539 115.046 431.084 118.297 434.853 123.116 C435.183 123.776 435.513 124.436 435.853 125.116 C379.317 125.244 322.782 125.372 266.246 125.498 C259.541 125.513 252.836 125.528 246.131 125.543 C245.131 125.546 245.131 125.546 244.11 125.548 C221.948 125.598 199.786 125.648 177.625 125.698 C155.506 125.748 133.387 125.798 111.267 125.847 C98.874 125.875 86.48 125.902 74.086 125.931 C-26.465 126.161 -26.465 126.161 -69.147 126.116 C-68.488 125.185 -67.828 124.254 -67.149 123.294 C-64.87 119.676 -64.865 118.575 -65.647 114.491 C-66.049 111.6 -66.049 111.6 -66.147 109.116 C-64.21 106.741 -64.21 106.741 -62.147 105.116 C-61.635 102.76 -61.635 102.76 -62.147 100.116 C-64.079 97.411 -66.253 95.068 -68.495 92.616 C-70.147 90.116 -70.147 90.116 -70.026 87.44 C-68.771 84.122 -67.131 82.997 -64.147 81.116 C-61.826 80.408 -59.493 79.736 -57.147 79.116 C-54.917 77.294 -54.917 77.294 -54.835 74.679 C-54.866 72.056 -54.866 72.056 -56.71 70.741 C-57.184 70.205 -57.658 69.669 -58.147 69.116 C-57.835 65.929 -57.835 65.929 -57.147 62.116 C-56.716 58.061 -56.634 54.985 -58.772 51.366 C-61.381 48.895 -64.112 47.03 -67.147 45.116 C-67.807 44.456 -68.467 43.796 -69.147 43.116 C-69.021 39.769 -68.494 38.455 -66.081 36.097 C-65.257 35.505 -64.433 34.913 -63.585 34.304 C-62.345 33.397 -62.345 33.397 -61.081 32.472 C-60.443 32.024 -59.805 31.577 -59.147 31.116 C-59.178 28.249 -59.178 28.249 -60.147 25.116 C-61.137 24.477 -62.127 23.837 -63.147 23.179 C-64.137 22.498 -65.127 21.817 -66.147 21.116 C-66.499 18.785 -66.83 16.452 -67.147 14.116 C-68.559 12.228 -70.076 10.622 -71.772 8.987 C-73.613 6.482 -73.711 4.155 -74.147 1.116 C-49.432 0.003 -24.736 -0.023 0 0 Z \" fill=\"#D2BAAC\" transform=\"translate(74.14714670181274,192.88393437862396)\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

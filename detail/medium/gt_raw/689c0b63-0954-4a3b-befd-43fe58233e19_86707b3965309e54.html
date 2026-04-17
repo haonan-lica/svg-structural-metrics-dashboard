@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>689c0b63-0954-4a3b-befd-43fe58233e19_86707b3965309e54 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>cartoon house with arched windows</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: 689c0b63-0954-4a3b-befd-43fe58233e19_86707b3965309e54 | 8 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.776</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.776</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.168</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.584</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.732</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.964</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/689c0b63-0954-4a3b-befd-43fe58233e19_86707b3965309e54/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">brown roof</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">right arched window</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">left wall section</span>: </div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">right wall section</span>: <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">right wall section</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:37px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.376</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:55px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.643</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.904</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.932</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">brown roof</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.822</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">brown roof</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.731</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.162</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:28px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.058</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">brown roof</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">right arched window</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.682</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.139</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:37px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.065</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">right arched window</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.831</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.107</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">right arched window</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:86px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.868</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.111</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:12px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.017</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">brown roof</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:94px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.945</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">brown roof</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.016</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">right arched</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">left wall se</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">right wall s</span><div style="background:#f39c12;width:4px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-0.1 -0.1 497.4 259.8" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="5500" width="309.45384113083185px" height="162.04128408305377px"&gt;&lt;g id="__id2_sdt9p9swk"&gt;&lt;path d="M495.15,145.08c-4.31,0-11.03,1.23-15.9,0.2c0,37.39,0,74.78,0,112.17c0,2.19-3.4,2.19-3.4,0h-63.67v0.01 c0,2.19-3.4,2.19-3.4,0v-0.01H341v0.01c0,2.19-3.4,2.19-3.4,0v-0.01h-82.37c0,2.19-3.4,2.19-3.4,0H28.42c0,2.19-3.4,2.19-3.4,0 c0-37.46,0-74.91,0-112.37c-0.96,0-1.93,0-2.89,0c-3.18,0-9.18,1.21-11.96-0.67c-1.85-1.25-3.39-5.22-4.58-7.05 c-1.78-2.76-3.57-5.53-5.36-8.29c-0.35-0.54-0.26-1.17,0.02-1.69c0.02-0.05,0.05-0.1,0.08-0.15c0.05-0.07,0.09-0.14,0.15-0.2 c0-0.01,0.01-0.01,0.01-0.02c4.33-5.32,8.67-10.64,13-15.96C43.48,74.24,73.47,37.44,103.48,0.63c0.01,0,0.01-0.01,0.02-0.02 s0.01-0.02,0.02-0.03c0.46-0.57,1.03-0.67,1.54-0.5c39.48,0,78.97,0,118.45,0c0.92,0,1.44,0.6,1.59,1.3h10.69 c0.14-0.7,0.67-1.3,1.59-1.3c43.73,0,87.47,0,131.2,0c0.13-0.02,0.27-0.02,0.4,0c3.49,0,6.98,0,10.47,0 c0.51-0.17,1.08-0.07,1.54,0.5c0.01,0,0.01,0.01,0.02,0.02c0.01,0.02,0.02,0.03,0.03,0.04c4.84,5.94,9.67,11.87,14.51,17.81 c33.6,41.24,67.2,82.48,100.8,123.72C497.24,143.26,496.73,145.07,495.15,145.08z" style="fill: rgb(255, 229, 174);"/&gt;&lt;/g&gt;&lt;g id="__id3_sdt9p9swk"&gt;&lt;path d="M495.15,143.37h-17.6L374.6,20.18L252.85,144.53l-226.13-1.16h-13.9L2.41,128.62L105.07,1.67h14.5V1.38 h49.99h53.94h155.76L495.15,143.37z" style="fill: rgb(178, 142, 118);"/&gt;&lt;/g&gt;&lt;g id="__id4_sdt9p9swk"&gt;&lt;path d="M496.34,142.17c-33.6-41.24-67.2-82.48-100.8-123.72c-4.8-5.9-9.62-11.8-14.42-17.7c-0.07-0.11-0.16-0.21-0.26-0.3 c-0.44-0.45-0.95-0.53-1.42-0.38c-3.49,0-6.98,0-10.47,0c-0.13-0.01-0.25-0.02-0.38,0c-43.74,0-87.47,0-131.21,0 c-2.19,0-2.19,3.4,0,3.4c42.5,0,85,0,127.5,0c-34.6,35.9-69.2,71.81-103.8,107.71c-4.92,5.1-9.84,10.22-14.76,15.32 c-71.31,0-142.61,0-213.92,0c-8.97,0-17.95,0-26.92,0c0.82-1.03,1.57-2.21,2.3-3.11c24.76-30.37,49.5-60.74,74.23-91.1 c7.82-9.6,15.66-19.22,23.48-28.82c39.34,0,78.68,0,118.01,0c2.18,0,2.19-3.4,0-3.4c-39.49,0-78.98,0-118.46,0 c-0.51-0.17-1.08-0.07-1.54,0.5c-30,36.82-60,73.65-90.01,110.47c-4.33,5.32-8.67,10.64-13,15.96c-0.06,0.08-0.12,0.17-0.18,0.26 c-0.01,0.02-0.03,0.05-0.04,0.08c-0.3,0.53-0.4,1.18-0.05,1.73c1.79,2.76,3.58,5.53,5.36,8.29c1.19,1.83,2.73,5.8,4.58,7.05 c2.78,1.88,8.78,0.67,11.96,0.67c0.97,0,1.93,0,2.9,0c0,37.45,0,74.91,0,112.36c0,2.19,3.4,2.19,3.4,0c0-37.45,0-74.91,0-112.36 c12.05,0,24.1,0,36.15,0c2.19,0,2.19-3.4,0-3.4c-16.55,0-33.38-0.96-49.9,0c-0.55,0.03-1.48,0.14-2.23,0.1 c-0.21-0.23-0.61-0.72-1.02-1.63c-1.5-3.28-4.01-7.08-6.39-10.24c70.44,0,140.87,0,211.31,0c10.19,0,20.4,0,30.59,0 c0.27,0.03,0.55-0.01,0.82-0.14c0.02-0.01,0.04-0.02,0.06-0.03c0.06-0.03,0.11-0.06,0.17-0.1c0.09-0.06,0.17-0.13,0.25-0.21 c0,0,0.01-0.01,0.01-0.01c0,0,0.01-0.01,0.01-0.01c0.01-0.01,0.02-0.02,0.02-0.02c35.52-36.86,71.04-73.71,106.55-110.57 c4.92-5.1,9.84-10.22,14.76-15.32c3.13,0,6.27,0,9.4,0c33.46,41.07,66.93,82.15,100.39,123.22c4.06,4.99,8.13,9.98,12.2,14.97 c-3.32,0-6.64,0-9.96,0c-0.98,0-3.15-0.39-3.44-0.12c-0.12-0.18-0.24-0.36-0.37-0.49c-4.22-4.08-7.76-9.27-11.53-13.76 c-14.69-17.54-29.38-35.08-44.07-52.61c-13.4-16-26.8-32-40.21-48c-1.54-1.84-4.51-7.21-6.93-8.13c-3.9-1.49-8.47,5.87-10.6,8.08 c-14.93,15.5-29.87,31-44.8,46.49c-1.5,1.57,0.9,3.97,2.42,2.39C335.13,62,348.17,48.47,361.2,34.94c3.15-3.27,6.3-6.54,9.45-9.81 c0.81-0.85,1.96-1.7,2.58-2.68c0.1-0.16,0.2-0.29,0.29-0.4c0.28,0.25,0.77,0.64,1.24,1.25c1.62,2.1,3.43,4.09,5.13,6.13 c28,33.42,55.99,66.85,83.99,100.27c3.54,4.23,7.34,10.85,11.84,14.13c0.04,0.03,0.09,0.05,0.13,0.08c0,37.84,0,75.69,0,113.53 c0,2.19,3.4,2.19,3.4,0c0-37.39,0-74.78,0-112.17c4.86,1.03,11.58-0.2,15.89-0.2C496.73,145.07,497.23,143.26,496.34,142.17z M373.89,21.72C374.26,21.47,374.36,21.69,373.89,21.72L373.89,21.72z M407.46,164.33c7.55,13.52,4.73,32.46,4.73,47.33 c0,15.26,0,30.53,0,45.79c0,2.19-3.4,2.19-3.4,0c0-14.99,0-29.98,0-44.97c0-13.57,2.76-31.82-3.25-44.48 c-15-31.61-62.8-21.04-64.5,13.34c-1.25,25.25-0.04,50.83-0.04,76.11c0,2.19-3.39,2.18-3.39,0.01c0-17.92,0-35.83,0-53.75 c0-16.41-2.1-33.75,10.16-46.78C364.75,138.88,395.38,142.7,407.46,164.33z M197.66,179.19c7.7,8.38,6.51,19.17,6.51,29.63 c0,9.72,0,19.45,0,29.17c0,0.92-0.78,1.7-1.7,1.7c-15.38,0-30.75,0-46.13,0c-0.92,0-1.7-0.78-1.7-1.7c0-6.53,0-13.05,0-19.58 c0-2.19,3.4-2.19,3.4,0c0,5.96,0,11.92,0,17.88c14.25,0,28.49,0,42.74,0c0.04-13.37,0.56-26.85-0.01-40.19 c-0.84-19.97-27.14-30.07-39.03-12.25c-5.26,7.87-3.71,18.59-3.71,27.62c0,2.19-3.4,2.19-3.39,0c0-11.16-1.69-23.36,6.51-32.28 C170.89,168.59,187.92,168.59,197.66,179.19z M120.39,186.19c2.46,7.63,2.17,15.37,2.1,23.3c-0.08,9.5-0.12,19.01-0.13,28.51 c0,0.92-0.78,1.7-1.7,1.7c-15.38,0-30.75,0-46.13,0c-0.92,0-1.7-0.78-1.7-1.7c0-13.77-0.35-27.58,0-41.35 c0.57-22.52,26.09-33.36,42.64-17.89c1.6,1.49-0.8,3.89-2.4,2.4c-12.2-11.4-32.97-6.75-36.43,10.54c-0.91,4.52-0.41,9.57-0.41,14.14 c0,10.15,0,20.31,0,30.46c14.25,0,28.49,0,42.73,0c0-7.88,0.04-15.77,0.1-23.65c0.07-8.62,0.73-17.24-1.95-25.57 C116.43,184.99,119.71,184.1,120.39,186.19z M313.85,84.07c-19.42,20.16-38.84,40.3-58.25,60.46c-0.01,0.01-0.02,0.02-0.02,0.02 c0,0-0.01,0.01-0.01,0.01c0,0-0.01,0.01-0.01,0.01c-0.07,0.08-0.16,0.15-0.25,0.21c-0.02,0.02-0.04,0.03-0.07,0.05 c0,37.53,0,75.07,0,112.6c0,2.19-3.4,2.19-3.4,0c0-37.45,0-74.92,0-112.37c-6.59,0-13.18,0-19.78,0c-52.51,0-105.02,0-157.53,0 c-2.19,0-2.18-3.4,0-3.4c7.44,0,14.87,0,22.31,0c52.27,0,104.54,0,156.81,0c19.27-20,38.54-40,57.81-60 C312.97,80.09,315.37,82.49,313.85,84.07z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/689c0b63-0954-4a3b-befd-43fe58233e19_86707b3965309e54';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M495.15,145.08c-4.31,0-11.03,1.23-15.9,0.2c0,37.39,0,74.78,0,112.17c0,2.19-3.4,2.19-3.4,0h-63.67v0.01 c0,2.19-3.4,2.19-3.4,0v-0.01H341v0.01c0,2.19-3.4,2.19-3.4,0v-0.01h-82.37c0,2.19-3.4,2.19-3.4,0H28.42c0,2.19-3.4,2.19-3.4,0 c0-37.46,0-74.91,0-112.37c-0.96,0-1.93,0-2.89,0c-3.18,0-9.18,1.21-11.96-0.67c-1.85-1.25-3.39-5.22-4.58-7.05 c-1.78-2.76-3.57-5.53-5.36-8.29c-0.35-0.54-0.26-1.17,0.02-1.69c0.02-0.05,0.05-0.1,0.08-0.15c0.05-0.07,0.09-0.14,0.15-0.2 c0-0.01,0.01-0.01,0.01-0.02c4.33-5.32,8.67-10.64,13-15.96C43.48,74.24,73.47,37.44,103.48,0.63c0.01,0,0.01-0.01,0.02-0.02 s0.01-0.02,0.02-0.03c0.46-0.57,1.03-0.67,1.54-0.5c39.48,0,78.97,0,118.45,0c0.92,0,1.44,0.6,1.59,1.3h10.69 c0.14-0.7,0.67-1.3,1.59-1.3c43.73,0,87.47,0,131.2,0c0.13-0.02,0.27-0.02,0.4,0c3.49,0,6.98,0,10.47,0 c0.51-0.17,1.08-0.07,1.54,0.5c0.01,0,0.01,0.01,0.02,0.02c0.01,0.02,0.02,0.03,0.03,0.04c4.84,5.94,9.67,11.87,14.51,17.81 c33.6,41.24,67.2,82.48,100.8,123.72C497.24,143.26,496.73,145.07,495.15,145.08z\" style=\"fill: rgb(255, 229, 174);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M495.15,143.37h-17.6L374.6,20.18L252.85,144.53l-226.13-1.16h-13.9L2.41,128.62L105.07,1.67h14.5V1.38 h49.99h53.94h155.76L495.15,143.37z\" style=\"fill: rgb(178, 142, 118);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M496.34,142.17c-33.6-41.24-67.2-82.48-100.8-123.72c-4.8-5.9-9.62-11.8-14.42-17.7c-0.07-0.11-0.16-0.21-0.26-0.3 c-0.44-0.45-0.95-0.53-1.42-0.38c-3.49,0-6.98,0-10.47,0c-0.13-0.01-0.25-0.02-0.38,0c-43.74,0-87.47,0-131.21,0 c-2.19,0-2.19,3.4,0,3.4c42.5,0,85,0,127.5,0c-34.6,35.9-69.2,71.81-103.8,107.71c-4.92,5.1-9.84,10.22-14.76,15.32 c-71.31,0-142.61,0-213.92,0c-8.97,0-17.95,0-26.92,0c0.82-1.03,1.57-2.21,2.3-3.11c24.76-30.37,49.5-60.74,74.23-91.1 c7.82-9.6,15.66-19.22,23.48-28.82c39.34,0,78.68,0,118.01,0c2.18,0,2.19-3.4,0-3.4c-39.49,0-78.98,0-118.46,0 c-0.51-0.17-1.08-0.07-1.54,0.5c-30,36.82-60,73.65-90.01,110.47c-4.33,5.32-8.67,10.64-13,15.96c-0.06,0.08-0.12,0.17-0.18,0.26 c-0.01,0.02-0.03,0.05-0.04,0.08c-0.3,0.53-0.4,1.18-0.05,1.73c1.79,2.76,3.58,5.53,5.36,8.29c1.19,1.83,2.73,5.8,4.58,7.05 c2.78,1.88,8.78,0.67,11.96,0.67c0.97,0,1.93,0,2.9,0c0,37.45,0,74.91,0,112.36c0,2.19,3.4,2.19,3.4,0c0-37.45,0-74.91,0-112.36 c12.05,0,24.1,0,36.15,0c2.19,0,2.19-3.4,0-3.4c-16.55,0-33.38-0.96-49.9,0c-0.55,0.03-1.48,0.14-2.23,0.1 c-0.21-0.23-0.61-0.72-1.02-1.63c-1.5-3.28-4.01-7.08-6.39-10.24c70.44,0,140.87,0,211.31,0c10.19,0,20.4,0,30.59,0 c0.27,0.03,0.55-0.01,0.82-0.14c0.02-0.01,0.04-0.02,0.06-0.03c0.06-0.03,0.11-0.06,0.17-0.1c0.09-0.06,0.17-0.13,0.25-0.21 c0,0,0.01-0.01,0.01-0.01c0,0,0.01-0.01,0.01-0.01c0.01-0.01,0.02-0.02,0.02-0.02c35.52-36.86,71.04-73.71,106.55-110.57 c4.92-5.1,9.84-10.22,14.76-15.32c3.13,0,6.27,0,9.4,0c33.46,41.07,66.93,82.15,100.39,123.22c4.06,4.99,8.13,9.98,12.2,14.97 c-3.32,0-6.64,0-9.96,0c-0.98,0-3.15-0.39-3.44-0.12c-0.12-0.18-0.24-0.36-0.37-0.49c-4.22-4.08-7.76-9.27-11.53-13.76 c-14.69-17.54-29.38-35.08-44.07-52.61c-13.4-16-26.8-32-40.21-48c-1.54-1.84-4.51-7.21-6.93-8.13c-3.9-1.49-8.47,5.87-10.6,8.08 c-14.93,15.5-29.87,31-44.8,46.49c-1.5,1.57,0.9,3.97,2.42,2.39C335.13,62,348.17,48.47,361.2,34.94c3.15-3.27,6.3-6.54,9.45-9.81 c0.81-0.85,1.96-1.7,2.58-2.68c0.1-0.16,0.2-0.29,0.29-0.4c0.28,0.25,0.77,0.64,1.24,1.25c1.62,2.1,3.43,4.09,5.13,6.13 c28,33.42,55.99,66.85,83.99,100.27c3.54,4.23,7.34,10.85,11.84,14.13c0.04,0.03,0.09,0.05,0.13,0.08c0,37.84,0,75.69,0,113.53 c0,2.19,3.4,2.19,3.4,0c0-37.39,0-74.78,0-112.17c4.86,1.03,11.58-0.2,15.89-0.2C496.73,145.07,497.23,143.26,496.34,142.17z M373.89,21.72C374.26,21.47,374.36,21.69,373.89,21.72L373.89,21.72z M407.46,164.33c7.55,13.52,4.73,32.46,4.73,47.33 c0,15.26,0,30.53,0,45.79c0,2.19-3.4,2.19-3.4,0c0-14.99,0-29.98,0-44.97c0-13.57,2.76-31.82-3.25-44.48 c-15-31.61-62.8-21.04-64.5,13.34c-1.25,25.25-0.04,50.83-0.04,76.11c0,2.19-3.39,2.18-3.39,0.01c0-17.92,0-35.83,0-53.75 c0-16.41-2.1-33.75,10.16-46.78C364.75,138.88,395.38,142.7,407.46,164.33z M197.66,179.19c7.7,8.38,6.51,19.17,6.51,29.63 c0,9.72,0,19.45,0,29.17c0,0.92-0.78,1.7-1.7,1.7c-15.38,0-30.75,0-46.13,0c-0.92,0-1.7-0.78-1.7-1.7c0-6.53,0-13.05,0-19.58 c0-2.19,3.4-2.19,3.4,0c0,5.96,0,11.92,0,17.88c14.25,0,28.49,0,42.74,0c0.04-13.37,0.56-26.85-0.01-40.19 c-0.84-19.97-27.14-30.07-39.03-12.25c-5.26,7.87-3.71,18.59-3.71,27.62c0,2.19-3.4,2.19-3.39,0c0-11.16-1.69-23.36,6.51-32.28 C170.89,168.59,187.92,168.59,197.66,179.19z M120.39,186.19c2.46,7.63,2.17,15.37,2.1,23.3c-0.08,9.5-0.12,19.01-0.13,28.51 c0,0.92-0.78,1.7-1.7,1.7c-15.38,0-30.75,0-46.13,0c-0.92,0-1.7-0.78-1.7-1.7c0-13.77-0.35-27.58,0-41.35 c0.57-22.52,26.09-33.36,42.64-17.89c1.6,1.49-0.8,3.89-2.4,2.4c-12.2-11.4-32.97-6.75-36.43,10.54c-0.91,4.52-0.41,9.57-0.41,14.14 c0,10.15,0,20.31,0,30.46c14.25,0,28.49,0,42.73,0c0-7.88,0.04-15.77,0.1-23.65c0.07-8.62,0.73-17.24-1.95-25.57 C116.43,184.99,119.71,184.1,120.39,186.19z M313.85,84.07c-19.42,20.16-38.84,40.3-58.25,60.46c-0.01,0.01-0.02,0.02-0.02,0.02 c0,0-0.01,0.01-0.01,0.01c0,0-0.01,0.01-0.01,0.01c-0.07,0.08-0.16,0.15-0.25,0.21c-0.02,0.02-0.04,0.03-0.07,0.05 c0,37.53,0,75.07,0,112.6c0,2.19-3.4,2.19-3.4,0c0-37.45,0-74.92,0-112.37c-6.59,0-13.18,0-19.78,0c-52.51,0-105.02,0-157.53,0 c-2.19,0-2.18-3.4,0-3.4c7.44,0,14.87,0,22.31,0c52.27,0,104.54,0,156.81,0c19.27-20,38.54-40,57.81-60 C312.97,80.09,315.37,82.49,313.85,84.07z\" style=\"fill: inherit;\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

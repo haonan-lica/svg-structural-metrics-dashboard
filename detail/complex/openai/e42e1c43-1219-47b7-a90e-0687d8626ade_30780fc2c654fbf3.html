@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>e42e1c43-1219-47b7-a90e-0687d8626ade_30780fc2c654fbf3 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>periwinkle blue washi tape with wavy lines</h1>
+<p style="color:#8b949e;font-size:12px">Model: openai | Tier: complex | ID: e42e1c43-1219-47b7-a90e-0687d8626ade_30780fc2c654fbf3 | 9 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.801</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.801</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.420</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.531</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.687</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/e42e1c43-1219-47b7-a90e-0687d8626ade_30780fc2c654fbf3/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">leftmost wavy blue segment</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">middle white wavy line</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">leftmost wavy blue s</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.613</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.908</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:50px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.574</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">leftmost wavy blue s</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:64px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.648</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:44px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">middle white wavy li</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.824</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:17px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.111</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">middle white wavy li</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.829</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.018</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.088</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">middle white wavy li</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.824</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:17px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.043</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">middle white wavy li</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.829</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.072</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">middle white wavy li</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.829</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.073</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">middle white wavy li</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.827</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">middle white wavy li</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.830</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost wav</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">middle white</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260"&gt;
+  &lt;!-- Step-by-Step Analysis (as comments)
+    1) Overall object: a horizontal washi-tape/banner strip centered in the canvas.
+    2) Base color: soft periwinkle blue fill.
+    3) Edges: irregular/wavy top and bottom edges; ends are jagged/torn.
+    4) Surface pattern: several thin, hand-drawn off-white lines that undulate diagonally across the tape.
+    5) Style: simple, graphic, handmade—use slightly varying stroke widths and rounded caps.
+  --&gt;
+
+  &lt;defs&gt;
+    &lt;!-- Clip to keep the pattern inside the tape shape --&gt;
+    &lt;clipPath id="tapeClip"&gt;
+      &lt;path id="tapeShape" d="
+        M 85 78
+        L 120 66
+        L 150 78
+        C 180 92, 215 62, 250 78
+        C 285 94, 320 66, 355 78
+        C 390 92, 425 64, 460 78
+        C 495 94, 530 66, 565 78
+        C 600 92, 635 64, 670 78
+        C 705 94, 740 66, 775 78
+        L 808 68
+        L 835 82
+        L 818 102
+        L 842 122
+        L 820 140
+        L 840 162
+        L 816 184
+        L 838 202
+        L 804 194
+
+        C 770 182, 735 214, 700 194
+        C 665 176, 630 212, 595 194
+        C 560 178, 525 212, 490 194
+        C 455 176, 420 212, 385 194
+        C 350 178, 315 212, 280 194
+        C 245 176, 210 212, 175 194
+        C 140 178, 110 210, 90 194
+
+        L 72 204
+        L 55 188
+        L 70 170
+        L 50 154
+        L 72 138
+        L 52 120
+        L 74 104
+        L 58 88
+        Z" /&gt;
+    &lt;/clipPath&gt;
+
+    &lt;!-- Subtle paper-like noise using turbulence (kept very light) --&gt;
+    &lt;filter id="paperNoise" x="-10%" y="-10%" width="120%" height="120%"&gt;
+      &lt;feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="noise"/&gt;
+      &lt;feColorMatrix type="matrix" values="
+        1 0 0 0 0
+        0 1 0 0 0
+        0 0 1 0 0
+        0 0 0 0.10 0" in="noise" result="noiseAlpha"/&gt;
+      &lt;feComposite in="noiseAlpha" in2="SourceGraphic" operator="in" result="maskedNoise"/&gt;
+      &lt;feBlend in="SourceGraphic" in2="maskedNoise" mode="overlay"/&gt;
+    &lt;/filter&gt;
+  &lt;/defs&gt;
+
+  &lt;!-- Tape base --&gt;
+  &lt;path d="
+    M 85 78
+    L 120 66
+    L 150 78
+    C 180 92, 215 62, 250 78
+    C 285 94, 320 66, 355 78
+    C 390 92, 425 64, 460 78
+    C 495 94, 530 66, 565 78
+    C 600 92, 635 64, 670 78
+    C 705 94, 740 66, 775 78
+    L 808 68
+    L 835 82
+    L 818 102
+    L 842 122
+    L 820 140
+    L 840 162
+    L 816 184
+    L 838 202
+    L 804 194
+
+    C 770 182, 735 214, 700 194
+    C 665 176, 630 212, 595 194
+    C 560 178, 525 212, 490 194
+    C 455 176, 420 212, 385 194
+    C 350 178, 315 212, 280 194
+    C 245 176, 210 212, 175 194
+    C 140 178, 110 210, 90 194
+
+    L 72 204
+    L 55 188
+    L 70 170
+    L 50 154
+    L 72 138
+    L 52 120
+    L 74 104
+    L 58 88
+    Z"
+    fill="#8FA2FF"
+    filter="url(#paperNoise)"/&gt;
+
+  &lt;!-- Slight edge highlight to enhance handmade cutout feel --&gt;
+  &lt;path d="
+    M 85 78
+    L 120 66
+    L 150 78
+    C 180 92, 215 62, 250 78
+    C 285 94, 320 66, 355 78
+    C 390 92, 425 64, 460 78
+    C 495 94, 530 66, 565 78
+    C 600 92, 635 64, 670 78
+    C 705 94, 740 66, 775 78
+    L 808 68
+    L 835 82
+    L 818 102
+    L 842 122
+    L 820 140
+    L 840 162
+    L 816 184
+    L 838 202
+    L 804 194
+
+    C 770 182, 735 214, 700 194
+    C 665 176, 630 212, 595 194
+    C 560 178, 525 212, 490 194
+    C 455 176, 420 212, 385 194
+    C 350 178, 315 212, 280 194
+    C 245 176, 210 212, 175 194
+    C 140 178, 110 210, 90 194
+
+    L 72 204
+    L 55 188
+    L 70 170
+    L 50 154
+    L 72 138
+    L 52 120
+    L 74 104
+    L 58 88
+    Z"
+    fill="none"
+    stroke="rgba(255,255,255,0.25)"
+    stroke-width="3"
+    stroke-linejoin="round"/&gt;
+
+  &lt;!-- Diagonal hand-drawn off-white squiggle lines --&gt;
+  &lt;g clip-path="url(#tapeClip)" fill="none" stroke="#F4F1E6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"&gt;
+    &lt;path d="M -40 170 C 40 120, 120 220, 210 150 S 380 90, 480 140 S 660 220, 760 140 S 940 90, 980 140" stroke-width="3.2"/&gt;
+    &lt;path d="M -20 130 C 70 80, 140 190, 240 125 S 410 60, 510 120 S 680 200, 790 120 S 950 70, 990 120" stroke-width="2.6"/&gt;
+    &lt;path d="M -30 205 C 60 150, 150 260, 250 185 S 420 120, 520 175 S 690 255, 800 175 S 960 130, 1000 175" stroke-width="2.2"/&gt;
+    &lt;path d="M 10 95 C 95 55, 170 145, 270 90 S 440 40, 540 85 S 710 155, 820 85 S 980 45, 1030 85" stroke-width="2.8"/&gt;
+    &lt;path d="M -10 155 C 70 105, 155 205, 255 145 S 430 85, 530 140 S 705 215, 815 140 S 975 95, 1020 140" stroke-width="2.0"/&gt;
+    &lt;!-- A couple shorter, imperfect strokes for a more hand-drawn feel --&gt;
+    &lt;path d="M 120 210 C 170 180, 220 230, 280 200 S 380 160, 430 185" stroke-width="2.4" opacity="0.85"/&gt;
+    &lt;path d="M 560 95 C 610 70, 660 120, 720 90 S 800 70, 845 90" stroke-width="2.4" opacity="0.85"/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/e42e1c43-1219-47b7-a90e-0687d8626ade_30780fc2c654fbf3';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" id=\"tapeShape\" d=\"         M 85 78         L 120 66         L 150 78         C 180 92, 215 62, 250 78         C 285 94, 320 66, 355 78         C 390 92, 425 64, 460 78         C 495 94, 530 66, 565 78         C 600 92, 635 64, 670 78         C 705 94, 740 66, 775 78         L 808 68         L 835 82         L 818 102         L 842 122         L 820 140         L 840 162         L 816 184         L 838 202         L 804 194          C 770 182, 735 214, 700 194         C 665 176, 630 212, 595 194         C 560 178, 525 212, 490 194         C 455 176, 420 212, 385 194         C 350 178, 315 212, 280 194         C 245 176, 210 212, 175 194         C 140 178, 110 210, 90 194          L 72 204         L 55 188         L 70 170         L 50 154         L 72 138         L 52 120         L 74 104         L 58 88         Z\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"     M 85 78     L 120 66     L 150 78     C 180 92, 215 62, 250 78     C 285 94, 320 66, 355 78     C 390 92, 425 64, 460 78     C 495 94, 530 66, 565 78     C 600 92, 635 64, 670 78     C 705 94, 740 66, 775 78     L 808 68     L 835 82     L 818 102     L 842 122     L 820 140     L 840 162     L 816 184     L 838 202     L 804 194      C 770 182, 735 214, 700 194     C 665 176, 630 212, 595 194     C 560 178, 525 212, 490 194     C 455 176, 420 212, 385 194     C 350 178, 315 212, 280 194     C 245 176, 210 212, 175 194     C 140 178, 110 210, 90 194      L 72 204     L 55 188     L 70 170     L 50 154     L 72 138     L 52 120     L 74 104     L 58 88     Z\" fill=\"#8FA2FF\" filter=\"url(#paperNoise)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"     M 85 78     L 120 66     L 150 78     C 180 92, 215 62, 250 78     C 285 94, 320 66, 355 78     C 390 92, 425 64, 460 78     C 495 94, 530 66, 565 78     C 600 92, 635 64, 670 78     C 705 94, 740 66, 775 78     L 808 68     L 835 82     L 818 102     L 842 122     L 820 140     L 840 162     L 816 184     L 838 202     L 804 194      C 770 182, 735 214, 700 194     C 665 176, 630 212, 595 194     C 560 178, 525 212, 490 194     C 455 176, 420 212, 385 194     C 350 178, 315 212, 280 194     C 245 176, 210 212, 175 194     C 140 178, 110 210, 90 194      L 72 204     L 55 188     L 70 170     L 50 154     L 72 138     L 52 120     L 74 104     L 58 88     Z\" fill=\"none\" stroke=\"rgba(255,255,255,0.25)\" stroke-width=\"3\" stroke-linejoin=\"round\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -40 170 C 40 120, 120 220, 210 150 S 380 90, 480 140 S 660 220, 760 140 S 940 90, 980 140\" stroke-width=\"3.2\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -20 130 C 70 80, 140 190, 240 125 S 410 60, 510 120 S 680 200, 790 120 S 950 70, 990 120\" stroke-width=\"2.6\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -30 205 C 60 150, 150 260, 250 185 S 420 120, 520 175 S 690 255, 800 175 S 960 130, 1000 175\" stroke-width=\"2.2\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 10 95 C 95 55, 170 145, 270 90 S 440 40, 540 85 S 710 155, 820 85 S 980 45, 1030 85\" stroke-width=\"2.8\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -10 155 C 70 105, 155 205, 255 145 S 430 85, 530 140 S 705 215, 815 140 S 975 95, 1020 140\" stroke-width=\"2.0\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 120 210 C 170 180, 220 230, 280 200 S 380 160, 430 185\" stroke-width=\"2.4\" opacity=\"0.85\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 560 95 C 610 70, 660 120, 720 90 S 800 70, 845 90\" stroke-width=\"2.4\" opacity=\"0.85\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

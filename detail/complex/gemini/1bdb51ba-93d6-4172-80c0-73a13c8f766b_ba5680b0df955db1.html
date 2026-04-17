@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>Islamic geometric pattern, octagons and stars</h1>
+<p style="color:#8b949e;font-size:12px">Model: gemini | Tier: complex | ID: 1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1 | 3 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.526</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.526</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.904</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.935</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.970</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.750</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gemini/1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">islamic geometric pattern</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">stars</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">islamic geometric pa</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.501</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.985</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">stars</span><div style="background:#3498db;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.982</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.552</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.017</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">islamic geometric pa</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.545</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">stars</span><div style="background:#3498db;width:66px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;defs&gt;
+    &lt;!-- Define the Islamic Geometric Pattern --&gt;
+    &lt;pattern id="islamicGrid" width="100" height="100" patternUnits="userSpaceOnUse"&gt;
+      &lt;!-- Background of the pattern unit --&gt;
+      &lt;rect width="100" height="100" fill="#A3B18A" /&gt;
+      
+      &lt;!-- Light Green Fills for Octagons --&gt;
+      &lt;path d="M 50 0 L 65 35 L 100 50 L 65 65 L 50 100 L 35 65 L 0 50 L 35 35 Z" fill="#CCD5AE" opacity="0.6" /&gt;
+      
+      &lt;!-- White Geometric Lines --&gt;
+      &lt;g stroke="white" stroke-width="1.5" fill="none"&gt;
+        &lt;!-- Central 8-pointed star lines --&gt;
+        &lt;path d="M 50 0 L 50 100 M 0 50 L 100 50 M 0 0 L 100 100 M 100 0 L 0 100" opacity="0.3"/&gt;
+        
+        &lt;!-- The Octagons and Stars --&gt;
+        &lt;path d="M 30 0 L 50 20 L 70 0 M 100 30 L 80 50 L 100 70 M 70 100 L 50 80 L 30 100 M 0 70 L 20 50 L 0 30" /&gt;
+        &lt;path d="M 50 20 L 80 50 L 50 80 L 20 50 Z" /&gt;
+        &lt;path d="M 0 0 L 20 15 M 100 0 L 80 15 M 100 100 L 80 85 M 0 100 L 20 85" /&gt;
+      &lt;/g&gt;
+    &lt;/pattern&gt;
+
+    &lt;!-- Clipping path for the architectural shape --&gt;
+    &lt;clipPath id="archClip"&gt;
+      &lt;path d="M 0 0 L 750 0 L 750 500 
+               C 750 550, 700 550, 700 600 
+               L 700 650 
+               C 700 700, 650 700, 600 700 
+               L 100 700 
+               C 50 700, 50 750, 0 750 Z" /&gt;
+    &lt;/clipPath&gt;
+  &lt;/defs&gt;
+
+  &lt;!-- Main Patterned Area --&gt;
+  &lt;rect width="800" height="800" fill="url(#islamicGrid)" clip-path="url(#archClip)" /&gt;
+
+  &lt;!-- Decorative Brown Border --&gt;
+  &lt;path d="M 750 0 L 750 500 
+           C 750 550, 700 550, 700 600 
+           L 700 650 
+           C 700 700, 650 700, 600 700 
+           L 100 700 
+           C 50 700, 50 750, 0 750" 
+        stroke="#5D4037" stroke-width="12" fill="none" stroke-linejoin="round" stroke-linecap="round" /&gt;
+  
+  &lt;!-- Secondary inner accent for the border --&gt;
+  &lt;path d="M 740 0 L 740 495 
+           C 740 540, 690 540, 690 590 
+           L 690 640 
+           C 690 690, 640 690, 590 690 
+           L 0 690" 
+        stroke="#8D6E63" stroke-width="2" fill="none" opacity="0.5" /&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gemini/1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1';
+const elemCodes = ["<rect xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" fill=\"#A3B18A\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 50 0 L 65 35 L 100 50 L 65 65 L 50 100 L 35 65 L 0 50 L 35 35 Z\" fill=\"#CCD5AE\" opacity=\"0.6\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 50 0 L 50 100 M 0 50 L 100 50 M 0 0 L 100 100 M 100 0 L 0 100\" opacity=\"0.3\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 30 0 L 50 20 L 70 0 M 100 30 L 80 50 L 100 70 M 70 100 L 50 80 L 30 100 M 0 70 L 20 50 L 0 30\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 50 20 L 80 50 L 50 80 L 20 50 Z\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 0 L 20 15 M 100 0 L 80 15 M 100 100 L 80 85 M 0 100 L 20 85\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 0 L 750 0 L 750 500                 C 750 550, 700 550, 700 600                 L 700 650                 C 700 700, 650 700, 600 700                 L 100 700                 C 50 700, 50 750, 0 750 Z\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"800\" fill=\"url(#islamicGrid)\" clip-path=\"url(#archClip)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 750 0 L 750 500             C 750 550, 700 550, 700 600             L 700 650             C 700 700, 650 700, 600 700             L 100 700             C 50 700, 50 750, 0 750\" stroke=\"#5D4037\" stroke-width=\"12\" fill=\"none\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 740 0 L 740 495             C 740 540, 690 540, 690 590             L 690 640             C 690 690, 640 690, 590 690             L 0 690\" stroke=\"#8D6E63\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

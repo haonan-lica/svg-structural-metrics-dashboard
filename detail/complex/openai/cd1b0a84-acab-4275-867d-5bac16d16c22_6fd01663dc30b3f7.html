@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>cd1b0a84-acab-4275-867d-5bac16d16c22_6fd01663dc30b3f7 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>person carrying recycling container, environmental theme</h1>
+<p style="color:#8b949e;font-size:12px">Model: openai | Tier: complex | ID: cd1b0a84-acab-4275-867d-5bac16d16c22_6fd01663dc30b3f7 | 20 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.777</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.777</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.167</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.191</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.625</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.956</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/cd1b0a84-acab-4275-867d-5bac16d16c22_6fd01663dc30b3f7/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">person carrying recycling container</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">environmental theme</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:75px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.758</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.105</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:25px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:76px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.768</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.076</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.023</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:77px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.774</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:22px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:77px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.778</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.352</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:22px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.100</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:81px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.818</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:17px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.734</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:29px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.825</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:75px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.757</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.133</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:25px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.043</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:74px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.749</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.132</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:26px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.044</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:74px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.742</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:27px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.010</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.732</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:29px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">environmental theme</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.998</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.536</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#3498db">environmental theme</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.061</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>use</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:67px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.674</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:38px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>use</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.571</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:60px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>use</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.602</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:53px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>use</code></td>
+            <td><span style="color:#3498db">environmental theme</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.069</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:71px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.710</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#e74c3c">person carrying recy</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:69px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.698</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">person carry</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">environmenta</span><div style="background:#3498db;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420"&gt;
+  &lt;!-- Transparent background (no rect) --&gt;
+  &lt;defs&gt;
+    &lt;!-- Simple recycling symbol as a reusable group --&gt;
+    &lt;g id="recycleSymbol" fill="none" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"&gt;
+      &lt;!-- Three curved arrows arranged in a triangle --&gt;
+      &lt;!-- Top-right arc --&gt;
+      &lt;path d="M 0 -42 C 26 -42 42 -26 42 0" /&gt;
+      &lt;path d="M 42 0 L 30 -6" /&gt;
+      &lt;path d="M 42 0 L 36 12" /&gt;
+      &lt;!-- Bottom arc --&gt;
+      &lt;path d="M 42 0 C 42 26 26 42 0 42" /&gt;
+      &lt;path d="M 0 42 L 6 30" /&gt;
+      &lt;path d="M 0 42 L -12 36" /&gt;
+      &lt;!-- Left arc --&gt;
+      &lt;path d="M 0 42 C -26 42 -42 26 -42 0" /&gt;
+      &lt;path d="M -42 0 L -30 6" /&gt;
+      &lt;path d="M -42 0 L -36 -12" /&gt;
+      &lt;!-- Close the loop impression --&gt;
+      &lt;path d="M -42 0 C -42 -26 -26 -42 0 -42" /&gt;
+      &lt;path d="M 0 -42 L -6 -30" /&gt;
+      &lt;path d="M 0 -42 L 12 -36" /&gt;
+    &lt;/g&gt;
+
+    &lt;!-- Bottle symbol --&gt;
+    &lt;g id="bottle"&gt;
+      &lt;rect x="-10" y="-48" width="20" height="52" rx="8" fill="#9fd7ff"/&gt;
+      &lt;rect x="-6" y="-60" width="12" height="14" rx="3" fill="#2f2f2f"/&gt;
+      &lt;rect x="-8" y="-40" width="16" height="6" rx="3" fill="#7ec6ff" opacity="0.9"/&gt;
+    &lt;/g&gt;
+  &lt;/defs&gt;
+
+  &lt;!-- Step-by-step analysis (visual breakdown) --&gt;
+  &lt;!-- 1) Place a standing person with warm orange-brown skin and dark hair --&gt;
+  &lt;!-- 2) Dress them in a light brown tunic and dark pants --&gt;
+  &lt;!-- 3) Pose arms forward to carry a brown recycling container --&gt;
+  &lt;!-- 4) Add a dark grey recycling symbol on the container front --&gt;
+  &lt;!-- 5) Put three light blue bottles with dark caps inside the container --&gt;
+  &lt;!-- 6) Keep everything minimalist with bold, flat color blocks --&gt;
+
+  &lt;!-- Person --&gt;
+  &lt;g transform="translate(220,70)"&gt;
+    &lt;!-- Head --&gt;
+    &lt;circle cx="120" cy="70" r="34" fill="#c87845"/&gt;
+    &lt;!-- Hair (dark) --&gt;
+    &lt;path d="M90,70
+             C92,40 112,28 140,32
+             C160,36 170,52 170,74
+             C160,60 150,56 140,56
+             C122,56 108,60 90,70Z"
+          fill="#1f1f1f"/&gt;
+    &lt;!-- Neck --&gt;
+    &lt;rect x="112" y="98" width="16" height="16" rx="6" fill="#c87845"/&gt;
+
+    &lt;!-- Tunic (light brown) --&gt;
+    &lt;path d="M80,120
+             C92,110 106,106 120,106
+             C134,106 148,110 160,120
+             L176,210
+             C162,222 144,230 120,230
+             C96,230 78,222 64,210Z"
+          fill="#caa06a"/&gt;
+
+    &lt;!-- Arm (rear) --&gt;
+    &lt;path d="M78,140
+             C60,150 48,166 42,186
+             L58,194
+             C66,176 78,164 94,156Z"
+          fill="#c87845"/&gt;
+
+    &lt;!-- Arm (front) reaching to container --&gt;
+    &lt;path d="M162,140
+             C186,150 204,166 214,186
+             L198,194
+             C188,176 172,164 150,156Z"
+          fill="#c87845"/&gt;
+
+    &lt;!-- Hands (simple) --&gt;
+    &lt;circle cx="56" cy="194" r="8" fill="#c87845"/&gt;
+    &lt;circle cx="198" cy="194" r="8" fill="#c87845"/&gt;
+
+    &lt;!-- Pants (dark) --&gt;
+    &lt;path d="M80,230 L110,230 L104,320 L72,320Z" fill="#2a2a2a"/&gt;
+    &lt;path d="M130,230 L160,230 L168,320 L136,320Z" fill="#2a2a2a"/&gt;
+
+    &lt;!-- Shoes --&gt;
+    &lt;rect x="64" y="318" width="48" height="14" rx="7" fill="#1f1f1f"/&gt;
+    &lt;rect x="132" y="318" width="52" height="14" rx="7" fill="#1f1f1f"/&gt;
+  &lt;/g&gt;
+
+  &lt;!-- Recycling container (carried) --&gt;
+  &lt;g transform="translate(360,170)"&gt;
+    &lt;!-- Container body --&gt;
+    &lt;path d="M40,40
+             L220,40
+             L204,230
+             C202,248 188,260 170,260
+             L90,260
+             C72,260 58,248 56,230Z"
+          fill="#8b5a2b"/&gt;
+    &lt;!-- Rim --&gt;
+    &lt;rect x="32" y="24" width="200" height="26" rx="10" fill="#7a4c24"/&gt;
+
+    &lt;!-- Bottles inside --&gt;
+    &lt;g transform="translate(95,38)"&gt;
+      &lt;g transform="translate(0,0)"&gt;&lt;use href="#bottle"/&gt;&lt;/g&gt;
+      &lt;g transform="translate(40,6) rotate(-6)"&gt;&lt;use href="#bottle"/&gt;&lt;/g&gt;
+      &lt;g transform="translate(80,2) rotate(6)"&gt;&lt;use href="#bottle"/&gt;&lt;/g&gt;
+    &lt;/g&gt;
+
+    &lt;!-- Recycling symbol --&gt;
+    &lt;g transform="translate(130,165) scale(1.05)"&gt;
+      &lt;use href="#recycleSymbol"/&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+
+  &lt;!-- Simple contact overlap hint: forearm in front of container --&gt;
+  &lt;g transform="translate(220,70)"&gt;
+    &lt;path d="M160,150
+             C190,162 212,178 226,198
+             L210,206
+             C196,186 176,172 146,162Z"
+          fill="#c87845"/&gt;
+    &lt;circle cx="210" cy="206" r="8" fill="#c87845"/&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/cd1b0a84-acab-4275-867d-5bac16d16c22_6fd01663dc30b3f7';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 -42 C 26 -42 42 -26 42 0\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 42 0 L 30 -6\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 42 0 L 36 12\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 42 0 C 42 26 26 42 0 42\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 42 L 6 30\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 42 L -12 36\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 42 C -26 42 -42 26 -42 0\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -42 0 L -30 6\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -42 0 L -36 -12\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -42 0 C -42 -26 -26 -42 0 -42\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 -42 L -6 -30\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 0 -42 L 12 -36\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"-10\" y=\"-48\" width=\"20\" height=\"52\" rx=\"8\" fill=\"#9fd7ff\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"-6\" y=\"-60\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#2f2f2f\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"-8\" y=\"-40\" width=\"16\" height=\"6\" rx=\"3\" fill=\"#7ec6ff\" opacity=\"0.9\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"120\" cy=\"70\" r=\"34\" fill=\"#c87845\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M90,70              C92,40 112,28 140,32              C160,36 170,52 170,74              C160,60 150,56 140,56              C122,56 108,60 90,70Z\" fill=\"#1f1f1f\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"112\" y=\"98\" width=\"16\" height=\"16\" rx=\"6\" fill=\"#c87845\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M80,120              C92,110 106,106 120,106              C134,106 148,110 160,120              L176,210              C162,222 144,230 120,230              C96,230 78,222 64,210Z\" fill=\"#caa06a\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M78,140              C60,150 48,166 42,186              L58,194              C66,176 78,164 94,156Z\" fill=\"#c87845\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M162,140              C186,150 204,166 214,186              L198,194              C188,176 172,164 150,156Z\" fill=\"#c87845\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"56\" cy=\"194\" r=\"8\" fill=\"#c87845\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"198\" cy=\"194\" r=\"8\" fill=\"#c87845\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M80,230 L110,230 L104,320 L72,320Z\" fill=\"#2a2a2a\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M130,230 L160,230 L168,320 L136,320Z\" fill=\"#2a2a2a\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"64\" y=\"318\" width=\"48\" height=\"14\" rx=\"7\" fill=\"#1f1f1f\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"132\" y=\"318\" width=\"52\" height=\"14\" rx=\"7\" fill=\"#1f1f1f\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M40,40              L220,40              L204,230              C202,248 188,260 170,260              L90,260              C72,260 58,248 56,230Z\" fill=\"#8b5a2b\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"32\" y=\"24\" width=\"200\" height=\"26\" rx=\"10\" fill=\"#7a4c24\"/>", "<use xmlns=\"http://www.w3.org/2000/svg\" href=\"#bottle\"/>", "<use xmlns=\"http://www.w3.org/2000/svg\" href=\"#bottle\"/>", "<use xmlns=\"http://www.w3.org/2000/svg\" href=\"#bottle\"/>", "<use xmlns=\"http://www.w3.org/2000/svg\" href=\"#recycleSymbol\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M160,150              C190,162 212,178 226,198              L210,206              C196,186 176,172 146,162Z\" fill=\"#c87845\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"210\" cy=\"206\" r=\"8\" fill=\"#c87845\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

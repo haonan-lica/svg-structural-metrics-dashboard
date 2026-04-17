@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>c99c9b90-db7a-42a6-a867-5bb85152b653_56f34e0a1813aadb — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>black silhouette with looping yellow lines</h1>
+<p style="color:#8b949e;font-size:12px">Model: medium_openai | Tier: medium | ID: c99c9b90-db7a-42a6-a867-5bb85152b653_56f34e0a1813aadb | 18 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.566</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.566</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.817</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.610</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.672</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.899</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_openai/c99c9b90-db7a-42a6-a867-5bb85152b653_56f34e0a1813aadb/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">black silhouette</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">looping yellow lines</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>use</code></td>
+            <td><span style="color:#e74c3c">black silhouette</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.519</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.826</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.764</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.553</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.523</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.010</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.542</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.521</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.639</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:45px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.571</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:60px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">black silhouette</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.520</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.548</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.568</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:60px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.536</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">black silhouette</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.520</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.629</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.622</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.615</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.019</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">looping yellow lines</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.562</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">black silhouette</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.570</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:61px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">black silhouette</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.530</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">black silhou</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">looping yell</span><div style="background:#3498db;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700"&gt;
+  &lt;!--
+    Step-by-step analysis (from description):
+    1) Background: transparent/white (no background rectangle needed).
+    2) Main form: a single, stylized irregular black silhouette reminiscent of a geographic outline.
+    3) Interior design: continuous, looping, overlapping fluid lines spanning the entire silhouette.
+    4) Line color: yellow-orange; linework should feel dynamic and intertwined.
+    5) Composition: pattern is clipped to the silhouette so it only appears inside the black shape.
+  --&gt;
+
+  &lt;defs&gt;
+    &lt;!-- Irregular silhouette path (geographic-like outline) --&gt;
+    &lt;path id="silhouette" d="
+      M 170 170
+      C 210 120, 300 95, 360 120
+      C 410 85, 505 95, 560 140
+      C 635 120, 710 170, 735 235
+      C 790 275, 795 360, 750 410
+      C 785 480, 740 565, 660 590
+      C 615 645, 520 650, 470 610
+      C 420 660, 325 640, 285 595
+      C 210 610, 145 560, 140 495
+      C 85 455, 95 365, 135 325
+      C 105 265, 125 205, 170 170
+      Z
+    "/&gt;
+
+    &lt;clipPath id="clipSilhouette"&gt;
+      &lt;use href="#silhouette"/&gt;
+    &lt;/clipPath&gt;
+
+    &lt;!-- Slight glow to help lines pop against black --&gt;
+    &lt;filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%"&gt;
+      &lt;feGaussianBlur stdDeviation="1.2" result="blur"/&gt;
+      &lt;feMerge&gt;
+        &lt;feMergeNode in="blur"/&gt;
+        &lt;feMergeNode in="SourceGraphic"/&gt;
+      &lt;/feMerge&gt;
+    &lt;/filter&gt;
+
+    &lt;!-- Warm gradient for the line strokes --&gt;
+    &lt;linearGradient id="warmStroke" x1="0" y1="0" x2="1" y2="1"&gt;
+      &lt;stop offset="0%" stop-color="#ffd34d"/&gt;
+      &lt;stop offset="55%" stop-color="#ff9f1a"/&gt;
+      &lt;stop offset="100%" stop-color="#ff6a00"/&gt;
+    &lt;/linearGradient&gt;
+  &lt;/defs&gt;
+
+  &lt;!-- Black silhouette --&gt;
+  &lt;use href="#silhouette" fill="#000000"/&gt;
+
+  &lt;!-- Pattern of looping lines clipped to silhouette --&gt;
+  &lt;g clip-path="url(#clipSilhouette)" filter="url(#softGlow)"&gt;
+    &lt;!-- Base line style --&gt;
+    &lt;g fill="none" stroke="url(#warmStroke)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"&gt;
+      &lt;!-- A set of long, continuous looping paths spanning the silhouette --&gt;
+      &lt;path d="M -40 240
+               C 70 140, 170 360, 290 250
+               S 520 120, 610 245
+               S 820 410, 940 250" /&gt;
+      &lt;path d="M -60 330
+               C 80 220, 190 470, 320 340
+               S 560 200, 650 355
+               S 840 560, 980 360" /&gt;
+      &lt;path d="M -80 420
+               C 90 320, 210 560, 350 440
+               S 590 320, 700 475
+               S 850 640, 980 470" /&gt;
+      &lt;path d="M -30 520
+               C 120 430, 250 650, 390 520
+               S 610 420, 730 560
+               S 850 670, 960 590" /&gt;
+
+      &lt;path d="M 40 120
+               C 170 40, 240 240, 360 150
+               S 560 40, 650 160
+               S 760 340, 900 180" /&gt;
+      &lt;path d="M 10 190
+               C 160 120, 260 310, 390 210
+               S 590 120, 690 240
+               S 790 420, 930 260" /&gt;
+
+      &lt;!-- Intertwined "figure-eight" style loops --&gt;
+      &lt;path d="M 120 300
+               C 170 240, 260 240, 300 300
+               C 340 360, 260 395, 220 350
+               C 180 305, 250 270, 300 320
+               C 350 370, 270 450, 190 420
+               C 110 390, 80 340, 120 300 Z"
+            opacity="0.55" stroke-width="3.2"/&gt;
+      &lt;path d="M 520 230
+               C 575 170, 670 175, 710 235
+               C 750 295, 665 335, 620 285
+               C 575 235, 650 205, 705 260
+               C 760 315, 690 410, 600 390
+               C 510 370, 475 295, 520 230 Z"
+            opacity="0.55" stroke-width="3.2"/&gt;
+
+      &lt;!-- Additional long loops to densify the pattern --&gt;
+      &lt;path d="M -50 260
+               C 90 360, 170 120, 310 220
+               S 520 420, 650 280
+               S 820 120, 980 260" opacity="0.85"/&gt;
+      &lt;path d="M -70 360
+               C 120 470, 210 210, 360 320
+               S 580 520, 720 380
+               S 840 210, 980 350" opacity="0.85"/&gt;
+      &lt;path d="M -60 460
+               C 140 590, 250 300, 410 430
+               S 610 610, 760 470
+               S 860 320, 980 450" opacity="0.85"/&gt;
+
+      &lt;!-- Slightly thinner secondary strands --&gt;
+      &lt;g stroke-width="2.6" opacity="0.75"&gt;
+        &lt;path d="M -40 210
+                 C 110 260, 170 170, 290 210
+                 S 520 320, 640 230
+                 S 820 140, 980 220"/&gt;
+        &lt;path d="M -40 300
+                 C 120 360, 210 250, 330 300
+                 S 560 430, 690 330
+                 S 840 240, 980 310"/&gt;
+        &lt;path d="M -40 390
+                 C 130 470, 240 340, 360 400
+                 S 590 540, 720 420
+                 S 860 320, 980 400"/&gt;
+        &lt;path d="M -40 480
+                 C 140 580, 270 430, 390 500
+                 S 610 630, 750 500
+                 S 880 400, 980 490"/&gt;
+      &lt;/g&gt;
+
+      &lt;!-- A few localized swirls to emphasize "continuous looping" --&gt;
+      &lt;g stroke-width="3.0" opacity="0.7"&gt;
+        &lt;path d="M 250 470
+                 C 210 430, 220 380, 270 365
+                 C 330 345, 375 400, 350 450
+                 C 325 500, 260 520, 240 485
+                 C 220 450, 265 430, 295 455
+                 C 325 480, 305 520, 270 525
+                 C 230 530, 190 490, 200 450
+                 C 215 390, 305 385, 330 420" /&gt;
+        &lt;path d="M 585 480
+                 C 545 440, 555 390, 605 375
+                 C 665 355, 710 410, 685 460
+                 C 660 510, 595 530, 575 495
+                 C 555 460, 600 440, 630 465
+                 C 660 490, 640 530, 605 535
+                 C 565 540, 525 500, 535 460
+                 C 550 400, 640 395, 665 430" /&gt;
+      &lt;/g&gt;
+    &lt;/g&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_openai/c99c9b90-db7a-42a6-a867-5bb85152b653_56f34e0a1813aadb';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" id=\"silhouette\" d=\"       M 170 170       C 210 120, 300 95, 360 120       C 410 85, 505 95, 560 140       C 635 120, 710 170, 735 235       C 790 275, 795 360, 750 410       C 785 480, 740 565, 660 590       C 615 645, 520 650, 470 610       C 420 660, 325 640, 285 595       C 210 610, 145 560, 140 495       C 85 455, 95 365, 135 325       C 105 265, 125 205, 170 170       Z     \"/>", "<use xmlns=\"http://www.w3.org/2000/svg\" href=\"#silhouette\"/>", "<use xmlns=\"http://www.w3.org/2000/svg\" href=\"#silhouette\" fill=\"#000000\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -40 240                C 70 140, 170 360, 290 250                S 520 120, 610 245                S 820 410, 940 250\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -60 330                C 80 220, 190 470, 320 340                S 560 200, 650 355                S 840 560, 980 360\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -80 420                C 90 320, 210 560, 350 440                S 590 320, 700 475                S 850 640, 980 470\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -30 520                C 120 430, 250 650, 390 520                S 610 420, 730 560                S 850 670, 960 590\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 40 120                C 170 40, 240 240, 360 150                S 560 40, 650 160                S 760 340, 900 180\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 10 190                C 160 120, 260 310, 390 210                S 590 120, 690 240                S 790 420, 930 260\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 120 300                C 170 240, 260 240, 300 300                C 340 360, 260 395, 220 350                C 180 305, 250 270, 300 320                C 350 370, 270 450, 190 420                C 110 390, 80 340, 120 300 Z\" opacity=\"0.55\" stroke-width=\"3.2\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 520 230                C 575 170, 670 175, 710 235                C 750 295, 665 335, 620 285                C 575 235, 650 205, 705 260                C 760 315, 690 410, 600 390                C 510 370, 475 295, 520 230 Z\" opacity=\"0.55\" stroke-width=\"3.2\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -50 260                C 90 360, 170 120, 310 220                S 520 420, 650 280                S 820 120, 980 260\" opacity=\"0.85\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -70 360                C 120 470, 210 210, 360 320                S 580 520, 720 380                S 840 210, 980 350\" opacity=\"0.85\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -60 460                C 140 590, 250 300, 410 430                S 610 610, 760 470                S 860 320, 980 450\" opacity=\"0.85\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -40 210                  C 110 260, 170 170, 290 210                  S 520 320, 640 230                  S 820 140, 980 220\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -40 300                  C 120 360, 210 250, 330 300                  S 560 430, 690 330                  S 840 240, 980 310\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -40 390                  C 130 470, 240 340, 360 400                  S 590 540, 720 420                  S 860 320, 980 400\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M -40 480                  C 140 580, 270 430, 390 500                  S 610 630, 750 500                  S 880 400, 980 490\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 250 470                  C 210 430, 220 380, 270 365                  C 330 345, 375 400, 350 450                  C 325 500, 260 520, 240 485                  C 220 450, 265 430, 295 455                  C 325 480, 305 520, 270 525                  C 230 530, 190 490, 200 450                  C 215 390, 305 385, 330 420\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 585 480                  C 545 440, 555 390, 605 375                  C 665 355, 710 410, 685 460                  C 660 510, 595 530, 575 495                  C 555 460, 600 440, 630 465                  C 660 490, 640 530, 605 535                  C 565 540, 525 500, 535 460                  C 550 400, 640 395, 665 430\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

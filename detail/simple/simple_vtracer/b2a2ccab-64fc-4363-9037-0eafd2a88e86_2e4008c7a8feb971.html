@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>b2a2ccab-64fc-4363-9037-0eafd2a88e86_2e4008c7a8feb971 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>tan organic blob, smooth curves</h1>
+<p style="color:#8b949e;font-size:12px">Model: simple_vtracer | Tier: simple | ID: b2a2ccab-64fc-4363-9037-0eafd2a88e86_2e4008c7a8feb971 | 2 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.500</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.500</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.499</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/simple_assets/simple_vtracer/b2a2ccab-64fc-4363-9037-0eafd2a88e86_2e4008c7a8feb971/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">tan organic blob</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">smooth curves</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">smooth curves</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">tan organic </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">smooth curve</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">tan organic blob</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">tan organic </span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">smooth curve</span><div style="background:#3498db;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.999</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!-- Generator: visioncortex VTracer 0.6.4 --&gt;
+&lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="512" height="512"&gt;
+&lt;path d="M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z " fill="#FEFEFE" transform="translate(0,0)"/&gt;
+&lt;path d="M0 0 C1.646 -0.008 1.646 -0.008 3.325 -0.017 C18.131 0.114 32.689 3.173 43.539 13.883 C53.753 25.434 56.37 40.229 59.125 54.938 C60.913 64.381 62.949 72.85 67.688 81.312 C68.258 82.357 68.258 82.357 68.84 83.422 C76.981 95.178 99.308 100.756 112.227 103.734 C121.23 105.238 130.201 105.47 139.312 105.438 C140.885 105.443 140.885 105.443 142.488 105.449 C148.566 105.442 154.6 105.219 160.664 104.816 C169.98 104.213 179.282 104.126 188.615 104.127 C191.421 104.125 194.226 104.107 197.031 104.088 C209.692 104.048 222.115 104.848 234.688 106.312 C235.876 106.448 237.065 106.583 238.291 106.723 C264.263 109.923 293.338 117.193 311.004 138.047 C319.312 149.124 323.079 158.659 323 172.5 C322.994 173.529 322.989 174.557 322.983 175.617 C322.866 182.917 322.224 189.421 319.688 196.312 C319.274 197.509 318.86 198.705 318.434 199.938 C307.093 231.34 279.388 247.584 250.688 261.312 C246.68 263.127 242.641 264.857 238.586 266.562 C237.468 267.034 236.349 267.506 235.197 267.991 C224.128 272.616 212.921 276.841 201.672 281.004 C145.373 301.877 100.76 322.181 73.857 378.975 C70.624 386.075 68.314 393.35 66.07 400.809 C60.881 417.97 52.508 431.882 40.688 445.312 C39.899 446.227 39.899 446.227 39.094 447.16 C15.303 472.832 -23.929 485.739 -57.961 487.501 C-84.343 488.42 -112.06 486.777 -132.672 468.043 C-153.152 446.441 -159.122 415.348 -158.625 386.746 C-157.478 354.244 -138.682 325.47 -115.621 303.814 C-112.033 300.501 -108.48 297.297 -104.375 294.625 C-97.611 289.518 -94.206 281.346 -92.981 273.078 C-90.819 251.091 -92.991 229.409 -95.499 207.573 C-95.921 203.874 -96.328 200.172 -96.736 196.471 C-97.197 192.298 -97.659 188.126 -98.132 183.955 C-99.402 172.743 -100.469 161.715 -100.516 150.426 C-100.521 149.325 -100.527 148.224 -100.533 147.09 C-100.542 144.775 -100.549 142.46 -100.553 140.145 C-100.562 136.652 -100.594 133.159 -100.625 129.666 C-100.683 117.486 -100.235 106.165 -97.312 94.312 C-97.022 92.98 -97.022 92.98 -96.726 91.62 C-89.946 60.814 -74.049 29.393 -46.875 12 C-31.721 3.147 -17.387 0.075 0 0 Z " fill="#D29253" transform="translate(179.3125,7.6875)"/&gt;
+&lt;/svg&gt;
+</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/simple_assets/simple_vtracer/b2a2ccab-64fc-4363-9037-0eafd2a88e86_2e4008c7a8feb971';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(0,0)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.646 -0.008 1.646 -0.008 3.325 -0.017 C18.131 0.114 32.689 3.173 43.539 13.883 C53.753 25.434 56.37 40.229 59.125 54.938 C60.913 64.381 62.949 72.85 67.688 81.312 C68.258 82.357 68.258 82.357 68.84 83.422 C76.981 95.178 99.308 100.756 112.227 103.734 C121.23 105.238 130.201 105.47 139.312 105.438 C140.885 105.443 140.885 105.443 142.488 105.449 C148.566 105.442 154.6 105.219 160.664 104.816 C169.98 104.213 179.282 104.126 188.615 104.127 C191.421 104.125 194.226 104.107 197.031 104.088 C209.692 104.048 222.115 104.848 234.688 106.312 C235.876 106.448 237.065 106.583 238.291 106.723 C264.263 109.923 293.338 117.193 311.004 138.047 C319.312 149.124 323.079 158.659 323 172.5 C322.994 173.529 322.989 174.557 322.983 175.617 C322.866 182.917 322.224 189.421 319.688 196.312 C319.274 197.509 318.86 198.705 318.434 199.938 C307.093 231.34 279.388 247.584 250.688 261.312 C246.68 263.127 242.641 264.857 238.586 266.562 C237.468 267.034 236.349 267.506 235.197 267.991 C224.128 272.616 212.921 276.841 201.672 281.004 C145.373 301.877 100.76 322.181 73.857 378.975 C70.624 386.075 68.314 393.35 66.07 400.809 C60.881 417.97 52.508 431.882 40.688 445.312 C39.899 446.227 39.899 446.227 39.094 447.16 C15.303 472.832 -23.929 485.739 -57.961 487.501 C-84.343 488.42 -112.06 486.777 -132.672 468.043 C-153.152 446.441 -159.122 415.348 -158.625 386.746 C-157.478 354.244 -138.682 325.47 -115.621 303.814 C-112.033 300.501 -108.48 297.297 -104.375 294.625 C-97.611 289.518 -94.206 281.346 -92.981 273.078 C-90.819 251.091 -92.991 229.409 -95.499 207.573 C-95.921 203.874 -96.328 200.172 -96.736 196.471 C-97.197 192.298 -97.659 188.126 -98.132 183.955 C-99.402 172.743 -100.469 161.715 -100.516 150.426 C-100.521 149.325 -100.527 148.224 -100.533 147.09 C-100.542 144.775 -100.549 142.46 -100.553 140.145 C-100.562 136.652 -100.594 133.159 -100.625 129.666 C-100.683 117.486 -100.235 106.165 -97.312 94.312 C-97.022 92.98 -97.022 92.98 -96.726 91.62 C-89.946 60.814 -74.049 29.393 -46.875 12 C-31.721 3.147 -17.387 0.075 0 0 Z \" fill=\"#D29253\" transform=\"translate(179.3125,7.6875)\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

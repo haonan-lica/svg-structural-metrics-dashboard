@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>a008077a-1354-4b82-8a3b-ec3dd5d8e7d5_b8544a8d8b3bfaed — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>reddish-pink presentation icon with data charts</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: a008077a-1354-4b82-8a3b-ec3dd5d8e7d5_b8544a8d8b3bfaed | 27 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.728</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.728</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.355</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.006</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.386</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.969</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/a008077a-1354-4b82-8a3b-ec3dd5d8e7d5_b8544a8d8b3bfaed/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">reddish-pink presentation icon</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">data charts</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.537</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.196</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.169</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.688</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.125</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:36px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.057</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.637</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.178</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:45px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.101</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.614</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.561</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.177</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.139</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.653</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.632</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.173</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.101</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.688</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:59px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.599</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.882</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.688</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:76px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.762</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:64px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.644</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.511</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.505</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.989</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.100</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.986</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.115</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">data charts</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.988</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.092</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">reddish-pink present</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.535</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">reddish-pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.146</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">data charts</span><div style="background:#3498db;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.127</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="22.3 0.3 467.4 511.4" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="4791" width="62.69455551683689px" height="68.55269489912583px"&gt;&lt;g clip-rule="evenodd" fill-rule="evenodd"&gt;&lt;g id="__id3_ssftvza6a8"&gt;&lt;path d="M72.9,43.2h366.1c4,0,7.2,3.2,7.2,7.2v192.4c0,9.9-8.1,17.9-17.9,17.9H83.7c-4.9,0-9.4-2-12.6-5.2 c-3.2-3.2-5.2-7.7-5.2-12.6V50.3C65.8,46.4,69,43.2,72.9,43.2z M431.9,57.5H80.1v185.3c0,1.9,1.6,3.6,3.6,3.6 c2.1-0.8,345.5,1.6,347-0.8c0.7-0.7,1.3-1.6,1.3-2.7V57.5z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id4_ssftvza6a8"&gt;&lt;path d="M70.3,0.3h371.3c9,0,16.4,7.4,16.4,16.4v24.4c0,9-7.4,16.4-16.4,16.4H70.3c-4.5,0-8.6-1.8-11.6-4.8h0 c-7.7-6.5-4-24.2-4.8-36C53.9,7.6,61.4,0.3,70.3,0.3z M441.7,14.6c-2.2,0.7-371.2-1.2-372.8,0.6c-0.4,0.4-0.6,0.9-0.6,1.5v24.4 c0,0.6,0.2,1.1,0.6,1.5c0.5,1.8,371.7,0,372.8,0.6c1.1,0,2.1-1,2.1-2.1V16.7C443.7,15.5,442.8,14.6,441.7,14.6z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id5_ssftvza6a8"&gt;&lt;path d="M326.8,441.4c-2.8,2.7-7.4,2.6-10.1-0.2c-2.7-2.8-2.6-7.4,0.2-10.1c15.9-15.4,36.8-25.4,59.1-27.9 c-68-15.2-58.3-114.1,11.7-115.5c51.4-0.7,77.8,64.3,41.2,99.6v0c-7.9,7.9-18.1,13.6-29.5,15.9c51.1,5.9,90.3,49.2,90.3,101.3 c0,4-3.2,7.2-7.2,7.2H292.8c-9.3,0-9.4-14.3,0-14.3c0,0,182.3,0,182.3,0C470.3,424.8,378.3,390.1,326.8,441.4L326.8,441.4z M418.8,314.9c-42.4-39.9-102.1,19.9-62.3,62.3C398.9,417.1,458.7,357.3,418.8,314.9z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id6_ssftvza6a8"&gt;&lt;path d="M195.1,431.1c6.7,6.5-3.1,16.7-9.9,10.3c-8-7.8-17.6-14-28.1-18.2c-53-22.6-116.9,16.6-120.2,74.2h182.3 c9.3,0,9.4,14.3,0,14.3c0,0-189.7,0-189.7,0c-4,0-7.2-3.2-7.2-7.2c0-52.1,39.2-95.5,90.3-101.3c-67.9-14.8-58.2-114.5,11.7-115.5 C194.4,289.2,204,388,136,403.2C158.3,405.7,179.2,415.8,195.1,431.1L195.1,431.1z M124.3,302c-12.2,0-23.2,4.9-31.1,12.9v0 c-40,42.1,20.2,102.3,62.3,62.3C183,351,162.9,301.1,124.3,302z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id7_ssftvza6a8"&gt;&lt;path d="M256,511.7h-94.9c-4,0-7.2-3.2-7.2-7.2c0.7-15.1,2.2-25.5,8-39.5l0,0c14-33.5,46.2-57.9,82.4-61.8 c-44.6-7.8-62.4-67.5-29.6-98.4v0c20.7-22.4,61.8-22.4,82.5,0c32.8,30.9,15,90.6-29.6,98.4c37.1,4,70.3,29.7,83.5,64.6 c3,8.8,14.4,43.3-0.3,43.9C350.9,511.7,256,511.7,256,511.7L256,511.7z M168.6,497.4h174.8c-8.4-91.2-131.9-110.8-168.3-26.7l0,0 C171.4,479.6,169.4,487.8,168.6,497.4L168.6,497.4z M287.1,314.9c-42.4-39.9-102.2,19.9-62.3,62.3 C267.3,417.1,327,357.3,287.1,314.9z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id8_ssftvza6a8"&gt;&lt;path d="M158.7,87c86.7-20,119.8,103.8,34.8,129.8C107,237.1,73.7,112.6,158.7,87z M202.5,106.1 c-61.6-33.1-112.3,54.8-52.9,91.6C211.5,230.6,261.9,143.2,202.5,106.1z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id9_ssftvza6a8"&gt;&lt;path d="M172.2,157.9l-51.7-29.9c-3.6-2-4.6-6.7-2.4-10.1c17.2-31.4,61.7-42.7,91.5-24.2c14.9,8.6,26.5,22.9,31.3,40.8 c1,3.8-1.2,7.7-5.1,8.7l-58,15.5C175.9,159.3,173.9,159,172.2,157.9L172.2,157.9z M134.2,119.5l42.8,24.7l47.8-12.8 C210.8,94.8,157.5,87.7,134.2,119.5z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id10_ssftvza6a8"&gt;&lt;path d="M174.6,144.9l57.6-15.4c3.8-1,7.7,1.2,8.7,5.1c4.8,18.1,1.9,36.4-7,51.4c-9.8,17.1-28.4,30.1-49.2,32.6 c-6.2,0.9-15.7,2-15.9-6.6c0,0,0-60,0-60C168.9,148.5,171.4,145.6,174.6,144.9z M228.5,145.2l-45.3,12.1v46.9 C211.9,200.6,232.4,173.6,228.5,145.2z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id11_ssftvza6a8"&gt;&lt;path d="M317.7,84.7h39.1c4,0,7.2,3.2,7.2,7.2v120.1c0,4-3.2,7.2-7.2,7.2h-39.1c-4,0-7.2-3.2-7.2-7.2V91.9 C310.6,87.9,313.8,84.7,317.7,84.7z M349.7,99h-24.8v105.8h24.8V99z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id12_ssftvza6a8"&gt;&lt;path d="M356.8,108.7H396c4,0,7.2,3.2,7.2,7.2v96.1c0,4-3.2,7.2-7.2,7.2h-39.1c-4,0-7.2-3.2-7.2-7.2v-96.1 C349.7,111.9,352.9,108.7,356.8,108.7z M388.8,123H364v81.7h24.8V123z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id13_ssftvza6a8"&gt;&lt;path d="M278.6,128.9h39.1c4,0,7.2,3.2,7.2,7.2v75.9c0,4-3.2,7.2-7.2,7.2h-39.1c-4,0-7.2-3.2-7.2-7.2v-75.9 C271.4,132.1,274.6,128.9,278.6,128.9z M310.6,143.2h-24.8v61.6h24.8V143.2z" style="fill: rgb(231, 149, 154);"/&gt;&lt;/g&gt;&lt;g id="__id14_ssftvza6a8"&gt;&lt;path d="M125,165.6c5.7,21,23.1,35.8,43.9,38.7V156l-41.8-24.1C122.9,142.2,121.9,154,125,165.6z" style="fill: rgb(255, 255, 255);"/&gt;&lt;/g&gt;&lt;g id="__id15_ssftvza6a8"&gt;&lt;path d="M134.2,119.5l42.8,24.7l47.8-12.8C210.8,94.8,157.5,87.7,134.2,119.5z" style="fill: rgb(255, 255, 255);"/&gt;&lt;/g&gt;&lt;g id="__id16_ssftvza6a8"&gt;&lt;path d="M183.2,157.4v46.9c28.7-3.7,49.1-30.7,45.3-59.1L183.2,157.4z" style="fill: rgb(255, 255, 255);"/&gt;&lt;/g&gt;&lt;g id="__id17_ssftvza6a8"&gt;&lt;path d="M72.9,43.2h366.1c0.1,0,0.1,0,0.2,0h2.4c1.1,0,2.1-0.9,2.1-2.1V16.7c0-0.6-0.2-1.1-0.6-1.5 C440.9,13.8,71.6,14.4,69,15c-0.5,0.4-0.8,1-0.8,1.6v24.4C68.3,43.6,71.2,43.2,72.9,43.2z" style="fill: rgb(255, 255, 255);"/&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/a008077a-1354-4b82-8a3b-ec3dd5d8e7d5_b8544a8d8b3bfaed';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M72.9,43.2h366.1c4,0,7.2,3.2,7.2,7.2v192.4c0,9.9-8.1,17.9-17.9,17.9H83.7c-4.9,0-9.4-2-12.6-5.2 c-3.2-3.2-5.2-7.7-5.2-12.6V50.3C65.8,46.4,69,43.2,72.9,43.2z M431.9,57.5H80.1v185.3c0,1.9,1.6,3.6,3.6,3.6 c2.1-0.8,345.5,1.6,347-0.8c0.7-0.7,1.3-1.6,1.3-2.7V57.5z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M70.3,0.3h371.3c9,0,16.4,7.4,16.4,16.4v24.4c0,9-7.4,16.4-16.4,16.4H70.3c-4.5,0-8.6-1.8-11.6-4.8h0 c-7.7-6.5-4-24.2-4.8-36C53.9,7.6,61.4,0.3,70.3,0.3z M441.7,14.6c-2.2,0.7-371.2-1.2-372.8,0.6c-0.4,0.4-0.6,0.9-0.6,1.5v24.4 c0,0.6,0.2,1.1,0.6,1.5c0.5,1.8,371.7,0,372.8,0.6c1.1,0,2.1-1,2.1-2.1V16.7C443.7,15.5,442.8,14.6,441.7,14.6z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M326.8,441.4c-2.8,2.7-7.4,2.6-10.1-0.2c-2.7-2.8-2.6-7.4,0.2-10.1c15.9-15.4,36.8-25.4,59.1-27.9 c-68-15.2-58.3-114.1,11.7-115.5c51.4-0.7,77.8,64.3,41.2,99.6v0c-7.9,7.9-18.1,13.6-29.5,15.9c51.1,5.9,90.3,49.2,90.3,101.3 c0,4-3.2,7.2-7.2,7.2H292.8c-9.3,0-9.4-14.3,0-14.3c0,0,182.3,0,182.3,0C470.3,424.8,378.3,390.1,326.8,441.4L326.8,441.4z M418.8,314.9c-42.4-39.9-102.1,19.9-62.3,62.3C398.9,417.1,458.7,357.3,418.8,314.9z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M195.1,431.1c6.7,6.5-3.1,16.7-9.9,10.3c-8-7.8-17.6-14-28.1-18.2c-53-22.6-116.9,16.6-120.2,74.2h182.3 c9.3,0,9.4,14.3,0,14.3c0,0-189.7,0-189.7,0c-4,0-7.2-3.2-7.2-7.2c0-52.1,39.2-95.5,90.3-101.3c-67.9-14.8-58.2-114.5,11.7-115.5 C194.4,289.2,204,388,136,403.2C158.3,405.7,179.2,415.8,195.1,431.1L195.1,431.1z M124.3,302c-12.2,0-23.2,4.9-31.1,12.9v0 c-40,42.1,20.2,102.3,62.3,62.3C183,351,162.9,301.1,124.3,302z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M256,511.7h-94.9c-4,0-7.2-3.2-7.2-7.2c0.7-15.1,2.2-25.5,8-39.5l0,0c14-33.5,46.2-57.9,82.4-61.8 c-44.6-7.8-62.4-67.5-29.6-98.4v0c20.7-22.4,61.8-22.4,82.5,0c32.8,30.9,15,90.6-29.6,98.4c37.1,4,70.3,29.7,83.5,64.6 c3,8.8,14.4,43.3-0.3,43.9C350.9,511.7,256,511.7,256,511.7L256,511.7z M168.6,497.4h174.8c-8.4-91.2-131.9-110.8-168.3-26.7l0,0 C171.4,479.6,169.4,487.8,168.6,497.4L168.6,497.4z M287.1,314.9c-42.4-39.9-102.2,19.9-62.3,62.3 C267.3,417.1,327,357.3,287.1,314.9z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M158.7,87c86.7-20,119.8,103.8,34.8,129.8C107,237.1,73.7,112.6,158.7,87z M202.5,106.1 c-61.6-33.1-112.3,54.8-52.9,91.6C211.5,230.6,261.9,143.2,202.5,106.1z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M172.2,157.9l-51.7-29.9c-3.6-2-4.6-6.7-2.4-10.1c17.2-31.4,61.7-42.7,91.5-24.2c14.9,8.6,26.5,22.9,31.3,40.8 c1,3.8-1.2,7.7-5.1,8.7l-58,15.5C175.9,159.3,173.9,159,172.2,157.9L172.2,157.9z M134.2,119.5l42.8,24.7l47.8-12.8 C210.8,94.8,157.5,87.7,134.2,119.5z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M174.6,144.9l57.6-15.4c3.8-1,7.7,1.2,8.7,5.1c4.8,18.1,1.9,36.4-7,51.4c-9.8,17.1-28.4,30.1-49.2,32.6 c-6.2,0.9-15.7,2-15.9-6.6c0,0,0-60,0-60C168.9,148.5,171.4,145.6,174.6,144.9z M228.5,145.2l-45.3,12.1v46.9 C211.9,200.6,232.4,173.6,228.5,145.2z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M317.7,84.7h39.1c4,0,7.2,3.2,7.2,7.2v120.1c0,4-3.2,7.2-7.2,7.2h-39.1c-4,0-7.2-3.2-7.2-7.2V91.9 C310.6,87.9,313.8,84.7,317.7,84.7z M349.7,99h-24.8v105.8h24.8V99z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M356.8,108.7H396c4,0,7.2,3.2,7.2,7.2v96.1c0,4-3.2,7.2-7.2,7.2h-39.1c-4,0-7.2-3.2-7.2-7.2v-96.1 C349.7,111.9,352.9,108.7,356.8,108.7z M388.8,123H364v81.7h24.8V123z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M278.6,128.9h39.1c4,0,7.2,3.2,7.2,7.2v75.9c0,4-3.2,7.2-7.2,7.2h-39.1c-4,0-7.2-3.2-7.2-7.2v-75.9 C271.4,132.1,274.6,128.9,278.6,128.9z M310.6,143.2h-24.8v61.6h24.8V143.2z\" style=\"fill: rgb(231, 149, 154);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M125,165.6c5.7,21,23.1,35.8,43.9,38.7V156l-41.8-24.1C122.9,142.2,121.9,154,125,165.6z\" style=\"fill: rgb(255, 255, 255);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M134.2,119.5l42.8,24.7l47.8-12.8C210.8,94.8,157.5,87.7,134.2,119.5z\" style=\"fill: rgb(255, 255, 255);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M183.2,157.4v46.9c28.7-3.7,49.1-30.7,45.3-59.1L183.2,157.4z\" style=\"fill: rgb(255, 255, 255);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M72.9,43.2h366.1c0.1,0,0.1,0,0.2,0h2.4c1.1,0,2.1-0.9,2.1-2.1V16.7c0-0.6-0.2-1.1-0.6-1.5 C440.9,13.8,71.6,14.4,69,15c-0.5,0.4-0.8,1-0.8,1.6v24.4C68.3,43.6,71.2,43.2,72.9,43.2z\" style=\"fill: rgb(255, 255, 255);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>402f0b03-2bc1-4547-a591-04b92f251660_b36bb3c98d2663f5 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>olive green symmetrical snowflake</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: 402f0b03-2bc1-4547-a591-04b92f251660_b36bb3c98d2663f5 | 2 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.566</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.566</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.792</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.985</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/402f0b03-2bc1-4547-a591-04b92f251660_b36bb3c98d2663f5/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">upper-right olive green branch</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">lower-left olive green branch</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">upper-right olive gr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.501</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">upper-right </span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.995</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">lower-left o</span><div style="background:#3498db;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.992</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">lower-left olive gre</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.630</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">upper-right </span><div style="background:#e74c3c;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">lower-left o</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" data-name="Layer 1" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-2.3 -2.4 1409.0 1409.1" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="3302" width="52.254739169447426px" height="52.254739169447426px"&gt;&lt;g id="__id0_sjm6fqnaf"&gt;&lt;path d="M1335.05,783.1h70.61a22.95,22.95,0,0,0,0-45.9h-70.61l98-98a23,23,0,0,0-32.46-32.46L1270.13,737.2H1216.6l68.2-68.2a23,23,0,0,0-32.46-32.46L1151.68,737.2h-53.51l44-44a23,23,0,0,0-32.46-32.46l-76.44,76.44H932.57l-41-41v-58l71.2-71.2h108.09a22.95,22.95,0,1,0,0-45.9h-62.19l37.84-37.84h142.35a22.95,22.95,0,1,0,0-45.9h-96.45l37.85-37.85h184.55a23,23,0,0,0,0-45.91H1176.15l49.93-49.93a22.95,22.95,0,1,0-32.46-32.45l-49.93,49.93V182.47a23,23,0,0,0-45.91,0V367l-37.85,37.85V308.42a22.95,22.95,0,1,0-45.9,0V450.77l-37.84,37.84V426.42a23,23,0,0,0-45.91,0v108.1l-71.19,71.19h-58l-41-41V464l76.44-76.44A23,23,0,0,0,804,355.11l-44,44V345.58L860.72,244.92a23,23,0,0,0-32.46-32.46l-68.2,68.2V227.13L890.56,96.64A23,23,0,0,0,858.1,64.18l-98,98V91.6a22.95,22.95,0,1,0-45.9,0v70.61l-98-98a23,23,0,1,0-32.46,32.46L714.16,227.13v53.53L646,212.46a23,23,0,0,0-32.46,32.46L714.16,345.58v53.51l-44-44a22.95,22.95,0,1,0-32.45,32.46L714.16,464V564.69l-41,41h-58l-71.19-71.19V426.42a23,23,0,0,0-45.91,0v62.19L460.2,450.77V308.42a23,23,0,0,0-45.91,0v96.45L376.44,367V182.47a22.95,22.95,0,0,0-45.9,0V321.12l-49.93-49.93a22.95,22.95,0,1,0-32.46,32.45l49.93,49.93H159.44a23,23,0,1,0,0,45.91H344l37.85,37.85H285.39a22.95,22.95,0,1,0,0,45.9H427.74l37.84,37.84h-62.2a22.95,22.95,0,1,0,0,45.9h108.1l71.19,71.2v58l-41,41H441l-76.43-76.44a23,23,0,0,0-32.46,32.46l44,44H322.54L221.89,636.54A23,23,0,0,0,189.43,669l68.19,68.2H204.09L73.6,606.7a23,23,0,0,0-32.46,32.46l98,98H68.57a23,23,0,1,0,0,45.9h70.61l-98,98A23,23,0,1,0,73.6,913.59L204.09,783.1h53.53l-68.19,68.2a23,23,0,0,0,32.46,32.46L322.54,783.1h53.51l-44,44a22.95,22.95,0,1,0,32.46,32.45L441,783.1H541.65l41,41v58l-71.19,71.19H403.38a23,23,0,0,0,0,45.91h62.2l-37.84,37.83H285.39a23,23,0,0,0,0,45.91h96.44L344,1120.82H159.44a23,23,0,1,0,0,45.9H298.08l-49.93,49.93a23,23,0,0,0,32.46,32.46l49.93-49.93v138.64a22.95,22.95,0,1,0,45.9,0V1153.28l37.85-37.85v96.44a23,23,0,0,0,45.91,0V1069.52L498,1031.68v62.2a23,23,0,0,0,45.91,0V985.78l71.19-71.19h58l41,41v100.68l-76.43,76.43a22.95,22.95,0,1,0,32.45,32.46l44-44v53.51L613.5,1275.37A23,23,0,0,0,646,1307.83l68.2-68.19v53.53L583.67,1423.66a23,23,0,0,0,32.46,32.46l98-98v70.61a23,23,0,1,0,45.9,0v-70.61l98,98a23,23,0,0,0,32.46-32.46l-130.5-130.49v-53.53l68.2,68.19a23,23,0,0,0,32.46-32.46L760.06,1174.72v-53.51l44,44a23,23,0,0,0,32.46-32.46l-76.44-76.43V955.61l41-41h58l71.19,71.19v108.1a23,23,0,0,0,45.91,0v-62.2l37.84,37.84v142.35a23,23,0,0,0,45.9,0v-96.45l37.85,37.86v184.54a23,23,0,0,0,45.91,0V1199.18l49.93,49.93a23,23,0,1,0,32.46-32.46l-49.93-49.93h138.64a23,23,0,0,0,0-45.9H1130.24L1092.39,1083h96.45a23,23,0,0,0,0-45.91H1046.49l-37.84-37.83h62.19a23,23,0,0,0,0-45.91H962.75l-71.2-71.19v-58l41-41h100.68l76.44,76.43a22.95,22.95,0,1,0,32.46-32.45l-44-44h53.51l100.66,100.66a23,23,0,0,0,32.46-32.46l-68.2-68.2h53.53l130.49,130.49a23,23,0,0,0,32.46-32.46Zm-489.4,22v63.58H782.07l-45,44.95-45-44.95H628.57V805.11l-45-45,45-45V651.61h63.58l45-45,45,45h63.58v63.58l45,45Z" transform="translate(-34.42 -57.46)" style="fill: rgb(112, 129, 71);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/402f0b03-2bc1-4547-a591-04b92f251660_b36bb3c98d2663f5';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1335.05,783.1h70.61a22.95,22.95,0,0,0,0-45.9h-70.61l98-98a23,23,0,0,0-32.46-32.46L1270.13,737.2H1216.6l68.2-68.2a23,23,0,0,0-32.46-32.46L1151.68,737.2h-53.51l44-44a23,23,0,0,0-32.46-32.46l-76.44,76.44H932.57l-41-41v-58l71.2-71.2h108.09a22.95,22.95,0,1,0,0-45.9h-62.19l37.84-37.84h142.35a22.95,22.95,0,1,0,0-45.9h-96.45l37.85-37.85h184.55a23,23,0,0,0,0-45.91H1176.15l49.93-49.93a22.95,22.95,0,1,0-32.46-32.45l-49.93,49.93V182.47a23,23,0,0,0-45.91,0V367l-37.85,37.85V308.42a22.95,22.95,0,1,0-45.9,0V450.77l-37.84,37.84V426.42a23,23,0,0,0-45.91,0v108.1l-71.19,71.19h-58l-41-41V464l76.44-76.44A23,23,0,0,0,804,355.11l-44,44V345.58L860.72,244.92a23,23,0,0,0-32.46-32.46l-68.2,68.2V227.13L890.56,96.64A23,23,0,0,0,858.1,64.18l-98,98V91.6a22.95,22.95,0,1,0-45.9,0v70.61l-98-98a23,23,0,1,0-32.46,32.46L714.16,227.13v53.53L646,212.46a23,23,0,0,0-32.46,32.46L714.16,345.58v53.51l-44-44a22.95,22.95,0,1,0-32.45,32.46L714.16,464V564.69l-41,41h-58l-71.19-71.19V426.42a23,23,0,0,0-45.91,0v62.19L460.2,450.77V308.42a23,23,0,0,0-45.91,0v96.45L376.44,367V182.47a22.95,22.95,0,0,0-45.9,0V321.12l-49.93-49.93a22.95,22.95,0,1,0-32.46,32.45l49.93,49.93H159.44a23,23,0,1,0,0,45.91H344l37.85,37.85H285.39a22.95,22.95,0,1,0,0,45.9H427.74l37.84,37.84h-62.2a22.95,22.95,0,1,0,0,45.9h108.1l71.19,71.2v58l-41,41H441l-76.43-76.44a23,23,0,0,0-32.46,32.46l44,44H322.54L221.89,636.54A23,23,0,0,0,189.43,669l68.19,68.2H204.09L73.6,606.7a23,23,0,0,0-32.46,32.46l98,98H68.57a23,23,0,1,0,0,45.9h70.61l-98,98A23,23,0,1,0,73.6,913.59L204.09,783.1h53.53l-68.19,68.2a23,23,0,0,0,32.46,32.46L322.54,783.1h53.51l-44,44a22.95,22.95,0,1,0,32.46,32.45L441,783.1H541.65l41,41v58l-71.19,71.19H403.38a23,23,0,0,0,0,45.91h62.2l-37.84,37.83H285.39a23,23,0,0,0,0,45.91h96.44L344,1120.82H159.44a23,23,0,1,0,0,45.9H298.08l-49.93,49.93a23,23,0,0,0,32.46,32.46l49.93-49.93v138.64a22.95,22.95,0,1,0,45.9,0V1153.28l37.85-37.85v96.44a23,23,0,0,0,45.91,0V1069.52L498,1031.68v62.2a23,23,0,0,0,45.91,0V985.78l71.19-71.19h58l41,41v100.68l-76.43,76.43a22.95,22.95,0,1,0,32.45,32.46l44-44v53.51L613.5,1275.37A23,23,0,0,0,646,1307.83l68.2-68.19v53.53L583.67,1423.66a23,23,0,0,0,32.46,32.46l98-98v70.61a23,23,0,1,0,45.9,0v-70.61l98,98a23,23,0,0,0,32.46-32.46l-130.5-130.49v-53.53l68.2,68.19a23,23,0,0,0,32.46-32.46L760.06,1174.72v-53.51l44,44a23,23,0,0,0,32.46-32.46l-76.44-76.43V955.61l41-41h58l71.19,71.19v108.1a23,23,0,0,0,45.91,0v-62.2l37.84,37.84v142.35a23,23,0,0,0,45.9,0v-96.45l37.85,37.86v184.54a23,23,0,0,0,45.91,0V1199.18l49.93,49.93a23,23,0,1,0,32.46-32.46l-49.93-49.93h138.64a23,23,0,0,0,0-45.9H1130.24L1092.39,1083h96.45a23,23,0,0,0,0-45.91H1046.49l-37.84-37.83h62.19a23,23,0,0,0,0-45.91H962.75l-71.2-71.19v-58l41-41h100.68l76.44,76.43a22.95,22.95,0,1,0,32.46-32.45l-44-44h53.51l100.66,100.66a23,23,0,0,0,32.46-32.46l-68.2-68.2h53.53l130.49,130.49a23,23,0,0,0,32.46-32.46Zm-489.4,22v63.58H782.07l-45,44.95-45-44.95H628.57V805.11l-45-45,45-45V651.61h63.58l45-45,45,45h63.58v63.58l45,45Z\" transform=\"translate(-34.42 -57.46)\" style=\"fill: rgb(112, 129, 71);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>81074ec2-745d-4e69-851f-8bc091b5c573_d51210fb0b2232ff — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>light pink irregular shape, wavy edges</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: medium | ID: 81074ec2-745d-4e69-851f-8bc091b5c573_d51210fb0b2232ff | 1 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.500</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.500</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.500</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt/81074ec2-745d-4e69-851f-8bc091b5c573_d51210fb0b2232ff/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">light pink irregular shape</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">wavy edges</span>: </div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">light pink irregular</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">light pink i</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">wavy edges</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="719.066" height="714.572" style="fill:#000" viewBox="0 0 167.2 166.1"&gt;&lt;path d="m74.2 165.5-5.3-.2c-1.8-.1-3.5-.1-5.3-.2h-1.3l-5-.2c-1.8-.1-3.5-.2-5.2-.3-3.2-.2-6.5-.4-9.8-.5l-6.9-.3-2.7-.1-6.3-.3c-2.1-.1-4-.2-6-.3-1.6-.1-3.3-.1-4.9-.1h-4.6c-1.6 0-3.1-.1-4.7-.1l-2.3-.1H1c-.6-.2-1-.7-1-1.3.1-.7.4-1.4.8-2s.7-1.1 1.1-1.7c1.4-2.1 2.9-4.1 4.3-6.2.3-.5.6-1 .9-1.6.1-.3.2-.5.3-.8s.2-.7.2-1 .1-.8.1-1.2c0-.6 0-1.3-.1-1.9-.2-1.6-.4-3.1-.5-4.6-.1-1.6 0-3.3.2-4.9.1-1.6.5-3.2.9-4.8.6-1.5 1.3-2.8 2.2-4.1.8-1.1 1.6-2 2.6-2.9s2-1.8 3-2.6l-.1.1c1.2-1.1 2.3-2.2 3.3-3.4.6-.7 1.2-1.4 1.7-2.2.2-.3.4-.7.6-1 .3-.7.6-1.5.7-2.2.1-.5.1-1 .1-1.5v-1.5c0-.2 0-.5-.1-.8-.1-.6-.4-1.2-.5-1.8s-.4-1.4-.6-2.2c-.4-1.5-.6-3.1-.5-4.7s.4-3.1.9-4.6c.3-.7.6-1.5 1-2.2s.8-1.3 1.2-2c1-1.7 2.2-3.2 3.6-4.6.7-.7 1.4-1.3 2.1-2s1.2-1.3 1.8-2c.3-.4.6-.8.9-1.3.2-.3.4-.7.6-1.1.2-.3.3-.7.4-1.1l.3-1.2c.1-.4.1-.6.1-.8v-1c0-.3-.1-.5-.1-.7s-.1-.4-.2-.7-.2-.5-.4-.8c-.9-1.5-1.9-2.7-2.5-4.1s-1-2.9-1.1-4.5.1-3.2.5-4.8.9-3.1 1.6-4.5c.4-.9 1-1.8 1.5-2.7.6-.9 1.3-1.8 2-2.6.8-.8 1.6-1.5 2.4-2.2.8-.6 1.5-1.2 2.2-1.9.6-.6 1.2-1.2 1.8-1.9.4-.4.7-.9 1-1.3.2-.4.4-.7.6-1.1.2-.3.3-.7.4-1s.2-.6.2-1 0-.5.1-.7 0-.5 0-.8-.1-.4-.1-.6-.1-.5-.2-.7c-.3-.7-.5-1.3-.8-2l-.9-2.1v-.1c-.6-.9-1.1-1.8-1.6-2.8-.2-.5-.4-1.1-.6-1.6l-.3-1.5c-.1-1.1-.2-2.2-.1-3.3.2-1.3.4-2.5.9-3.7.2-.8.5-1.7.9-2.5l.1-.1c0-.2 0-.3.1-.5q1.5-3 3.6-5.7c1.4-1.5 2.8-3.4 4.3-5.1l.5-.5c.2-.2.4-.3.6-.4.2-.3.5-.4.8-.5.5-.1 1.1-.1 1.7-.2l1.7-.3c1.1-.2 2.2-.3 3.3-.4 2.4-.2 4.9-.2 7.3-.3s5-.2 7.5-.4H72c5.1-.5 10.2-.9 15.2-1.2 2.7-.1 5.2-.4 7.7-.6s5-.4 7.5-.5 5-.2 7.5-.1 5.1.2 7.6.2c2.7.1 5.5-.1 8.2-.2 2.3-.1 4.7-.2 7-.2h4.1c1.4 0 2.6-.1 3.9-.1 2.6-.1 5.1-.2 7.7-.2s5.1-.2 7.6-.3l3.8-.1c1.3 0 2.6-.1 3.9-.1.5-.1 1.1 0 1.6.2.2.1.4.3.5.4.2 0 .3.1.5.2.7.3.9 1.1.6 1.8-.9 1.7-1.9 3.3-2.9 5-.8 1.4-1.6 2.9-2.3 4.4-.2.5-.5 1.1-.6 1.7-.1.5-.2 1-.4 1.4-.1.6-.2 1.3-.2 2v.9c.1.5.1.9.2 1.4.2.7.4 1.3.6 2 .2.4.4.9.6 1.3.7 1.3 1.5 2.6 2.1 4 .3.8.6 1.6.7 2.4.2.8.2 1.7.2 2.5q0 1.2-.3 2.4-.15 1.2-.6 2.4c-.5 1.7-1.2 3.2-2.1 4.7-.8 1.2-1.6 2.2-2.5 3.3s-2 2.3-3 3.5c-.3.3-.6.7-.9 1.1s-.6.8-.9 1.3c-.5.9-1 1.7-1.5 2.7-.3.7-.6 1.4-.8 2.1s-.4 1.4-.5 2.1-.1 1.1-.2 1.7 0 .9 0 1.4c.1.6.1 1.2.3 1.8.2 1 .5 2 .8 3 .3 1.1.5 2.1.6 3.2s.2 2.3.1 3.4-.2 2.1-.6 3.1c-.2.8-.5 1.5-.8 2.2s-.7 1.4-1.1 2.1c-.5.7-.9 1.4-1.5 2.1-.5.7-1 1.4-1.6 2-.9 1.2-1.9 2.3-2.9 3.6s-1.9 2.5-2.7 3.8c-.1.2-.3.4-.4.7-.3.4-.6.9-.8 1.3s-.5 1-.8 1.5-.5 1.3-.8 2c-.1.5-.2 1-.3 1.4s-.1.9-.1 1.4c0 .7 0 1.4.1 2.1.1 1.4.4 2.8.5 4.3s.1 2.9-.1 4.4c-.1 1.7-.5 3.4-1.2 5-.3.8-.7 1.5-1.1 2.2-.5.7-1 1.4-1.5 2-2 2.4-4.4 4.3-6.4 6.7-.4.5-.8 1-1.1 1.5-.5.8-.9 1.6-1.3 2.5-.2.4-.3.8-.4 1.2s-.3 1-.4 1.6c0 .3-.1.6-.1.9v1.1c.1.5.1 1 .2 1.4.5 1.6.8 3.2 1 4.9 0 .9.1 1.7 0 2.6 0 .8-.1 1.7-.2 2.5l-.3 1.2c-.2.5-.3.9-.5 1.3-.4.8-.8 1.5-1.2 2.2-1 1.4-2 2.7-3.2 4-1.6 1.7-3.3 3.2-5.1 4.6-.9.7-1.8 1.3-2.7 2l-1.5 1.1c-.3.2-.7.5-1 .8 0 .1-.1.2-.1.2-.1.1-.2.3-.4.4-.2.3-.5.5-.8.5-.3.1-.7.1-1.1.2l-1.2.2c-1.6.2-3.2.4-4.9.5l-4.8.2-4.8.3c-3.2.2-6.4.4-9.7.5h-1.5c-2.6-.3-5.3-.5-8-.6" style="fill:#eaa1e1"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt/81074ec2-745d-4e69-851f-8bc091b5c573_d51210fb0b2232ff';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"m74.2 165.5-5.3-.2c-1.8-.1-3.5-.1-5.3-.2h-1.3l-5-.2c-1.8-.1-3.5-.2-5.2-.3-3.2-.2-6.5-.4-9.8-.5l-6.9-.3-2.7-.1-6.3-.3c-2.1-.1-4-.2-6-.3-1.6-.1-3.3-.1-4.9-.1h-4.6c-1.6 0-3.1-.1-4.7-.1l-2.3-.1H1c-.6-.2-1-.7-1-1.3.1-.7.4-1.4.8-2s.7-1.1 1.1-1.7c1.4-2.1 2.9-4.1 4.3-6.2.3-.5.6-1 .9-1.6.1-.3.2-.5.3-.8s.2-.7.2-1 .1-.8.1-1.2c0-.6 0-1.3-.1-1.9-.2-1.6-.4-3.1-.5-4.6-.1-1.6 0-3.3.2-4.9.1-1.6.5-3.2.9-4.8.6-1.5 1.3-2.8 2.2-4.1.8-1.1 1.6-2 2.6-2.9s2-1.8 3-2.6l-.1.1c1.2-1.1 2.3-2.2 3.3-3.4.6-.7 1.2-1.4 1.7-2.2.2-.3.4-.7.6-1 .3-.7.6-1.5.7-2.2.1-.5.1-1 .1-1.5v-1.5c0-.2 0-.5-.1-.8-.1-.6-.4-1.2-.5-1.8s-.4-1.4-.6-2.2c-.4-1.5-.6-3.1-.5-4.7s.4-3.1.9-4.6c.3-.7.6-1.5 1-2.2s.8-1.3 1.2-2c1-1.7 2.2-3.2 3.6-4.6.7-.7 1.4-1.3 2.1-2s1.2-1.3 1.8-2c.3-.4.6-.8.9-1.3.2-.3.4-.7.6-1.1.2-.3.3-.7.4-1.1l.3-1.2c.1-.4.1-.6.1-.8v-1c0-.3-.1-.5-.1-.7s-.1-.4-.2-.7-.2-.5-.4-.8c-.9-1.5-1.9-2.7-2.5-4.1s-1-2.9-1.1-4.5.1-3.2.5-4.8.9-3.1 1.6-4.5c.4-.9 1-1.8 1.5-2.7.6-.9 1.3-1.8 2-2.6.8-.8 1.6-1.5 2.4-2.2.8-.6 1.5-1.2 2.2-1.9.6-.6 1.2-1.2 1.8-1.9.4-.4.7-.9 1-1.3.2-.4.4-.7.6-1.1.2-.3.3-.7.4-1s.2-.6.2-1 0-.5.1-.7 0-.5 0-.8-.1-.4-.1-.6-.1-.5-.2-.7c-.3-.7-.5-1.3-.8-2l-.9-2.1v-.1c-.6-.9-1.1-1.8-1.6-2.8-.2-.5-.4-1.1-.6-1.6l-.3-1.5c-.1-1.1-.2-2.2-.1-3.3.2-1.3.4-2.5.9-3.7.2-.8.5-1.7.9-2.5l.1-.1c0-.2 0-.3.1-.5q1.5-3 3.6-5.7c1.4-1.5 2.8-3.4 4.3-5.1l.5-.5c.2-.2.4-.3.6-.4.2-.3.5-.4.8-.5.5-.1 1.1-.1 1.7-.2l1.7-.3c1.1-.2 2.2-.3 3.3-.4 2.4-.2 4.9-.2 7.3-.3s5-.2 7.5-.4H72c5.1-.5 10.2-.9 15.2-1.2 2.7-.1 5.2-.4 7.7-.6s5-.4 7.5-.5 5-.2 7.5-.1 5.1.2 7.6.2c2.7.1 5.5-.1 8.2-.2 2.3-.1 4.7-.2 7-.2h4.1c1.4 0 2.6-.1 3.9-.1 2.6-.1 5.1-.2 7.7-.2s5.1-.2 7.6-.3l3.8-.1c1.3 0 2.6-.1 3.9-.1.5-.1 1.1 0 1.6.2.2.1.4.3.5.4.2 0 .3.1.5.2.7.3.9 1.1.6 1.8-.9 1.7-1.9 3.3-2.9 5-.8 1.4-1.6 2.9-2.3 4.4-.2.5-.5 1.1-.6 1.7-.1.5-.2 1-.4 1.4-.1.6-.2 1.3-.2 2v.9c.1.5.1.9.2 1.4.2.7.4 1.3.6 2 .2.4.4.9.6 1.3.7 1.3 1.5 2.6 2.1 4 .3.8.6 1.6.7 2.4.2.8.2 1.7.2 2.5q0 1.2-.3 2.4-.15 1.2-.6 2.4c-.5 1.7-1.2 3.2-2.1 4.7-.8 1.2-1.6 2.2-2.5 3.3s-2 2.3-3 3.5c-.3.3-.6.7-.9 1.1s-.6.8-.9 1.3c-.5.9-1 1.7-1.5 2.7-.3.7-.6 1.4-.8 2.1s-.4 1.4-.5 2.1-.1 1.1-.2 1.7 0 .9 0 1.4c.1.6.1 1.2.3 1.8.2 1 .5 2 .8 3 .3 1.1.5 2.1.6 3.2s.2 2.3.1 3.4-.2 2.1-.6 3.1c-.2.8-.5 1.5-.8 2.2s-.7 1.4-1.1 2.1c-.5.7-.9 1.4-1.5 2.1-.5.7-1 1.4-1.6 2-.9 1.2-1.9 2.3-2.9 3.6s-1.9 2.5-2.7 3.8c-.1.2-.3.4-.4.7-.3.4-.6.9-.8 1.3s-.5 1-.8 1.5-.5 1.3-.8 2c-.1.5-.2 1-.3 1.4s-.1.9-.1 1.4c0 .7 0 1.4.1 2.1.1 1.4.4 2.8.5 4.3s.1 2.9-.1 4.4c-.1 1.7-.5 3.4-1.2 5-.3.8-.7 1.5-1.1 2.2-.5.7-1 1.4-1.5 2-2 2.4-4.4 4.3-6.4 6.7-.4.5-.8 1-1.1 1.5-.5.8-.9 1.6-1.3 2.5-.2.4-.3.8-.4 1.2s-.3 1-.4 1.6c0 .3-.1.6-.1.9v1.1c.1.5.1 1 .2 1.4.5 1.6.8 3.2 1 4.9 0 .9.1 1.7 0 2.6 0 .8-.1 1.7-.2 2.5l-.3 1.2c-.2.5-.3.9-.5 1.3-.4.8-.8 1.5-1.2 2.2-1 1.4-2 2.7-3.2 4-1.6 1.7-3.3 3.2-5.1 4.6-.9.7-1.8 1.3-2.7 2l-1.5 1.1c-.3.2-.7.5-1 .8 0 .1-.1.2-.1.2-.1.1-.2.3-.4.4-.2.3-.5.5-.8.5-.3.1-.7.1-1.1.2l-1.2.2c-1.6.2-3.2.4-4.9.5l-4.8.2-4.8.3c-3.2.2-6.4.4-9.7.5h-1.5c-2.6-.3-5.3-.5-8-.6\" style=\"fill:#eaa1e1\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

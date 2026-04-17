@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>341ecde7-56ad-4bc8-8d4b-04b5c2e98753_37085b2a5dd21fc6 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>lime green star with black outline, pink background</h1>
+<p style="color:#8b949e;font-size:12px">Model: medium_claude | Tier: medium | ID: 341ecde7-56ad-4bc8-8d4b-04b5c2e98753_37085b2a5dd21fc6 | 4 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.681</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.681</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.138</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.599</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.828</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.833</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_claude/341ecde7-56ad-4bc8-8d4b-04b5c2e98753_37085b2a5dd21fc6/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">central lime green star</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">black outline around star</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">pink cloud-shaped background</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">white border surrounding pink background</span>: </div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">central lime green s</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">black outlin</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">pink cloud-s</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">white border</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">black outline around</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:84px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.850</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">black outlin</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.444</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">pink cloud-s</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">white border</span><div style="background:#f39c12;width:14px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.079</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">pink cloud-shaped ba</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:48px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.484</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">black outlin</span><div style="background:#3498db;width:27px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.339</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">pink cloud-s</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">white border</span><div style="background:#f39c12;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.725</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>polygon</code></td>
+            <td><span style="color:#e74c3c">central lime green s</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:70px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.708</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">central lime</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">black outlin</span><div style="background:#3498db;width:17px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.216</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">pink cloud-s</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">white border</span><div style="background:#f39c12;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.197</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg width="400" height="400" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"&gt;
+  &lt;!-- Transparent background --&gt;
+  
+  &lt;!-- White border for scalloped edge --&gt;
+  &lt;path d="M200,10 
+           Q230,5 250,20 Q270,5 290,20 Q310,5 330,25 
+           Q350,15 360,40 Q380,35 380,60 
+           Q395,75 390,100 
+           Q395,125 380,140 Q380,165 360,160 
+           Q350,185 330,175 Q310,195 290,180 Q270,195 250,180 Q230,195 200,190
+           Q170,195 150,180 Q130,195 110,180 Q90,195 70,175 
+           Q50,185 40,160 Q20,165 20,140 
+           Q5,125 10,100 
+           Q5,75 20,60 Q20,35 40,40 
+           Q50,15 70,25 Q90,5 110,20 Q130,5 150,20 Q170,5 200,10 Z" 
+        fill="white" stroke="none"/&gt;
+  
+  &lt;!-- Black outline for scalloped edge --&gt;
+  &lt;path d="M200,15 
+           Q228,10 247,24 Q267,10 286,24 Q305,10 323,28 
+           Q342,18 352,42 Q372,38 372,62 
+           Q386,76 382,100 
+           Q386,124 372,138 Q372,162 352,158 
+           Q342,182 323,172 Q305,190 286,176 Q267,190 247,176 Q228,190 200,185
+           Q172,190 153,176 Q133,190 114,176 Q95,190 77,172 
+           Q58,182 48,158 Q28,162 28,138 
+           Q14,124 18,100 
+           Q14,76 28,62 Q28,38 48,42 
+           Q58,18 77,28 Q95,10 114,24 Q133,10 153,24 Q172,10 200,15 Z" 
+        fill="none" stroke="black" stroke-width="4"/&gt;
+  
+  &lt;!-- Light pink background with scalloped edge --&gt;
+  &lt;path d="M200,20 
+           Q226,15 244,28 Q264,15 282,28 Q300,15 316,31 
+           Q334,22 344,44 Q364,40 364,64 
+           Q377,77 374,100 
+           Q377,123 364,136 Q364,160 344,156 
+           Q334,178 316,169 Q300,185 282,172 Q264,185 244,172 Q226,185 200,180
+           Q174,185 156,172 Q136,185 118,172 Q100,185 84,169 
+           Q66,178 56,156 Q36,160 36,136 
+           Q23,123 26,100 
+           Q23,77 36,64 Q36,40 56,44 
+           Q66,22 84,31 Q100,15 118,28 Q136,15 156,28 Q174,15 200,20 Z" 
+        fill="#FFB6C1" stroke="black" stroke-width="3"/&gt;
+  
+  &lt;!-- Lime green five-pointed star with black outline --&gt;
+  &lt;polygon points="200,35 215,75 260,75 225,100 240,145 200,120 160,145 175,100 140,75 185,75" 
+           fill="#32CD32" stroke="black" stroke-width="4" stroke-linejoin="round"/&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_claude/341ecde7-56ad-4bc8-8d4b-04b5c2e98753_37085b2a5dd21fc6';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M200,10             Q230,5 250,20 Q270,5 290,20 Q310,5 330,25             Q350,15 360,40 Q380,35 380,60             Q395,75 390,100             Q395,125 380,140 Q380,165 360,160             Q350,185 330,175 Q310,195 290,180 Q270,195 250,180 Q230,195 200,190            Q170,195 150,180 Q130,195 110,180 Q90,195 70,175             Q50,185 40,160 Q20,165 20,140             Q5,125 10,100             Q5,75 20,60 Q20,35 40,40             Q50,15 70,25 Q90,5 110,20 Q130,5 150,20 Q170,5 200,10 Z\" fill=\"white\" stroke=\"none\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M200,15             Q228,10 247,24 Q267,10 286,24 Q305,10 323,28             Q342,18 352,42 Q372,38 372,62             Q386,76 382,100             Q386,124 372,138 Q372,162 352,158             Q342,182 323,172 Q305,190 286,176 Q267,190 247,176 Q228,190 200,185            Q172,190 153,176 Q133,190 114,176 Q95,190 77,172             Q58,182 48,158 Q28,162 28,138             Q14,124 18,100             Q14,76 28,62 Q28,38 48,42             Q58,18 77,28 Q95,10 114,24 Q133,10 153,24 Q172,10 200,15 Z\" fill=\"none\" stroke=\"black\" stroke-width=\"4\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M200,20             Q226,15 244,28 Q264,15 282,28 Q300,15 316,31             Q334,22 344,44 Q364,40 364,64             Q377,77 374,100             Q377,123 364,136 Q364,160 344,156             Q334,178 316,169 Q300,185 282,172 Q264,185 244,172 Q226,185 200,180            Q174,185 156,172 Q136,185 118,172 Q100,185 84,169             Q66,178 56,156 Q36,160 36,136             Q23,123 26,100             Q23,77 36,64 Q36,40 56,44             Q66,22 84,31 Q100,15 118,28 Q136,15 156,28 Q174,15 200,20 Z\" fill=\"#FFB6C1\" stroke=\"black\" stroke-width=\"3\"/>", "<polygon xmlns=\"http://www.w3.org/2000/svg\" points=\"200,35 215,75 260,75 225,100 240,145 200,120 160,145 175,100 140,75 185,75\" fill=\"#32CD32\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>71de72f5-6c7a-4943-ab80-4d57482951ec_8ab734faad5266df — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>green circles in 4x4 grid pattern</h1>
+<p style="color:#8b949e;font-size:12px">Model: medium_vtracer | Tier: medium | ID: 71de72f5-6c7a-4943-ab80-4d57482951ec_8ab734faad5266df | 33 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.569</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.569</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.649</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.003</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.664</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.989</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/71de72f5-6c7a-4943-ab80-4d57482951ec_8ab734faad5266df/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">green circles</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">4x4 grid pattern</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.132</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:90px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.904</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.887</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:13px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.885</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.883</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.886</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:7px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.883</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.887</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:7px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.882</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:7px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:86px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.864</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:87px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.875</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:13px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:87px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.875</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.890</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:64px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:87px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.875</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:13px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:87px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.874</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:11px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.882</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:12px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:88px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.885</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:13px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.521</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.058</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.509</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.060</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.504</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.062</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.511</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.061</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.059</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.562</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.049</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.562</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.049</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.557</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:63px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.050</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.055</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:55px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.559</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:63px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.050</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.523</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.063</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.057</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">4x4 grid pattern</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.501</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.062</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.062</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:58px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.588</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.060</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.042</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.574</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.062</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:59px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.046</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:58px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.589</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.061</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:55px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.043</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">green circles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.572</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">green circle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.061</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">4x4 grid pat</span><div style="background:#3498db;width:59px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.046</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!-- Generator: visioncortex VTracer 0.6.4 --&gt;
+&lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="512" height="512"&gt;
+&lt;path d="M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z " fill="#FEFEFE" transform="translate(0,0)"/&gt;
+&lt;path d="M0 0 C5.071 2.849 8.495 7 10.75 12.375 C11.554 18.611 10.891 23.852 7.75 29.375 C3.845 34.018 0.117 36.894 -5.984 37.766 C-12.591 38.135 -17.132 37.303 -22.402 33.199 C-26.974 28.685 -28.46 24.243 -28.812 17.875 C-28.58 12.283 -27.008 8.508 -23.25 4.375 C-16.392 -1.643 -8.537 -3.904 0 0 Z " fill="#FDFDFC" transform="translate(465.25,316.625)"/&gt;
+&lt;path d="M0 0 C5.024 2.628 8.335 6.764 11.09 11.617 C12.711 17.953 12.481 22.716 9.34 28.555 C6.029 33.532 2.487 36.466 -3.223 38.305 C-8.562 39.298 -12.804 38.919 -17.535 36.18 C-21.945 33.037 -25.481 29.531 -27.223 24.305 C-27.904 17.996 -28.454 12.078 -24.598 6.742 C-22.906 4.895 -22.906 4.895 -21.223 3.305 C-20.377 2.48 -19.531 1.655 -18.66 0.805 C-12.825 -1.741 -6.109 -1.911 0 0 Z " fill="#FCFDFB" transform="translate(197.22265625,158.6953125)"/&gt;
+&lt;path d="M0 0 C6.202 3.347 10.018 7.249 12.301 13.973 C13.612 20.138 11.614 25.753 8.301 30.973 C4.498 35.104 1.158 37.664 -4.555 38.281 C-11.332 38.543 -15.97 38.416 -21.109 33.723 C-26.617 27.66 -27.361 23.132 -27.082 15 C-26.391 9.532 -23.653 6.715 -19.699 3.223 C-13.437 -1.474 -7.539 -2.869 0 0 Z " fill="#FDFDFC" transform="translate(196.69921875,316.02734375)"/&gt;
+&lt;path d="M0 0 C5.98 2.066 9.705 5.722 12.812 11.188 C14.519 16.668 15.316 21.842 13.051 27.277 C9.72 32.92 5.456 37.239 -1 39 C-7.511 39.825 -12.618 38.831 -18 35 C-21.585 31.597 -24.657 27.657 -25.301 22.668 C-25.334 15.672 -24.341 10.71 -19.625 5.25 C-13.205 -0.253 -8.291 -0.822 0 0 Z " fill="#FDFEFC" transform="translate(462,158)"/&gt;
+&lt;path d="M0 0 C4.575 3.405 8.861 7.521 10.688 13 C11.429 19.843 10.778 25.349 6.688 31 C2.313 35.71 -2.247 38.036 -8.625 38.375 C-14.238 38.226 -18.761 36.422 -22.852 32.539 C-27.764 26.879 -28.889 22.498 -28.754 15.113 C-27.932 9.313 -24.966 5.491 -20.777 1.559 C-14.829 -2.636 -6.67 -2.014 0 0 Z " fill="#FCFDFB" transform="translate(64.3125,159)"/&gt;
+&lt;path d="M0 0 C5.24 2.175 9.91 5.69 12.41 10.887 C14.13 17.049 13.988 23.658 11.312 29.5 C8.436 34.383 4.48 37.505 -1 39 C-8.296 39.785 -13.435 38.238 -19.688 34.312 C-23.906 30.094 -26.199 25.504 -26.5 19.5 C-26.216 14.016 -24.332 9.457 -20.539 5.461 C-14.108 -0.121 -8.37 -1.187 0 0 Z " fill="#FDFDFB" transform="translate(329,473)"/&gt;
+&lt;path d="M0 0 C5.025 2.794 8.275 7.425 10.812 12.5 C11.344 18.757 11.491 24.172 7.812 29.5 C3.844 34.112 0.208 37.015 -5.922 37.891 C-12.678 38.268 -17.02 37.295 -22.41 33.152 C-27.091 28.801 -28.306 23.945 -28.562 17.75 C-28.489 12.202 -26.86 8.621 -23.188 4.5 C-16.376 -1.492 -8.54 -3.728 0 0 Z " fill="#FCFDFB" transform="translate(64.1875,316.5)"/&gt;
+&lt;path d="M0 0 C5.348 3.067 8.432 7.611 10.625 13.312 C11.621 19.769 10.404 24.987 6.625 30.312 C2.836 34.402 -1.436 36.849 -6.953 37.719 C-13.284 37.941 -17.426 37.037 -22.492 33.133 C-27.307 28.478 -28.604 23.935 -28.938 17.312 C-28.725 11.513 -27.325 7.581 -23.375 3.312 C-16.391 -2.135 -8.253 -3.84 0 0 Z " fill="#FDFDFB" transform="translate(198.375,1.6875)"/&gt;
+&lt;path d="M0 0 C4.71 2.628 8.4 6.613 10.812 11.438 C11.496 18.726 11.625 25.569 6.812 31.438 C2.313 35.87 -1.925 37.829 -8.25 38.125 C-15.435 37.741 -19.703 35.053 -24.562 29.938 C-28.084 24.519 -29.022 19.833 -28.188 13.438 C-26.268 6.757 -22.054 2.919 -16.188 -0.562 C-10.712 -2.388 -5.31 -2.39 0 0 Z " fill="#FDFEFC" transform="translate(331.1875,1.5625)"/&gt;
+&lt;path d="M0 0 C4.851 4.64 7.125 8.366 7.375 15.188 C7.321 21.021 5.784 24.615 2 29 C-3.314 34.048 -8.21 35.534 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.646 -5.514 -6.274 -4.534 0 0 Z " fill="#FCFDFA" transform="translate(469,477)"/&gt;
+&lt;path d="M0 0 C5.19 2.98 8.812 7.874 10.688 13.5 C11.766 20.174 10.142 24.734 6.477 30.328 C2.965 34.592 -1.752 37 -7.258 37.773 C-13.682 38.073 -18.212 36.425 -23.312 32.5 C-28.157 27.161 -28.732 21.525 -28.648 14.578 C-28.038 8.989 -25.636 5.65 -21.586 1.902 C-15.139 -2.86 -7.301 -3.113 0 0 Z " fill="#FDFDFC" transform="translate(198.3125,474.5)"/&gt;
+&lt;path d="M0 0 C4.001 2.547 7.002 6.117 9.117 10.348 C9.816 17.394 10.153 23.867 5.711 29.691 C0.759 34.837 -3.283 36.655 -10.508 36.91 C-16.667 36.647 -19.936 35.369 -24.273 30.922 C-28.734 25.962 -30.504 21.423 -30.316 14.82 C-29.31 9.079 -26.24 4.284 -21.762 0.605 C-14.179 -4.047 -7.896 -3.811 0 0 Z " fill="#FDFEFC" transform="translate(332.8828125,317.65234375)"/&gt;
+&lt;path d="M0 0 C5.618 2.629 9.185 6.537 11.57 12.281 C12.255 18.666 12.507 24.948 8.57 30.281 C3.527 35.554 -0.896 37.81 -8.18 38.781 C-13.799 38.598 -18.201 35.806 -22.43 32.281 C-26.386 27.555 -28.253 22.652 -27.844 16.477 C-26.46 9.14 -22.394 4.527 -16.43 0.281 C-11.744 -2.062 -4.916 -1.454 0 0 Z " fill="#FCFDFB" transform="translate(330.4296875,158.71875)"/&gt;
+&lt;path d="M0 0 C6.072 2.765 10.156 7.114 12.746 13.312 C13.718 19.9 13.185 25.151 9.242 30.59 C5.299 35.13 1.734 37.929 -4.367 38.516 C-11.241 38.662 -16.398 37.256 -21.566 32.5 C-26.089 27.567 -26.723 22.278 -26.566 15.773 C-25.9 10.525 -23.198 6.944 -19.254 3.5 C-13.136 -0.961 -7.431 -2.267 0 0 Z " fill="#FCFDFA" transform="translate(62.25390625,0.6875)"/&gt;
+&lt;path d="M0 0 C6.077 2.768 10.145 7.114 12.746 13.312 C13.544 19.498 13.007 24.911 9.746 30.312 C4.49 35.881 0.614 38.395 -7.066 38.625 C-12.915 38.548 -16.489 37.062 -20.723 32.852 C-25.507 27.372 -26.771 23.304 -26.637 16.137 C-25.863 10.428 -22.815 6.76 -18.691 2.938 C-12.699 -1.057 -7.052 -2.151 0 0 Z " fill="#FCFDFA" transform="translate(463.25390625,0.6875)"/&gt;
+&lt;path d="M0 0 C3.581 3.4 6.61 7.333 7.336 12.297 C7.445 19.145 6.336 24.408 1.574 29.535 C-3.727 34.234 -8.497 35.528 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.623 -5.522 -6.316 -4.495 0 0 Z " fill="#FCFDFA" transform="translate(68,477)"/&gt;
+&lt;path d="M0 0 C5.071 2.849 8.495 7 10.75 12.375 C11.554 18.611 10.891 23.852 7.75 29.375 C3.845 34.018 0.117 36.894 -5.984 37.766 C-12.591 38.135 -17.132 37.303 -22.402 33.199 C-26.974 28.685 -28.46 24.243 -28.812 17.875 C-28.58 12.283 -27.008 8.508 -23.25 4.375 C-16.392 -1.643 -8.537 -3.904 0 0 Z M-20.25 8.375 C-23.172 12.759 -23.81 16.153 -23.25 21.375 C-21.526 26.163 -18.903 30.092 -14.25 32.375 C-9.185 33.322 -5.41 32.966 -0.812 30.625 C3.506 26.833 5.503 23.948 6.062 18.125 C5.606 12.651 3.762 9.265 -0.312 5.438 C-7.324 2.902 -14.683 3.086 -20.25 8.375 Z " fill="#84BA3D" transform="translate(465.25,316.625)"/&gt;
+&lt;path d="M0 0 C6.202 3.347 10.018 7.249 12.301 13.973 C13.612 20.138 11.614 25.753 8.301 30.973 C4.498 35.104 1.158 37.664 -4.555 38.281 C-11.332 38.543 -15.97 38.416 -21.109 33.723 C-26.617 27.66 -27.361 23.132 -27.082 15 C-26.391 9.532 -23.653 6.715 -19.699 3.223 C-13.437 -1.474 -7.539 -2.869 0 0 Z M-19.699 9.973 C-22.548 14.245 -22.316 17.958 -21.699 22.973 C-20.426 26.683 -18.463 29.296 -15.512 31.91 C-10.319 33.872 -5.605 33.62 -0.387 31.848 C3.041 29.456 4.527 27.792 6.301 23.973 C7.12 19.292 7.444 14.963 5.02 10.742 C2.232 7.428 0.135 5.165 -4.309 4.699 C-11.343 4.472 -14.955 4.604 -19.699 9.973 Z " fill="#85BA3E" transform="translate(196.69921875,316.02734375)"/&gt;
+&lt;path d="M0 0 C4.001 2.547 7.002 6.117 9.117 10.348 C9.816 17.394 10.153 23.867 5.711 29.691 C0.759 34.837 -3.283 36.655 -10.508 36.91 C-16.667 36.647 -19.936 35.369 -24.273 30.922 C-28.734 25.962 -30.504 21.423 -30.316 14.82 C-29.31 9.079 -26.24 4.284 -21.762 0.605 C-14.179 -4.047 -7.896 -3.811 0 0 Z M-22.883 9.348 C-24.857 13.297 -24.321 18.044 -23.883 22.348 C-21.747 26.778 -19.479 29.509 -14.883 31.348 C-10.254 32.054 -6.224 31.858 -2.008 29.723 C1.906 26.748 3.695 24.322 4.395 19.395 C4.619 14.684 3.824 11.318 1.117 7.348 C-2.479 3.931 -5.485 3.014 -10.32 2.723 C-16.077 2.911 -19.268 4.96 -22.883 9.348 Z " fill="#84BA3E" transform="translate(332.8828125,317.65234375)"/&gt;
+&lt;path d="M0 0 C5.98 2.066 9.705 5.722 12.812 11.188 C14.519 16.668 15.316 21.842 13.051 27.277 C9.72 32.92 5.456 37.239 -1 39 C-7.511 39.825 -12.618 38.831 -18 35 C-21.585 31.597 -24.657 27.657 -25.301 22.668 C-25.334 15.672 -24.341 10.71 -19.625 5.25 C-13.205 -0.253 -8.291 -0.822 0 0 Z M-18 11 C-20.308 14.895 -20.672 18.554 -20 23 C-18.681 26.593 -16.74 29.305 -13.938 31.938 C-8.056 34.065 -2.201 33.983 3.5 31.438 C7.47 27.567 8.768 23.886 9.438 18.438 C8.748 13.017 6.352 10.224 2.375 6.625 C-5.608 2.781 -12.424 4.093 -18 11 Z " fill="#84BA3D" transform="translate(462,158)"/&gt;
+&lt;path d="M0 0 C4.71 2.628 8.4 6.613 10.812 11.438 C11.496 18.726 11.625 25.569 6.812 31.438 C2.313 35.87 -1.925 37.829 -8.25 38.125 C-15.435 37.741 -19.703 35.053 -24.562 29.938 C-28.084 24.519 -29.022 19.833 -28.188 13.438 C-26.268 6.757 -22.054 2.919 -16.188 -0.562 C-10.712 -2.388 -5.31 -2.39 0 0 Z M-20.562 9.5 C-23.08 14.051 -22.911 18.357 -22.188 23.438 C-20.337 27.583 -18.864 29.026 -15 31.375 C-10.348 32.671 -6.807 32.926 -2.188 31.438 C1.675 29.024 4.357 26.803 5.812 22.438 C6.402 18.173 6.753 14.166 4.648 10.297 C0.78 5.575 -2.53 3.727 -8.625 3.062 C-13.931 3.621 -16.638 6.092 -20.562 9.5 Z " fill="#84BA3D" transform="translate(331.1875,1.5625)"/&gt;
+&lt;path d="M0 0 C5.24 2.175 9.91 5.69 12.41 10.887 C14.13 17.049 13.988 23.658 11.312 29.5 C8.436 34.383 4.48 37.505 -1 39 C-8.296 39.785 -13.435 38.238 -19.688 34.312 C-23.906 30.094 -26.199 25.504 -26.5 19.5 C-26.216 14.016 -24.332 9.457 -20.539 5.461 C-14.108 -0.121 -8.37 -1.187 0 0 Z M-18 10 C-20.927 14.626 -20.865 19.718 -20 25 C-17.647 29.309 -14.526 32.116 -10 34 C-4.761 34.485 -1.432 33.856 3 31 C7.363 26.165 8.47 23.033 8.414 16.613 C7.72 12.234 5.354 9.745 2 7 C-5.104 2.7 -12.442 4.292 -18 10 Z " fill="#84BA3D" transform="translate(329,473)"/&gt;
+&lt;path d="M0 0 C5.348 3.067 8.432 7.611 10.625 13.312 C11.621 19.769 10.404 24.987 6.625 30.312 C2.836 34.402 -1.436 36.849 -6.953 37.719 C-13.284 37.941 -17.426 37.037 -22.492 33.133 C-27.307 28.478 -28.604 23.935 -28.938 17.312 C-28.725 11.513 -27.325 7.581 -23.375 3.312 C-16.391 -2.135 -8.253 -3.84 0 0 Z M-21.75 9.438 C-24.153 13.689 -24.021 17.538 -23.375 22.312 C-21.424 27.037 -17.926 30.037 -13.375 32.312 C-7.917 32.741 -4.154 32.017 0.625 29.312 C4.1 25.749 4.951 22.717 5.25 17.875 C5.072 12.852 3.788 10.225 0.328 6.652 C-3.419 3.705 -6.52 2.861 -11.352 2.996 C-15.767 3.686 -18.539 6.564 -21.75 9.438 Z " fill="#84BA3D" transform="translate(198.375,1.6875)"/&gt;
+&lt;path d="M0 0 C5.024 2.628 8.335 6.764 11.09 11.617 C12.711 17.953 12.481 22.716 9.34 28.555 C6.029 33.532 2.487 36.466 -3.223 38.305 C-8.562 39.298 -12.804 38.919 -17.535 36.18 C-21.945 33.037 -25.481 29.531 -27.223 24.305 C-27.904 17.996 -28.454 12.078 -24.598 6.742 C-22.906 4.895 -22.906 4.895 -21.223 3.305 C-20.377 2.48 -19.531 1.655 -18.66 0.805 C-12.825 -1.741 -6.109 -1.911 0 0 Z M-20.223 9.305 C-22.822 13.516 -22.759 17.489 -22.223 22.305 C-20.547 26.98 -18.523 29.781 -14.223 32.305 C-9.73 33.517 -6.315 33.696 -1.91 32.117 C1.869 29.568 4.317 27.685 5.777 23.305 C6.651 15.578 6.651 15.578 3.59 8.742 C-1.043 4.727 -4.896 3.787 -10.938 3.918 C-14.77 4.566 -17.571 6.514 -20.223 9.305 Z " fill="#84BA3E" transform="translate(197.22265625,158.6953125)"/&gt;
+&lt;path d="M0 0 C5.025 2.794 8.275 7.425 10.812 12.5 C11.344 18.757 11.491 24.172 7.812 29.5 C3.844 34.112 0.208 37.015 -5.922 37.891 C-12.678 38.268 -17.02 37.295 -22.41 33.152 C-27.091 28.801 -28.306 23.945 -28.562 17.75 C-28.489 12.202 -26.86 8.621 -23.188 4.5 C-16.376 -1.492 -8.54 -3.728 0 0 Z M-22.062 10.688 C-23.668 14.701 -23.865 18.237 -23.188 22.5 C-20.984 26.825 -18.431 30.102 -14.188 32.5 C-9.129 33.33 -5.339 33.086 -0.75 30.75 C3.569 26.958 5.565 24.073 6.125 18.25 C5.669 12.776 3.825 9.39 -0.25 5.562 C-8.698 2.507 -16.156 3.797 -22.062 10.688 Z " fill="#83B93C" transform="translate(64.1875,316.5)"/&gt;
+&lt;path d="M0 0 C5.19 2.98 8.812 7.874 10.688 13.5 C11.766 20.174 10.142 24.734 6.477 30.328 C2.965 34.592 -1.752 37 -7.258 37.773 C-13.682 38.073 -18.212 36.425 -23.312 32.5 C-28.157 27.161 -28.732 21.525 -28.648 14.578 C-28.038 8.989 -25.636 5.65 -21.586 1.902 C-15.139 -2.86 -7.301 -3.113 0 0 Z M-20.625 8.5 C-23.663 12.26 -24.083 15.382 -23.766 20.137 C-22.813 25.105 -20.259 27.701 -16.5 30.875 C-12.692 32.816 -10.538 33.028 -6.312 32.5 C-1.533 30.779 2.468 28.185 4.688 23.5 C5.598 18.181 5.34 13.905 3.062 9 C-0.609 5.136 -3.557 3.654 -8.875 3.188 C-14.067 3.659 -16.936 4.837 -20.625 8.5 Z " fill="#84BA3D" transform="translate(198.3125,474.5)"/&gt;
+&lt;path d="M0 0 C4.575 3.405 8.861 7.521 10.688 13 C11.429 19.843 10.778 25.349 6.688 31 C2.313 35.71 -2.247 38.036 -8.625 38.375 C-14.238 38.226 -18.761 36.422 -22.852 32.539 C-27.764 26.879 -28.889 22.498 -28.754 15.113 C-27.932 9.313 -24.966 5.491 -20.777 1.559 C-14.829 -2.636 -6.67 -2.014 0 0 Z M-21.312 10 C-23.536 13.801 -23.687 16.583 -23.312 21 C-22.051 25.573 -20.493 28.256 -16.688 31 C-12.071 33.585 -8.317 33.39 -3.312 32 C0.51 30.556 2.064 28.726 4 25.25 C5.752 21.345 6.325 18.306 5.688 14 C3.251 9.221 0.528 6.331 -4.312 4 C-11.686 2.586 -16.578 4.136 -21.312 10 Z " fill="#83B93C" transform="translate(64.3125,159)"/&gt;
+&lt;path d="M0 0 C5.618 2.629 9.185 6.537 11.57 12.281 C12.255 18.666 12.507 24.948 8.57 30.281 C3.527 35.554 -0.896 37.81 -8.18 38.781 C-13.799 38.598 -18.201 35.806 -22.43 32.281 C-26.386 27.555 -28.253 22.652 -27.844 16.477 C-26.46 9.14 -22.394 4.527 -16.43 0.281 C-11.744 -2.062 -4.916 -1.454 0 0 Z M-20.059 10.059 C-22.734 14.395 -22.222 19.392 -21.43 24.281 C-19.397 28.218 -16.732 30.532 -12.93 32.719 C-7.906 33.849 -4.739 33.718 -0.242 31.156 C3.402 28.662 5.241 26.601 6.57 22.281 C7.243 17.549 7.036 14.249 4.945 9.906 C1.141 5.701 -2.323 4.136 -7.93 3.844 C-13.236 4.031 -16.491 6.166 -20.059 10.059 Z " fill="#84B93D" transform="translate(330.4296875,158.71875)"/&gt;
+&lt;path d="M0 0 C4.851 4.64 7.125 8.366 7.375 15.188 C7.321 21.021 5.784 24.615 2 29 C-3.314 34.048 -8.21 35.534 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.646 -5.514 -6.274 -4.534 0 0 Z M-25.375 7.75 C-27.324 11.648 -27.794 14.767 -27 19 C-25.303 23.951 -22.542 27.032 -17.855 29.34 C-14.082 30.683 -10.838 30.744 -7.109 29.234 C-2.872 26.991 -0.018 24.684 1.688 20.188 C2.375 15.377 2.603 12.121 0.25 7.75 C-2.614 4.25 -4.716 2.428 -9 1 C-16.553 0.381 -20.272 1.842 -25.375 7.75 Z " fill="#82B839" transform="translate(469,477)"/&gt;
+&lt;path d="M0 0 C6.072 2.765 10.156 7.114 12.746 13.312 C13.718 19.9 13.185 25.151 9.242 30.59 C5.299 35.13 1.734 37.929 -4.367 38.516 C-11.241 38.662 -16.398 37.256 -21.566 32.5 C-26.089 27.567 -26.723 22.278 -26.566 15.773 C-25.9 10.525 -23.198 6.944 -19.254 3.5 C-13.136 -0.961 -7.431 -2.267 0 0 Z M-18.566 9.875 C-21.43 14.011 -21.763 17.351 -21.254 22.312 C-19.3 27.66 -16.342 30.769 -11.254 33.312 C-5.647 33.686 -2.086 33.497 2.746 30.312 C6.124 26.661 7.579 24.054 8.059 19.062 C7.683 14.557 6.65 11.764 3.746 8.312 C0.398 5.494 -2.473 4.408 -6.816 3.875 C-11.981 4.532 -15.07 6 -18.566 9.875 Z " fill="#82B839" transform="translate(62.25390625,0.6875)"/&gt;
+&lt;path d="M0 0 C3.581 3.4 6.61 7.333 7.336 12.297 C7.445 19.145 6.336 24.408 1.574 29.535 C-3.727 34.234 -8.497 35.528 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.623 -5.522 -6.316 -4.495 0 0 Z M-25.375 7.75 C-27.377 11.754 -27.719 14.614 -27 19 C-25.283 23.7 -23.134 26.21 -19 29 C-14.746 30.418 -11.109 30.898 -6.871 29.094 C-2.331 26.485 0.383 24.153 2 19 C2.71 14.513 2.395 11.748 0.25 7.688 C-2.631 4.247 -4.746 2.418 -9 1 C-16.553 0.381 -20.272 1.842 -25.375 7.75 Z " fill="#81B839" transform="translate(68,477)"/&gt;
+&lt;path d="M0 0 C6.077 2.768 10.145 7.114 12.746 13.312 C13.544 19.498 13.007 24.911 9.746 30.312 C4.49 35.881 0.614 38.395 -7.066 38.625 C-12.915 38.548 -16.489 37.062 -20.723 32.852 C-25.507 27.372 -26.771 23.304 -26.637 16.137 C-25.863 10.428 -22.815 6.76 -18.691 2.938 C-12.699 -1.057 -7.052 -2.151 0 0 Z M-19.129 10.375 C-21.454 14.379 -21.562 17.761 -21.254 22.312 C-19.265 27.65 -16.347 30.766 -11.254 33.312 C-5.647 33.686 -2.086 33.497 2.746 30.312 C6.834 25.893 8.131 22.448 8.02 16.371 C7.475 12.268 5.346 9.588 2.168 7.055 C-5.512 2.108 -13.057 3.695 -19.129 10.375 Z " fill="#81B839" transform="translate(463.25390625,0.6875)"/&gt;
+&lt;/svg&gt;
+</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/71de72f5-6c7a-4943-ab80-4d57482951ec_8ab734faad5266df';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(0,0)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.071 2.849 8.495 7 10.75 12.375 C11.554 18.611 10.891 23.852 7.75 29.375 C3.845 34.018 0.117 36.894 -5.984 37.766 C-12.591 38.135 -17.132 37.303 -22.402 33.199 C-26.974 28.685 -28.46 24.243 -28.812 17.875 C-28.58 12.283 -27.008 8.508 -23.25 4.375 C-16.392 -1.643 -8.537 -3.904 0 0 Z \" fill=\"#FDFDFC\" transform=\"translate(465.25,316.625)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.024 2.628 8.335 6.764 11.09 11.617 C12.711 17.953 12.481 22.716 9.34 28.555 C6.029 33.532 2.487 36.466 -3.223 38.305 C-8.562 39.298 -12.804 38.919 -17.535 36.18 C-21.945 33.037 -25.481 29.531 -27.223 24.305 C-27.904 17.996 -28.454 12.078 -24.598 6.742 C-22.906 4.895 -22.906 4.895 -21.223 3.305 C-20.377 2.48 -19.531 1.655 -18.66 0.805 C-12.825 -1.741 -6.109 -1.911 0 0 Z \" fill=\"#FCFDFB\" transform=\"translate(197.22265625,158.6953125)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C6.202 3.347 10.018 7.249 12.301 13.973 C13.612 20.138 11.614 25.753 8.301 30.973 C4.498 35.104 1.158 37.664 -4.555 38.281 C-11.332 38.543 -15.97 38.416 -21.109 33.723 C-26.617 27.66 -27.361 23.132 -27.082 15 C-26.391 9.532 -23.653 6.715 -19.699 3.223 C-13.437 -1.474 -7.539 -2.869 0 0 Z \" fill=\"#FDFDFC\" transform=\"translate(196.69921875,316.02734375)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.98 2.066 9.705 5.722 12.812 11.188 C14.519 16.668 15.316 21.842 13.051 27.277 C9.72 32.92 5.456 37.239 -1 39 C-7.511 39.825 -12.618 38.831 -18 35 C-21.585 31.597 -24.657 27.657 -25.301 22.668 C-25.334 15.672 -24.341 10.71 -19.625 5.25 C-13.205 -0.253 -8.291 -0.822 0 0 Z \" fill=\"#FDFEFC\" transform=\"translate(462,158)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.575 3.405 8.861 7.521 10.688 13 C11.429 19.843 10.778 25.349 6.688 31 C2.313 35.71 -2.247 38.036 -8.625 38.375 C-14.238 38.226 -18.761 36.422 -22.852 32.539 C-27.764 26.879 -28.889 22.498 -28.754 15.113 C-27.932 9.313 -24.966 5.491 -20.777 1.559 C-14.829 -2.636 -6.67 -2.014 0 0 Z \" fill=\"#FCFDFB\" transform=\"translate(64.3125,159)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.24 2.175 9.91 5.69 12.41 10.887 C14.13 17.049 13.988 23.658 11.312 29.5 C8.436 34.383 4.48 37.505 -1 39 C-8.296 39.785 -13.435 38.238 -19.688 34.312 C-23.906 30.094 -26.199 25.504 -26.5 19.5 C-26.216 14.016 -24.332 9.457 -20.539 5.461 C-14.108 -0.121 -8.37 -1.187 0 0 Z \" fill=\"#FDFDFB\" transform=\"translate(329,473)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.025 2.794 8.275 7.425 10.812 12.5 C11.344 18.757 11.491 24.172 7.812 29.5 C3.844 34.112 0.208 37.015 -5.922 37.891 C-12.678 38.268 -17.02 37.295 -22.41 33.152 C-27.091 28.801 -28.306 23.945 -28.562 17.75 C-28.489 12.202 -26.86 8.621 -23.188 4.5 C-16.376 -1.492 -8.54 -3.728 0 0 Z \" fill=\"#FCFDFB\" transform=\"translate(64.1875,316.5)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.348 3.067 8.432 7.611 10.625 13.312 C11.621 19.769 10.404 24.987 6.625 30.312 C2.836 34.402 -1.436 36.849 -6.953 37.719 C-13.284 37.941 -17.426 37.037 -22.492 33.133 C-27.307 28.478 -28.604 23.935 -28.938 17.312 C-28.725 11.513 -27.325 7.581 -23.375 3.312 C-16.391 -2.135 -8.253 -3.84 0 0 Z \" fill=\"#FDFDFB\" transform=\"translate(198.375,1.6875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.71 2.628 8.4 6.613 10.812 11.438 C11.496 18.726 11.625 25.569 6.812 31.438 C2.313 35.87 -1.925 37.829 -8.25 38.125 C-15.435 37.741 -19.703 35.053 -24.562 29.938 C-28.084 24.519 -29.022 19.833 -28.188 13.438 C-26.268 6.757 -22.054 2.919 -16.188 -0.562 C-10.712 -2.388 -5.31 -2.39 0 0 Z \" fill=\"#FDFEFC\" transform=\"translate(331.1875,1.5625)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.851 4.64 7.125 8.366 7.375 15.188 C7.321 21.021 5.784 24.615 2 29 C-3.314 34.048 -8.21 35.534 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.646 -5.514 -6.274 -4.534 0 0 Z \" fill=\"#FCFDFA\" transform=\"translate(469,477)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.19 2.98 8.812 7.874 10.688 13.5 C11.766 20.174 10.142 24.734 6.477 30.328 C2.965 34.592 -1.752 37 -7.258 37.773 C-13.682 38.073 -18.212 36.425 -23.312 32.5 C-28.157 27.161 -28.732 21.525 -28.648 14.578 C-28.038 8.989 -25.636 5.65 -21.586 1.902 C-15.139 -2.86 -7.301 -3.113 0 0 Z \" fill=\"#FDFDFC\" transform=\"translate(198.3125,474.5)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.001 2.547 7.002 6.117 9.117 10.348 C9.816 17.394 10.153 23.867 5.711 29.691 C0.759 34.837 -3.283 36.655 -10.508 36.91 C-16.667 36.647 -19.936 35.369 -24.273 30.922 C-28.734 25.962 -30.504 21.423 -30.316 14.82 C-29.31 9.079 -26.24 4.284 -21.762 0.605 C-14.179 -4.047 -7.896 -3.811 0 0 Z \" fill=\"#FDFEFC\" transform=\"translate(332.8828125,317.65234375)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.618 2.629 9.185 6.537 11.57 12.281 C12.255 18.666 12.507 24.948 8.57 30.281 C3.527 35.554 -0.896 37.81 -8.18 38.781 C-13.799 38.598 -18.201 35.806 -22.43 32.281 C-26.386 27.555 -28.253 22.652 -27.844 16.477 C-26.46 9.14 -22.394 4.527 -16.43 0.281 C-11.744 -2.062 -4.916 -1.454 0 0 Z \" fill=\"#FCFDFB\" transform=\"translate(330.4296875,158.71875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C6.072 2.765 10.156 7.114 12.746 13.312 C13.718 19.9 13.185 25.151 9.242 30.59 C5.299 35.13 1.734 37.929 -4.367 38.516 C-11.241 38.662 -16.398 37.256 -21.566 32.5 C-26.089 27.567 -26.723 22.278 -26.566 15.773 C-25.9 10.525 -23.198 6.944 -19.254 3.5 C-13.136 -0.961 -7.431 -2.267 0 0 Z \" fill=\"#FCFDFA\" transform=\"translate(62.25390625,0.6875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C6.077 2.768 10.145 7.114 12.746 13.312 C13.544 19.498 13.007 24.911 9.746 30.312 C4.49 35.881 0.614 38.395 -7.066 38.625 C-12.915 38.548 -16.489 37.062 -20.723 32.852 C-25.507 27.372 -26.771 23.304 -26.637 16.137 C-25.863 10.428 -22.815 6.76 -18.691 2.938 C-12.699 -1.057 -7.052 -2.151 0 0 Z \" fill=\"#FCFDFA\" transform=\"translate(463.25390625,0.6875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C3.581 3.4 6.61 7.333 7.336 12.297 C7.445 19.145 6.336 24.408 1.574 29.535 C-3.727 34.234 -8.497 35.528 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.623 -5.522 -6.316 -4.495 0 0 Z \" fill=\"#FCFDFA\" transform=\"translate(68,477)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.071 2.849 8.495 7 10.75 12.375 C11.554 18.611 10.891 23.852 7.75 29.375 C3.845 34.018 0.117 36.894 -5.984 37.766 C-12.591 38.135 -17.132 37.303 -22.402 33.199 C-26.974 28.685 -28.46 24.243 -28.812 17.875 C-28.58 12.283 -27.008 8.508 -23.25 4.375 C-16.392 -1.643 -8.537 -3.904 0 0 Z M-20.25 8.375 C-23.172 12.759 -23.81 16.153 -23.25 21.375 C-21.526 26.163 -18.903 30.092 -14.25 32.375 C-9.185 33.322 -5.41 32.966 -0.812 30.625 C3.506 26.833 5.503 23.948 6.062 18.125 C5.606 12.651 3.762 9.265 -0.312 5.438 C-7.324 2.902 -14.683 3.086 -20.25 8.375 Z \" fill=\"#84BA3D\" transform=\"translate(465.25,316.625)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C6.202 3.347 10.018 7.249 12.301 13.973 C13.612 20.138 11.614 25.753 8.301 30.973 C4.498 35.104 1.158 37.664 -4.555 38.281 C-11.332 38.543 -15.97 38.416 -21.109 33.723 C-26.617 27.66 -27.361 23.132 -27.082 15 C-26.391 9.532 -23.653 6.715 -19.699 3.223 C-13.437 -1.474 -7.539 -2.869 0 0 Z M-19.699 9.973 C-22.548 14.245 -22.316 17.958 -21.699 22.973 C-20.426 26.683 -18.463 29.296 -15.512 31.91 C-10.319 33.872 -5.605 33.62 -0.387 31.848 C3.041 29.456 4.527 27.792 6.301 23.973 C7.12 19.292 7.444 14.963 5.02 10.742 C2.232 7.428 0.135 5.165 -4.309 4.699 C-11.343 4.472 -14.955 4.604 -19.699 9.973 Z \" fill=\"#85BA3E\" transform=\"translate(196.69921875,316.02734375)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.001 2.547 7.002 6.117 9.117 10.348 C9.816 17.394 10.153 23.867 5.711 29.691 C0.759 34.837 -3.283 36.655 -10.508 36.91 C-16.667 36.647 -19.936 35.369 -24.273 30.922 C-28.734 25.962 -30.504 21.423 -30.316 14.82 C-29.31 9.079 -26.24 4.284 -21.762 0.605 C-14.179 -4.047 -7.896 -3.811 0 0 Z M-22.883 9.348 C-24.857 13.297 -24.321 18.044 -23.883 22.348 C-21.747 26.778 -19.479 29.509 -14.883 31.348 C-10.254 32.054 -6.224 31.858 -2.008 29.723 C1.906 26.748 3.695 24.322 4.395 19.395 C4.619 14.684 3.824 11.318 1.117 7.348 C-2.479 3.931 -5.485 3.014 -10.32 2.723 C-16.077 2.911 -19.268 4.96 -22.883 9.348 Z \" fill=\"#84BA3E\" transform=\"translate(332.8828125,317.65234375)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.98 2.066 9.705 5.722 12.812 11.188 C14.519 16.668 15.316 21.842 13.051 27.277 C9.72 32.92 5.456 37.239 -1 39 C-7.511 39.825 -12.618 38.831 -18 35 C-21.585 31.597 -24.657 27.657 -25.301 22.668 C-25.334 15.672 -24.341 10.71 -19.625 5.25 C-13.205 -0.253 -8.291 -0.822 0 0 Z M-18 11 C-20.308 14.895 -20.672 18.554 -20 23 C-18.681 26.593 -16.74 29.305 -13.938 31.938 C-8.056 34.065 -2.201 33.983 3.5 31.438 C7.47 27.567 8.768 23.886 9.438 18.438 C8.748 13.017 6.352 10.224 2.375 6.625 C-5.608 2.781 -12.424 4.093 -18 11 Z \" fill=\"#84BA3D\" transform=\"translate(462,158)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.71 2.628 8.4 6.613 10.812 11.438 C11.496 18.726 11.625 25.569 6.812 31.438 C2.313 35.87 -1.925 37.829 -8.25 38.125 C-15.435 37.741 -19.703 35.053 -24.562 29.938 C-28.084 24.519 -29.022 19.833 -28.188 13.438 C-26.268 6.757 -22.054 2.919 -16.188 -0.562 C-10.712 -2.388 -5.31 -2.39 0 0 Z M-20.562 9.5 C-23.08 14.051 -22.911 18.357 -22.188 23.438 C-20.337 27.583 -18.864 29.026 -15 31.375 C-10.348 32.671 -6.807 32.926 -2.188 31.438 C1.675 29.024 4.357 26.803 5.812 22.438 C6.402 18.173 6.753 14.166 4.648 10.297 C0.78 5.575 -2.53 3.727 -8.625 3.062 C-13.931 3.621 -16.638 6.092 -20.562 9.5 Z \" fill=\"#84BA3D\" transform=\"translate(331.1875,1.5625)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.24 2.175 9.91 5.69 12.41 10.887 C14.13 17.049 13.988 23.658 11.312 29.5 C8.436 34.383 4.48 37.505 -1 39 C-8.296 39.785 -13.435 38.238 -19.688 34.312 C-23.906 30.094 -26.199 25.504 -26.5 19.5 C-26.216 14.016 -24.332 9.457 -20.539 5.461 C-14.108 -0.121 -8.37 -1.187 0 0 Z M-18 10 C-20.927 14.626 -20.865 19.718 -20 25 C-17.647 29.309 -14.526 32.116 -10 34 C-4.761 34.485 -1.432 33.856 3 31 C7.363 26.165 8.47 23.033 8.414 16.613 C7.72 12.234 5.354 9.745 2 7 C-5.104 2.7 -12.442 4.292 -18 10 Z \" fill=\"#84BA3D\" transform=\"translate(329,473)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.348 3.067 8.432 7.611 10.625 13.312 C11.621 19.769 10.404 24.987 6.625 30.312 C2.836 34.402 -1.436 36.849 -6.953 37.719 C-13.284 37.941 -17.426 37.037 -22.492 33.133 C-27.307 28.478 -28.604 23.935 -28.938 17.312 C-28.725 11.513 -27.325 7.581 -23.375 3.312 C-16.391 -2.135 -8.253 -3.84 0 0 Z M-21.75 9.438 C-24.153 13.689 -24.021 17.538 -23.375 22.312 C-21.424 27.037 -17.926 30.037 -13.375 32.312 C-7.917 32.741 -4.154 32.017 0.625 29.312 C4.1 25.749 4.951 22.717 5.25 17.875 C5.072 12.852 3.788 10.225 0.328 6.652 C-3.419 3.705 -6.52 2.861 -11.352 2.996 C-15.767 3.686 -18.539 6.564 -21.75 9.438 Z \" fill=\"#84BA3D\" transform=\"translate(198.375,1.6875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.024 2.628 8.335 6.764 11.09 11.617 C12.711 17.953 12.481 22.716 9.34 28.555 C6.029 33.532 2.487 36.466 -3.223 38.305 C-8.562 39.298 -12.804 38.919 -17.535 36.18 C-21.945 33.037 -25.481 29.531 -27.223 24.305 C-27.904 17.996 -28.454 12.078 -24.598 6.742 C-22.906 4.895 -22.906 4.895 -21.223 3.305 C-20.377 2.48 -19.531 1.655 -18.66 0.805 C-12.825 -1.741 -6.109 -1.911 0 0 Z M-20.223 9.305 C-22.822 13.516 -22.759 17.489 -22.223 22.305 C-20.547 26.98 -18.523 29.781 -14.223 32.305 C-9.73 33.517 -6.315 33.696 -1.91 32.117 C1.869 29.568 4.317 27.685 5.777 23.305 C6.651 15.578 6.651 15.578 3.59 8.742 C-1.043 4.727 -4.896 3.787 -10.938 3.918 C-14.77 4.566 -17.571 6.514 -20.223 9.305 Z \" fill=\"#84BA3E\" transform=\"translate(197.22265625,158.6953125)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.025 2.794 8.275 7.425 10.812 12.5 C11.344 18.757 11.491 24.172 7.812 29.5 C3.844 34.112 0.208 37.015 -5.922 37.891 C-12.678 38.268 -17.02 37.295 -22.41 33.152 C-27.091 28.801 -28.306 23.945 -28.562 17.75 C-28.489 12.202 -26.86 8.621 -23.188 4.5 C-16.376 -1.492 -8.54 -3.728 0 0 Z M-22.062 10.688 C-23.668 14.701 -23.865 18.237 -23.188 22.5 C-20.984 26.825 -18.431 30.102 -14.188 32.5 C-9.129 33.33 -5.339 33.086 -0.75 30.75 C3.569 26.958 5.565 24.073 6.125 18.25 C5.669 12.776 3.825 9.39 -0.25 5.562 C-8.698 2.507 -16.156 3.797 -22.062 10.688 Z \" fill=\"#83B93C\" transform=\"translate(64.1875,316.5)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.19 2.98 8.812 7.874 10.688 13.5 C11.766 20.174 10.142 24.734 6.477 30.328 C2.965 34.592 -1.752 37 -7.258 37.773 C-13.682 38.073 -18.212 36.425 -23.312 32.5 C-28.157 27.161 -28.732 21.525 -28.648 14.578 C-28.038 8.989 -25.636 5.65 -21.586 1.902 C-15.139 -2.86 -7.301 -3.113 0 0 Z M-20.625 8.5 C-23.663 12.26 -24.083 15.382 -23.766 20.137 C-22.813 25.105 -20.259 27.701 -16.5 30.875 C-12.692 32.816 -10.538 33.028 -6.312 32.5 C-1.533 30.779 2.468 28.185 4.688 23.5 C5.598 18.181 5.34 13.905 3.062 9 C-0.609 5.136 -3.557 3.654 -8.875 3.188 C-14.067 3.659 -16.936 4.837 -20.625 8.5 Z \" fill=\"#84BA3D\" transform=\"translate(198.3125,474.5)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.575 3.405 8.861 7.521 10.688 13 C11.429 19.843 10.778 25.349 6.688 31 C2.313 35.71 -2.247 38.036 -8.625 38.375 C-14.238 38.226 -18.761 36.422 -22.852 32.539 C-27.764 26.879 -28.889 22.498 -28.754 15.113 C-27.932 9.313 -24.966 5.491 -20.777 1.559 C-14.829 -2.636 -6.67 -2.014 0 0 Z M-21.312 10 C-23.536 13.801 -23.687 16.583 -23.312 21 C-22.051 25.573 -20.493 28.256 -16.688 31 C-12.071 33.585 -8.317 33.39 -3.312 32 C0.51 30.556 2.064 28.726 4 25.25 C5.752 21.345 6.325 18.306 5.688 14 C3.251 9.221 0.528 6.331 -4.312 4 C-11.686 2.586 -16.578 4.136 -21.312 10 Z \" fill=\"#83B93C\" transform=\"translate(64.3125,159)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.618 2.629 9.185 6.537 11.57 12.281 C12.255 18.666 12.507 24.948 8.57 30.281 C3.527 35.554 -0.896 37.81 -8.18 38.781 C-13.799 38.598 -18.201 35.806 -22.43 32.281 C-26.386 27.555 -28.253 22.652 -27.844 16.477 C-26.46 9.14 -22.394 4.527 -16.43 0.281 C-11.744 -2.062 -4.916 -1.454 0 0 Z M-20.059 10.059 C-22.734 14.395 -22.222 19.392 -21.43 24.281 C-19.397 28.218 -16.732 30.532 -12.93 32.719 C-7.906 33.849 -4.739 33.718 -0.242 31.156 C3.402 28.662 5.241 26.601 6.57 22.281 C7.243 17.549 7.036 14.249 4.945 9.906 C1.141 5.701 -2.323 4.136 -7.93 3.844 C-13.236 4.031 -16.491 6.166 -20.059 10.059 Z \" fill=\"#84B93D\" transform=\"translate(330.4296875,158.71875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.851 4.64 7.125 8.366 7.375 15.188 C7.321 21.021 5.784 24.615 2 29 C-3.314 34.048 -8.21 35.534 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.646 -5.514 -6.274 -4.534 0 0 Z M-25.375 7.75 C-27.324 11.648 -27.794 14.767 -27 19 C-25.303 23.951 -22.542 27.032 -17.855 29.34 C-14.082 30.683 -10.838 30.744 -7.109 29.234 C-2.872 26.991 -0.018 24.684 1.688 20.188 C2.375 15.377 2.603 12.121 0.25 7.75 C-2.614 4.25 -4.716 2.428 -9 1 C-16.553 0.381 -20.272 1.842 -25.375 7.75 Z \" fill=\"#82B839\" transform=\"translate(469,477)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C6.072 2.765 10.156 7.114 12.746 13.312 C13.718 19.9 13.185 25.151 9.242 30.59 C5.299 35.13 1.734 37.929 -4.367 38.516 C-11.241 38.662 -16.398 37.256 -21.566 32.5 C-26.089 27.567 -26.723 22.278 -26.566 15.773 C-25.9 10.525 -23.198 6.944 -19.254 3.5 C-13.136 -0.961 -7.431 -2.267 0 0 Z M-18.566 9.875 C-21.43 14.011 -21.763 17.351 -21.254 22.312 C-19.3 27.66 -16.342 30.769 -11.254 33.312 C-5.647 33.686 -2.086 33.497 2.746 30.312 C6.124 26.661 7.579 24.054 8.059 19.062 C7.683 14.557 6.65 11.764 3.746 8.312 C0.398 5.494 -2.473 4.408 -6.816 3.875 C-11.981 4.532 -15.07 6 -18.566 9.875 Z \" fill=\"#82B839\" transform=\"translate(62.25390625,0.6875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C3.581 3.4 6.61 7.333 7.336 12.297 C7.445 19.145 6.336 24.408 1.574 29.535 C-3.727 34.234 -8.497 35.528 -15.434 35.383 C-20.942 34.561 -24.68 31.424 -28.375 27.438 C-32.286 21.571 -32.622 16.996 -32 10 C-30.223 4.225 -25.872 0.394 -21 -3 C-13.623 -5.522 -6.316 -4.495 0 0 Z M-25.375 7.75 C-27.377 11.754 -27.719 14.614 -27 19 C-25.283 23.7 -23.134 26.21 -19 29 C-14.746 30.418 -11.109 30.898 -6.871 29.094 C-2.331 26.485 0.383 24.153 2 19 C2.71 14.513 2.395 11.748 0.25 7.688 C-2.631 4.247 -4.746 2.418 -9 1 C-16.553 0.381 -20.272 1.842 -25.375 7.75 Z \" fill=\"#81B839\" transform=\"translate(68,477)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C6.077 2.768 10.145 7.114 12.746 13.312 C13.544 19.498 13.007 24.911 9.746 30.312 C4.49 35.881 0.614 38.395 -7.066 38.625 C-12.915 38.548 -16.489 37.062 -20.723 32.852 C-25.507 27.372 -26.771 23.304 -26.637 16.137 C-25.863 10.428 -22.815 6.76 -18.691 2.938 C-12.699 -1.057 -7.052 -2.151 0 0 Z M-19.129 10.375 C-21.454 14.379 -21.562 17.761 -21.254 22.312 C-19.265 27.65 -16.347 30.766 -11.254 33.312 C-5.647 33.686 -2.086 33.497 2.746 30.312 C6.834 25.893 8.131 22.448 8.02 16.371 C7.475 12.268 5.346 9.588 2.168 7.055 C-5.512 2.108 -13.057 3.695 -19.129 10.375 Z \" fill=\"#81B839\" transform=\"translate(463.25390625,0.6875)\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>eaa659f0-83cd-4be3-a1b4-551dcacad485_341b4900fcd05161 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>smiling person writing on yellow desk</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: complex | ID: eaa659f0-83cd-4be3-a1b4-551dcacad485_341b4900fcd05161 | 45 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.973</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.973</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.036</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.122</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.458</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.636</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/eaa659f0-83cd-4be3-a1b4-551dcacad485_341b4900fcd05161/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button><button class="view-btn" onclick="showElem(39)" id="btn-39">E39</button><button class="view-btn" onclick="showElem(40)" id="btn-40">E40</button><button class="view-btn" onclick="showElem(41)" id="btn-41">E41</button><button class="view-btn" onclick="showElem(42)" id="btn-42">E42</button><button class="view-btn" onclick="showElem(43)" id="btn-43">E43</button><button class="view-btn" onclick="showElem(44)" id="btn-44">E44</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">smiling person writing</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(39)">39</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(40)">40</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(42)">42</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(43)">43</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(44)">44</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">yellow desk</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(41)">41</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.519</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.073</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">yellow desk</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.998</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.631</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.217</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.119</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="39"
+            onmouseenter="showElem(39)" onmouseleave="showFull()"
+            onclick="toggleElem(39)">
+            <td>39</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="40"
+            onmouseenter="showElem(40)" onmouseleave="showFull()"
+            onclick="toggleElem(40)">
+            <td>40</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="41"
+            onmouseenter="showElem(41)" onmouseleave="showFull()"
+            onclick="toggleElem(41)">
+            <td>41</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">yellow desk</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.839</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:15px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.071</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.369</span></div></td>
+        </tr><tr class="elem-row" data-idx="42"
+            onmouseenter="showElem(42)" onmouseleave="showFull()"
+            onclick="toggleElem(42)">
+            <td>42</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="43"
+            onmouseenter="showElem(43)" onmouseleave="showFull()"
+            onclick="toggleElem(43)">
+            <td>43</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="44"
+            onmouseenter="showElem(44)" onmouseleave="showFull()"
+            onclick="toggleElem(44)">
+            <td>44</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">smiling person writi</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling pers</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow desk</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="199.346" height="255.572" style="fill:#000" viewBox="511.1 -25.7 390.1 500"&gt;&lt;path d="M512.362 472.978V86.374h.917v-.917h125.376l.075-1.203c1.008-15.912 7.672-31.015 18.767-42.526l.976-1.012-1.096-.88c-3.526-2.831-5.575-5.455-4.904-9.786.491-3.138 2.787-5.967 6.301-7.759l1.121-.572-.55-1.132c-2.101-4.328-3.166-8.926-3.166-13.667 0-17.301 14.073-31.375 31.374-31.375S718.927-10.38 718.927 6.92l-.018.351-.02 1.384 1.383-.084c1.137-.07 2.257-.278 3.338-.48 1.34-.25 2.722-.509 4.089-.509 1.247 0 2.371.218 3.439.667 5.552 2.335 8.991 9.552 7.667 16.085a8.9 8.9 0 0 1-1.175 2.95l-.715 1.159 1.198.645c20.684 11.146 33.917 31.769 35.4 55.167l.075 1.203h125.376v.917h.917v386.603z" style="fill:#fff"/&gt;&lt;path d="M652.114 29.995c.794-5.089 6.157-8.803 10.996-9.483 5.821-.816 10.023.679 15.29-2.523 4.862-2.955 7.583-7.609 11.836-11.301 4.057-3.521 8.368-5.771 13.839-5.427 5.632.356 7.816 4.781 12.533 6.485 4.849 1.753 9.527-2.001 14.67.163 5.957 2.505 9.148 10.266 7.886 16.498-.847 4.187-4.093 6.637-7.886 8.031l-71.828 9.478c-3.997-3.109-8.266-5.953-7.336-11.921m81.517 148.985v9.288c0 14.969-.039 38.557-27.509 38.557-27.471 0-27.509-23.588-27.509-38.557v-9.288c-96.12 11.688-144.828 82.05-143.607 94.931.157 1.649 1.187 3.792 2.837 6.266 6.879 10.311 24.949 26.582 39.73 39.067l54.114-17.58s19.132-7.188 34.612-11.596l-42.067-42.987-3.762-3.844a3.668 3.668 0 0 1 5.243-5.129l48.771 49.838c3.787-.857 6.937-1.341 8.91-1.212 8.293.541 23.553 21.378 25.121 25.791.992 2.792-2.305 4.471-6.328 3.731l1.51 1.543.001.001.392.4 6.068 11.422.028.051-.058-.033-11.281-6.31-3.795-3.878c.432.937.691 1.775.659 2.423-.16 3.255-3.483 5.405-8.163 3.086l.004.004s-.834 6.45-10.144 4.33c0 0 1.324 4.169-5.88 6.248-10.09 2.914-26.862 5.153-31.613 7.336-1.815.835-14.05 8.072-30.448 16.394H716.62v13.762l-5.518 8.163h55.058c1.087-.193 2.038-.356 2.775-.479 5.641-.941 25.422-3.364 33.759-3.398 1.526-.007 5.257-1.016 10.323-2.655v-37.781s5.358-4.17 12.96-10.406c15.52-12.731 40.415-34.103 48.572-46.534 1.557-2.373 2.534-4.436 2.686-6.032 1.226-12.883-47.484-83.246-143.604-94.933m-56.474 122.183-7.771-.044c3.204.519 6.993 1.203 9.575 1.886z" style="fill:#d6525d"/&gt;&lt;path d="M900.25 315.164v86.705c-31.353 12.824-73.232 19.56-77.295 20.838 0 0-10.004 5.284-23.39 5.284-13.404 0-20.15.739-26.033 4.246-18.352 10.919-23.091 4.878-21.118.688 1.163-2.502 10.815-7.961 18.44-11.977-5.107 1.726-16.803 7.292-24.905 9.722-8.524 2.571-15.605 3.892-18.829.07-4.385-4.368 6.71-8.172 9.599-9.353 6.006-2.448 11.836-4.721 17.507-6.921.035-.018.053-.018.053-.018s-.018 0-.07.018c-1.003.194-13.562 2.747-18.072 3.47-4.686.739-12.399 1.163-14.813-2.448-2.589-3.259 2.907-5.249 6.676-6.323-3.857-.176-6.71-1.075-8.084-3.312-3.169-4.244 6.712-6.023 9.425-6.674 6.839-1.632 13.76-3.164 20.687-4.686-3.963 0-8.392-4.378-6.631-7.02 1.915-2.297 15.53-4.991 22.764-6.274 1.087-.193 2.038-.356 2.775-.479 5.641-.941 25.422-3.364 33.759-3.398 1.526-.007 5.257-1.016 10.323-2.655 10.573-3.422 26.984-9.598 41.469-15.207l-28.509-32.98c15.52-12.731 40.415-34.103 48.572-46.534 5.35 7.23 15.884 21.534 25.7 35.218m-216.855-28.432c-1.973-.128-5.124.355-8.91 1.212-2.5.566-5.276 1.295-8.185 2.123-15.48 4.408-34.612 11.596-34.612 11.596l-54.114 17.58c-14.781-12.485-32.852-28.756-39.73-39.067-10.332 13.323-20.999 30.353-25.109 37.063l-.216-.103c-.172.287-.348.605-.523.91v63.398c3.084 2.031 6.907 3.511 11.649 4.232 9.415 1.431 21.687-.758 34.724-4.787 17.316-5.35 35.978-13.945 51.099-21.619 16.399-8.321 28.633-15.559 30.448-16.394 4.752-2.182 21.523-4.422 31.613-7.336 7.204-2.08 5.88-6.248 5.88-6.248 9.309 2.12 10.144-4.33 10.144-4.33l-.004-.004c4.68 2.318 8.003.169 8.163-3.086.032-.649-.227-1.487-.659-2.423-2.441-5.299-11.155-14.203-13.536-15.56-.5-.285-1.424-.585-2.557-.885-2.581-.683-6.37-1.368-9.575-1.886l7.771.044 7.949.045s4.416 4.92 10.039 11.055c2.13 2.323 4.708 3.562 7.043 3.992 4.023.74 7.32-.939 6.328-3.731-1.566-4.413-16.827-25.25-25.12-25.791m-52.642-169.41a29 29 0 0 1-.416-4.823c.004-11.867 11.031-16.964 18.917-13.745.302-4.616.934-9.207 1.946-13.661 5.183-22.816 20.536-41.999 54.921-41.999s49.738 19.183 54.921 41.999c1.012 4.455 1.644 9.045 1.946 13.661 7.886-3.219 18.913 1.878 18.913 13.745 0 1.607-.147 3.223-.416 4.823-1.933 11.492-10.398 22.117-19.596 21.998-3.285 16.212-14.78 29.446-28.259 37.415v11.533c0 14.969-.039 38.557-27.509 38.557-27.471 0-27.509-23.588-27.509-38.557v-11.531c-13.48-7.969-24.977-21.203-28.263-37.417-9.198.119-17.663-10.506-19.596-21.998m52.822 30.056s.315 17.874 22.323 17.874 22.77-17.874 22.77-17.874-7.492 4.524-22.546 4.524-22.547-4.524-22.547-4.524" style="fill:#e8b099"/&gt;&lt;path d="M900.25 85.092v32.23H781.486c.269-1.6.416-3.216.416-4.823 0-11.867-11.027-16.964-18.913-13.745-.302-4.616-.934-9.207-1.946-13.661zm-269.912 27.406c.004-11.867 11.031-16.964 18.917-13.745.302-4.616.934-9.207 1.946-13.661H511.995v32.23h118.758a29 29 0 0 1-.415-4.824m169.226 315.493c-13.404 0-20.15.739-26.033 4.246-18.352 10.919-23.091 4.878-21.118.688 1.163-2.502 10.815-7.961 18.44-11.977-5.107 1.726-16.803 7.292-24.905 9.722-8.524 2.571-15.605 3.892-18.829.07-4.385-4.368 6.71-8.172 9.599-9.353 6.006-2.448 11.836-4.721 17.507-6.921.035-.018.053-.018.053-.018s-.018 0-.07.018c-1.003.194-13.562 2.747-18.072 3.47-4.686.739-12.399 1.163-14.813-2.448-2.589-3.259 2.907-5.249 6.676-6.323-3.857-.176-6.71-1.075-8.084-3.312-3.169-4.244 6.712-6.023 9.425-6.674 6.839-1.632 13.76-3.164 20.687-4.686-3.963 0-8.392-4.378-6.631-7.02 1.915-2.297 15.53-4.991 22.764-6.274h-55.058l-30.605 45.271H552.955v-13.762l21.508-31.815h-16.094c-13.037 4.028-25.309 6.217-34.724 4.787-4.742-.721-8.565-2.201-11.649-4.232v91.9H900.25v-71.475c-31.353 12.824-73.232 19.56-77.295 20.838 0-.003-10.005 5.28-23.391 5.28M666.3 290.068c2.909-.828 5.686-1.558 8.185-2.123l-48.771-49.838a3.668 3.668 0 0 0-5.243 5.129l3.762 3.844zm15.217 13.822c2.381 1.357 11.095 10.261 13.536 15.56l3.795 3.878 11.281 6.31.058.033-.028-.051-6.068-11.422-.392-.4-.001-.001-1.51-1.543c-2.335-.429-4.914-1.669-7.043-3.992a1599 1599 0 0 1-10.039-11.055l-7.949-.045 1.803 1.843c1.133.3 2.057.6 2.557.885" style="fill:#f4b331"/&gt;&lt;path d="M694.322 373.547H593.316v-1.834h101.006zm-9.03 11.524H584.286v1.834h101.006zm-110.037 15.193h101.006v-1.834H575.255zm108.793-253.673c.073.044 7.501 4.392 22.073 4.392s22-4.348 22.073-4.394l1.46-.875-.072 1.7c-.007.189-1.062 18.754-23.685 18.754-22.647 0-23.234-18.587-23.238-18.776l-.029-1.652zm.604 2.355c.658 4.24 4.026 15.389 21.246 15.389 17.234 0 20.887-11.097 21.653-15.37-2.965 1.335-10.065 3.853-21.43 3.853-11.418 0-18.53-2.542-21.469-3.872m30.526-9.239c1.306-2.001 1.533-4.447.609-6.549-1.508-3.424-6.804-5.205-8.746-5.753v-7.614h-1.834v9.05l.71.165c1.871.435 6.989 2.162 8.19 4.889.673 1.531.499 3.329-.466 4.809-1.02 1.563-2.729 2.459-4.686 2.459h-7.719v1.834h7.719c2.588 0 4.856-1.201 6.223-3.29m.508-35.742c2.408 1.487 21.133-5.781 37.566.741v-6.294s-13.419-10.331-30.588-5.144c-6.874 2.074-9.386 9.21-6.978 10.697m18.973 2.874c-8.81 0-15.977 5.643-15.977 12.581h1.834c0-3.765 2.567-7.079 6.435-8.999l.002 3.193c0 3.695 3.398 6.692 7.593 6.692 4.192 0 7.593-2.997 7.593-6.692v-3.298c3.995 1.901 6.664 5.267 6.664 9.105h1.834c0-6.939-7.167-12.582-15.978-12.582m-64.783 3.582.002 3.193c0 3.695 3.398 6.692 7.593 6.692 4.192 0 7.593-2.997 7.593-6.692v-3.298c3.995 1.901 6.664 5.267 6.664 9.105h1.834c0-6.938-7.167-12.581-15.977-12.581s-15.977 5.643-15.977 12.581h1.834c-.002-3.767 2.565-7.08 6.434-9m184.622-5.713a3.5 3.5 0 1 0 .001-7 3.5 3.5 0 0 0-.001 7m14.338 0a3.5 3.5 0 1 0 .001-7 3.5 3.5 0 0 0-.001 7m14.336 0a3.5 3.5 0 1 0 .001-7 3.5 3.5 0 0 0-.001 7m17.995-19.618v389.17H511.078V85.09h.917v-.917h125.454c1.063-16.796 8.148-31.948 19.124-43.335-3.304-2.653-6.192-5.681-5.367-10.984.612-3.923 3.562-6.96 6.984-8.706-2.09-4.305-3.296-9.12-3.296-14.227 0-18.037 14.622-32.659 32.659-32.659s32.659 14.622 32.659 32.659c0 .125-.017.245-.019.369 1.039-.064 2.095-.258 3.182-.461 2.621-.49 5.331-.994 8.26.237 6.085 2.56 9.867 10.422 8.429 17.525a10.3 10.3 0 0 1-1.341 3.367c20.346 10.964 34.529 31.872 36.07 56.215H900.25v.917zm-243.3-45.57c12.422-12.218 29.454-19.764 48.255-19.764a68.5 68.5 0 0 1 30.956 7.359 8.4 8.4 0 0 0 1.187-2.888c1.115-5.509-1.568-13.041-7.341-15.471-2.423-1.02-4.748-.583-7.213-.125-2.386.444-4.853.904-7.413-.022-2.067-.746-3.65-1.961-5.181-3.134-2.085-1.597-4.053-3.107-7.099-3.299-4.631-.303-8.695 1.311-13.179 5.203-1.638 1.421-3.077 3.03-4.471 4.585-2.18 2.434-4.434 4.95-7.49 6.808-3.752 2.28-7.004 2.314-10.446 2.351-1.641.018-3.338.037-5.192.295-4.451.623-9.491 4.055-10.219 8.717-.689 4.421 1.712 6.893 4.846 9.385m-15.611 59.386c-5.649.93-10.997 5.62-10.997 13.591 0 13.074 9.382 25.904 18.941 25.904h.75l.303.734c5.362 26.469 33.222 44.915 54.87 44.915s49.509-18.446 54.87-44.915l.152-.745.759.009c9.702 0 19.084-12.832 19.084-25.904 0-6.88-3.987-11.312-8.71-12.998a56 56 0 0 1-.749 7.686c2.443 1.309 4.339 3.891 4.339 7.956h-1.834c0-2.979-1.206-4.95-2.872-6.06-3.576 16.983-14.507 23.674-17.911 21.051-4.913-3.789 14.798-35.641-7.006-48.937-13.443-8.198-26.946-23.841-26.946-23.841 1.937 6.419 18.235 23.841 18.235 23.841h-16.047c-11.007-5.879-17.314-13.953-20.931-21.426-2.792 6.007-7.861 12.058-16.98 15.924-9.715 4.12-15.674 11.555-19.476 19.747 5.434-2.577 14.719-5.422 25.48-2.171 6.874 2.074 9.386 9.21 6.978 10.697-2.316 1.431-19.728-5.204-35.679.092-4.456 15.021-3.736 29.665-6.79 29.403-4.014-.344-10.712-7.481-11.795-25.019-2.269.875-4.084 3.033-4.084 6.698h-1.834c0-4.865 2.706-7.616 5.829-8.578a91 91 0 0 1 .051-7.654m234.066 174.919c.446-4.686-6.279-17.58-19.621-32.25-15.263-16.78-55.407-53.152-122.153-61.56v8.253c0 14.763 0 39.474-28.426 39.474s-28.426-24.711-28.426-39.474v-8.253c-66.748 8.406-106.894 44.779-122.157 61.56-13.34 14.67-20.065 27.564-19.621 32.25.732 7.705 21.88 27.547 41.804 44.406l20.585-6.688V285.81h1.834v25.138l31.261-10.156c1.079-.407 18.362-6.873 33.168-11.18l-.662-.677-40.971-41.867.001-.001-3.12-3.189a4.56 4.56 0 0 1-1.308-3.255 4.56 4.56 0 0 1 1.377-3.228c1.751-1.713 4.772-1.68 6.483.072l3.12 3.188.001-.001 3.349 3.425 41.947 42.864c3.657-.805 6.706-1.252 8.666-1.126 8.913.581 24.27 21.74 25.925 26.4.602 1.693.013 3.274-1.575 4.229-.897.541-2.053.816-3.322.871l.024.044.398.408 6.12 11.522 1.531 2.801-2.984-1.724-11.375-6.397-.39-.398-.003-.002-1.218-1.244c-.233 1.94-1.406 3.482-3.219 4.159-.473.178-1.196.363-2.136.363-.854 0-1.896-.17-3.086-.625a6.5 6.5 0 0 1-2.362 3.046c-1.308.913-2.949 1.372-4.904 1.372-.77 0-1.606-.097-2.471-.24a4.8 4.8 0 0 1-.576 1.976c-.966 1.806-3 3.169-6.046 4.048-4.704 1.359-10.708 2.544-16.515 3.69-6.435 1.269-12.515 2.47-14.969 3.598-.477.22-2.006 1.053-4.124 2.204a803 803 0 0 1-23.75 12.438h104.195l.917.917v17.43l-.158.514-2.07 3.063h50.76c.999-.176 1.925-.334 2.716-.466 5.797-.967 25.602-3.374 33.906-3.409 1.375-.006 4.74-.903 9.41-2.4v-37.567l.002-.001v-50.625h1.834v49.193c21.981-17.22 61.38-50.615 62.384-61.18m-62.385 63.505v36.074c9.838-3.244 24.453-8.699 38.851-14.261l-26.29-31.89a722 722 0 0 1-12.561 10.077m-134.356 74.46h.429l34.883-51.602H608.768c-10.012 4.95-19.277 9.195-27.838 12.775l-26.247 38.827zm-125.71 1.834v11.927H679.58v-11.926zm23.98-39.379a276 276 0 0 1-15.29 5.728h11.418zm103.564 49.227 34.287-50.719v-10.485l-34.287 50.72zm14.369-104.585 3.627 3.706 8.504 4.757-4.572-8.605-1.629-1.664c-2.497-.536-5.138-1.897-7.247-4.199a1590 1590 0 0 1-9.773-10.758l-5.344-.03.081.083c1.119.306 2.018.614 2.543.914 2.137 1.218 11.037 10.018 13.81 15.796m-70.257-71.79 41.046 41.941c2.133-.6 4.191-1.145 6.122-1.611l-43.236-44.18zm2.65-5.157-3.121-3.189c-1.027-1.049-2.839-1.069-3.89-.042a2.74 2.74 0 0 0-.827 1.937c-.007.735.27 1.429.785 1.953l3.121 3.189zm77.945-16.033c26.592 0 26.592-22.651 26.592-37.64v-10.026c-1.53.86-3.08 1.658-4.644 2.381l-44.43 33.696c3.546 6.718 10.153 11.589 22.482 11.589m-193.21-109.502h116.8c-.172-1.294-.288-2.597-.288-3.906 0-7.129 3.802-11.937 8.569-14.171a69 69 0 0 1-.699-9.744c0-.864.034-1.719.065-2.575H512.912zm0 198.063c6.107-11.068 14.242-22.555 24.15-33.858-1.736-2.605-2.802-4.86-2.968-6.614-.495-5.203 6.246-18.435 20.089-33.656 15.425-16.961 56.029-53.745 123.512-62.172v-.991c-13.27-8.016-24.615-21.053-28.092-36.963-8.908-.542-17.376-10.516-19.598-21.974H512.912zm0 66.009a28.4 28.4 0 0 0 5.056 2.773c11.774 4.965 41.691 2.243 117.33-38.945 2.307-1.258 3.701-2.016 4.235-2.259 2.652-1.22 8.552-2.384 15.381-3.73 5.768-1.139 11.732-2.318 16.361-3.653 4.788-1.382 5.324-3.628 5.312-4.613-9.189-2.066-15.784-2.943-15.85-2.952l.238-1.819c.07.009 7.033.935 16.638 3.121 3.109.708 5.502.497 7.117-.635a4.73 4.73 0 0 0 1.754-2.336c-1.375-.778-2.897-1.927-4.56-3.661-7.235-7.541-14.14-8.372-19.328-8.244l-.042-1.834c5.573-.119 12.964.75 20.694 8.81 3.451 3.598 6.993 5.194 9.472 4.266 1.232-.46 2.008-1.561 2.076-2.94.185-3.761-10.851-15.499-13.733-17.142-2.173-1.238-13.52-2.98-17.709-3.549l.246-1.816c.604.082 3.023.414 5.934.885l15.98.089.271.303c.002.002 4.412 4.919 10.032 11.046 3.756 4.099 8.913 4.51 11.038 3.233.842-.506 1.102-1.176.792-2.045-1.491-4.196-16.439-24.667-24.316-25.18-9.848-.602-50.914 14.717-51.326 14.873l-103.618 33.662-.567-1.744 47.885-15.557c-13.83-11.737-30.122-26.501-37.557-36.729-10.581 12.118-19.106 24.418-25.237 36.138zm386.421 25.029c-24.759 9.904-55.519 16.121-69.101 18.863-3.598.726-6.197 1.253-7.004 1.504-.264.158-10.206 5.326-23.665 5.326-12.64 0-19.689.616-25.563 4.115-6.932 4.126-12.772 6.307-16.887 6.307-2.513 0-4.423-.831-5.385-2.342-.631-.996-.784-2.234-.484-3.454-.275-1.034-.18-2.188.341-3.291.072-.155.177-.375.417-.689-2.025.765-3.987 1.452-5.79 1.993-5.806 1.751-9.593 2.5-12.667 2.5-3.253 0-5.584-.888-7.127-2.716-1.258-1.247-1.331-2.49-1.161-3.307.032-.154.118-.297.171-.447a3.2 3.2 0 0 1-.167-1.846c.566-2.725 4.501-4.8 8.945-6.617-1.22.135-2.613.242-4.075.242-4.862 0-8.082-1.13-9.571-3.358-.966-1.212-.913-2.313-.688-3.011.027-.083.09-.159.124-.241-.344-.82-.282-1.544-.118-2.052.245-.764.814-1.456 1.708-2.104-1.045-.581-1.875-1.316-2.455-2.259-.937-1.249-.838-2.353-.579-3.05.018-.048.047-.091.067-.138-.36-.874-.257-1.63-.063-2.154 1.053-2.848 6.725-4.126 9.771-4.812l.8-.185c4.892-1.169 9.86-2.285 14.808-3.383-.522-.534-.966-1.098-1.268-1.662-.613-1.145-.728-2.267-.384-3.246-.34-1.105-.232-2.159.351-3.034 1.421-1.71 7.684-3.454 14.056-4.847h-42.62l-32.813 48.537-.759.403H552.956l-.917-.917v-17.428l.158-.513 20.542-30.387h-2.168c-16.625 6.208-30.316 9.36-40.687 9.36-2.27 0-4.416-.152-6.38-.451-4.044-.613-7.575-1.818-10.591-3.526v85.237h386.42zm0-90.692c-11.46-15.94-22.393-29.22-25.248-32.645-9.075 12.476-31.305 31.682-46.17 43.92l26.675 32.357a2327 2327 0 0 0 30.028-11.875l.686 1.702c-3.024 1.221-74.188 29.924-82.604 29.963-8.214.037-27.858 2.425-33.612 3.385-13.63 2.271-23.671 4.856-24.986 6.435-.4.607-.125 1.443.185 2.025.89 1.664 3.303 3.451 5.672 3.486.614-.135 1.243-.276 1.854-.41 5.933-1.302 11.864-2.604 17.743-3.965l.414 1.788c-5.887 1.361-11.823 2.665-17.763 3.969-7.457 1.64-15.169 3.33-22.653 5.118l-.823.189c-2.118.479-7.748 1.746-8.454 3.66-.093.253-.156.673.376 1.387 1.13 1.831 3.43 2.742 7.265 2.934.62-.18 1.193-.326 1.671-.449l.691-.182c7.369-2.016 14.954-3.95 22.288-5.825 6.382-1.63 12.983-3.314 19.407-5.042l.477 1.77c-6.433 1.731-13.039 3.418-19.429 5.049-7.328 1.872-14.904 3.805-22.259 5.817l-.721.189c-.501.128-1.108.284-1.764.477l-.147.038c-4.908 1.414-6.25 2.665-6.507 3.47-.048.147-.191.594.422 1.368 2.428 3.626 11.292 2.533 13.951 2.111 3.716-.596 13.072-2.472 16.595-3.176l1.327-.253 4.436-1.703c5.737-2.201 11.156-4.28 16.368-6.369l.682 1.702c-5.225 2.094-10.65 4.176-16.392 6.38l-4.578 1.753c-6.1 2.373-11.572 4.51-17.369 6.872l-.875.347c-2.36.924-8.63 3.382-9.137 5.815-.042.2-.169.811.715 1.691 3.026 3.585 10.395 1.971 17.916-.297 4.843-1.452 10.91-4.007 16.263-6.259 3.481-1.466 6.487-2.73 8.541-3.429 2.923-1.535 5.777-2.989 7.643-3.892l.8 1.651c-1.863.9-4.722 2.358-7.651 3.895-15.137 7.974-17.655 10.736-18.035 11.554-.444.943-.557 2.271.451 3.186 2.085 1.893 8.264 1.559 19.366-5.049 6.243-3.719 13.52-4.374 26.502-4.374 13.008 0 22.864-5.126 22.963-5.177.84-.279 2.912-.677 6.347-1.337 30.219-5.803 53.734-12.106 70.455-18.867v-86.878zm0-196.575H782.241c-2.232 11.526-10.771 21.55-19.603 21.985-3.478 15.907-14.822 28.94-28.09 36.954v.989c67.483 8.428 108.085 45.211 123.512 62.172 13.843 15.222 20.584 28.454 20.089 33.656-.167 1.755-1.233 4.012-2.971 6.619 2.362 2.808 12.838 15.398 24.155 30.961zm0-32.23H774.884c.032.856.065 1.711.065 2.575 0 3.309-.248 6.559-.699 9.744 4.768 2.233 8.571 7.042 8.571 14.171 0 1.309-.116 2.612-.288 3.906h116.8z" style="fill:inherit"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/eaa659f0-83cd-4be3-a1b4-551dcacad485_341b4900fcd05161';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M512.362 472.978V86.374h.917v-.917h125.376l.075-1.203c1.008-15.912 7.672-31.015 18.767-42.526l.976-1.012-1.096-.88c-3.526-2.831-5.575-5.455-4.904-9.786.491-3.138 2.787-5.967 6.301-7.759l1.121-.572-.55-1.132c-2.101-4.328-3.166-8.926-3.166-13.667 0-17.301 14.073-31.375 31.374-31.375S718.927-10.38 718.927 6.92l-.018.351-.02 1.384 1.383-.084c1.137-.07 2.257-.278 3.338-.48 1.34-.25 2.722-.509 4.089-.509 1.247 0 2.371.218 3.439.667 5.552 2.335 8.991 9.552 7.667 16.085a8.9 8.9 0 0 1-1.175 2.95l-.715 1.159 1.198.645c20.684 11.146 33.917 31.769 35.4 55.167l.075 1.203h125.376v.917h.917v386.603z\" style=\"fill:#fff\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M652.114 29.995c.794-5.089 6.157-8.803 10.996-9.483 5.821-.816 10.023.679 15.29-2.523 4.862-2.955 7.583-7.609 11.836-11.301 4.057-3.521 8.368-5.771 13.839-5.427 5.632.356 7.816 4.781 12.533 6.485 4.849 1.753 9.527-2.001 14.67.163 5.957 2.505 9.148 10.266 7.886 16.498-.847 4.187-4.093 6.637-7.886 8.031l-71.828 9.478c-3.997-3.109-8.266-5.953-7.336-11.921m81.517 148.985v9.288c0 14.969-.039 38.557-27.509 38.557-27.471 0-27.509-23.588-27.509-38.557v-9.288c-96.12 11.688-144.828 82.05-143.607 94.931.157 1.649 1.187 3.792 2.837 6.266 6.879 10.311 24.949 26.582 39.73 39.067l54.114-17.58s19.132-7.188 34.612-11.596l-42.067-42.987-3.762-3.844a3.668 3.668 0 0 1 5.243-5.129l48.771 49.838c3.787-.857 6.937-1.341 8.91-1.212 8.293.541 23.553 21.378 25.121 25.791.992 2.792-2.305 4.471-6.328 3.731l1.51 1.543.001.001.392.4 6.068 11.422.028.051-.058-.033-11.281-6.31-3.795-3.878c.432.937.691 1.775.659 2.423-.16 3.255-3.483 5.405-8.163 3.086l.004.004s-.834 6.45-10.144 4.33c0 0 1.324 4.169-5.88 6.248-10.09 2.914-26.862 5.153-31.613 7.336-1.815.835-14.05 8.072-30.448 16.394H716.62v13.762l-5.518 8.163h55.058c1.087-.193 2.038-.356 2.775-.479 5.641-.941 25.422-3.364 33.759-3.398 1.526-.007 5.257-1.016 10.323-2.655v-37.781s5.358-4.17 12.96-10.406c15.52-12.731 40.415-34.103 48.572-46.534 1.557-2.373 2.534-4.436 2.686-6.032 1.226-12.883-47.484-83.246-143.604-94.933m-56.474 122.183-7.771-.044c3.204.519 6.993 1.203 9.575 1.886z\" style=\"fill:#d6525d\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M900.25 315.164v86.705c-31.353 12.824-73.232 19.56-77.295 20.838 0 0-10.004 5.284-23.39 5.284-13.404 0-20.15.739-26.033 4.246-18.352 10.919-23.091 4.878-21.118.688 1.163-2.502 10.815-7.961 18.44-11.977-5.107 1.726-16.803 7.292-24.905 9.722-8.524 2.571-15.605 3.892-18.829.07-4.385-4.368 6.71-8.172 9.599-9.353 6.006-2.448 11.836-4.721 17.507-6.921.035-.018.053-.018.053-.018s-.018 0-.07.018c-1.003.194-13.562 2.747-18.072 3.47-4.686.739-12.399 1.163-14.813-2.448-2.589-3.259 2.907-5.249 6.676-6.323-3.857-.176-6.71-1.075-8.084-3.312-3.169-4.244 6.712-6.023 9.425-6.674 6.839-1.632 13.76-3.164 20.687-4.686-3.963 0-8.392-4.378-6.631-7.02 1.915-2.297 15.53-4.991 22.764-6.274 1.087-.193 2.038-.356 2.775-.479 5.641-.941 25.422-3.364 33.759-3.398 1.526-.007 5.257-1.016 10.323-2.655 10.573-3.422 26.984-9.598 41.469-15.207l-28.509-32.98c15.52-12.731 40.415-34.103 48.572-46.534 5.35 7.23 15.884 21.534 25.7 35.218m-216.855-28.432c-1.973-.128-5.124.355-8.91 1.212-2.5.566-5.276 1.295-8.185 2.123-15.48 4.408-34.612 11.596-34.612 11.596l-54.114 17.58c-14.781-12.485-32.852-28.756-39.73-39.067-10.332 13.323-20.999 30.353-25.109 37.063l-.216-.103c-.172.287-.348.605-.523.91v63.398c3.084 2.031 6.907 3.511 11.649 4.232 9.415 1.431 21.687-.758 34.724-4.787 17.316-5.35 35.978-13.945 51.099-21.619 16.399-8.321 28.633-15.559 30.448-16.394 4.752-2.182 21.523-4.422 31.613-7.336 7.204-2.08 5.88-6.248 5.88-6.248 9.309 2.12 10.144-4.33 10.144-4.33l-.004-.004c4.68 2.318 8.003.169 8.163-3.086.032-.649-.227-1.487-.659-2.423-2.441-5.299-11.155-14.203-13.536-15.56-.5-.285-1.424-.585-2.557-.885-2.581-.683-6.37-1.368-9.575-1.886l7.771.044 7.949.045s4.416 4.92 10.039 11.055c2.13 2.323 4.708 3.562 7.043 3.992 4.023.74 7.32-.939 6.328-3.731-1.566-4.413-16.827-25.25-25.12-25.791m-52.642-169.41a29 29 0 0 1-.416-4.823c.004-11.867 11.031-16.964 18.917-13.745.302-4.616.934-9.207 1.946-13.661 5.183-22.816 20.536-41.999 54.921-41.999s49.738 19.183 54.921 41.999c1.012 4.455 1.644 9.045 1.946 13.661 7.886-3.219 18.913 1.878 18.913 13.745 0 1.607-.147 3.223-.416 4.823-1.933 11.492-10.398 22.117-19.596 21.998-3.285 16.212-14.78 29.446-28.259 37.415v11.533c0 14.969-.039 38.557-27.509 38.557-27.471 0-27.509-23.588-27.509-38.557v-11.531c-13.48-7.969-24.977-21.203-28.263-37.417-9.198.119-17.663-10.506-19.596-21.998m52.822 30.056s.315 17.874 22.323 17.874 22.77-17.874 22.77-17.874-7.492 4.524-22.546 4.524-22.547-4.524-22.547-4.524\" style=\"fill:#e8b099\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M900.25 85.092v32.23H781.486c.269-1.6.416-3.216.416-4.823 0-11.867-11.027-16.964-18.913-13.745-.302-4.616-.934-9.207-1.946-13.661zm-269.912 27.406c.004-11.867 11.031-16.964 18.917-13.745.302-4.616.934-9.207 1.946-13.661H511.995v32.23h118.758a29 29 0 0 1-.415-4.824m169.226 315.493c-13.404 0-20.15.739-26.033 4.246-18.352 10.919-23.091 4.878-21.118.688 1.163-2.502 10.815-7.961 18.44-11.977-5.107 1.726-16.803 7.292-24.905 9.722-8.524 2.571-15.605 3.892-18.829.07-4.385-4.368 6.71-8.172 9.599-9.353 6.006-2.448 11.836-4.721 17.507-6.921.035-.018.053-.018.053-.018s-.018 0-.07.018c-1.003.194-13.562 2.747-18.072 3.47-4.686.739-12.399 1.163-14.813-2.448-2.589-3.259 2.907-5.249 6.676-6.323-3.857-.176-6.71-1.075-8.084-3.312-3.169-4.244 6.712-6.023 9.425-6.674 6.839-1.632 13.76-3.164 20.687-4.686-3.963 0-8.392-4.378-6.631-7.02 1.915-2.297 15.53-4.991 22.764-6.274h-55.058l-30.605 45.271H552.955v-13.762l21.508-31.815h-16.094c-13.037 4.028-25.309 6.217-34.724 4.787-4.742-.721-8.565-2.201-11.649-4.232v91.9H900.25v-71.475c-31.353 12.824-73.232 19.56-77.295 20.838 0-.003-10.005 5.28-23.391 5.28M666.3 290.068c2.909-.828 5.686-1.558 8.185-2.123l-48.771-49.838a3.668 3.668 0 0 0-5.243 5.129l3.762 3.844zm15.217 13.822c2.381 1.357 11.095 10.261 13.536 15.56l3.795 3.878 11.281 6.31.058.033-.028-.051-6.068-11.422-.392-.4-.001-.001-1.51-1.543c-2.335-.429-4.914-1.669-7.043-3.992a1599 1599 0 0 1-10.039-11.055l-7.949-.045 1.803 1.843c1.133.3 2.057.6 2.557.885\" style=\"fill:#f4b331\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M694.322 373.547H593.316v-1.834h101.006zm-9.03 11.524H584.286v1.834h101.006zm-110.037 15.193h101.006v-1.834H575.255zm108.793-253.673c.073.044 7.501 4.392 22.073 4.392s22-4.348 22.073-4.394l1.46-.875-.072 1.7c-.007.189-1.062 18.754-23.685 18.754-22.647 0-23.234-18.587-23.238-18.776l-.029-1.652zm.604 2.355c.658 4.24 4.026 15.389 21.246 15.389 17.234 0 20.887-11.097 21.653-15.37-2.965 1.335-10.065 3.853-21.43 3.853-11.418 0-18.53-2.542-21.469-3.872m30.526-9.239c1.306-2.001 1.533-4.447.609-6.549-1.508-3.424-6.804-5.205-8.746-5.753v-7.614h-1.834v9.05l.71.165c1.871.435 6.989 2.162 8.19 4.889.673 1.531.499 3.329-.466 4.809-1.02 1.563-2.729 2.459-4.686 2.459h-7.719v1.834h7.719c2.588 0 4.856-1.201 6.223-3.29m.508-35.742c2.408 1.487 21.133-5.781 37.566.741v-6.294s-13.419-10.331-30.588-5.144c-6.874 2.074-9.386 9.21-6.978 10.697m18.973 2.874c-8.81 0-15.977 5.643-15.977 12.581h1.834c0-3.765 2.567-7.079 6.435-8.999l.002 3.193c0 3.695 3.398 6.692 7.593 6.692 4.192 0 7.593-2.997 7.593-6.692v-3.298c3.995 1.901 6.664 5.267 6.664 9.105h1.834c0-6.939-7.167-12.582-15.978-12.582m-64.783 3.582.002 3.193c0 3.695 3.398 6.692 7.593 6.692 4.192 0 7.593-2.997 7.593-6.692v-3.298c3.995 1.901 6.664 5.267 6.664 9.105h1.834c0-6.938-7.167-12.581-15.977-12.581s-15.977 5.643-15.977 12.581h1.834c-.002-3.767 2.565-7.08 6.434-9m184.622-5.713a3.5 3.5 0 1 0 .001-7 3.5 3.5 0 0 0-.001 7m14.338 0a3.5 3.5 0 1 0 .001-7 3.5 3.5 0 0 0-.001 7m14.336 0a3.5 3.5 0 1 0 .001-7 3.5 3.5 0 0 0-.001 7m17.995-19.618v389.17H511.078V85.09h.917v-.917h125.454c1.063-16.796 8.148-31.948 19.124-43.335-3.304-2.653-6.192-5.681-5.367-10.984.612-3.923 3.562-6.96 6.984-8.706-2.09-4.305-3.296-9.12-3.296-14.227 0-18.037 14.622-32.659 32.659-32.659s32.659 14.622 32.659 32.659c0 .125-.017.245-.019.369 1.039-.064 2.095-.258 3.182-.461 2.621-.49 5.331-.994 8.26.237 6.085 2.56 9.867 10.422 8.429 17.525a10.3 10.3 0 0 1-1.341 3.367c20.346 10.964 34.529 31.872 36.07 56.215H900.25v.917zm-243.3-45.57c12.422-12.218 29.454-19.764 48.255-19.764a68.5 68.5 0 0 1 30.956 7.359 8.4 8.4 0 0 0 1.187-2.888c1.115-5.509-1.568-13.041-7.341-15.471-2.423-1.02-4.748-.583-7.213-.125-2.386.444-4.853.904-7.413-.022-2.067-.746-3.65-1.961-5.181-3.134-2.085-1.597-4.053-3.107-7.099-3.299-4.631-.303-8.695 1.311-13.179 5.203-1.638 1.421-3.077 3.03-4.471 4.585-2.18 2.434-4.434 4.95-7.49 6.808-3.752 2.28-7.004 2.314-10.446 2.351-1.641.018-3.338.037-5.192.295-4.451.623-9.491 4.055-10.219 8.717-.689 4.421 1.712 6.893 4.846 9.385m-15.611 59.386c-5.649.93-10.997 5.62-10.997 13.591 0 13.074 9.382 25.904 18.941 25.904h.75l.303.734c5.362 26.469 33.222 44.915 54.87 44.915s49.509-18.446 54.87-44.915l.152-.745.759.009c9.702 0 19.084-12.832 19.084-25.904 0-6.88-3.987-11.312-8.71-12.998a56 56 0 0 1-.749 7.686c2.443 1.309 4.339 3.891 4.339 7.956h-1.834c0-2.979-1.206-4.95-2.872-6.06-3.576 16.983-14.507 23.674-17.911 21.051-4.913-3.789 14.798-35.641-7.006-48.937-13.443-8.198-26.946-23.841-26.946-23.841 1.937 6.419 18.235 23.841 18.235 23.841h-16.047c-11.007-5.879-17.314-13.953-20.931-21.426-2.792 6.007-7.861 12.058-16.98 15.924-9.715 4.12-15.674 11.555-19.476 19.747 5.434-2.577 14.719-5.422 25.48-2.171 6.874 2.074 9.386 9.21 6.978 10.697-2.316 1.431-19.728-5.204-35.679.092-4.456 15.021-3.736 29.665-6.79 29.403-4.014-.344-10.712-7.481-11.795-25.019-2.269.875-4.084 3.033-4.084 6.698h-1.834c0-4.865 2.706-7.616 5.829-8.578a91 91 0 0 1 .051-7.654m234.066 174.919c.446-4.686-6.279-17.58-19.621-32.25-15.263-16.78-55.407-53.152-122.153-61.56v8.253c0 14.763 0 39.474-28.426 39.474s-28.426-24.711-28.426-39.474v-8.253c-66.748 8.406-106.894 44.779-122.157 61.56-13.34 14.67-20.065 27.564-19.621 32.25.732 7.705 21.88 27.547 41.804 44.406l20.585-6.688V285.81h1.834v25.138l31.261-10.156c1.079-.407 18.362-6.873 33.168-11.18l-.662-.677-40.971-41.867.001-.001-3.12-3.189a4.56 4.56 0 0 1-1.308-3.255 4.56 4.56 0 0 1 1.377-3.228c1.751-1.713 4.772-1.68 6.483.072l3.12 3.188.001-.001 3.349 3.425 41.947 42.864c3.657-.805 6.706-1.252 8.666-1.126 8.913.581 24.27 21.74 25.925 26.4.602 1.693.013 3.274-1.575 4.229-.897.541-2.053.816-3.322.871l.024.044.398.408 6.12 11.522 1.531 2.801-2.984-1.724-11.375-6.397-.39-.398-.003-.002-1.218-1.244c-.233 1.94-1.406 3.482-3.219 4.159-.473.178-1.196.363-2.136.363-.854 0-1.896-.17-3.086-.625a6.5 6.5 0 0 1-2.362 3.046c-1.308.913-2.949 1.372-4.904 1.372-.77 0-1.606-.097-2.471-.24a4.8 4.8 0 0 1-.576 1.976c-.966 1.806-3 3.169-6.046 4.048-4.704 1.359-10.708 2.544-16.515 3.69-6.435 1.269-12.515 2.47-14.969 3.598-.477.22-2.006 1.053-4.124 2.204a803 803 0 0 1-23.75 12.438h104.195l.917.917v17.43l-.158.514-2.07 3.063h50.76c.999-.176 1.925-.334 2.716-.466 5.797-.967 25.602-3.374 33.906-3.409 1.375-.006 4.74-.903 9.41-2.4v-37.567l.002-.001v-50.625h1.834v49.193c21.981-17.22 61.38-50.615 62.384-61.18m-62.385 63.505v36.074c9.838-3.244 24.453-8.699 38.851-14.261l-26.29-31.89a722 722 0 0 1-12.561 10.077m-134.356 74.46h.429l34.883-51.602H608.768c-10.012 4.95-19.277 9.195-27.838 12.775l-26.247 38.827zm-125.71 1.834v11.927H679.58v-11.926zm23.98-39.379a276 276 0 0 1-15.29 5.728h11.418zm103.564 49.227 34.287-50.719v-10.485l-34.287 50.72zm14.369-104.585 3.627 3.706 8.504 4.757-4.572-8.605-1.629-1.664c-2.497-.536-5.138-1.897-7.247-4.199a1590 1590 0 0 1-9.773-10.758l-5.344-.03.081.083c1.119.306 2.018.614 2.543.914 2.137 1.218 11.037 10.018 13.81 15.796m-70.257-71.79 41.046 41.941c2.133-.6 4.191-1.145 6.122-1.611l-43.236-44.18zm2.65-5.157-3.121-3.189c-1.027-1.049-2.839-1.069-3.89-.042a2.74 2.74 0 0 0-.827 1.937c-.007.735.27 1.429.785 1.953l3.121 3.189zm77.945-16.033c26.592 0 26.592-22.651 26.592-37.64v-10.026c-1.53.86-3.08 1.658-4.644 2.381l-44.43 33.696c3.546 6.718 10.153 11.589 22.482 11.589m-193.21-109.502h116.8c-.172-1.294-.288-2.597-.288-3.906 0-7.129 3.802-11.937 8.569-14.171a69 69 0 0 1-.699-9.744c0-.864.034-1.719.065-2.575H512.912zm0 198.063c6.107-11.068 14.242-22.555 24.15-33.858-1.736-2.605-2.802-4.86-2.968-6.614-.495-5.203 6.246-18.435 20.089-33.656 15.425-16.961 56.029-53.745 123.512-62.172v-.991c-13.27-8.016-24.615-21.053-28.092-36.963-8.908-.542-17.376-10.516-19.598-21.974H512.912zm0 66.009a28.4 28.4 0 0 0 5.056 2.773c11.774 4.965 41.691 2.243 117.33-38.945 2.307-1.258 3.701-2.016 4.235-2.259 2.652-1.22 8.552-2.384 15.381-3.73 5.768-1.139 11.732-2.318 16.361-3.653 4.788-1.382 5.324-3.628 5.312-4.613-9.189-2.066-15.784-2.943-15.85-2.952l.238-1.819c.07.009 7.033.935 16.638 3.121 3.109.708 5.502.497 7.117-.635a4.73 4.73 0 0 0 1.754-2.336c-1.375-.778-2.897-1.927-4.56-3.661-7.235-7.541-14.14-8.372-19.328-8.244l-.042-1.834c5.573-.119 12.964.75 20.694 8.81 3.451 3.598 6.993 5.194 9.472 4.266 1.232-.46 2.008-1.561 2.076-2.94.185-3.761-10.851-15.499-13.733-17.142-2.173-1.238-13.52-2.98-17.709-3.549l.246-1.816c.604.082 3.023.414 5.934.885l15.98.089.271.303c.002.002 4.412 4.919 10.032 11.046 3.756 4.099 8.913 4.51 11.038 3.233.842-.506 1.102-1.176.792-2.045-1.491-4.196-16.439-24.667-24.316-25.18-9.848-.602-50.914 14.717-51.326 14.873l-103.618 33.662-.567-1.744 47.885-15.557c-13.83-11.737-30.122-26.501-37.557-36.729-10.581 12.118-19.106 24.418-25.237 36.138zm386.421 25.029c-24.759 9.904-55.519 16.121-69.101 18.863-3.598.726-6.197 1.253-7.004 1.504-.264.158-10.206 5.326-23.665 5.326-12.64 0-19.689.616-25.563 4.115-6.932 4.126-12.772 6.307-16.887 6.307-2.513 0-4.423-.831-5.385-2.342-.631-.996-.784-2.234-.484-3.454-.275-1.034-.18-2.188.341-3.291.072-.155.177-.375.417-.689-2.025.765-3.987 1.452-5.79 1.993-5.806 1.751-9.593 2.5-12.667 2.5-3.253 0-5.584-.888-7.127-2.716-1.258-1.247-1.331-2.49-1.161-3.307.032-.154.118-.297.171-.447a3.2 3.2 0 0 1-.167-1.846c.566-2.725 4.501-4.8 8.945-6.617-1.22.135-2.613.242-4.075.242-4.862 0-8.082-1.13-9.571-3.358-.966-1.212-.913-2.313-.688-3.011.027-.083.09-.159.124-.241-.344-.82-.282-1.544-.118-2.052.245-.764.814-1.456 1.708-2.104-1.045-.581-1.875-1.316-2.455-2.259-.937-1.249-.838-2.353-.579-3.05.018-.048.047-.091.067-.138-.36-.874-.257-1.63-.063-2.154 1.053-2.848 6.725-4.126 9.771-4.812l.8-.185c4.892-1.169 9.86-2.285 14.808-3.383-.522-.534-.966-1.098-1.268-1.662-.613-1.145-.728-2.267-.384-3.246-.34-1.105-.232-2.159.351-3.034 1.421-1.71 7.684-3.454 14.056-4.847h-42.62l-32.813 48.537-.759.403H552.956l-.917-.917v-17.428l.158-.513 20.542-30.387h-2.168c-16.625 6.208-30.316 9.36-40.687 9.36-2.27 0-4.416-.152-6.38-.451-4.044-.613-7.575-1.818-10.591-3.526v85.237h386.42zm0-90.692c-11.46-15.94-22.393-29.22-25.248-32.645-9.075 12.476-31.305 31.682-46.17 43.92l26.675 32.357a2327 2327 0 0 0 30.028-11.875l.686 1.702c-3.024 1.221-74.188 29.924-82.604 29.963-8.214.037-27.858 2.425-33.612 3.385-13.63 2.271-23.671 4.856-24.986 6.435-.4.607-.125 1.443.185 2.025.89 1.664 3.303 3.451 5.672 3.486.614-.135 1.243-.276 1.854-.41 5.933-1.302 11.864-2.604 17.743-3.965l.414 1.788c-5.887 1.361-11.823 2.665-17.763 3.969-7.457 1.64-15.169 3.33-22.653 5.118l-.823.189c-2.118.479-7.748 1.746-8.454 3.66-.093.253-.156.673.376 1.387 1.13 1.831 3.43 2.742 7.265 2.934.62-.18 1.193-.326 1.671-.449l.691-.182c7.369-2.016 14.954-3.95 22.288-5.825 6.382-1.63 12.983-3.314 19.407-5.042l.477 1.77c-6.433 1.731-13.039 3.418-19.429 5.049-7.328 1.872-14.904 3.805-22.259 5.817l-.721.189c-.501.128-1.108.284-1.764.477l-.147.038c-4.908 1.414-6.25 2.665-6.507 3.47-.048.147-.191.594.422 1.368 2.428 3.626 11.292 2.533 13.951 2.111 3.716-.596 13.072-2.472 16.595-3.176l1.327-.253 4.436-1.703c5.737-2.201 11.156-4.28 16.368-6.369l.682 1.702c-5.225 2.094-10.65 4.176-16.392 6.38l-4.578 1.753c-6.1 2.373-11.572 4.51-17.369 6.872l-.875.347c-2.36.924-8.63 3.382-9.137 5.815-.042.2-.169.811.715 1.691 3.026 3.585 10.395 1.971 17.916-.297 4.843-1.452 10.91-4.007 16.263-6.259 3.481-1.466 6.487-2.73 8.541-3.429 2.923-1.535 5.777-2.989 7.643-3.892l.8 1.651c-1.863.9-4.722 2.358-7.651 3.895-15.137 7.974-17.655 10.736-18.035 11.554-.444.943-.557 2.271.451 3.186 2.085 1.893 8.264 1.559 19.366-5.049 6.243-3.719 13.52-4.374 26.502-4.374 13.008 0 22.864-5.126 22.963-5.177.84-.279 2.912-.677 6.347-1.337 30.219-5.803 53.734-12.106 70.455-18.867v-86.878zm0-196.575H782.241c-2.232 11.526-10.771 21.55-19.603 21.985-3.478 15.907-14.822 28.94-28.09 36.954v.989c67.483 8.428 108.085 45.211 123.512 62.172 13.843 15.222 20.584 28.454 20.089 33.656-.167 1.755-1.233 4.012-2.971 6.619 2.362 2.808 12.838 15.398 24.155 30.961zm0-32.23H774.884c.032.856.065 1.711.065 2.575 0 3.309-.248 6.559-.699 9.744 4.768 2.233 8.571 7.042 8.571 14.171 0 1.309-.116 2.612-.288 3.906h116.8z\" style=\"fill:inherit\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

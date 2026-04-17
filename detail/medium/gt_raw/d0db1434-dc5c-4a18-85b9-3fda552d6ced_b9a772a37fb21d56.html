@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>d0db1434-dc5c-4a18-85b9-3fda552d6ced_b9a772a37fb21d56 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>striped wavy ribbon, green to blue</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: d0db1434-dc5c-4a18-85b9-3fda552d6ced_b9a772a37fb21d56 | 7 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.408</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.408</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.794</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.192</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.496</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.917</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/d0db1434-dc5c-4a18-85b9-3fda552d6ced_b9a772a37fb21d56/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">striped wavy ribbon</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">green</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">blue</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">green</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:40px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.403</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">striped wavy</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.140</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">green</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.159</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">blue</span><div style="background:#2ecc71;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.095</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">green</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:38px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.383</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">striped wavy</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.095</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">green</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.107</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">blue</span><div style="background:#2ecc71;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.078</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">blue</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:47px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.471</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">striped wavy</span><div style="background:#e74c3c;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.121</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">green</span><div style="background:#3498db;width:43px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.114</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">blue</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.209</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">blue</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:45px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.459</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">striped wavy</span><div style="background:#e74c3c;width:50px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">green</span><div style="background:#3498db;width:43px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">blue</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">blue</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:34px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.347</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">striped wavy</span><div style="background:#e74c3c;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.505</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">green</span><div style="background:#3498db;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.472</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">blue</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.520</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">green</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:40px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.405</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">striped wavy</span><div style="background:#e74c3c;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.069</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">green</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.079</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">blue</span><div style="background:#2ecc71;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.046</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">striped wavy ribbon</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:38px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.385</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">striped wavy</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.061</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">green</span><div style="background:#3498db;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.061</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">blue</span><div style="background:#2ecc71;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="0.0 -7.6 1931.1 842.2" zoomAndPan="magnify" style="fill: rgb(20, 20, 20);" original_string_length="4264" width="99.83434144889529px" height="43.53211574312265px"&gt;&lt;g id="__id33_ssz2ehr61a"&gt;&lt;path d="M727.1,0.6h253.6c0,0-41.4,23.2-119.2,109.3S403.1,664.6,259.1,720.8S0.1,799.9,0.1,799.9l11-109.1 c0,0,315.9-273.1,547.6-541.2C596.6,105.8,700.5-2.7,727.1,0.6z M1094,514c0,0,24.8,132.9,43.9,164.4s38.3,42.3,38.3,42.3 s36-40.1,111.5-149.3s215.1-336.8,261.3-345.8s247.7-112.2,247.7-112.2h-224.1c0,0-147.5,8.4-217.4,67S1094,514,1094,514z" style="fill: rgb(60, 218, 125);"/&gt;&lt;/g&gt;&lt;g id="__id34_ssz2ehr61a"&gt;&lt;path d="M772.2,252.2L980.8,28.8c0,0,13.2-36.4,28.1,97.7s78,550.9,111,575.4c33.8,25,32.3,36.7,32.3,36.7H902.5 c0,0-72.1-65.7-77.7-250.4S772.2,252.2,772.2,252.2z M1738.2,163.9l94.6-37.3l98.3,16.3l0,124.9L1738.2,163.9z" style="fill: rgb(40, 62, 255);"/&gt;&lt;/g&gt;&lt;g id="__id35_ssz2ehr61a"&gt;&lt;path d="M1931.1,287.7c-44.2-26.8-87.8-54.5-132.8-79.9c-23-13-48.2-22.1-72.8-32c-4-1.6-10.2,0.3-14.7,2.2 c-43.7,18.6-88.7,39.6-121.9,73.9c-41.1,42.5-79.4,86.2-116.7,131.8c-30.3,37.1-54.4,79.3-80.3,119.9 c-42,65.7-82.3,132.6-125.5,197.7c-16.7,25.1-47.4,37.2-74.8,37.2c-13.1,0-26.3-0.8-39.3,0c-28.8,1.6-47.3-13.8-60.3-36.7 c-29.4-51.8-42.9-109.1-51.1-167c-16.4-115.2-29.7-230.8-44.1-346.2c-4.9-39.5-17.2-128.5-20.3-138.2c-19.4,17.7-39.2,31.5-52.4,50 c0,0,2,35.9,3.5,49.4c8,73.8,14.6,138,23.4,211.7c4.9,41.2,9.8,82.6,18,123.3C981,545,994.5,605,1010.7,664.3 c8.1,29.4,22.9,58.1,57.2,74.2c-39,0.6-76.5,8.1-98.9-29.8c-11.4-19.2-22.6-39.6-28-60.9c-14.1-54.9-28-110.2-36.2-166.2 c-14.6-100.4-24.9-201.3-37.1-302c-0.6-5.2-1.9-10.3-3.3-17.7c-18.2,20-35.3,38.4-51.9,57.3c-2.3,2.6-3.3,7.6-2.8,11.3 c10.8,87.7,20.5,175.6,33.3,263.1c6.9,47.2,17.7,94.1,29.8,140.3c6.5,24.8,18.3,48.5,29.7,71.8c6.6,13.6,27.3,32.9,31.5,32.9 c-17.6,0-34.5,1.8-51.8-0.8c-21.2-3.1-35.2-18.1-45.6-36.3c-28.6-49.7-40.8-104.8-49.9-160.3c-12.7-77.8-22.1-156.2-33.1-234.3 c-0.4-2.8-1.6-5.4-3.5-11.4c-8.4,9.1-15.1,16.4-21.9,23.7c-53.4,57.6-107.9,114.3-160.1,173.1c-58.5,66-124.5,123.4-194,177 c-36.8,28.3-78.2,50.6-115.6,78.2C206.5,786,147,806,85.6,821.3c-27.4,6.8-55.9,8.9-85.6,13.3v-34.7c38.4-12.4,78.4-20.8,114.2-37.8 c79.6-37.9,155.3-83.2,222.9-140.5c43.5-36.9,87.5-73.3,127.9-113.4c49.3-49,95.2-101.5,142.2-152.8c26.4-28.8,52.6-57.8,78.1-87.3 c34.5-39.9,67.1-81.6,102.8-120.4c38.4-41.8,78.4-82.2,119.5-121.3c32.1-30.6,73-27.5,113-21.7c18.3,2.6,24.2,18.8,26.3,34.2 c5.7,42.3,9.7,84.9,14.6,127.3c9.8,84.9,19.7,169.8,29.7,254.7c0.5,4.1,2.1,8,4.2,15.5c12.6-18.1,22.7-35,35.1-50 c36.3-43.8,73.1-87.2,110.7-129.9c50.9-57.8,115.1-96.2,187.2-121.5c52.5-18.4,106.8-23.2,163.7-21.6c-56.7,5.2-110.9,22.1-161.7,48 c-60.7,30.9-110.2,75.2-155.7,124.9c-54.9,60.1-99.1,128-145,195c-26.3,38.4-18.7,73.4-3,114.4c6.3-10.2,11.3-18.4,16.3-26.5 c38.4-61.5,74.4-124.6,116-183.9c30.5-43.3,69-81,102.8-122c28.7-34.9,64.3-61.1,102-84.6c56.4-35.2,117.7-56.6,184.4-62.9 c33.5-3.1,37.3-2.4,63.6-2.5c-35.6,8.4-59.2,12.2-90.7,21.8c-59.9,18.2-113.1,49.6-159,91.6c-59.7,54.6-113,115.4-156.8,183.6 c-47.6,74.1-92.8,149.6-139.1,224.5c-18.9,30.6-18.5,35,7.9,59.9c0.4,0.3,1.1,0.3,3,0.8c31.3-22.1,50.2-55.3,70.3-87.2 c100.5-165.2,203.8-298.5,241.3-343.9c37.1-44.9,84-77.1,134.8-104c58.7-31,121.8-46.3,187.8-47.5c39.8-0.7,79.7,2,119.6,3.1V159 c-35.1-5.9-69.9-16.2-106-9.3c5.1,2.1,10.4,2.5,15.5,4c30.2,8.8,60.4,17.8,90.6,26.8V209c-9.2-4-18.2-8.5-27.6-12 c-36.4-13.4-72.7-27.5-109.7-39.1c-10.8-3.4-23.9,0.5-35.8,1l173,85.9V287.7z M889.6,0.1c-44.9,19.1-79.1,53.4-108.1,84.4 C734,135.2,689.7,189,643.2,240.7c-75.1,83.5-150.6,166.6-226.5,249.4c-61.6,67.6-131.1,126.3-205.9,178.3 c-40.4,28.1-83.9,52.1-126.9,76.2c-26.4,14.7-54.6,26.1-82.3,39.1l3-29.2c2.9-3.2,6.8-5.8,11.5-8.1 c122.1-59,226.2-143.1,320.7-238.5c78.4-79.1,151.6-163.3,226-246.2c51-56.8,99.2-116.1,150.5-172.7c23-25.4,50.2-47.2,76.1-69.9 C816.8-4.9,825.5,0.8,889.6,0.1z M759.2,0.5c-40,17.1-74.2,50.9-102.5,81.3c-44.9,48.3-88.4,97.9-132,147.4 c-47,53.4-92.7,107.9-140,161.1c-25.9,29.1-54.8,55.4-80.6,84.5c-52.8,59.4-112.2,111.5-174.8,159.9c-37.5,29-81.4,56.2-120.6,82.9 c0,0,0.4-17.4,0.9-39.1c0,0,141.2-113.4,199.7-170.8c70.5-69.2,135.2-144.4,201.1-218.1c54.8-61.2,107.3-124.4,161.5-186.1 c17.2-19.6,36.4-37.6,54.9-56.1C662,12.1,705.4-2.5,759.2,0.5z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/d0db1434-dc5c-4a18-85b9-3fda552d6ced_b9a772a37fb21d56';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M727.1,0.6h253.6c0,0-41.4,23.2-119.2,109.3S403.1,664.6,259.1,720.8S0.1,799.9,0.1,799.9l11-109.1 c0,0,315.9-273.1,547.6-541.2C596.6,105.8,700.5-2.7,727.1,0.6z M1094,514c0,0,24.8,132.9,43.9,164.4s38.3,42.3,38.3,42.3 s36-40.1,111.5-149.3s215.1-336.8,261.3-345.8s247.7-112.2,247.7-112.2h-224.1c0,0-147.5,8.4-217.4,67S1094,514,1094,514z\" style=\"fill: rgb(60, 218, 125);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M772.2,252.2L980.8,28.8c0,0,13.2-36.4,28.1,97.7s78,550.9,111,575.4c33.8,25,32.3,36.7,32.3,36.7H902.5 c0,0-72.1-65.7-77.7-250.4S772.2,252.2,772.2,252.2z M1738.2,163.9l94.6-37.3l98.3,16.3l0,124.9L1738.2,163.9z\" style=\"fill: rgb(40, 62, 255);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1931.1,287.7c-44.2-26.8-87.8-54.5-132.8-79.9c-23-13-48.2-22.1-72.8-32c-4-1.6-10.2,0.3-14.7,2.2 c-43.7,18.6-88.7,39.6-121.9,73.9c-41.1,42.5-79.4,86.2-116.7,131.8c-30.3,37.1-54.4,79.3-80.3,119.9 c-42,65.7-82.3,132.6-125.5,197.7c-16.7,25.1-47.4,37.2-74.8,37.2c-13.1,0-26.3-0.8-39.3,0c-28.8,1.6-47.3-13.8-60.3-36.7 c-29.4-51.8-42.9-109.1-51.1-167c-16.4-115.2-29.7-230.8-44.1-346.2c-4.9-39.5-17.2-128.5-20.3-138.2c-19.4,17.7-39.2,31.5-52.4,50 c0,0,2,35.9,3.5,49.4c8,73.8,14.6,138,23.4,211.7c4.9,41.2,9.8,82.6,18,123.3C981,545,994.5,605,1010.7,664.3 c8.1,29.4,22.9,58.1,57.2,74.2c-39,0.6-76.5,8.1-98.9-29.8c-11.4-19.2-22.6-39.6-28-60.9c-14.1-54.9-28-110.2-36.2-166.2 c-14.6-100.4-24.9-201.3-37.1-302c-0.6-5.2-1.9-10.3-3.3-17.7c-18.2,20-35.3,38.4-51.9,57.3c-2.3,2.6-3.3,7.6-2.8,11.3 c10.8,87.7,20.5,175.6,33.3,263.1c6.9,47.2,17.7,94.1,29.8,140.3c6.5,24.8,18.3,48.5,29.7,71.8c6.6,13.6,27.3,32.9,31.5,32.9 c-17.6,0-34.5,1.8-51.8-0.8c-21.2-3.1-35.2-18.1-45.6-36.3c-28.6-49.7-40.8-104.8-49.9-160.3c-12.7-77.8-22.1-156.2-33.1-234.3 c-0.4-2.8-1.6-5.4-3.5-11.4c-8.4,9.1-15.1,16.4-21.9,23.7c-53.4,57.6-107.9,114.3-160.1,173.1c-58.5,66-124.5,123.4-194,177 c-36.8,28.3-78.2,50.6-115.6,78.2C206.5,786,147,806,85.6,821.3c-27.4,6.8-55.9,8.9-85.6,13.3v-34.7c38.4-12.4,78.4-20.8,114.2-37.8 c79.6-37.9,155.3-83.2,222.9-140.5c43.5-36.9,87.5-73.3,127.9-113.4c49.3-49,95.2-101.5,142.2-152.8c26.4-28.8,52.6-57.8,78.1-87.3 c34.5-39.9,67.1-81.6,102.8-120.4c38.4-41.8,78.4-82.2,119.5-121.3c32.1-30.6,73-27.5,113-21.7c18.3,2.6,24.2,18.8,26.3,34.2 c5.7,42.3,9.7,84.9,14.6,127.3c9.8,84.9,19.7,169.8,29.7,254.7c0.5,4.1,2.1,8,4.2,15.5c12.6-18.1,22.7-35,35.1-50 c36.3-43.8,73.1-87.2,110.7-129.9c50.9-57.8,115.1-96.2,187.2-121.5c52.5-18.4,106.8-23.2,163.7-21.6c-56.7,5.2-110.9,22.1-161.7,48 c-60.7,30.9-110.2,75.2-155.7,124.9c-54.9,60.1-99.1,128-145,195c-26.3,38.4-18.7,73.4-3,114.4c6.3-10.2,11.3-18.4,16.3-26.5 c38.4-61.5,74.4-124.6,116-183.9c30.5-43.3,69-81,102.8-122c28.7-34.9,64.3-61.1,102-84.6c56.4-35.2,117.7-56.6,184.4-62.9 c33.5-3.1,37.3-2.4,63.6-2.5c-35.6,8.4-59.2,12.2-90.7,21.8c-59.9,18.2-113.1,49.6-159,91.6c-59.7,54.6-113,115.4-156.8,183.6 c-47.6,74.1-92.8,149.6-139.1,224.5c-18.9,30.6-18.5,35,7.9,59.9c0.4,0.3,1.1,0.3,3,0.8c31.3-22.1,50.2-55.3,70.3-87.2 c100.5-165.2,203.8-298.5,241.3-343.9c37.1-44.9,84-77.1,134.8-104c58.7-31,121.8-46.3,187.8-47.5c39.8-0.7,79.7,2,119.6,3.1V159 c-35.1-5.9-69.9-16.2-106-9.3c5.1,2.1,10.4,2.5,15.5,4c30.2,8.8,60.4,17.8,90.6,26.8V209c-9.2-4-18.2-8.5-27.6-12 c-36.4-13.4-72.7-27.5-109.7-39.1c-10.8-3.4-23.9,0.5-35.8,1l173,85.9V287.7z M889.6,0.1c-44.9,19.1-79.1,53.4-108.1,84.4 C734,135.2,689.7,189,643.2,240.7c-75.1,83.5-150.6,166.6-226.5,249.4c-61.6,67.6-131.1,126.3-205.9,178.3 c-40.4,28.1-83.9,52.1-126.9,76.2c-26.4,14.7-54.6,26.1-82.3,39.1l3-29.2c2.9-3.2,6.8-5.8,11.5-8.1 c122.1-59,226.2-143.1,320.7-238.5c78.4-79.1,151.6-163.3,226-246.2c51-56.8,99.2-116.1,150.5-172.7c23-25.4,50.2-47.2,76.1-69.9 C816.8-4.9,825.5,0.8,889.6,0.1z M759.2,0.5c-40,17.1-74.2,50.9-102.5,81.3c-44.9,48.3-88.4,97.9-132,147.4 c-47,53.4-92.7,107.9-140,161.1c-25.9,29.1-54.8,55.4-80.6,84.5c-52.8,59.4-112.2,111.5-174.8,159.9c-37.5,29-81.4,56.2-120.6,82.9 c0,0,0.4-17.4,0.9-39.1c0,0,141.2-113.4,199.7-170.8c70.5-69.2,135.2-144.4,201.1-218.1c54.8-61.2,107.3-124.4,161.5-186.1 c17.2-19.6,36.4-37.6,54.9-56.1C662,12.1,705.4-2.5,759.2,0.5z\" style=\"fill: inherit;\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

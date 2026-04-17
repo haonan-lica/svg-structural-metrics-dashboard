@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>f3c9a33b-b7dc-4c29-9ad5-42d83c395980_e7e671c11305594d — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>black wavy lines, concentric organic shapes</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: f3c9a33b-b7dc-4c29-9ad5-42d83c395980_e7e671c11305594d | 10 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.229</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.229</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.357</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.026</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.559</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/f3c9a33b-b7dc-4c29-9ad5-42d83c395980_e7e671c11305594d/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">second ring from center with wavy edges</span>: </div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">third concentric wavy band from center</span>: </div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">fourth wavy ring from center</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">fifth wavy ring from center</span>: </div><div style="margin:6px 0"><span style="color:#9b59b6;font-weight:bold">outermost wavy contour</span>: <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">outermost wavy conto</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:23px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.234</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.152</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.158</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:59px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.132</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.139</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.177</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">outermost wavy conto</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:21px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.216</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.168</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.170</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.152</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.159</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.178</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">outermost wavy conto</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:20px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.209</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.151</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.153</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.143</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.147</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.157</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">outermost wavy conto</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:20px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.205</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.132</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.134</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.131</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.133</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.136</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">fourth wavy ring fro</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:20px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.204</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.114</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.115</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.118</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.118</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.115</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">fourth wavy ring fro</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:21px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.213</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.096</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.095</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.105</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.102</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.094</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">fourth wavy ring fro</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:22px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.222</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.078</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.075</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.089</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.084</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:66px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.073</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">fourth wavy ring fro</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:23px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.232</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.059</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:63px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.055</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.070</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.064</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:60px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.052</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">fourth wavy ring fro</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:26px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.262</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:66px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.038</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.046</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.041</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:28px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.016</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">fourth wavy ring fro</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:29px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.292</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">second ring </span><div style="background:#e74c3c;width:65px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">third concen</span><div style="background:#3498db;width:57px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">fourth wavy </span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.016</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">fifth wavy r</span><div style="background:#f39c12;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">outermost wa</span><div style="background:#9b59b6;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="215.5 137.8 4351.3 4793.6" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="5851" width="250.13258239465998px" height="275.59999999999997px"&gt;&lt;g stroke="#231f20" stroke-miterlimit="10" stroke-width="29.808" style="fill: none;"&gt;&lt;path d="M672.9,2343c-25,294.1,148.3,358.4,128.8,586.6c-26.5,309.7-357.6,333.7-457.9,643.9 C232.4,3917.9,471.3,4412,844.6,4618c535.4,295.5,1160.8-104.8,1287.7-186c345.6-221.2,285.9-373.4,572.3-500.8 c489.4-217.6,793.9,169,1259.1-28.6c312.5-132.8,584.4-481.1,586.6-815.6c3-458.8-503.9-517.8-615.2-1058.8 c-118.5-575.6,384.3-854,200.3-1302c-137.7-335.5-581-572.3-915.7-500.8c-382.9,81.8-343.6,507.1-744,658.2 c-525.1,198.1-918.5-410.9-1416.5-186C789.7,819.3,566.8,1150.3,601.3,1413c25.5,194,178.1,248.8,186,486.5 C793.9,2096.1,691.5,2123,672.9,2343z" style="fill: inherit;"/&gt;&lt;path d="M858.3,2356.3C836,2619.4,991,2676.9,973.5,2881.1c-23.7,277.1-319.9,298.6-409.6,576 c-99.6,308.1,114.1,750.2,448,934.5c479,264.4,1038.5-93.7,1152.1-166.4c309.2-197.9,255.8-334.1,512-448 c437.8-194.7,710.2,151.2,1126.5-25.6c279.6-118.8,522.9-430.4,524.8-729.6c2.7-410.5-450.8-463.3-550.4-947.3 c-106-515,343.8-764.1,179.2-1164.9c-123.2-300.1-519.8-512-819.3-448c-342.6,73.2-307.4,453.7-665.6,588.8 c-469.8,177.2-821.7-367.6-1267.3-166.4c-241.1,108.9-440.5,405-409.6,640c22.8,173.6,159.3,222.6,166.4,435.2 C966.6,2135.4,875,2159.4,858.3,2356.3z" style="fill: inherit;"/&gt;&lt;path d="M1043.7,2369.5c-19.7,232.2,117.1,282.9,101.6,463C1124.5,3077,863.1,3096,784,3340.8 c-87.9,271.8,100.7,661.8,395.3,824.4c422.6,233.2,916.3-82.7,1016.4-146.8c272.8-174.6,225.7-294.8,451.7-395.3 c386.3-171.7,626.6,133.4,993.8-22.6c246.7-104.8,461.3-379.7,463-643.7c2.4-362.2-397.7-408.7-485.6-835.7 c-93.6-454.3,303.3-674.1,158.1-1027.7c-108.7-264.8-458.6-451.7-722.8-395.3c-302.3,64.5-271.2,400.3-587.3,519.5 c-414.5,156.4-725-324.3-1118.1-146.8c-212.7,96.1-388.7,357.4-361.4,564.7c20.1,153.2,140.6,196.4,146.8,384 C1139.3,2174.7,1058.5,2195.9,1043.7,2369.5z" style="fill: inherit;"/&gt;&lt;path d="M1229.2,2382.8c-17.1,201.2,101.4,245.2,88.1,401.3c-18.1,211.8-244.6,228.3-313.2,440.4 c-76.2,235.6,87.2,573.5,342.5,714.4c366.2,202.1,794-71.7,880.8-127.2c236.4-151.3,195.6-255.4,391.5-342.5 c334.7-148.8,543,115.6,861.2-19.6c213.7-90.8,399.7-329,401.3-557.8c2.1-313.8-344.6-354.2-420.8-724.2 c-81.1-393.7,262.8-584.1,137-890.6c-94.2-229.5-397.4-391.4-626.3-342.5c-261.9,55.9-235,346.9-508.9,450.2 c-359.2,135.5-628.3-281-968.9-127.2c-184.4,83.2-336.8,309.7-313.2,489.3c17.4,132.7,121.8,170.2,127.2,332.7 C1311.9,2213.9,1241.9,2232.3,1229.2,2382.8z" style="fill: inherit;"/&gt;&lt;path d="M1414.6,2396.1c-14.5,170.2,85.8,207.4,74.5,339.5c-15.3,179.2-206.9,193.1-264.9,372.6 c-64.4,199.3,73.8,485.2,289.8,604.4c309.8,171,671.7-60.6,745.2-107.6c200-128,165.4-216.1,331.2-289.8 c283.2-125.9,459.4,97.8,728.6-16.6c180.8-76.8,338.2-278.4,339.5-471.9c1.8-265.5-291.6-299.6-356-612.7 c-68.6-333.1,222.4-494.2,115.9-753.4c-79.7-194.1-336.2-331.1-529.9-289.8c-221.6,47.3-198.9,293.5-430.5,380.9 c-303.9,114.6-531.5-237.7-819.7-107.6c-156,70.4-284.9,262-264.9,414c14.8,112.3,103.1,144,107.6,281.5 C1484.6,2253.2,1425.4,2268.8,1414.6,2396.1z" style="fill: inherit;"/&gt;&lt;path d="M1600,2409.3c-11.8,139.2,70.2,169.7,61,277.7c-12.5,146.6-169.2,158-216.7,304.8 c-52.7,163,60.4,396.9,237,494.4c253.4,139.9,549.5-49.6,609.5-88c163.6-104.7,135.3-176.8,270.9-237c231.6-103,375.8,80,596-13.5 c147.9-62.8,276.6-227.7,277.7-386c1.4-217.2-238.5-245.1-291.2-501.2c-56.1-272.5,181.9-404.2,94.8-616.3 c-65.2-158.8-275-270.9-433.4-237c-181.3,38.7-162.7,240-352.2,311.5c-248.6,93.8-434.8-194.5-670.5-88 c-127.6,57.6-233.1,214.3-216.7,338.6c12.1,91.8,84.3,117.8,88,230.3C1657.3,2292.5,1608.9,2305.2,1600,2409.3z" style="fill: inherit;"/&gt;&lt;path d="M1785.5,2422.6c-9.2,108.2,54.6,131.9,47.4,215.9c-9.7,114-131.6,122.8-168.5,236.9 c-41,126.7,46.9,308.6,184.3,384.4c197,108.7,427.2-38.6,473.9-68.4c127.2-81.4,105.2-137.4,210.6-184.3 c180.1-80.1,292.1,62.2,463.3-10.5c115-48.9,215.1-177,215.9-300.1c1.1-168.8-185.4-190.6-226.4-389.6 c-43.6-211.8,141.4-314.3,73.7-479.1c-50.7-123.4-213.8-210.6-337-184.3c-140.9,30.1-126.5,186.6-273.8,242.2 c-193.3,72.9-338-151.2-521.3-68.4c-99.2,44.8-181.2,166.6-168.5,263.3c9.4,71.4,65.5,91.6,68.4,179 C1830,2331.7,1792.3,2341.6,1785.5,2422.6z" style="fill: inherit;"/&gt;&lt;path d="M1970.9,2435.9c-6.6,77.3,39,94.1,33.8,154.1c-7,81.3-93.9,87.7-120.3,169.1 c-29.2,90.5,33.5,220.2,131.5,274.3c140.6,77.6,304.9-27.5,338.2-48.9c90.8-58.1,75.1-98.1,150.3-131.5 c128.5-57.2,208.5,44.4,330.7-7.5c82.1-34.9,153.5-126.4,154.1-214.2c0.8-120.5-132.3-136-161.6-278.1 c-31.1-151.2,100.9-224.3,52.6-342c-36.2-88.1-152.6-150.3-240.5-131.5c-100.6,21.5-90.3,133.2-195.4,172.9 c-137.9,52-241.3-107.9-372.1-48.9c-70.8,32-129.3,118.9-120.3,187.9c6.7,51,46.8,65.4,48.9,127.8 C2002.7,2371,1975.8,2378.1,1970.9,2435.9z" style="fill: inherit;"/&gt;&lt;path d="M2156.3,2449.1c-3.9,46.3,23.3,56.4,20.3,92.3c-4.2,48.7-56.3,52.5-72,101.3c-17.5,54.2,20.1,131.9,78.8,164.3 c84.2,46.5,182.6-16.5,202.6-29.3c54.4-34.8,45-58.8,90-78.8c77-34.2,124.9,26.6,198.1-4.5c49.2-20.9,91.9-75.7,92.3-128.3 c0.5-72.2-79.3-81.5-96.8-166.6c-18.6-90.6,60.5-134.4,31.5-204.8c-21.7-52.8-91.4-90-144.1-78.8c-60.2,12.9-54.1,79.8-117.1,103.5 c-82.6,31.2-144.5-64.6-222.9-29.3c-42.4,19.1-77.5,71.2-72,112.6c4,30.5,28,39.1,29.3,76.5 C2175.4,2410.3,2159.3,2414.5,2156.3,2449.1z" style="fill: inherit;"/&gt;&lt;path d="M2341.8,2462.4c-1.3,15.3,7.7,18.6,6.7,30.5c-1.4,16.1-18.6,17.4-23.8,33.5c-5.8,17.9,6.6,43.6,26,54.3 c27.8,15.4,60.4-5.4,67-9.7c18-11.5,14.9-19.4,29.8-26c25.4-11.3,41.3,8.8,65.5-1.5c16.2-6.9,30.4-25,30.5-42.4 c0.2-23.9-26.2-26.9-32-55.1c-6.2-29.9,20-44.4,10.4-67.7c-7.2-17.4-30.2-29.8-47.6-26c-19.9,4.3-17.9,26.4-38.7,34.2 c-27.3,10.3-47.8-21.4-73.7-9.7c-14,6.3-25.6,23.5-23.8,37.2c1.3,10.1,9.3,12.9,9.7,25.3 C2348.1,2449.6,2342.7,2450.9,2341.8,2462.4z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/f3c9a33b-b7dc-4c29-9ad5-42d83c395980_e7e671c11305594d';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M672.9,2343c-25,294.1,148.3,358.4,128.8,586.6c-26.5,309.7-357.6,333.7-457.9,643.9 C232.4,3917.9,471.3,4412,844.6,4618c535.4,295.5,1160.8-104.8,1287.7-186c345.6-221.2,285.9-373.4,572.3-500.8 c489.4-217.6,793.9,169,1259.1-28.6c312.5-132.8,584.4-481.1,586.6-815.6c3-458.8-503.9-517.8-615.2-1058.8 c-118.5-575.6,384.3-854,200.3-1302c-137.7-335.5-581-572.3-915.7-500.8c-382.9,81.8-343.6,507.1-744,658.2 c-525.1,198.1-918.5-410.9-1416.5-186C789.7,819.3,566.8,1150.3,601.3,1413c25.5,194,178.1,248.8,186,486.5 C793.9,2096.1,691.5,2123,672.9,2343z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M858.3,2356.3C836,2619.4,991,2676.9,973.5,2881.1c-23.7,277.1-319.9,298.6-409.6,576 c-99.6,308.1,114.1,750.2,448,934.5c479,264.4,1038.5-93.7,1152.1-166.4c309.2-197.9,255.8-334.1,512-448 c437.8-194.7,710.2,151.2,1126.5-25.6c279.6-118.8,522.9-430.4,524.8-729.6c2.7-410.5-450.8-463.3-550.4-947.3 c-106-515,343.8-764.1,179.2-1164.9c-123.2-300.1-519.8-512-819.3-448c-342.6,73.2-307.4,453.7-665.6,588.8 c-469.8,177.2-821.7-367.6-1267.3-166.4c-241.1,108.9-440.5,405-409.6,640c22.8,173.6,159.3,222.6,166.4,435.2 C966.6,2135.4,875,2159.4,858.3,2356.3z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1043.7,2369.5c-19.7,232.2,117.1,282.9,101.6,463C1124.5,3077,863.1,3096,784,3340.8 c-87.9,271.8,100.7,661.8,395.3,824.4c422.6,233.2,916.3-82.7,1016.4-146.8c272.8-174.6,225.7-294.8,451.7-395.3 c386.3-171.7,626.6,133.4,993.8-22.6c246.7-104.8,461.3-379.7,463-643.7c2.4-362.2-397.7-408.7-485.6-835.7 c-93.6-454.3,303.3-674.1,158.1-1027.7c-108.7-264.8-458.6-451.7-722.8-395.3c-302.3,64.5-271.2,400.3-587.3,519.5 c-414.5,156.4-725-324.3-1118.1-146.8c-212.7,96.1-388.7,357.4-361.4,564.7c20.1,153.2,140.6,196.4,146.8,384 C1139.3,2174.7,1058.5,2195.9,1043.7,2369.5z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1229.2,2382.8c-17.1,201.2,101.4,245.2,88.1,401.3c-18.1,211.8-244.6,228.3-313.2,440.4 c-76.2,235.6,87.2,573.5,342.5,714.4c366.2,202.1,794-71.7,880.8-127.2c236.4-151.3,195.6-255.4,391.5-342.5 c334.7-148.8,543,115.6,861.2-19.6c213.7-90.8,399.7-329,401.3-557.8c2.1-313.8-344.6-354.2-420.8-724.2 c-81.1-393.7,262.8-584.1,137-890.6c-94.2-229.5-397.4-391.4-626.3-342.5c-261.9,55.9-235,346.9-508.9,450.2 c-359.2,135.5-628.3-281-968.9-127.2c-184.4,83.2-336.8,309.7-313.2,489.3c17.4,132.7,121.8,170.2,127.2,332.7 C1311.9,2213.9,1241.9,2232.3,1229.2,2382.8z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1414.6,2396.1c-14.5,170.2,85.8,207.4,74.5,339.5c-15.3,179.2-206.9,193.1-264.9,372.6 c-64.4,199.3,73.8,485.2,289.8,604.4c309.8,171,671.7-60.6,745.2-107.6c200-128,165.4-216.1,331.2-289.8 c283.2-125.9,459.4,97.8,728.6-16.6c180.8-76.8,338.2-278.4,339.5-471.9c1.8-265.5-291.6-299.6-356-612.7 c-68.6-333.1,222.4-494.2,115.9-753.4c-79.7-194.1-336.2-331.1-529.9-289.8c-221.6,47.3-198.9,293.5-430.5,380.9 c-303.9,114.6-531.5-237.7-819.7-107.6c-156,70.4-284.9,262-264.9,414c14.8,112.3,103.1,144,107.6,281.5 C1484.6,2253.2,1425.4,2268.8,1414.6,2396.1z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1600,2409.3c-11.8,139.2,70.2,169.7,61,277.7c-12.5,146.6-169.2,158-216.7,304.8 c-52.7,163,60.4,396.9,237,494.4c253.4,139.9,549.5-49.6,609.5-88c163.6-104.7,135.3-176.8,270.9-237c231.6-103,375.8,80,596-13.5 c147.9-62.8,276.6-227.7,277.7-386c1.4-217.2-238.5-245.1-291.2-501.2c-56.1-272.5,181.9-404.2,94.8-616.3 c-65.2-158.8-275-270.9-433.4-237c-181.3,38.7-162.7,240-352.2,311.5c-248.6,93.8-434.8-194.5-670.5-88 c-127.6,57.6-233.1,214.3-216.7,338.6c12.1,91.8,84.3,117.8,88,230.3C1657.3,2292.5,1608.9,2305.2,1600,2409.3z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1785.5,2422.6c-9.2,108.2,54.6,131.9,47.4,215.9c-9.7,114-131.6,122.8-168.5,236.9 c-41,126.7,46.9,308.6,184.3,384.4c197,108.7,427.2-38.6,473.9-68.4c127.2-81.4,105.2-137.4,210.6-184.3 c180.1-80.1,292.1,62.2,463.3-10.5c115-48.9,215.1-177,215.9-300.1c1.1-168.8-185.4-190.6-226.4-389.6 c-43.6-211.8,141.4-314.3,73.7-479.1c-50.7-123.4-213.8-210.6-337-184.3c-140.9,30.1-126.5,186.6-273.8,242.2 c-193.3,72.9-338-151.2-521.3-68.4c-99.2,44.8-181.2,166.6-168.5,263.3c9.4,71.4,65.5,91.6,68.4,179 C1830,2331.7,1792.3,2341.6,1785.5,2422.6z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M1970.9,2435.9c-6.6,77.3,39,94.1,33.8,154.1c-7,81.3-93.9,87.7-120.3,169.1 c-29.2,90.5,33.5,220.2,131.5,274.3c140.6,77.6,304.9-27.5,338.2-48.9c90.8-58.1,75.1-98.1,150.3-131.5 c128.5-57.2,208.5,44.4,330.7-7.5c82.1-34.9,153.5-126.4,154.1-214.2c0.8-120.5-132.3-136-161.6-278.1 c-31.1-151.2,100.9-224.3,52.6-342c-36.2-88.1-152.6-150.3-240.5-131.5c-100.6,21.5-90.3,133.2-195.4,172.9 c-137.9,52-241.3-107.9-372.1-48.9c-70.8,32-129.3,118.9-120.3,187.9c6.7,51,46.8,65.4,48.9,127.8 C2002.7,2371,1975.8,2378.1,1970.9,2435.9z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M2156.3,2449.1c-3.9,46.3,23.3,56.4,20.3,92.3c-4.2,48.7-56.3,52.5-72,101.3c-17.5,54.2,20.1,131.9,78.8,164.3 c84.2,46.5,182.6-16.5,202.6-29.3c54.4-34.8,45-58.8,90-78.8c77-34.2,124.9,26.6,198.1-4.5c49.2-20.9,91.9-75.7,92.3-128.3 c0.5-72.2-79.3-81.5-96.8-166.6c-18.6-90.6,60.5-134.4,31.5-204.8c-21.7-52.8-91.4-90-144.1-78.8c-60.2,12.9-54.1,79.8-117.1,103.5 c-82.6,31.2-144.5-64.6-222.9-29.3c-42.4,19.1-77.5,71.2-72,112.6c4,30.5,28,39.1,29.3,76.5 C2175.4,2410.3,2159.3,2414.5,2156.3,2449.1z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M2341.8,2462.4c-1.3,15.3,7.7,18.6,6.7,30.5c-1.4,16.1-18.6,17.4-23.8,33.5c-5.8,17.9,6.6,43.6,26,54.3 c27.8,15.4,60.4-5.4,67-9.7c18-11.5,14.9-19.4,29.8-26c25.4-11.3,41.3,8.8,65.5-1.5c16.2-6.9,30.4-25,30.5-42.4 c0.2-23.9-26.2-26.9-32-55.1c-6.2-29.9,20-44.4,10.4-67.7c-7.2-17.4-30.2-29.8-47.6-26c-19.9,4.3-17.9,26.4-38.7,34.2 c-27.3,10.3-47.8-21.4-73.7-9.7c-14,6.3-25.6,23.5-23.8,37.2c1.3,10.1,9.3,12.9,9.7,25.3 C2348.1,2449.6,2342.7,2450.9,2341.8,2462.4z\" style=\"fill: inherit;\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

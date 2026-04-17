@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>331adb8a-4773-482d-ba28-621cc1e2e00f_7e5101aeabbda9ba — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>minimalist Christmas tree with yellow stars</h1>
+<p style="color:#8b949e;font-size:12px">Model: vtracer | Tier: complex | ID: 331adb8a-4773-482d-ba28-621cc1e2e00f_7e5101aeabbda9ba | 18 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.751</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.751</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.535</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.590</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.949</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.907</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/vtracer/331adb8a-4773-482d-ba28-621cc1e2e00f_7e5101aeabbda9ba/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">christmas tree</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">yellow stars</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">christmas tree</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">christmas tree</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.563</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.913</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:62px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.709</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.541</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.069</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.082</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:96px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.968</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:2px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.170</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.574</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.821</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:17px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:86px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.864</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:12px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:81px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.818</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">christmas tree</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:71px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.719</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:70px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.708</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:69px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.694</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:36px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.688</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:36px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:76px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.766</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:25px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">christmas tree</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.626</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:80px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.803</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">christmas tree</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:71px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.717</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">yellow stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.528</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">christmas tr</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">yellow stars</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!-- Generator: visioncortex VTracer 0.6.4 --&gt;
+&lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="512" height="512"&gt;
+&lt;path d="M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z " fill="#FEFEFE" transform="translate(0,0)"/&gt;
+&lt;path d="M0 0 C83.82 0 167.64 0 254 0 C254 168.96 254 337.92 254 512 C178.43 512 102.86 512 25 512 C25 489.23 25 466.46 25 443 C67.24 443 109.48 443 153 443 C144.787 428.217 136.577 413.447 128.242 398.734 C121.86 387.459 115.553 376.142 109.229 364.834 C107.466 361.681 105.702 358.528 103.938 355.375 C103.081 353.842 103.081 353.842 102.206 352.279 C99.255 347.006 96.29 341.743 93.301 336.492 C92.705 335.444 92.109 334.395 91.494 333.315 C90.361 331.323 89.225 329.333 88.086 327.345 C87.324 326.006 87.324 326.006 86.547 324.641 C86.102 323.862 85.657 323.084 85.198 322.282 C83.966 319.935 82.985 317.462 82 315 C102.79 314.505 102.79 314.505 124 314 C115.477 298.51 106.929 283.043 98.207 267.664 C94.804 261.663 91.431 255.645 88.062 249.625 C87.482 248.587 86.901 247.549 86.302 246.48 C83.944 242.265 81.587 238.049 79.229 233.834 C72.835 222.401 66.434 210.973 60 199.562 C59.484 198.646 58.969 197.729 58.437 196.785 C55.429 191.459 52.329 186.208 49.102 181.011 C48 179 48 179 48 177 C60.21 177 72.42 177 85 177 C75.944 160.683 66.866 144.379 57.738 128.102 C55.98 124.964 54.224 121.826 52.469 118.688 C46.834 108.613 41.186 98.546 35.5 88.5 C25.246 70.382 15.092 52.208 5 34 C5.99 33.505 5.99 33.505 7 33 C7.66 33.33 8.32 33.66 9 34 C8.847 33.131 8.693 32.262 8.535 31.367 C7.275 22.059 7.275 22.059 9.457 18.871 C11.239 17.423 13.062 16.224 15 15 C15.33 14.34 15.66 13.68 16 13 C14.453 13.062 14.453 13.062 12.875 13.125 C8.917 12.997 6.492 12.862 3 11 C1.206 8.498 -0.149 5.963 -1 3 C-0.67 2.01 -0.34 1.02 0 0 Z " fill="#FEFEFE" transform="translate(258,0)"/&gt;
+&lt;path d="M0 0 C5.145 2.796 7.575 7.558 10.309 12.586 C10.623 13.16 10.937 13.734 11.26 14.325 C11.932 15.555 12.602 16.785 13.271 18.017 C15.052 21.301 16.85 24.575 18.645 27.852 C19.005 28.511 19.366 29.17 19.737 29.849 C22.94 35.699 26.207 41.512 29.5 47.312 C35.744 58.321 41.931 69.36 48.109 80.405 C51.606 86.658 55.108 92.908 58.609 99.158 C61.617 104.527 64.621 109.897 67.621 115.27 C68.239 116.376 68.857 117.482 69.494 118.621 C70.662 120.71 71.828 122.8 72.994 124.891 C76.429 131.035 79.955 137.115 83.574 143.153 C84.875 145.562 84.875 145.562 84.875 147.562 C72.665 147.562 60.455 147.562 47.875 147.562 C49.731 150.842 51.587 154.121 53.5 157.5 C61.258 171.219 68.953 184.973 76.646 198.729 C83.394 210.795 90.161 222.852 96.972 234.884 C101.638 243.131 106.271 251.395 110.895 259.666 C113.506 264.336 116.121 269.004 118.758 273.66 C119.184 274.414 119.611 275.167 120.05 275.944 C120.827 277.316 121.606 278.688 122.388 280.058 C124.875 284.452 124.875 284.452 124.875 285.562 C110.685 285.562 96.495 285.562 81.875 285.562 C85.974 292.882 85.974 292.882 90.073 300.2 C93.205 305.793 96.336 311.386 99.465 316.98 C105.081 327.02 110.709 337.052 116.375 347.062 C122.045 357.079 127.677 367.117 133.293 377.164 C135.459 381.037 137.631 384.907 139.812 388.772 C140.789 390.503 141.765 392.235 142.74 393.967 C143.969 396.148 145.2 398.327 146.433 400.505 C146.986 401.488 147.54 402.472 148.109 403.484 C148.596 404.346 149.083 405.208 149.585 406.097 C150.875 408.562 150.875 408.562 152.875 413.562 C110.305 413.562 67.735 413.562 23.875 413.562 C23.875 436.002 23.875 458.442 23.875 481.562 C6.715 481.562 -10.445 481.562 -28.125 481.562 C-28.125 459.123 -28.125 436.683 -28.125 413.562 C-70.695 413.562 -113.265 413.562 -157.125 413.562 C-155.74 409.408 -154.679 406.474 -152.578 402.824 C-151.816 401.49 -151.816 401.49 -151.039 400.129 C-150.49 399.179 -149.941 398.229 -149.375 397.25 C-148.191 395.179 -147.007 393.107 -145.824 391.035 C-144.906 389.432 -144.906 389.432 -143.97 387.797 C-141.012 382.611 -138.1 377.4 -135.188 372.188 C-134.013 370.089 -132.839 367.99 -131.664 365.891 C-130.484 363.781 -129.305 361.672 -128.125 359.562 C-119.713 344.519 -111.274 329.492 -102.782 314.493 C-101.016 311.37 -99.254 308.244 -97.492 305.117 C-96.897 304.062 -96.303 303.007 -95.69 301.92 C-94.546 299.892 -93.403 297.863 -92.261 295.833 C-91.749 294.924 -91.236 294.015 -90.707 293.078 C-90.256 292.277 -89.804 291.475 -89.339 290.649 C-88.33 288.916 -87.238 287.231 -86.125 285.562 C-100.315 285.562 -114.505 285.562 -129.125 285.562 C-127.557 281.641 -125.92 278.211 -123.887 274.539 C-123.57 273.965 -123.253 273.391 -122.927 272.8 C-121.892 270.927 -120.852 269.057 -119.812 267.188 C-119.086 265.876 -118.36 264.565 -117.633 263.253 C-112.254 253.55 -106.81 243.884 -101.336 234.234 C-97.909 228.19 -94.516 222.127 -91.125 216.062 C-86.121 207.115 -81.09 198.183 -76.039 189.262 C-71.264 180.821 -66.524 172.362 -61.793 163.896 C-61.241 162.91 -60.69 161.923 -60.121 160.906 C-59.397 159.61 -59.397 159.61 -58.658 158.287 C-56.829 155.037 -54.975 151.801 -53.125 148.562 C-70.945 148.067 -70.945 148.067 -89.125 147.562 C-87.691 143.262 -86.494 140.141 -84.324 136.316 C-83.766 135.326 -83.208 134.336 -82.633 133.316 C-82.032 132.263 -81.431 131.21 -80.812 130.125 C-80.187 129.019 -79.562 127.913 -78.918 126.773 C-76.992 123.367 -75.058 119.965 -73.125 116.562 C-71.484 113.663 -69.845 110.762 -68.207 107.862 C-67.145 105.983 -66.083 104.104 -65.02 102.226 C-59.277 92.076 -53.584 81.898 -47.891 71.72 C-44.392 65.465 -40.89 59.212 -37.386 52.96 C-34.4 47.631 -31.42 42.299 -28.449 36.961 C-25.539 31.734 -22.614 26.516 -19.673 21.306 C-18.691 19.566 -17.712 17.824 -16.737 16.081 C-15.547 13.962 -14.34 11.854 -13.125 9.75 C-12.166 8.07 -12.166 8.07 -11.188 6.355 C-8.178 2.28 -5.237 -0.733 0 0 Z " fill="#23372B" transform="translate(258.125,29.4375)"/&gt;
+&lt;path d="M0 0 C0.99 0.495 0.99 0.495 2 1 C1.67 137.29 1.34 273.58 1 414 C-50.15 414 -101.3 414 -154 414 C-152.615 409.845 -151.554 406.911 -149.453 403.262 C-148.691 401.928 -148.691 401.928 -147.914 400.567 C-147.365 399.617 -146.816 398.666 -146.25 397.688 C-145.066 395.616 -143.882 393.545 -142.699 391.473 C-141.781 389.87 -141.781 389.87 -140.845 388.235 C-137.887 383.049 -134.975 377.837 -132.062 372.625 C-130.888 370.526 -129.714 368.427 -128.539 366.328 C-127.359 364.219 -126.18 362.109 -125 360 C-116.588 344.957 -108.149 329.929 -99.657 314.931 C-97.891 311.807 -96.129 308.681 -94.367 305.555 C-93.772 304.5 -93.178 303.445 -92.565 302.358 C-91.421 300.329 -90.278 298.3 -89.136 296.271 C-88.624 295.362 -88.111 294.452 -87.582 293.516 C-87.131 292.714 -86.679 291.913 -86.214 291.087 C-85.205 289.353 -84.113 287.669 -83 286 C-97.19 286 -111.38 286 -126 286 C-124.432 282.079 -122.795 278.649 -120.762 274.977 C-120.445 274.403 -120.128 273.829 -119.802 273.237 C-118.767 271.365 -117.727 269.495 -116.688 267.625 C-115.961 266.314 -115.235 265.002 -114.508 263.69 C-109.129 253.987 -103.685 244.322 -98.211 234.672 C-94.784 228.628 -91.391 222.565 -88 216.5 C-82.996 207.552 -77.965 198.62 -72.914 189.699 C-68.139 181.259 -63.399 172.799 -58.668 164.334 C-58.116 163.347 -57.565 162.36 -56.996 161.344 C-56.272 160.047 -56.272 160.047 -55.533 158.725 C-53.704 155.474 -51.85 152.238 -50 149 C-67.82 148.505 -67.82 148.505 -86 148 C-84.566 143.699 -83.369 140.579 -81.199 136.754 C-80.641 135.764 -80.083 134.774 -79.508 133.754 C-78.907 132.701 -78.306 131.648 -77.688 130.562 C-77.062 129.456 -76.437 128.35 -75.793 127.211 C-73.867 123.805 -71.933 120.402 -70 117 C-68.359 114.1 -66.72 111.2 -65.082 108.299 C-64.02 106.42 -62.958 104.542 -61.895 102.664 C-56.152 92.514 -50.459 82.336 -44.766 72.157 C-41.267 65.902 -37.765 59.649 -34.261 53.397 C-31.275 48.068 -28.295 42.736 -25.324 37.398 C-22.414 32.172 -19.489 26.953 -16.548 21.744 C-15.566 20.004 -14.587 18.262 -13.612 16.518 C-12.422 14.399 -11.215 12.292 -10 10.188 C-9.041 8.507 -9.041 8.507 -8.062 6.793 C-5.642 3.515 -3.485 2.045 0 0 Z " fill="#264936" transform="translate(255,29)"/&gt;
+&lt;path d="M0 0 C0.66 0 1.32 0 2 0 C2.222 0.699 2.443 1.397 2.672 2.117 C3.857 5.147 4.946 7.463 7 10 C10.972 11.467 14.785 11.852 19 12 C17.856 14.911 17.013 15.991 14.395 17.828 C11.677 19.834 11.677 19.834 11.512 23.234 C11.57 24.395 11.628 25.555 11.688 26.75 C11.733 27.92 11.778 29.091 11.824 30.297 C11.882 31.189 11.94 32.081 12 33 C8.937 32.007 6.033 31.016 3.125 29.625 C-0.962 28.808 -2.766 30.007 -6.266 32.055 C-8 33 -8 33 -10 33 C-9.919 32.131 -9.838 31.262 -9.754 30.367 C-9.145 23.756 -9.145 23.756 -11.559 17.871 C-13.455 16.292 -13.455 16.292 -15.469 15.051 C-15.974 14.704 -16.479 14.357 -17 14 C-17 13.34 -17 12.68 -17 12 C-16.192 11.972 -15.384 11.943 -14.551 11.914 C-11.112 11.607 -8.245 11.199 -5 10 C-2.512 6.927 -1.19 3.751 0 0 Z " fill="#FEEA99" transform="translate(255,1)"/&gt;
+&lt;path d="M0 0 C1.858 3.135 2.201 5.375 2 9 C3.98 9 5.96 9 8 9 C8 9.66 8 10.32 8 11 C6.35 11.33 4.7 11.66 3 12 C2.34 14.64 1.68 17.28 1 20 C-1 18 -1 18 -1.125 14.875 C-1.084 13.926 -1.042 12.978 -1 12 C-3.97 11.67 -6.94 11.34 -10 11 C-9.67 10.34 -9.34 9.68 -9 9 C-6.351 8.406 -3.708 8.258 -1 8 C-1.021 6.866 -1.041 5.731 -1.062 4.562 C-1 1 -1 1 0 0 Z " fill="#E6D88D" transform="translate(144,399)"/&gt;
+&lt;path d="M0 0 C1.945 2.918 2.453 4.625 3 8 C5.31 8.33 7.62 8.66 10 9 C9.67 9.66 9.34 10.32 9 11 C6.678 11.407 4.343 11.744 2 12 C1.67 14.31 1.34 16.62 1 19 C-1.36 16.64 -1.491 15.221 -2 12 C-3.98 11.34 -5.96 10.68 -8 10 C-5 8 -5 8 -1 8 C-0.67 5.36 -0.34 2.72 0 0 Z " fill="#E2D388" transform="translate(316,294)"/&gt;
+&lt;path d="M0 0 C0.66 0 1.32 0 2 0 C2.33 2.31 2.66 4.62 3 7 C5.64 7.66 8.28 8.32 11 9 C8.082 10.945 6.375 11.453 3 12 C2.67 13.65 2.34 15.3 2 17 C1.34 17 0.68 17 0 17 C-0.33 15.35 -0.66 13.7 -1 12 C-3.64 11.34 -6.28 10.68 -9 10 C-6.082 8.055 -4.375 7.547 -1 7 C-0.67 4.69 -0.34 2.38 0 0 Z " fill="#E5D78A" transform="translate(204,248)"/&gt;
+&lt;path d="M0 0 C2 3 2 3 2 5 C3.65 5.33 5.3 5.66 7 6 C4 8 4 8 2 8 C1.67 9.65 1.34 11.3 1 13 C-1 10 -1 10 -1 8 C-3.97 7.505 -3.97 7.505 -7 7 C-4 5 -4 5 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z " fill="#DBCF86" transform="translate(241,75)"/&gt;
+&lt;path d="M0 0 C0.66 0.33 1.32 0.66 2 1 C2 2.65 2 4.3 2 6 C3.98 6 5.96 6 8 6 C7.67 6.66 7.34 7.32 7 8 C5.35 8 3.7 8 2 8 C2 9.65 2 11.3 2 13 C1.01 13.495 1.01 13.495 0 14 C0 12.02 0 10.04 0 8 C-1.65 8 -3.3 8 -5 8 C-5 7.34 -5 6.68 -5 6 C-3.68 5.67 -2.36 5.34 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z " fill="#D0C47F" transform="translate(293,395)"/&gt;
+&lt;path d="M0 0 C2 3 2 3 2 6 C3.65 6 5.3 6 7 6 C6.67 6.66 6.34 7.32 6 8 C5.361 8.124 4.721 8.248 4.062 8.375 C1.801 8.809 1.801 8.809 0.75 11.062 C0.502 11.702 0.255 12.341 0 13 C-0.062 12.072 -0.062 12.072 -0.125 11.125 C-0.414 10.424 -0.702 9.722 -1 9 C-3.996 7.695 -3.996 7.695 -7 7 C-7 6.67 -7 6.34 -7 6 C-5.02 6 -3.04 6 -1 6 C-0.67 4.02 -0.34 2.04 0 0 Z " fill="#D5CB83" transform="translate(233,192)"/&gt;
+&lt;path d="M0 0 C0.227 0.619 0.454 1.238 0.688 1.875 C2.379 4.614 3.992 5.05 7 6 C4 8 4 8 2 8 C1.67 9.65 1.34 11.3 1 13 C-1 10 -1 10 -2 8 C-4.527 7.344 -4.527 7.344 -7 7 C-4 5 -4 5 -1 4 C-0.267 1.985 -0.267 1.985 0 0 Z " fill="#D9CE85" transform="translate(213,344)"/&gt;
+&lt;path d="M0 0 C0.33 0 0.66 0 1 0 C1.33 1.65 1.66 3.3 2 5 C3.65 5.33 5.3 5.66 7 6 C7 6.33 7 6.66 7 7 C5.35 7 3.7 7 2 7 C1.67 8.98 1.34 10.96 1 13 C0.34 12.34 -0.32 11.68 -1 11 C-1 10.01 -1 9.02 -1 8 C-3.97 7.505 -3.97 7.505 -7 7 C-4 5 -4 5 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z " fill="#DCCF8C" transform="translate(364,406)"/&gt;
+&lt;path d="M0 0 C0.33 0 0.66 0 1 0 C1.33 1.98 1.66 3.96 2 6 C3.65 6.33 5.3 6.66 7 7 C3.25 9 3.25 9 1 9 C0.67 10.32 0.34 11.64 0 13 C-0.33 11.68 -0.66 10.36 -1 9 C-3.97 8.505 -3.97 8.505 -7 8 C-7 7.67 -7 7.34 -7 7 C-5.35 6.67 -3.7 6.34 -2 6 C-1.34 4.02 -0.68 2.04 0 0 Z " fill="#E5D589" transform="translate(285,136)"/&gt;
+&lt;path d="M0 0 C2.169 0.506 4 1 6 2 C6 2.99 6 3.98 6 5 C4.35 5 2.7 5 1 5 C0.67 3.35 0.34 1.7 0 0 Z " fill="#EEF0EF" transform="translate(220,300)"/&gt;
+&lt;path d="M0 0 C2 3 2 3 2 5 C0.875 6.688 0.875 6.688 -1 8 C-4.188 7.688 -4.188 7.688 -7 7 C-4 5 -4 5 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z " fill="#C1BC7A" transform="translate(241,75)"/&gt;
+&lt;path d="M0 0 C1.98 0.495 1.98 0.495 4 1 C3.67 2.32 3.34 3.64 3 5 C1.68 4.67 0.36 4.34 -1 4 C-0.67 2.68 -0.34 1.36 0 0 Z " fill="#DEE3E0" transform="translate(228,121)"/&gt;
+&lt;path d="M0 0 C0 1.32 0 2.64 0 4 C-2.64 3.67 -5.28 3.34 -8 3 C-7.67 2.34 -7.34 1.68 -7 1 C-4.614 0.388 -2.465 0 0 0 Z " fill="#C7C17D" transform="translate(142,407)"/&gt;
+&lt;/svg&gt;
+</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/vtracer/331adb8a-4773-482d-ba28-621cc1e2e00f_7e5101aeabbda9ba';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(0,0)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C83.82 0 167.64 0 254 0 C254 168.96 254 337.92 254 512 C178.43 512 102.86 512 25 512 C25 489.23 25 466.46 25 443 C67.24 443 109.48 443 153 443 C144.787 428.217 136.577 413.447 128.242 398.734 C121.86 387.459 115.553 376.142 109.229 364.834 C107.466 361.681 105.702 358.528 103.938 355.375 C103.081 353.842 103.081 353.842 102.206 352.279 C99.255 347.006 96.29 341.743 93.301 336.492 C92.705 335.444 92.109 334.395 91.494 333.315 C90.361 331.323 89.225 329.333 88.086 327.345 C87.324 326.006 87.324 326.006 86.547 324.641 C86.102 323.862 85.657 323.084 85.198 322.282 C83.966 319.935 82.985 317.462 82 315 C102.79 314.505 102.79 314.505 124 314 C115.477 298.51 106.929 283.043 98.207 267.664 C94.804 261.663 91.431 255.645 88.062 249.625 C87.482 248.587 86.901 247.549 86.302 246.48 C83.944 242.265 81.587 238.049 79.229 233.834 C72.835 222.401 66.434 210.973 60 199.562 C59.484 198.646 58.969 197.729 58.437 196.785 C55.429 191.459 52.329 186.208 49.102 181.011 C48 179 48 179 48 177 C60.21 177 72.42 177 85 177 C75.944 160.683 66.866 144.379 57.738 128.102 C55.98 124.964 54.224 121.826 52.469 118.688 C46.834 108.613 41.186 98.546 35.5 88.5 C25.246 70.382 15.092 52.208 5 34 C5.99 33.505 5.99 33.505 7 33 C7.66 33.33 8.32 33.66 9 34 C8.847 33.131 8.693 32.262 8.535 31.367 C7.275 22.059 7.275 22.059 9.457 18.871 C11.239 17.423 13.062 16.224 15 15 C15.33 14.34 15.66 13.68 16 13 C14.453 13.062 14.453 13.062 12.875 13.125 C8.917 12.997 6.492 12.862 3 11 C1.206 8.498 -0.149 5.963 -1 3 C-0.67 2.01 -0.34 1.02 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(258,0)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.145 2.796 7.575 7.558 10.309 12.586 C10.623 13.16 10.937 13.734 11.26 14.325 C11.932 15.555 12.602 16.785 13.271 18.017 C15.052 21.301 16.85 24.575 18.645 27.852 C19.005 28.511 19.366 29.17 19.737 29.849 C22.94 35.699 26.207 41.512 29.5 47.312 C35.744 58.321 41.931 69.36 48.109 80.405 C51.606 86.658 55.108 92.908 58.609 99.158 C61.617 104.527 64.621 109.897 67.621 115.27 C68.239 116.376 68.857 117.482 69.494 118.621 C70.662 120.71 71.828 122.8 72.994 124.891 C76.429 131.035 79.955 137.115 83.574 143.153 C84.875 145.562 84.875 145.562 84.875 147.562 C72.665 147.562 60.455 147.562 47.875 147.562 C49.731 150.842 51.587 154.121 53.5 157.5 C61.258 171.219 68.953 184.973 76.646 198.729 C83.394 210.795 90.161 222.852 96.972 234.884 C101.638 243.131 106.271 251.395 110.895 259.666 C113.506 264.336 116.121 269.004 118.758 273.66 C119.184 274.414 119.611 275.167 120.05 275.944 C120.827 277.316 121.606 278.688 122.388 280.058 C124.875 284.452 124.875 284.452 124.875 285.562 C110.685 285.562 96.495 285.562 81.875 285.562 C85.974 292.882 85.974 292.882 90.073 300.2 C93.205 305.793 96.336 311.386 99.465 316.98 C105.081 327.02 110.709 337.052 116.375 347.062 C122.045 357.079 127.677 367.117 133.293 377.164 C135.459 381.037 137.631 384.907 139.812 388.772 C140.789 390.503 141.765 392.235 142.74 393.967 C143.969 396.148 145.2 398.327 146.433 400.505 C146.986 401.488 147.54 402.472 148.109 403.484 C148.596 404.346 149.083 405.208 149.585 406.097 C150.875 408.562 150.875 408.562 152.875 413.562 C110.305 413.562 67.735 413.562 23.875 413.562 C23.875 436.002 23.875 458.442 23.875 481.562 C6.715 481.562 -10.445 481.562 -28.125 481.562 C-28.125 459.123 -28.125 436.683 -28.125 413.562 C-70.695 413.562 -113.265 413.562 -157.125 413.562 C-155.74 409.408 -154.679 406.474 -152.578 402.824 C-151.816 401.49 -151.816 401.49 -151.039 400.129 C-150.49 399.179 -149.941 398.229 -149.375 397.25 C-148.191 395.179 -147.007 393.107 -145.824 391.035 C-144.906 389.432 -144.906 389.432 -143.97 387.797 C-141.012 382.611 -138.1 377.4 -135.188 372.188 C-134.013 370.089 -132.839 367.99 -131.664 365.891 C-130.484 363.781 -129.305 361.672 -128.125 359.562 C-119.713 344.519 -111.274 329.492 -102.782 314.493 C-101.016 311.37 -99.254 308.244 -97.492 305.117 C-96.897 304.062 -96.303 303.007 -95.69 301.92 C-94.546 299.892 -93.403 297.863 -92.261 295.833 C-91.749 294.924 -91.236 294.015 -90.707 293.078 C-90.256 292.277 -89.804 291.475 -89.339 290.649 C-88.33 288.916 -87.238 287.231 -86.125 285.562 C-100.315 285.562 -114.505 285.562 -129.125 285.562 C-127.557 281.641 -125.92 278.211 -123.887 274.539 C-123.57 273.965 -123.253 273.391 -122.927 272.8 C-121.892 270.927 -120.852 269.057 -119.812 267.188 C-119.086 265.876 -118.36 264.565 -117.633 263.253 C-112.254 253.55 -106.81 243.884 -101.336 234.234 C-97.909 228.19 -94.516 222.127 -91.125 216.062 C-86.121 207.115 -81.09 198.183 -76.039 189.262 C-71.264 180.821 -66.524 172.362 -61.793 163.896 C-61.241 162.91 -60.69 161.923 -60.121 160.906 C-59.397 159.61 -59.397 159.61 -58.658 158.287 C-56.829 155.037 -54.975 151.801 -53.125 148.562 C-70.945 148.067 -70.945 148.067 -89.125 147.562 C-87.691 143.262 -86.494 140.141 -84.324 136.316 C-83.766 135.326 -83.208 134.336 -82.633 133.316 C-82.032 132.263 -81.431 131.21 -80.812 130.125 C-80.187 129.019 -79.562 127.913 -78.918 126.773 C-76.992 123.367 -75.058 119.965 -73.125 116.562 C-71.484 113.663 -69.845 110.762 -68.207 107.862 C-67.145 105.983 -66.083 104.104 -65.02 102.226 C-59.277 92.076 -53.584 81.898 -47.891 71.72 C-44.392 65.465 -40.89 59.212 -37.386 52.96 C-34.4 47.631 -31.42 42.299 -28.449 36.961 C-25.539 31.734 -22.614 26.516 -19.673 21.306 C-18.691 19.566 -17.712 17.824 -16.737 16.081 C-15.547 13.962 -14.34 11.854 -13.125 9.75 C-12.166 8.07 -12.166 8.07 -11.188 6.355 C-8.178 2.28 -5.237 -0.733 0 0 Z \" fill=\"#23372B\" transform=\"translate(258.125,29.4375)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.99 0.495 0.99 0.495 2 1 C1.67 137.29 1.34 273.58 1 414 C-50.15 414 -101.3 414 -154 414 C-152.615 409.845 -151.554 406.911 -149.453 403.262 C-148.691 401.928 -148.691 401.928 -147.914 400.567 C-147.365 399.617 -146.816 398.666 -146.25 397.688 C-145.066 395.616 -143.882 393.545 -142.699 391.473 C-141.781 389.87 -141.781 389.87 -140.845 388.235 C-137.887 383.049 -134.975 377.837 -132.062 372.625 C-130.888 370.526 -129.714 368.427 -128.539 366.328 C-127.359 364.219 -126.18 362.109 -125 360 C-116.588 344.957 -108.149 329.929 -99.657 314.931 C-97.891 311.807 -96.129 308.681 -94.367 305.555 C-93.772 304.5 -93.178 303.445 -92.565 302.358 C-91.421 300.329 -90.278 298.3 -89.136 296.271 C-88.624 295.362 -88.111 294.452 -87.582 293.516 C-87.131 292.714 -86.679 291.913 -86.214 291.087 C-85.205 289.353 -84.113 287.669 -83 286 C-97.19 286 -111.38 286 -126 286 C-124.432 282.079 -122.795 278.649 -120.762 274.977 C-120.445 274.403 -120.128 273.829 -119.802 273.237 C-118.767 271.365 -117.727 269.495 -116.688 267.625 C-115.961 266.314 -115.235 265.002 -114.508 263.69 C-109.129 253.987 -103.685 244.322 -98.211 234.672 C-94.784 228.628 -91.391 222.565 -88 216.5 C-82.996 207.552 -77.965 198.62 -72.914 189.699 C-68.139 181.259 -63.399 172.799 -58.668 164.334 C-58.116 163.347 -57.565 162.36 -56.996 161.344 C-56.272 160.047 -56.272 160.047 -55.533 158.725 C-53.704 155.474 -51.85 152.238 -50 149 C-67.82 148.505 -67.82 148.505 -86 148 C-84.566 143.699 -83.369 140.579 -81.199 136.754 C-80.641 135.764 -80.083 134.774 -79.508 133.754 C-78.907 132.701 -78.306 131.648 -77.688 130.562 C-77.062 129.456 -76.437 128.35 -75.793 127.211 C-73.867 123.805 -71.933 120.402 -70 117 C-68.359 114.1 -66.72 111.2 -65.082 108.299 C-64.02 106.42 -62.958 104.542 -61.895 102.664 C-56.152 92.514 -50.459 82.336 -44.766 72.157 C-41.267 65.902 -37.765 59.649 -34.261 53.397 C-31.275 48.068 -28.295 42.736 -25.324 37.398 C-22.414 32.172 -19.489 26.953 -16.548 21.744 C-15.566 20.004 -14.587 18.262 -13.612 16.518 C-12.422 14.399 -11.215 12.292 -10 10.188 C-9.041 8.507 -9.041 8.507 -8.062 6.793 C-5.642 3.515 -3.485 2.045 0 0 Z \" fill=\"#264936\" transform=\"translate(255,29)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.66 0 1.32 0 2 0 C2.222 0.699 2.443 1.397 2.672 2.117 C3.857 5.147 4.946 7.463 7 10 C10.972 11.467 14.785 11.852 19 12 C17.856 14.911 17.013 15.991 14.395 17.828 C11.677 19.834 11.677 19.834 11.512 23.234 C11.57 24.395 11.628 25.555 11.688 26.75 C11.733 27.92 11.778 29.091 11.824 30.297 C11.882 31.189 11.94 32.081 12 33 C8.937 32.007 6.033 31.016 3.125 29.625 C-0.962 28.808 -2.766 30.007 -6.266 32.055 C-8 33 -8 33 -10 33 C-9.919 32.131 -9.838 31.262 -9.754 30.367 C-9.145 23.756 -9.145 23.756 -11.559 17.871 C-13.455 16.292 -13.455 16.292 -15.469 15.051 C-15.974 14.704 -16.479 14.357 -17 14 C-17 13.34 -17 12.68 -17 12 C-16.192 11.972 -15.384 11.943 -14.551 11.914 C-11.112 11.607 -8.245 11.199 -5 10 C-2.512 6.927 -1.19 3.751 0 0 Z \" fill=\"#FEEA99\" transform=\"translate(255,1)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.858 3.135 2.201 5.375 2 9 C3.98 9 5.96 9 8 9 C8 9.66 8 10.32 8 11 C6.35 11.33 4.7 11.66 3 12 C2.34 14.64 1.68 17.28 1 20 C-1 18 -1 18 -1.125 14.875 C-1.084 13.926 -1.042 12.978 -1 12 C-3.97 11.67 -6.94 11.34 -10 11 C-9.67 10.34 -9.34 9.68 -9 9 C-6.351 8.406 -3.708 8.258 -1 8 C-1.021 6.866 -1.041 5.731 -1.062 4.562 C-1 1 -1 1 0 0 Z \" fill=\"#E6D88D\" transform=\"translate(144,399)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.945 2.918 2.453 4.625 3 8 C5.31 8.33 7.62 8.66 10 9 C9.67 9.66 9.34 10.32 9 11 C6.678 11.407 4.343 11.744 2 12 C1.67 14.31 1.34 16.62 1 19 C-1.36 16.64 -1.491 15.221 -2 12 C-3.98 11.34 -5.96 10.68 -8 10 C-5 8 -5 8 -1 8 C-0.67 5.36 -0.34 2.72 0 0 Z \" fill=\"#E2D388\" transform=\"translate(316,294)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.66 0 1.32 0 2 0 C2.33 2.31 2.66 4.62 3 7 C5.64 7.66 8.28 8.32 11 9 C8.082 10.945 6.375 11.453 3 12 C2.67 13.65 2.34 15.3 2 17 C1.34 17 0.68 17 0 17 C-0.33 15.35 -0.66 13.7 -1 12 C-3.64 11.34 -6.28 10.68 -9 10 C-6.082 8.055 -4.375 7.547 -1 7 C-0.67 4.69 -0.34 2.38 0 0 Z \" fill=\"#E5D78A\" transform=\"translate(204,248)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C2 3 2 3 2 5 C3.65 5.33 5.3 5.66 7 6 C4 8 4 8 2 8 C1.67 9.65 1.34 11.3 1 13 C-1 10 -1 10 -1 8 C-3.97 7.505 -3.97 7.505 -7 7 C-4 5 -4 5 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z \" fill=\"#DBCF86\" transform=\"translate(241,75)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.66 0.33 1.32 0.66 2 1 C2 2.65 2 4.3 2 6 C3.98 6 5.96 6 8 6 C7.67 6.66 7.34 7.32 7 8 C5.35 8 3.7 8 2 8 C2 9.65 2 11.3 2 13 C1.01 13.495 1.01 13.495 0 14 C0 12.02 0 10.04 0 8 C-1.65 8 -3.3 8 -5 8 C-5 7.34 -5 6.68 -5 6 C-3.68 5.67 -2.36 5.34 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z \" fill=\"#D0C47F\" transform=\"translate(293,395)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C2 3 2 3 2 6 C3.65 6 5.3 6 7 6 C6.67 6.66 6.34 7.32 6 8 C5.361 8.124 4.721 8.248 4.062 8.375 C1.801 8.809 1.801 8.809 0.75 11.062 C0.502 11.702 0.255 12.341 0 13 C-0.062 12.072 -0.062 12.072 -0.125 11.125 C-0.414 10.424 -0.702 9.722 -1 9 C-3.996 7.695 -3.996 7.695 -7 7 C-7 6.67 -7 6.34 -7 6 C-5.02 6 -3.04 6 -1 6 C-0.67 4.02 -0.34 2.04 0 0 Z \" fill=\"#D5CB83\" transform=\"translate(233,192)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.227 0.619 0.454 1.238 0.688 1.875 C2.379 4.614 3.992 5.05 7 6 C4 8 4 8 2 8 C1.67 9.65 1.34 11.3 1 13 C-1 10 -1 10 -2 8 C-4.527 7.344 -4.527 7.344 -7 7 C-4 5 -4 5 -1 4 C-0.267 1.985 -0.267 1.985 0 0 Z \" fill=\"#D9CE85\" transform=\"translate(213,344)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.33 0 0.66 0 1 0 C1.33 1.65 1.66 3.3 2 5 C3.65 5.33 5.3 5.66 7 6 C7 6.33 7 6.66 7 7 C5.35 7 3.7 7 2 7 C1.67 8.98 1.34 10.96 1 13 C0.34 12.34 -0.32 11.68 -1 11 C-1 10.01 -1 9.02 -1 8 C-3.97 7.505 -3.97 7.505 -7 7 C-4 5 -4 5 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z \" fill=\"#DCCF8C\" transform=\"translate(364,406)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.33 0 0.66 0 1 0 C1.33 1.98 1.66 3.96 2 6 C3.65 6.33 5.3 6.66 7 7 C3.25 9 3.25 9 1 9 C0.67 10.32 0.34 11.64 0 13 C-0.33 11.68 -0.66 10.36 -1 9 C-3.97 8.505 -3.97 8.505 -7 8 C-7 7.67 -7 7.34 -7 7 C-5.35 6.67 -3.7 6.34 -2 6 C-1.34 4.02 -0.68 2.04 0 0 Z \" fill=\"#E5D589\" transform=\"translate(285,136)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C2.169 0.506 4 1 6 2 C6 2.99 6 3.98 6 5 C4.35 5 2.7 5 1 5 C0.67 3.35 0.34 1.7 0 0 Z \" fill=\"#EEF0EF\" transform=\"translate(220,300)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C2 3 2 3 2 5 C0.875 6.688 0.875 6.688 -1 8 C-4.188 7.688 -4.188 7.688 -7 7 C-4 5 -4 5 -1 5 C-0.67 3.35 -0.34 1.7 0 0 Z \" fill=\"#C1BC7A\" transform=\"translate(241,75)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.98 0.495 1.98 0.495 4 1 C3.67 2.32 3.34 3.64 3 5 C1.68 4.67 0.36 4.34 -1 4 C-0.67 2.68 -0.34 1.36 0 0 Z \" fill=\"#DEE3E0\" transform=\"translate(228,121)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0 1.32 0 2.64 0 4 C-2.64 3.67 -5.28 3.34 -8 3 C-7.67 2.34 -7.34 1.68 -7 1 C-4.614 0.388 -2.465 0 0 0 Z \" fill=\"#C7C17D\" transform=\"translate(142,407)\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

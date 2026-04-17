@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>49a21e84-8f9d-4df6-bcc3-f8f2965bbca2_54e58b4404b4f35e — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>torn paper with red tape and sticker</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: 49a21e84-8f9d-4df6-bcc3-f8f2965bbca2_54e58b4404b4f35e | 18 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.639</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.639</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.285</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.522</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.949</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.980</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/49a21e84-8f9d-4df6-bcc3-f8f2965bbca2_54e58b4404b4f35e/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">torn paper</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">red tape</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">sticker</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:70px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.703</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:33px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.683</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:35px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.682</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:38px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:66px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.664</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:66px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.661</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.625</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.632</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.655</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:64px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.642</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.624</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.524</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.569</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">torn paper</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.569</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">sticker</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.690</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.690</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">red tape</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:79px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.796</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:13px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.163</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:7px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.094</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">sticker</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.621</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">torn paper</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.125</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">red tape</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sticker</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.205</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-0.1 0.0 481.0 500.6" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="4580" width="344.0285099659817px" height="357.68559637294885px"&gt;&lt;g id="__id6_ss4qh5cbjs"&gt;&lt;path d="M13.5,39c-0.3,9.3-0.8,18.7-1.1,28c-0.4,13.6-0.6,27.2-1.1,40.8C10.4,131,9.5,154,8.8,177.2 c-0.7,21.2-1.2,42.1-1.7,63.3c-0.6,21.1-1.1,42.4-1.7,63.5c-0.6,20.3-1.2,40.7-1.8,60.9c-0.7,25.8-1.4,51.7-2.1,77.5 c-0.5,16.3-1,32.6-1.5,48.8c-0.1,2.3,0.1,4.8,2.4,5.5c2.3,0.7,5,0.5,7.5,0.3c1.3-0.1,2.5-1.1,3.8-1.5c5.9-1.9,11.8-3.7,17.6-5.8 l3.2-1.7l2.2-1.2c2.1-0.8,4-0.8,6.2-0.3c0.6,0.2,1.9-0.6,2.2-1.3c1.1-2.1,3-2.3,5.1-2.5c1.3-0.1,2.5-0.2,3.9-0.3 c0.3-2.8,0.8-4.9,4.6-5.1c2.6-0.1,5.2-1.9,7.8-2.8c0.7-0.3,1.9-0.4,2.3,0c2.1,2.1,4,4.5,6.2,6.5c0.5,0.5,2.2,0.9,2.4,0.6 c1.9-2.5,4.7-1.7,6.4-0.6c3.9,2.5,8.5,3.1,12.8,4.6c1.4,0.5,3.2-0.1,4.9-0.2c0.2,1.6,0.4,3.4,0.8,5.2c0.2,0.7,1,1.3,1.7,1.8 c0.2,0.1,0.9-0.8,1.4-1.1c0.7-0.5,1.5-0.8,2.1-1.3c0.7-0.5,1.5-1.2,1.7-1.9c0.4-1.2,1.8-2.6,3.3-3.5l6.6-0.4 c2.8,0.4,5.6,0.4,8.4-0.2c1.9-0.4,3.9-0.4,5.8-0.6l1.6,0.6c0.2,1.1,0.7,2.2,1.5,2.7c2.7,2,4.8,5.5,9.5,3.8c2.9-1,6.3-1,8.9-3 c2.1-1.6,4.4-1.9,6.7-0.1c1.6,1.2,3.2,2.3,4.9,3.5l1.4,1h0.2c0.5,1.5,1.7,2.3,2.9,3.1c1.7,1.2,1.7-1.1,2.5-1.6 c0.6-0.4,1.5-1,2.1-0.9c2.2,0.5,4.5,1.2,6.7,1.9c0.6,0.2,1.4,1,1.7,0.9c2.6-1.5,5.2,0.2,7.5,0.7c2.4,0.5,4.7,0.7,6.6,0 c1.5,0.1,3,0.1,3.6,0.1c0.5,0.4,1.5,0.5,3.6,1c0.5,0.1,0.9,0.4,1.4,0.6c2.8,1.1,5.6,2.9,8.9,2.3c1.5-0.3,3-0.4,4.4-0.6 c2.9-2.9,6-5.2,9.8-5.1l3.7,0.7l1.4,0.1c0.6,1,1.9,1.4,3.7,1.2c2.3-0.3,4.7-0.3,7-0.2c1.1,0,2.3,0.8,3.4,0.8 c2.7-0.1,5.2,0.2,7.4,1.8c0.8,0.6,2.1,0.9,3,0.8c2.1-0.4,4.3-1.1,6.7-1.8l1.4,0.7c2.4,1.9,4.5,1.7,6.6,0.2c1-0.7,2.5-0.7,3.7-1.1 c1.7-0.7,3.4-1.2,5-2.3c3.2-2.2,6.4-4.4,10.4-4.7c1.4-0.1,2.8-0.1,4.1-0.4c0.3-0.1,0.6-0.1,0.9-0.2l3.8,0.4l0.1-0.1 c0.5,0.2,1.1,0.2,1.9-0.2c2.5-1.3,5-3,7.6-4.1c2-0.9,4.4-1.2,6.6-1.8c1.4-0.4,3-0.4,4.3-1.2c2.9-2,5.6-4.5,8.4-6.5 c1-0.7,2.3-1,3.6-1.2c5-1,10.2-0.5,14.5-4c0.5-0.4,1.3-0.5,2-0.5c3-0.3,6.2-0.4,9.2-0.8c1.1-0.2,2.2-1.4,3.2-1.3 c1.1,0.1,1.9,0,2.4-0.4h0.3l2.4-2.1c0.3,0.2,0.5,0.3,0.8,0.5c1.6-1.9,3.4-1.7,5.6-1.4c3,0.3,6.3-0.2,9.1-1.1c4-1.4,7.8-3.6,11.8-5.3 c0.3-0.1,0.5-0.2,0.7-0.4l0.5-0.1l2.2-1.7c6.1-0.9,11.3-1.6,16.7-2.4c0.2,0,0.5-0.2,0.7-0.3c2.3-1,4.6-2.2,6.9-2.9 c1-0.3,2.3,0.1,3.5,0.3c0.7,0.1,1.5,0.5,2.1,0.3c2.9-1.1,3.8-0.6,6.2,1.8c1.4,1.5,3.4,2.5,5.4,3.1c2.2,0.8,4.8,0.9,7.1,1.3 c1.6,0.3,3.2,0.7,4.9,0.9c5.4,0.7,10.8-1.8,15.6,0.8c0.9-14.1,2-28,2.5-42c0.7-20.4,1-40.9,1.5-61.2c0.5-17.8,1.1-35.6,1.5-53.4 c0.8-29.6,1.6-59.2,2.4-88.8c0.9-31.6,1.8-63.2,2.7-94.8c0.4-13.3,0.6-26.5,1-39.8c0.3-10.8,0.6-21.7,1-32.5 c0.1-1.7-0.4-2.9-1.7-3.4v-0.1h-0.5c-0.2,0-0.3-0.1-0.5-0.1c-4.4-0.4-8.6-0.8-13-1c-13.7-0.5-27.4-0.9-41.1-1.3 c-14.3-0.4-28.6-0.7-43.3-1.1v0.1h-1.3c0-0.1,0-0.1,0-0.2c-10.9-0.4-21.3-0.7-31.6-1c0,0.1,0,0.1,0,0.2h-1.4c0-0.1,0-0.1,0-0.2 c-9.7-0.3-19-0.5-28.7-0.8l-5.1-0.2v-0.1c-10.8-0.4-21.2-0.7-31.7-1.1v0.1l-2.1-0.1l0,0c-7.2-0.3-14.3-0.5-21.4-0.7l-45.6-2 c-0.3,0-0.6-0.1-1-0.1c-1.5,0-3.1-0.1-4.7-0.1L156,32.1c-2.5-0.2-5.2-0.3-7.9-0.5c0,0.1,0,0.2,0,0.2L46.8,28.4l0,0 c-0.1,0-0.2,0-0.3,0l-15.4-0.5v0.8c-5.2,0.1-10.3,0.2-15.5,0.4c-0.7,0-1.8,1.5-1.9,2.5C13.3,34,13.5,36.5,13.5,39z M333.6,473.3 L333.6,473.3h1.4C334.5,473.3,334.1,473.3,333.6,473.3z" style="fill: rgb(255, 255, 255);"/&gt;&lt;/g&gt;&lt;g id="__id7_ss4qh5cbjs"&gt;&lt;path d="M441.1,147.1L47.5,133.9l-0.1,1.6L441,148.7L441.1,147.1z M439.1,178.3l-393.6-13l-0.1,1.6L439,180L439.1,178.3 z M438.6,208.1L45,195l-0.1,1.6l393.6,13.1L438.6,208.1z M436.6,239.4L43,226.2l-0.1,1.6l393.6,13.1L436.6,239.4z M435.8,270.5 L42.2,257.4l-0.1,1.6l393.6,13.1L435.8,270.5z M433.9,301.9L40.3,288.8l-0.1,1.6l393.6,13.1L433.9,301.9z M433.3,331.8L39.7,318.6 l-0.1,1.6l393.6,13.1L433.3,331.8z M431.4,363L37.8,350l-0.1,1.6l393.6,13.1L431.4,363z M431.6,395.3L38,382.2l-0.1,1.6l393.6,13.1 L431.6,395.3z M429.6,426.7L35.9,413.5l-0.1,1.6l393.6,13.1L429.6,426.7z M402.5,455.7L35.3,443.4v1.7l362.9,12L402.5,455.7z M63.7,475.8l-30.2-1l-0.1,1.6l26.1,0.9c0,0,0.4,0.1,1-0.1C61.2,477,63.7,475.8,63.7,475.8z M316.7,484.2L70.4,476l1.5,1.7l239.9,8 c0,0,4.1-1,4.5-1.1C316.4,484.4,316.7,484.2,316.7,484.2z" style="fill: rgb(212, 237, 244);"/&gt;&lt;/g&gt;&lt;g id="__id8_ss4qh5cbjs"&gt;&lt;path d="M66,456.5c-20.5-13.7-35.6-35.6-39.7-62c-7.7-49.8,26.5-96.4,76.3-104c49.8-7.7,96.4,26.5,104,76.3 c3.5,22.8-1.7,44.8-13.2,62.8L66,456.5z M257.2,3.1L252.1,93l9.2-1.4l9.2-1.4l9.5,3.4l4.9-0.7l8.5-89.6h-9.3 c-3.8-1.5-6.3-3.3-6.3-3.3l-8.4,1.3L257.2,3.1z" style="fill: rgb(252, 100, 103);"/&gt;&lt;/g&gt;&lt;g id="__id9_ss4qh5cbjs"&gt;&lt;path d="M66,456.6c13.7-21.5,36-37,63.2-41.2c23.4-3.6,46.1,2,64.4,14.2L66,456.6z" style="fill: rgb(52, 92, 114);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/49a21e84-8f9d-4df6-bcc3-f8f2965bbca2_54e58b4404b4f35e';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M13.5,39c-0.3,9.3-0.8,18.7-1.1,28c-0.4,13.6-0.6,27.2-1.1,40.8C10.4,131,9.5,154,8.8,177.2 c-0.7,21.2-1.2,42.1-1.7,63.3c-0.6,21.1-1.1,42.4-1.7,63.5c-0.6,20.3-1.2,40.7-1.8,60.9c-0.7,25.8-1.4,51.7-2.1,77.5 c-0.5,16.3-1,32.6-1.5,48.8c-0.1,2.3,0.1,4.8,2.4,5.5c2.3,0.7,5,0.5,7.5,0.3c1.3-0.1,2.5-1.1,3.8-1.5c5.9-1.9,11.8-3.7,17.6-5.8 l3.2-1.7l2.2-1.2c2.1-0.8,4-0.8,6.2-0.3c0.6,0.2,1.9-0.6,2.2-1.3c1.1-2.1,3-2.3,5.1-2.5c1.3-0.1,2.5-0.2,3.9-0.3 c0.3-2.8,0.8-4.9,4.6-5.1c2.6-0.1,5.2-1.9,7.8-2.8c0.7-0.3,1.9-0.4,2.3,0c2.1,2.1,4,4.5,6.2,6.5c0.5,0.5,2.2,0.9,2.4,0.6 c1.9-2.5,4.7-1.7,6.4-0.6c3.9,2.5,8.5,3.1,12.8,4.6c1.4,0.5,3.2-0.1,4.9-0.2c0.2,1.6,0.4,3.4,0.8,5.2c0.2,0.7,1,1.3,1.7,1.8 c0.2,0.1,0.9-0.8,1.4-1.1c0.7-0.5,1.5-0.8,2.1-1.3c0.7-0.5,1.5-1.2,1.7-1.9c0.4-1.2,1.8-2.6,3.3-3.5l6.6-0.4 c2.8,0.4,5.6,0.4,8.4-0.2c1.9-0.4,3.9-0.4,5.8-0.6l1.6,0.6c0.2,1.1,0.7,2.2,1.5,2.7c2.7,2,4.8,5.5,9.5,3.8c2.9-1,6.3-1,8.9-3 c2.1-1.6,4.4-1.9,6.7-0.1c1.6,1.2,3.2,2.3,4.9,3.5l1.4,1h0.2c0.5,1.5,1.7,2.3,2.9,3.1c1.7,1.2,1.7-1.1,2.5-1.6 c0.6-0.4,1.5-1,2.1-0.9c2.2,0.5,4.5,1.2,6.7,1.9c0.6,0.2,1.4,1,1.7,0.9c2.6-1.5,5.2,0.2,7.5,0.7c2.4,0.5,4.7,0.7,6.6,0 c1.5,0.1,3,0.1,3.6,0.1c0.5,0.4,1.5,0.5,3.6,1c0.5,0.1,0.9,0.4,1.4,0.6c2.8,1.1,5.6,2.9,8.9,2.3c1.5-0.3,3-0.4,4.4-0.6 c2.9-2.9,6-5.2,9.8-5.1l3.7,0.7l1.4,0.1c0.6,1,1.9,1.4,3.7,1.2c2.3-0.3,4.7-0.3,7-0.2c1.1,0,2.3,0.8,3.4,0.8 c2.7-0.1,5.2,0.2,7.4,1.8c0.8,0.6,2.1,0.9,3,0.8c2.1-0.4,4.3-1.1,6.7-1.8l1.4,0.7c2.4,1.9,4.5,1.7,6.6,0.2c1-0.7,2.5-0.7,3.7-1.1 c1.7-0.7,3.4-1.2,5-2.3c3.2-2.2,6.4-4.4,10.4-4.7c1.4-0.1,2.8-0.1,4.1-0.4c0.3-0.1,0.6-0.1,0.9-0.2l3.8,0.4l0.1-0.1 c0.5,0.2,1.1,0.2,1.9-0.2c2.5-1.3,5-3,7.6-4.1c2-0.9,4.4-1.2,6.6-1.8c1.4-0.4,3-0.4,4.3-1.2c2.9-2,5.6-4.5,8.4-6.5 c1-0.7,2.3-1,3.6-1.2c5-1,10.2-0.5,14.5-4c0.5-0.4,1.3-0.5,2-0.5c3-0.3,6.2-0.4,9.2-0.8c1.1-0.2,2.2-1.4,3.2-1.3 c1.1,0.1,1.9,0,2.4-0.4h0.3l2.4-2.1c0.3,0.2,0.5,0.3,0.8,0.5c1.6-1.9,3.4-1.7,5.6-1.4c3,0.3,6.3-0.2,9.1-1.1c4-1.4,7.8-3.6,11.8-5.3 c0.3-0.1,0.5-0.2,0.7-0.4l0.5-0.1l2.2-1.7c6.1-0.9,11.3-1.6,16.7-2.4c0.2,0,0.5-0.2,0.7-0.3c2.3-1,4.6-2.2,6.9-2.9 c1-0.3,2.3,0.1,3.5,0.3c0.7,0.1,1.5,0.5,2.1,0.3c2.9-1.1,3.8-0.6,6.2,1.8c1.4,1.5,3.4,2.5,5.4,3.1c2.2,0.8,4.8,0.9,7.1,1.3 c1.6,0.3,3.2,0.7,4.9,0.9c5.4,0.7,10.8-1.8,15.6,0.8c0.9-14.1,2-28,2.5-42c0.7-20.4,1-40.9,1.5-61.2c0.5-17.8,1.1-35.6,1.5-53.4 c0.8-29.6,1.6-59.2,2.4-88.8c0.9-31.6,1.8-63.2,2.7-94.8c0.4-13.3,0.6-26.5,1-39.8c0.3-10.8,0.6-21.7,1-32.5 c0.1-1.7-0.4-2.9-1.7-3.4v-0.1h-0.5c-0.2,0-0.3-0.1-0.5-0.1c-4.4-0.4-8.6-0.8-13-1c-13.7-0.5-27.4-0.9-41.1-1.3 c-14.3-0.4-28.6-0.7-43.3-1.1v0.1h-1.3c0-0.1,0-0.1,0-0.2c-10.9-0.4-21.3-0.7-31.6-1c0,0.1,0,0.1,0,0.2h-1.4c0-0.1,0-0.1,0-0.2 c-9.7-0.3-19-0.5-28.7-0.8l-5.1-0.2v-0.1c-10.8-0.4-21.2-0.7-31.7-1.1v0.1l-2.1-0.1l0,0c-7.2-0.3-14.3-0.5-21.4-0.7l-45.6-2 c-0.3,0-0.6-0.1-1-0.1c-1.5,0-3.1-0.1-4.7-0.1L156,32.1c-2.5-0.2-5.2-0.3-7.9-0.5c0,0.1,0,0.2,0,0.2L46.8,28.4l0,0 c-0.1,0-0.2,0-0.3,0l-15.4-0.5v0.8c-5.2,0.1-10.3,0.2-15.5,0.4c-0.7,0-1.8,1.5-1.9,2.5C13.3,34,13.5,36.5,13.5,39z M333.6,473.3 L333.6,473.3h1.4C334.5,473.3,334.1,473.3,333.6,473.3z\" style=\"fill: rgb(255, 255, 255);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M441.1,147.1L47.5,133.9l-0.1,1.6L441,148.7L441.1,147.1z M439.1,178.3l-393.6-13l-0.1,1.6L439,180L439.1,178.3 z M438.6,208.1L45,195l-0.1,1.6l393.6,13.1L438.6,208.1z M436.6,239.4L43,226.2l-0.1,1.6l393.6,13.1L436.6,239.4z M435.8,270.5 L42.2,257.4l-0.1,1.6l393.6,13.1L435.8,270.5z M433.9,301.9L40.3,288.8l-0.1,1.6l393.6,13.1L433.9,301.9z M433.3,331.8L39.7,318.6 l-0.1,1.6l393.6,13.1L433.3,331.8z M431.4,363L37.8,350l-0.1,1.6l393.6,13.1L431.4,363z M431.6,395.3L38,382.2l-0.1,1.6l393.6,13.1 L431.6,395.3z M429.6,426.7L35.9,413.5l-0.1,1.6l393.6,13.1L429.6,426.7z M402.5,455.7L35.3,443.4v1.7l362.9,12L402.5,455.7z M63.7,475.8l-30.2-1l-0.1,1.6l26.1,0.9c0,0,0.4,0.1,1-0.1C61.2,477,63.7,475.8,63.7,475.8z M316.7,484.2L70.4,476l1.5,1.7l239.9,8 c0,0,4.1-1,4.5-1.1C316.4,484.4,316.7,484.2,316.7,484.2z\" style=\"fill: rgb(212, 237, 244);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M66,456.5c-20.5-13.7-35.6-35.6-39.7-62c-7.7-49.8,26.5-96.4,76.3-104c49.8-7.7,96.4,26.5,104,76.3 c3.5,22.8-1.7,44.8-13.2,62.8L66,456.5z M257.2,3.1L252.1,93l9.2-1.4l9.2-1.4l9.5,3.4l4.9-0.7l8.5-89.6h-9.3 c-3.8-1.5-6.3-3.3-6.3-3.3l-8.4,1.3L257.2,3.1z\" style=\"fill: rgb(252, 100, 103);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M66,456.6c13.7-21.5,36-37,63.2-41.2c23.4-3.6,46.1,2,64.4,14.2L66,456.6z\" style=\"fill: rgb(52, 92, 114);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

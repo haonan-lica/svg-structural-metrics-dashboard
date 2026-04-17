@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>b0998465-1879-47fc-92e4-c4c9d5218d18_78aef8e7c24f5461 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>organic green grid net</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: complex | ID: b0998465-1879-47fc-92e4-c4c9d5218d18_78aef8e7c24f5461 | 42 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.608</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.608</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.265</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.485</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.987</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/b0998465-1879-47fc-92e4-c4c9d5218d18_78aef8e7c24f5461/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button><button class="view-btn" onclick="showElem(39)" id="btn-39">E39</button><button class="view-btn" onclick="showElem(40)" id="btn-40">E40</button><button class="view-btn" onclick="showElem(41)" id="btn-41">E41</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">top-left green square</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(39)">39</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(40)">40</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(41)">41</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">central horizontal grid line</span>: </div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">rightmost vertical grid line</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:78px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.782</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.694</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:12px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.107</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:9px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.086</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">rightmost vertical g</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:43px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.432</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:26px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.306</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.893</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.914</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="39"
+            onmouseenter="showElem(39)" onmouseleave="showFull()"
+            onclick="toggleElem(39)">
+            <td>39</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="40"
+            onmouseenter="showElem(40)" onmouseleave="showFull()"
+            onclick="toggleElem(40)">
+            <td>40</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="41"
+            onmouseenter="showElem(41)" onmouseleave="showFull()"
+            onclick="toggleElem(41)">
+            <td>41</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left green squar</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left gre</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">central hori</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost ve</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-1.2 -0.5 442.5 146.7" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="15899" width="397.5111111111112px" height="132.2627878787879px"&gt;&lt;g id="__id1_sr2a1u7ux"&gt;&lt;path d="M212.2,1C281,1,349.9,1,418.7,1c6.5,0,11.3,1.3,13.6,8.6c2,6.3,4.3,12.6,6.6,18.8 c2.4,6.6,0.8,12.8-2.3,18.7c-1.3,2.5-1.6,4.5,0.8,6.6c3.4,3.1,3.8,6.8,1.6,10.9c-2,3.6-2.5,7.3-1.8,11.5c2.1,12.7,2.4,25.5,2,38.3 c-0.3,8.3-1.7,16.5-3.4,24.6c-0.6,2.9-1.8,5-5.5,3.4c-1.3-0.6-3-0.3-4.4-0.3c-17.3,0-34.7-0.5-52,0.2c-35.5,1.4-71-0.1-106.4,1.1 c-30.5,1-61-0.2-91.4,0.9c-37.1,1.4-74.3-0.1-111.4,1.1c-17.1,0.5-34.3,0.4-51.4,0.7c-7.9,0.1-12.5-6-11.6-13.9 c1.1-9.7,2.1-19.4,3.5-29.1c0.3-1.9,0.6-4.1-0.5-5.9c-3.5-5.4-2.1-10.8,1-15.5c5.9-9.1,5.6-17.8-0.4-26.5C0,47.4-1.1,39.4,3.3,31 c4.2-8,1.8-15.3-1.8-22.7c-2.7-5.6-1.9-6.9,4.3-7.1c10-0.3,20-0.4,30-0.4c58.8,0,117.7,0,176.5,0C212.2,0.9,212.2,1,212.2,1z" style="fill: rgb(156, 173, 113);"/&gt;&lt;/g&gt;&lt;g id="__id2_sr2a1u7ux"&gt;&lt;path d="M434.3,121.4c0.1,2.9-1.5,3.7-4.2,3.6c-4.6-0.1-9.2,0.1-13.8,0c-2.5,0-3.5,0.9-3.3,3.5 c0.2,2.9,0.1,5.9,0.1,8.9c0,1.5-0.1,3.2-2.1,3.2c-1.9,0-1.7-1.7-1.7-3c-0.1-2.8-0.2-5.6-0.1-8.4c0.1-2.5-0.6-3.5-3.3-3.4 c-7.5,0.3-15.1,0.4-22.6,0.4c-2.7,0-3.8,0.9-3.6,3.7c0.2,2.8,0,5.6,0.1,8.4c0,1.5-0.3,2.5-2.1,2.4c-1.6-0.1-1.8-1-1.8-2.3 c0-0.2,0-0.3,0-0.5c-0.2-3.7,1.4-8.5-1.4-10.7c-2.7-2.1-7.3-0.4-11-0.4c-4.6,0-9.2,0.3-13.8,0c-4.1-0.3-4.7,1.5-4,4.9 c0.4,2.2,0.5,4.5,0.7,6.8c0.1,1.3-0.4,2.1-1.9,2.1c-1.5,0-2-0.8-2-2.1c-0.1-3.7,0.8-8.8-2.1-10.5c-2.7-1.7-7.3-0.2-11.1-0.2 c-7.2,0-14.5,0.3-21.6,0c-4.3-0.2-4.9,1.5-4.2,5c0.4,2.1,0.5,4.2,0.6,6.3c0.1,1.4-0.1,2.6-2,2.5c-1.6-0.1-1.8-0.8-1.9-2.2 c-0.3-3.8,0.9-9.1-2.1-11c-2.5-1.7-7.3,0.1-11,0.3c-1.3,0.1-2.6,0-3.9,0.1c-3.4,0.2-7.6-1.4-10,0.7c-2.3,1.9-0.1,6.1-0.4,9.3 c-0.1,1.2,0.4,2.7-1.7,2.8c-2.3,0.2-2.1-1.3-2.3-2.8c-1-9.6-1-9.6-10.7-9.3c-6.2,0.2-12.5,0.4-18.7,0.2c-3.3-0.1-4.4,1-4,4.2 c0.2,1.8,0,3.6,0.1,5.4c0.1,1.3,0.1,2.3-1.6,2.3c-1.6,0.1-2.5-0.5-2.4-2.2c0-0.2,0-0.3,0-0.5c-0.5-2.8,1.4-6.8-1.1-8.2 c-2.1-1.3-5.7,0-8.7,0c-6.7,0.1-13.5,0.4-20.2,0c-5-0.3-6.4,1.5-5.6,6c0.2,1.3,0,2.6,0,3.9c0,1.1-0.3,1.9-1.6,1.9 c-1.3,0-2.3-0.3-2.3-1.9c0-0.5,0-1-0.1-1.5c-0.5-8.4-0.5-8.2-8.7-8c-8.7,0.2-17.4,0.4-26.1,0.1c-3.8-0.1-4.7,1-4.7,4.6 c0,2.1,2.2,6.2-1.7,6.3c-4.1,0.1-1.9-4.1-1.9-6.2c0-3.7-0.8-5.2-4.9-5c-7.2,0.3-14.4,0.2-21.6,0c-3.3-0.1-4.4,1-3.9,4.2 c0.4,2.1,0.5,4.2,0.7,6.3c0.1,1.1-0.3,1.9-1.6,1.9c-1.3,0-2.3-0.1-2.3-1.7c0-0.2,0-0.3,0-0.5c-0.6-3.3,1-7.8-2.1-9.5 c-2.5-1.4-6.4-0.4-9.7-0.4c-6.1-0.1-12.1,0-18.2-0.2c-3.3-0.1-4.9,0.8-4.4,4.4c0.2,1.6,0.1,3.3,0.2,4.9c0.1,1.4,0.6,3.1-1.8,3.1 c-2.2,0-2.1-1.6-2.2-3.1c0-1.1-0.2-2.3,0-3.4c0.9-5-1.4-6-6-5.6c-6.4,0.5-12.8,0.3-19.2,0.3c-2.7,0-4.5,0.4-3.6,3.8 c0.5,1.7,0.3,3.6,0.3,5.4c0,1.1,0.5,2.4-1.3,2.6c-1.8,0.2-2.2-0.9-2.5-2.3c-0.1-0.5-0.2-1-0.2-1.5c-0.9-7.3-0.9-7.4-8.1-7.1 c-9.7,0.3-19.4-0.4-29,0.7c-1.3,0.1-3.2,0.7-3.3-1.7c0-2.4,1.9-1.8,3.2-1.8c10.8-0.4,21.6-0.8,32.5-0.9c3.2,0,4-1.1,3.6-4 c-0.5-3.9,0.4-8.7-1.7-11.4c-2.1-2.7-7-0.4-10.7-0.3c-7,0-14.1,0.6-21.1,0.8c-1.3,0-3.7,1.3-3.7-1.5c0-2.3,2.2-1.6,3.4-1.7 c9.5-0.6,19-1.3,28.5-1.6c3.2-0.1,4-0.8,3.7-4.2c-0.7-8.2-0.9-16.4-1-24.6c0-3.5-1.5-3.9-4.4-3.8c-7.7,0.2-15.4,0.1-23.1,0.1 c-1.1,0-3,0.8-3.2-1.1c-0.2-2.3,1.7-1.9,3.2-1.9c7.7,0,15.4-0.2,23.1,0c3.1,0.1,4.5-0.7,4.2-4.1c-0.3-3.9-0.3-7.9,0-11.8 c0.2-3.2-1.1-3.8-4-3.8c-7.9,0.2-15.7-0.1-23.6,0.7c-1.3,0.1-2.6,0.1-3.9,0.2c-2,0.2-2.8-1.3-2.8-2.7c0-1.6,1.7-1.2,2.7-1.2 c9-0.1,18-0.3,27.1-0.3c3.2,0,4.3-1.1,4.2-4.3c-0.1-6.2,0-12.5,0.3-18.7c0.2-3.3-1-4.1-4.2-4c-8.5,0.4-17,0.4-25.6,0.5 c-1,0-2.9,0.9-3.1-1c-0.2-1.9,1.2-2.6,3.2-2.6c8.5,0,17.1-0.4,25.6-0.2c3.3,0.1,4.2-1,4-4.2c-0.2-4.1-0.2-8.2,0-12.3 c0.1-1.5-1.2-4,1.8-4.2c3.2-0.1,1.9,2.5,2,4c0.1,4.4,0.2,8.9,0,13.3c-0.1,2.6,0.7,3.4,3.3,3.4c7.5-0.2,15.1-0.2,22.6-0.1 c2.6,0,3.9-0.7,3.8-3.6c-0.2-4.6-0.2-9.2-0.3-13.8c0-1.3-1.4-3.2,1.3-3.2c2.2,0,1.8,1.9,1.9,3.3c0.3,4.6,0.7,9.1,0.8,13.7 c0.1,2.3,1,3.1,3.3,3c9-0.2,18-0.4,27.1-0.4c2.8,0,3.3-1.1,3.2-3.5c-0.3-4.4-0.5-8.8-0.6-13.3c0-1.2-0.3-2.8,1.7-2.9 c1.9,0,1.9,1.5,1.9,2.8c0.1,4.3,0.2,8.5,0.1,12.8c-0.1,2.8,0.6,4.1,3.8,4.1c9.3-0.2,18.7-0.2,28.1,0c2.6,0,3.4-0.9,3.3-3.4 c-0.1-4.6,0.1-9.2,0.2-13.8c0-1.1-0.2-2.5,1.6-2.5c1.8,0,1.5,1.4,1.5,2.5c0,4.8,0.1,9.5,0,14.3c0,2,0.5,2.9,2.7,2.9 c9.5,0.2,19,0.5,28.5,0.9c3,0.1,3.5-1,3.3-3.7c-0.3-4.1-0.2-8.2-0.1-12.3c0-1.3-1-3.3,1.2-3.6c2.5-0.3,1.6,2,1.8,3.2 c0.6,4.4,1.2,8.8,0.9,13.2c-0.2,2.3,0.6,3.2,3,3.2c10.3-0.1,20.7-0.1,31-0.1c2.5,0,3.5-0.7,3.4-3.3c-0.2-4.6-0.1-9.2,0-13.8 c0-1-0.4-2.5,1.5-2.5c1.8,0,1.5,1.4,1.6,2.5c0.2,4.7,0.5,9.5,0.6,14.2c0.1,2.1,0.9,2.7,3,2.6c8-0.3,16.1-0.6,24.1-0.7 c2.2,0,2.9-0.9,2.7-2.9c-0.4-4.2-0.7-8.5-0.9-12.7c-0.1-1.1-0.7-2.9,1.4-3c2.1-0.2,2.3,1.4,2.4,2.9c0.2,4.1,0.1,8.2,0.7,12.3 c0.4,2.5,1.2,3.6,3.9,3.5c7.4-0.4,14.7-0.5,22.1-0.6c2.9,0,4.1-0.8,3.9-3.9c-0.2-3.6-0.3-7.2-0.9-10.8c-0.2-1.2-1.1-3.2,1.4-3.4 c2.1-0.1,2.1,1.8,2.3,3.1c0.3,3.8,0.4,7.5,0.8,11.3c0.3,2.9,1.5,3.4,4.1,3.3c10-0.4,20-0.8,30-1c2.2-0.1,2.8-0.8,2.7-2.9 c-0.2-3.8-0.1-7.5-0.1-11.3c0-1.1-0.3-2.4,1.5-2.5c1.7-0.1,1.6,1.2,1.7,2.3c0.2,2.8,0.9,5.6,0.6,8.3c-0.6,5.2,1.8,5.7,6.2,5.3 c8-0.6,16.1-0.6,24.1-0.7c2.6-0.1,3.8-1,3.7-3.8c-0.1-2.9,0.3-5.9,0.5-8.8c0.1-1.1-0.3-2.5,1.5-2.6c1.8-0.1,1.6,1.3,1.6,2.4 c0,0.7,0,1.3,0,2c0.1,10.7,0.1,10.7,11,10.3c1.3,0,2.6-0.1,3.9-0.3c3.7-0.4,8.4,0.5,10.9-1.5c2.4-1.9,0.5-6.8,0.8-10.3 c0.1-1.1-0.4-2.5,1.4-2.6c1.8-0.1,1.4,1.4,1.5,2.4c0.4,3.7-1.7,8.8,1,10.7c2.5,1.7,7.2-0.2,11-0.3c3.3-0.1,6.6-0.1,9.8-0.1 c1.3,0,2.8-0.3,2.8,1.8c0,1.7-1.5,1.5-2.5,1.5c-5.7,0.3-11.5,0.7-17.2,0.6c-4.3-0.1-5.3,1.6-4.9,5.6c0.6,5,0.8,10.1,0.9,15.2 c0,2.8,1.1,3.1,3.5,3.1c6.7-0.2,13.4-0.3,20.2-0.2c1.3,0,3.5-1.3,3.7,0.9c0.2,2.2-2,2.5-3.9,2.6c-6.7,0.2-13.4,0.4-20.2,0.5 c-2.1,0-3.4,0.4-3.2,2.9c0.5,7.5,1,15,1.4,22.6c0.2,3.1,1.3,4.6,4.8,4.4c5.7-0.2,11.5,0.1,17.2,0.2c1.4,0,3.3-0.5,3.1,1.9 c-0.1,2.1-1.9,1.4-3,1.4c-6.1,0.1-12.1,0.1-18.2,0c-2.6-0.1-3.7,0.6-3,3.3c0.2,0.8,0.3,1.6,0.5,2.4c0.8,2.8-1.2,6.7,1.2,8.4 c2.5,1.8,6.4,0.5,9.6,0.6c3.8,0.1,7.5,0,11.3,0c1,0,2.5-0.4,2.6,1.4c0.1,2.2-1.6,1.7-2.8,1.7c-5.7,0-11.5,0.1-17.2,0 c-2.7-0.1-3.8,0.6-3.6,3.5c0.5,6.2,0.8,12.4,1,18.6c0.1,2.8,1.7,2.9,4,2.9C422.2,121.3,428.2,121.4,434.3,121.4z M95.1,75.8 c-4.4,0-8.8,0.1-13.2,0c-2.5-0.1-3.7,0.7-3.3,3.3c1.2,8.5,0.8,17,0.8,25.5c0,1.7,0.2,2.8,2.4,2.5c9.4-1,18.8-2,28.2-2.7 c2.7-0.2,2.8-1.5,2.7-3.5c-0.3-7.4-0.6-14.7-0.7-22.1c0-2.3-0.8-3.2-3.1-3.1C104.3,75.9,99.7,75.8,95.1,75.8z M321.4,124 c0,0,0-0.1,0-0.1c5.4,0,10.8,0,16.2,0c1.5,0,3.4,0.2,3.1-2.5c-0.6-7-1.1-14-1.6-21c-0.2-2.2-1.2-3-3.5-3c-10.5-0.2-20.9,0.6-31.4,1 c-1.7,0.1-2.8,0.4-2.6,2.5c0.6,6.3,0,12.7,0.7,19.1c0.4,3.7,1.9,4.4,5.3,4.2C312.2,123.8,316.8,124,321.4,124z M318.8,75.7 c0-0.1,0-0.2,0-0.3c4.9,0,9.8-0.2,14.7,0.1c3.1,0.2,3.9-1,3.8-3.9c-0.2-6.4-0.3-12.8-0.1-19.2c0-2.6-0.8-3.4-3.4-3.3 c-10,0.2-20,0.3-30,0.3c-2.9,0-4.1,0.7-3.9,3.9c0.5,6.5,0.7,13.1,0.8,19.6c0,2.5,1.1,3,3.3,2.9C309,75.6,313.9,75.7,318.8,75.7z M75.5,92.3c0,0-0.1,0-0.1,0c0-4.1,0-8.2,0-12.3c0-3-0.8-4.4-4.3-4.2c-8,0.5-16,0.7-24,0.9c-2.3,0-3.1,0.6-3,3.1 c0.5,8.8,0.8,17.6,1,26.4c0.1,2.4,0.8,3.4,3.2,2.9c5.7-1.2,11.4-0.6,17.1-1c10.2-0.7,10.1-0.8,10.1-10.9 C75.5,95.5,75.5,93.9,75.5,92.3z M171.4,127.9C171.4,127.9,171.4,127.9,171.4,127.9c5.6-0.1,11.1-0.1,16.7-0.1c1.4,0,3.1,0.3,3-2.1 c-0.2-7-0.4-14-0.6-21.1c-0.1-2.1-0.7-3.2-3.3-2.9c-3.7,0.5-7.5,0.3-11.2,0.6c-7,0.5-14,1.3-20.9,1.8c-2.1,0.2-2.8,0.9-2.7,3 c0.1,5.9,0.2,11.8,0,17.7c-0.1,2.8,1.1,3.2,3.5,3.2C160.9,127.8,166.2,127.9,171.4,127.9z M212.3,126.9c5.1,0,9.9-0.1,14.6,0 c3.1,0.1,4.4-0.8,4.1-4.1c-0.5-6.3-0.7-12.7-0.8-19.1c0-2.8-1-3.5-3.7-3.5c-10,0-19.9,0.6-29.9,1.1c-3.1,0.1-3.2,1.8-2.8,3.8 c1.1,6.3,0.7,12.7,0.9,19.1c0.1,2.8,0.9,3.7,3.8,3.4C203.1,127.2,207.9,127.1,212.3,126.9z M131.6,23.4 C131.6,23.4,131.6,23.4,131.6,23.4c-4.8-0.1-9.5,0-14.3-0.1c-2.5-0.1-3.8,0.6-3.3,3.3c1.3,6.3,0.7,12.8,0.8,19.1 c0,3.3,0.8,4.6,4.4,4.4c9-0.5,18-0.8,27-1c2.4,0,3.1-0.8,3-3.2c-0.2-6.4-0.3-12.8-0.1-19.2c0.1-3-1.2-3.6-3.8-3.5 C140.8,23.5,136.2,23.4,131.6,23.4z M209.7,48.2c0-0.2,0-0.3,0-0.5c5.4,0,10.8,0,16.2,0c2.3,0,3.3-1.1,3-3.3 c-0.8-6-0.9-12.1-0.8-18.1c0-1.8-0.6-2.6-2.5-2.6c-10.6,0.1-21.3,0.2-31.9,0.3c-1.6,0-3,0.2-2.6,2.4c1.1,5.8,0.5,11.7,0.7,17.6 c0.1,3.4,1.4,4.5,4.8,4.3C200.9,48,205.3,48.2,209.7,48.2z M94,23.4c0,0.1,0,0.1,0,0.2c-4.4,0-8.9,0.1-13.3-0.1 c-2.6-0.1-3.4,0.8-3.3,3.4c0.4,7,0.7,14.1,0.9,21.1c0.1,2.4,1,3.1,3.3,3c9-0.3,18-0.6,27-0.8c1.7,0,2.7-0.3,2.6-2.4 c-0.3-7-0.4-14.1-0.4-21.1c0-2.8-1.2-3.3-3.6-3.2C102.8,23.5,98.4,23.4,94,23.4z M357.1,75c4.4,0,8.8-0.1,13.2,0 c2.1,0,3.3-0.5,3.3-3c-0.1-7.4-0.1-14.7,0-22.1c0-2.3-1-2.9-3-2.5c-8.1,1.3-16.3,0.6-24.5,0.8c-3.9,0.1-6.3,0.8-5.1,5.5 c0.5,2,0.1,4.2,0.2,6.4c0.4,5-2.2,11.6,1.2,14.5C345.6,77.5,352.1,75.3,357.1,75z M336.4,33.6c0,0-0.1,0-0.1,0c0-3.3-0.1-6.5,0-9.8 c0.1-2.3-0.7-3.2-3.1-3c-10.4,0.7-20.9,1.3-31.3,1.7c-2.4,0.1-3,1-2.8,3.2c0.4,6,0.7,12.1,0.9,18.1c0.1,2.5,1.6,2.4,3.2,2.4 c7.4-0.2,14.7-0.3,22.1-0.7c3.7-0.2,8.8,1.4,10.8-1.1C337.8,42.1,336.4,37.3,336.4,33.6z M251,126c0-0.1,0-0.1,0-0.2 c4.4,0,8.8,0,13.2,0c1.7,0,3.4,0.1,3.3-2.4c-0.4-7.3,0.3-14.7-0.8-22c-0.3-2.3-1.1-3.2-3.4-2.9c-8.6,1.2-17.3,0.8-26,0.9 c-3,0-3.5,1.3-3.3,3.8c0.4,6.7,0.7,13.4,0.8,20.1c0,2.6,1.3,2.8,3.4,2.8C242.5,125.9,246.7,126,251,126z M170,23.7 c0-0.1,0-0.1,0-0.2c-4.7,0-9.5,0.2-14.2-0.1c-2.9-0.1-3.6,0.9-3.4,3.7c0.4,6.4,0.8,12.7,0.9,19.1c0,2.5,1.1,3,3.3,2.9 c9.8-0.4,19.6-0.8,29.4-1c2.7-0.1,3-1.5,2.7-3.4c-1.1-5.7-0.8-11.4-0.8-17.1c0-2.9-0.9-4.1-4-4C179.1,23.9,174.5,23.7,170,23.7z M149.2,89.3c0,0,0.1,0,0.1,0c0-3.3-0.1-6.6,0-9.8c0-1.8-0.4-2.7-2.4-2.7c-9.2-0.2-18.3-0.5-27.5-0.9c-2.5-0.1-3.5,0.6-3.5,3.3 c0.2,7.2-0.1,14.4,0.7,21.6c0.3,2.3,0.9,3,3.3,2.8c6.3-0.6,12.7-0.9,19.1-1.2c10.2-0.4,10.2-0.3,10.2-10.6 C149.2,90.9,149.2,90.1,149.2,89.3z M229.1,64.1C229.1,64.1,229,64.1,229.1,64.1c-0.1-3.3-0.1-6.6,0-9.8c0.1-2.3-0.8-3.2-3.2-3.1 c-10,0.1-20,0.2-30,0.2c-2.6,0-3.4,0.9-3.3,3.5c0.2,5.4,0.3,10.8,0.1,16.2c-0.1,3.2,1.1,3.8,4,3.8c8.4,0,16.7-0.3,25.1,0.7 c7.5,0.9,7.5,0.7,7.4-6.9C229.1,67,229.1,65.5,229.1,64.1z M57.9,50.9c5.2,0,9.1-0.1,13.1,0c2.3,0.1,3.7-0.3,3.5-3.2 c-0.5-7.2-0.7-14.4-0.9-21.6c-0.1-2.3-1.2-2.6-3.1-2.6c-4.9,0.1-9.8,0.1-14.8,0.1c-11.9,0-12,0-12,12c0,4.9-2,11.3,0.8,14.3 C47.6,53.2,54.2,50.6,57.9,50.9z M373.6,31.5c0-2.8-0.2-5.6,0-8.4c0.2-2.9-1-3.6-3.7-3.5c-9.3,0.4-18.7,0.7-28,1 c-1.8,0.1-2.8,0.5-2.4,2.6c1.3,6,0.7,12.1,0.7,18.1c0,3.4,1.3,4.2,4.3,3.9c5.4-0.4,10.8-0.9,16.2-1C373.6,44,373.6,44.1,373.6,31.5z M189.5,88.1c0-2.5-0.1-4.9,0-7.4c0.1-1.9-0.4-3.1-2.7-3.1c-10.3,0.1-20.6,0-30.9-0.9c-1.7-0.2-2.7,0.2-2.8,2.3 c-0.1,5.9-0.4,11.8-0.8,17.7c-0.2,2.9,0.6,4,3.8,3.7c7.5-0.6,15-0.9,22.5-1.1C189.7,99,189.7,99.1,189.5,88.1z M358.3,97.3 c0,0,0,0.1,0,0.1c-4.4,0-8.8,0-13.2,0c-1.7,0-2.8,0.3-2.5,2.5c0.7,6.8,1.3,13.6,1.8,20.4c0.1,2,0.7,3,2.9,2.9 c8.3-0.2,16.7-0.2,25-0.3c1.8,0,3.1-0.3,3-2.7c-0.3-6.4-0.5-12.7-0.6-19.1c0-2.8-1-4.1-4.1-3.9C366.4,97.5,362.3,97.3,358.3,97.3z M249.1,75.7c4.1,0,8.2-0.2,12.3,0.1c3.1,0.2,4.4-0.6,4.1-4c-0.6-6-0.9-12.1-1-18.1c0-2.9-1.2-3.5-3.8-3.4 c-8.2,0.4-16.4,0.7-24.6,0.8c-2.7,0-3.3,1.1-3.2,3.5c0.2,4.1,0,8.2,0.1,12.3c0.1,8.9,0.1,8.9,9.2,8.9 C244.5,75.7,246.8,75.7,249.1,75.7z M171.5,73.6c0,0.2,0,0.3,0,0.5c4.7,0,9.5-0.1,14.2,0c2.1,0,3.4-0.2,3.3-2.9 c-0.3-5.5-0.3-11.1-0.3-16.7c0-2.1-0.7-2.9-2.9-2.8c-9.8,0.2-19.6,0.4-29.4,0.4c-2.7,0-3.3,1.1-3.2,3.5c0.1,4.7,0.2,9.5,0,14.2 c-0.1,2.7,0.8,3.8,3.6,3.8C161.7,73.5,166.6,73.6,171.5,73.6z M391.5,74.5c0,0.1,0,0.2,0,0.3c3.6,0,7.2-0.1,10.8,0 c2.4,0.1,3.2-0.9,3-3.2c-0.4-4.4-0.9-8.8-0.9-13.2c-0.1-13.9-0.1-14.1-14.3-11.9c-4.1,0.6-9.7-1.6-11.8,1.8 c-1.9,3.1-0.6,8.3-0.5,12.5c0.2,4.5-2.1,10.5,1,13.1C381.3,76.3,387.1,74.5,391.5,74.5z M394.9,122c3.1,0,7,0,10.9,0 c1.6,0,2.8-0.2,2.6-2.4c-0.5-7-0.9-14-1.2-21c-0.1-1.8-0.9-2.2-2.5-2.1c-7.9,0.1-15.7,0-23.6,0.1c-1.6,0-2.9,0.2-2.8,2.4 c0.3,6.7,0.4,13.4,0.5,20.1c0.1,3.3,1.8,4.1,4.8,3.8C387.1,122.4,390.6,122.3,394.9,122z M247.7,47.3c0,0,0-0.1,0-0.1 c4.3,0,8.5-0.1,12.8,0c2.4,0.1,3.2-0.8,3-3.1c-0.5-6-0.8-12.1-1.1-18.1c-0.1-2.3-1.5-2.5-3.3-2.5c-8,0.1-16.1,0.2-24.1,0.1 c-2.4,0-3.1,0.9-3,3.1c0.2,5.6,0.3,11.1,0.1,16.7c-0.1,3.5,1.3,4.1,4.3,4C240.1,47.1,243.9,47.3,247.7,47.3z M284.5,125.1 c0-0.1,0-0.2,0-0.2c3.4,0,6.9-0.1,10.3,0c3.3,0.1,4.5-1.4,3.9-4.4c-1.2-6.2-0.8-12.4-0.9-18.6c0-2.5-0.7-3.5-3.3-3.4 c-6.9,0.2-13.8,0.2-20.7,0c-3-0.1-3.7,1.2-3.3,3.7c0.9,6,1.1,12.1,0.8,18.1c-0.3,4.3,1.4,5.4,5.4,4.9 C279.3,124.8,281.9,125.1,284.5,125.1z M283,75.7c3.6,0,7.2-0.1,10.8,0c2.4,0.1,3.1-0.9,3-3.1c-0.3-6.7-0.6-13.4-0.8-20.1 c-0.1-1.8-0.7-2.6-2.6-2.6c-7.7,0.1-15.4,0.2-23.1,0.2c-2.1,0-2.3,1-2.2,2.8c0.2,4.2,0.2,8.5,0.4,12.8c0.4,10,0.4,10,10.5,10 C280.4,75.7,281.7,75.7,283,75.7z M210.1,78.8c-4-0.3-9-0.6-14.1-1c-2.2-0.2-3.2,0.2-2.9,2.9c0.5,4.7,0.5,9.5,0.4,14.2 c-0.1,2.9,1,3.8,3.7,3.4c9.7-1.3,19.6-0.9,29.3-1.1c2.9-0.1,3.7-1.2,3.5-3.9c-0.2-3.4-0.3-6.9-0.1-10.3c0.3-3.6-1.4-4.5-4.6-4.3 C220.6,79,215.9,78.8,210.1,78.8z M279.9,46.2c5.2,0,9.1,0,13,0c1.4,0,3.1,0.3,3.1-2c-0.1-6.4,0.3-12.7-0.5-19.1 c-0.2-1.7-0.9-2.6-2.8-2.5c-8,0.2-16,0.3-24,0.4c-2.1,0-3.2,0.8-2.9,3.3c0.7,6,1.3,12,1.7,18c0.1,2.2,0.9,2.9,3,2.7 C273.9,46.6,277.5,46.4,279.9,46.2z M132.6,127.9C132.6,127.9,132.6,127.9,132.6,127.9c4.1,0,8.2-0.2,12.3,0 c2.9,0.2,3.6-0.9,3.5-3.6c-0.1-5.4,0-10.8,0.1-16.2c0.1-2.4-0.4-3.4-3.3-3.1c-6.2,0.7-12.4,0.9-18.6,1.3 c-10.1,0.5-10.1,0.5-9.8,10.8c0,0.7,0,1.3,0,2c0.5,8.9,0.5,8.9,9.2,8.9C128.3,127.9,130.4,127.9,132.6,127.9z M132.8,72.6 c0,0.1,0,0.1,0,0.2c4.4,0,8.9,0,13.3,0c1.7,0,3.3,0.1,3.2-2.4c-0.1-5.1-0.1-10.2,0-15.2c0-1.6-0.6-2.4-2.3-2.3 c-9.3,0.2-18.7,0.3-28,0.4c-2.5,0-3.4,1-3.3,3.6c0.2,3.9,0.3,7.9,0.1,11.8c-0.1,2.9,0.6,4.2,3.8,4C124,72.4,128.4,72.6,132.8,72.6z M96.9,127.9c4.6,0,9.2-0.1,13.8,0c2.6,0.1,3.4-0.8,3.2-3.4c-0.5-4.7-0.8-9.4-0.9-14.2c-0.1-2.3-0.9-2.6-3-2.4 c-5.7,0.6-11.4,1-17.1,1.2c-13.7,0.6-13.7,0.5-12.6,14.4c0,0.2,0,0.3,0,0.5c-0.4,2.9,0.8,4.1,3.9,3.9 C88.3,127.7,92.6,127.9,96.9,127.9z M95.2,72.6C95.2,72.6,95.2,72.6,95.2,72.6c4.6-0.1,9.2-0.1,13.8,0c2,0,3.1-0.5,3-2.7 c-0.1-4.3-0.2-8.5-0.1-12.8c0.1-2.8-1.3-3.2-3.6-3.1c-5.2,0.2-10.5,0-15.7,0.2c-4.5,0.2-10.6-2-13.2,0.9c-2.8,3.1-0.6,9.1-0.8,13.8 c0,0.2,0,0.3,0,0.5c-0.2,2.5,0.8,3.5,3.4,3.4C86.3,72.5,90.7,72.6,95.2,72.6z M403.2,30.7C403.2,30.7,403.2,30.7,403.2,30.7 c0-3.1,0-6.2,0.1-9.3c0.1-2.1-0.6-2.8-2.8-2.8c-7,0-14.1,0.3-21.1,0.9c-2.2,0.2-2.8,0.9-2.6,3c0.4,6,0.6,12.1,0.7,18.1 c0,2.1,0.8,2.9,2.9,2.7c4.2-0.3,8.5,0.3,12.7-0.8c3.3-0.8,8.1,1.3,9.7-1.3C404.5,38.7,403.2,34.3,403.2,30.7z M319.8,78.7 c0,0,0,0.1,0,0.1c-2.3,0-4.6,0-6.9,0c-12.7,0.1-12.7,0.1-12,13c0.1,2.7,0.8,3.7,3.7,3.6c10.3-0.4,20.6-0.7,30.9-1 c1.7,0,2.9-0.2,2.8-2.4c-0.2-3.6,0-7.2-0.6-10.8c-0.3-2-1.1-2.7-3.2-2.7C329.6,78.8,324.7,78.7,319.8,78.7z M59.3,54.1 c0,0.1,0,0.2,0,0.3c-4.9,0-11.4-1.9-14.3,0.5c-3.3,2.8-0.5,9.5-1.1,14.5c-0.3,3.2,1.1,3.8,4,3.6c5.2-0.3,10.5-0.3,15.7-0.3 c10.8,0,10.8,0,10.8-10.6c0-1.6-0.2-3.3,0-4.9c0.3-2.7-1-3.3-3.4-3.2C67.1,54.2,63.2,54.1,59.3,54.1z M249.7,79.6 C249.7,79.6,249.7,79.6,249.7,79.6c-1,0-2,0-2.9,0c-4.2,0.3-9.9-2-12.1,0.8c-2.1,2.7-0.5,8.1-0.7,12.4c-0.1,2.6,0.5,3.8,3.5,3.7 c5.7-0.3,11.5-0.1,17.2-0.2c12.8-0.3,13.1-0.9,11.1-13.6c-0.4-2.6-1.4-3.2-3.7-3.1C257.9,79.7,253.8,79.6,249.7,79.6z M357.8,78.7 c-1.5,0-2.9,0-4.4,0c-3.7,0.1-8.4-1.2-11,0.6c-3.1,2.2,0.3,6.9-0.2,10.6c-0.1,0.6,0.1,1.3,0,2c-0.2,1.9,0.7,2.6,2.6,2.5 c8.7-0.1,17.3-0.1,26-0.1c1.5,0,2.7-0.1,3-2.2c1.8-11.8,0.6-13.4-11.1-13.4C361.1,78.7,359.5,78.7,357.8,78.7z M65.7,111.2 c-4.6,0.3-10.8,0.7-17,0.9c-2.1,0.1-2.9,0.7-2.8,2.8c0.1,3.6,0.6,7.2,0.8,10.7c0.2,3.1,1.5,3.4,4,3.2c6-0.4,12.1-0.8,18.1-0.9 c7.6-0.2,7.6-0.1,7.5-7.5C76.2,111.1,76.2,111.1,65.7,111.2z M283.3,79.4c0,0.1,0,0.1,0,0.2c-3.8,0-7.5,0-11.3,0c-1.4,0-2.7,0-2.5,2 c0.4,4.4-0.4,9.4,1.5,12.9c1.4,2.6,6.7,0.6,10.2,0.9c1.3,0.1,2.6,0,3.9,0c12.2,0,12.2,0,11.8-12.3c0-0.3,0-0.7,0-1 c0.2-2.1-0.7-2.9-2.8-2.8C290.5,79.5,286.9,79.4,283.3,79.4z M392.1,93.5c0,0,0-0.1,0-0.1c3.9,0,7.9,0,11.8,0c1,0,2.6,0.3,2.6-1.4 c-0.1-3.8-0.3-7.5-0.6-11.3c-0.2-2-1.8-2-3.3-2c-7.4,0-14.8,0-22.1,0c-1,0-2.6-0.4-2.7,1.3c-0.1,4.1,0,8.2,0.2,12.3 c0.1,1.5,1.7,1.2,2.8,1.2C384.5,93.5,388.3,93.5,392.1,93.5z" style="fill: rgb(69, 105, 81);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/b0998465-1879-47fc-92e4-c4c9d5218d18_78aef8e7c24f5461';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M212.2,1C281,1,349.9,1,418.7,1c6.5,0,11.3,1.3,13.6,8.6c2,6.3,4.3,12.6,6.6,18.8 c2.4,6.6,0.8,12.8-2.3,18.7c-1.3,2.5-1.6,4.5,0.8,6.6c3.4,3.1,3.8,6.8,1.6,10.9c-2,3.6-2.5,7.3-1.8,11.5c2.1,12.7,2.4,25.5,2,38.3 c-0.3,8.3-1.7,16.5-3.4,24.6c-0.6,2.9-1.8,5-5.5,3.4c-1.3-0.6-3-0.3-4.4-0.3c-17.3,0-34.7-0.5-52,0.2c-35.5,1.4-71-0.1-106.4,1.1 c-30.5,1-61-0.2-91.4,0.9c-37.1,1.4-74.3-0.1-111.4,1.1c-17.1,0.5-34.3,0.4-51.4,0.7c-7.9,0.1-12.5-6-11.6-13.9 c1.1-9.7,2.1-19.4,3.5-29.1c0.3-1.9,0.6-4.1-0.5-5.9c-3.5-5.4-2.1-10.8,1-15.5c5.9-9.1,5.6-17.8-0.4-26.5C0,47.4-1.1,39.4,3.3,31 c4.2-8,1.8-15.3-1.8-22.7c-2.7-5.6-1.9-6.9,4.3-7.1c10-0.3,20-0.4,30-0.4c58.8,0,117.7,0,176.5,0C212.2,0.9,212.2,1,212.2,1z\" style=\"fill: rgb(156, 173, 113);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M434.3,121.4c0.1,2.9-1.5,3.7-4.2,3.6c-4.6-0.1-9.2,0.1-13.8,0c-2.5,0-3.5,0.9-3.3,3.5 c0.2,2.9,0.1,5.9,0.1,8.9c0,1.5-0.1,3.2-2.1,3.2c-1.9,0-1.7-1.7-1.7-3c-0.1-2.8-0.2-5.6-0.1-8.4c0.1-2.5-0.6-3.5-3.3-3.4 c-7.5,0.3-15.1,0.4-22.6,0.4c-2.7,0-3.8,0.9-3.6,3.7c0.2,2.8,0,5.6,0.1,8.4c0,1.5-0.3,2.5-2.1,2.4c-1.6-0.1-1.8-1-1.8-2.3 c0-0.2,0-0.3,0-0.5c-0.2-3.7,1.4-8.5-1.4-10.7c-2.7-2.1-7.3-0.4-11-0.4c-4.6,0-9.2,0.3-13.8,0c-4.1-0.3-4.7,1.5-4,4.9 c0.4,2.2,0.5,4.5,0.7,6.8c0.1,1.3-0.4,2.1-1.9,2.1c-1.5,0-2-0.8-2-2.1c-0.1-3.7,0.8-8.8-2.1-10.5c-2.7-1.7-7.3-0.2-11.1-0.2 c-7.2,0-14.5,0.3-21.6,0c-4.3-0.2-4.9,1.5-4.2,5c0.4,2.1,0.5,4.2,0.6,6.3c0.1,1.4-0.1,2.6-2,2.5c-1.6-0.1-1.8-0.8-1.9-2.2 c-0.3-3.8,0.9-9.1-2.1-11c-2.5-1.7-7.3,0.1-11,0.3c-1.3,0.1-2.6,0-3.9,0.1c-3.4,0.2-7.6-1.4-10,0.7c-2.3,1.9-0.1,6.1-0.4,9.3 c-0.1,1.2,0.4,2.7-1.7,2.8c-2.3,0.2-2.1-1.3-2.3-2.8c-1-9.6-1-9.6-10.7-9.3c-6.2,0.2-12.5,0.4-18.7,0.2c-3.3-0.1-4.4,1-4,4.2 c0.2,1.8,0,3.6,0.1,5.4c0.1,1.3,0.1,2.3-1.6,2.3c-1.6,0.1-2.5-0.5-2.4-2.2c0-0.2,0-0.3,0-0.5c-0.5-2.8,1.4-6.8-1.1-8.2 c-2.1-1.3-5.7,0-8.7,0c-6.7,0.1-13.5,0.4-20.2,0c-5-0.3-6.4,1.5-5.6,6c0.2,1.3,0,2.6,0,3.9c0,1.1-0.3,1.9-1.6,1.9 c-1.3,0-2.3-0.3-2.3-1.9c0-0.5,0-1-0.1-1.5c-0.5-8.4-0.5-8.2-8.7-8c-8.7,0.2-17.4,0.4-26.1,0.1c-3.8-0.1-4.7,1-4.7,4.6 c0,2.1,2.2,6.2-1.7,6.3c-4.1,0.1-1.9-4.1-1.9-6.2c0-3.7-0.8-5.2-4.9-5c-7.2,0.3-14.4,0.2-21.6,0c-3.3-0.1-4.4,1-3.9,4.2 c0.4,2.1,0.5,4.2,0.7,6.3c0.1,1.1-0.3,1.9-1.6,1.9c-1.3,0-2.3-0.1-2.3-1.7c0-0.2,0-0.3,0-0.5c-0.6-3.3,1-7.8-2.1-9.5 c-2.5-1.4-6.4-0.4-9.7-0.4c-6.1-0.1-12.1,0-18.2-0.2c-3.3-0.1-4.9,0.8-4.4,4.4c0.2,1.6,0.1,3.3,0.2,4.9c0.1,1.4,0.6,3.1-1.8,3.1 c-2.2,0-2.1-1.6-2.2-3.1c0-1.1-0.2-2.3,0-3.4c0.9-5-1.4-6-6-5.6c-6.4,0.5-12.8,0.3-19.2,0.3c-2.7,0-4.5,0.4-3.6,3.8 c0.5,1.7,0.3,3.6,0.3,5.4c0,1.1,0.5,2.4-1.3,2.6c-1.8,0.2-2.2-0.9-2.5-2.3c-0.1-0.5-0.2-1-0.2-1.5c-0.9-7.3-0.9-7.4-8.1-7.1 c-9.7,0.3-19.4-0.4-29,0.7c-1.3,0.1-3.2,0.7-3.3-1.7c0-2.4,1.9-1.8,3.2-1.8c10.8-0.4,21.6-0.8,32.5-0.9c3.2,0,4-1.1,3.6-4 c-0.5-3.9,0.4-8.7-1.7-11.4c-2.1-2.7-7-0.4-10.7-0.3c-7,0-14.1,0.6-21.1,0.8c-1.3,0-3.7,1.3-3.7-1.5c0-2.3,2.2-1.6,3.4-1.7 c9.5-0.6,19-1.3,28.5-1.6c3.2-0.1,4-0.8,3.7-4.2c-0.7-8.2-0.9-16.4-1-24.6c0-3.5-1.5-3.9-4.4-3.8c-7.7,0.2-15.4,0.1-23.1,0.1 c-1.1,0-3,0.8-3.2-1.1c-0.2-2.3,1.7-1.9,3.2-1.9c7.7,0,15.4-0.2,23.1,0c3.1,0.1,4.5-0.7,4.2-4.1c-0.3-3.9-0.3-7.9,0-11.8 c0.2-3.2-1.1-3.8-4-3.8c-7.9,0.2-15.7-0.1-23.6,0.7c-1.3,0.1-2.6,0.1-3.9,0.2c-2,0.2-2.8-1.3-2.8-2.7c0-1.6,1.7-1.2,2.7-1.2 c9-0.1,18-0.3,27.1-0.3c3.2,0,4.3-1.1,4.2-4.3c-0.1-6.2,0-12.5,0.3-18.7c0.2-3.3-1-4.1-4.2-4c-8.5,0.4-17,0.4-25.6,0.5 c-1,0-2.9,0.9-3.1-1c-0.2-1.9,1.2-2.6,3.2-2.6c8.5,0,17.1-0.4,25.6-0.2c3.3,0.1,4.2-1,4-4.2c-0.2-4.1-0.2-8.2,0-12.3 c0.1-1.5-1.2-4,1.8-4.2c3.2-0.1,1.9,2.5,2,4c0.1,4.4,0.2,8.9,0,13.3c-0.1,2.6,0.7,3.4,3.3,3.4c7.5-0.2,15.1-0.2,22.6-0.1 c2.6,0,3.9-0.7,3.8-3.6c-0.2-4.6-0.2-9.2-0.3-13.8c0-1.3-1.4-3.2,1.3-3.2c2.2,0,1.8,1.9,1.9,3.3c0.3,4.6,0.7,9.1,0.8,13.7 c0.1,2.3,1,3.1,3.3,3c9-0.2,18-0.4,27.1-0.4c2.8,0,3.3-1.1,3.2-3.5c-0.3-4.4-0.5-8.8-0.6-13.3c0-1.2-0.3-2.8,1.7-2.9 c1.9,0,1.9,1.5,1.9,2.8c0.1,4.3,0.2,8.5,0.1,12.8c-0.1,2.8,0.6,4.1,3.8,4.1c9.3-0.2,18.7-0.2,28.1,0c2.6,0,3.4-0.9,3.3-3.4 c-0.1-4.6,0.1-9.2,0.2-13.8c0-1.1-0.2-2.5,1.6-2.5c1.8,0,1.5,1.4,1.5,2.5c0,4.8,0.1,9.5,0,14.3c0,2,0.5,2.9,2.7,2.9 c9.5,0.2,19,0.5,28.5,0.9c3,0.1,3.5-1,3.3-3.7c-0.3-4.1-0.2-8.2-0.1-12.3c0-1.3-1-3.3,1.2-3.6c2.5-0.3,1.6,2,1.8,3.2 c0.6,4.4,1.2,8.8,0.9,13.2c-0.2,2.3,0.6,3.2,3,3.2c10.3-0.1,20.7-0.1,31-0.1c2.5,0,3.5-0.7,3.4-3.3c-0.2-4.6-0.1-9.2,0-13.8 c0-1-0.4-2.5,1.5-2.5c1.8,0,1.5,1.4,1.6,2.5c0.2,4.7,0.5,9.5,0.6,14.2c0.1,2.1,0.9,2.7,3,2.6c8-0.3,16.1-0.6,24.1-0.7 c2.2,0,2.9-0.9,2.7-2.9c-0.4-4.2-0.7-8.5-0.9-12.7c-0.1-1.1-0.7-2.9,1.4-3c2.1-0.2,2.3,1.4,2.4,2.9c0.2,4.1,0.1,8.2,0.7,12.3 c0.4,2.5,1.2,3.6,3.9,3.5c7.4-0.4,14.7-0.5,22.1-0.6c2.9,0,4.1-0.8,3.9-3.9c-0.2-3.6-0.3-7.2-0.9-10.8c-0.2-1.2-1.1-3.2,1.4-3.4 c2.1-0.1,2.1,1.8,2.3,3.1c0.3,3.8,0.4,7.5,0.8,11.3c0.3,2.9,1.5,3.4,4.1,3.3c10-0.4,20-0.8,30-1c2.2-0.1,2.8-0.8,2.7-2.9 c-0.2-3.8-0.1-7.5-0.1-11.3c0-1.1-0.3-2.4,1.5-2.5c1.7-0.1,1.6,1.2,1.7,2.3c0.2,2.8,0.9,5.6,0.6,8.3c-0.6,5.2,1.8,5.7,6.2,5.3 c8-0.6,16.1-0.6,24.1-0.7c2.6-0.1,3.8-1,3.7-3.8c-0.1-2.9,0.3-5.9,0.5-8.8c0.1-1.1-0.3-2.5,1.5-2.6c1.8-0.1,1.6,1.3,1.6,2.4 c0,0.7,0,1.3,0,2c0.1,10.7,0.1,10.7,11,10.3c1.3,0,2.6-0.1,3.9-0.3c3.7-0.4,8.4,0.5,10.9-1.5c2.4-1.9,0.5-6.8,0.8-10.3 c0.1-1.1-0.4-2.5,1.4-2.6c1.8-0.1,1.4,1.4,1.5,2.4c0.4,3.7-1.7,8.8,1,10.7c2.5,1.7,7.2-0.2,11-0.3c3.3-0.1,6.6-0.1,9.8-0.1 c1.3,0,2.8-0.3,2.8,1.8c0,1.7-1.5,1.5-2.5,1.5c-5.7,0.3-11.5,0.7-17.2,0.6c-4.3-0.1-5.3,1.6-4.9,5.6c0.6,5,0.8,10.1,0.9,15.2 c0,2.8,1.1,3.1,3.5,3.1c6.7-0.2,13.4-0.3,20.2-0.2c1.3,0,3.5-1.3,3.7,0.9c0.2,2.2-2,2.5-3.9,2.6c-6.7,0.2-13.4,0.4-20.2,0.5 c-2.1,0-3.4,0.4-3.2,2.9c0.5,7.5,1,15,1.4,22.6c0.2,3.1,1.3,4.6,4.8,4.4c5.7-0.2,11.5,0.1,17.2,0.2c1.4,0,3.3-0.5,3.1,1.9 c-0.1,2.1-1.9,1.4-3,1.4c-6.1,0.1-12.1,0.1-18.2,0c-2.6-0.1-3.7,0.6-3,3.3c0.2,0.8,0.3,1.6,0.5,2.4c0.8,2.8-1.2,6.7,1.2,8.4 c2.5,1.8,6.4,0.5,9.6,0.6c3.8,0.1,7.5,0,11.3,0c1,0,2.5-0.4,2.6,1.4c0.1,2.2-1.6,1.7-2.8,1.7c-5.7,0-11.5,0.1-17.2,0 c-2.7-0.1-3.8,0.6-3.6,3.5c0.5,6.2,0.8,12.4,1,18.6c0.1,2.8,1.7,2.9,4,2.9C422.2,121.3,428.2,121.4,434.3,121.4z M95.1,75.8 c-4.4,0-8.8,0.1-13.2,0c-2.5-0.1-3.7,0.7-3.3,3.3c1.2,8.5,0.8,17,0.8,25.5c0,1.7,0.2,2.8,2.4,2.5c9.4-1,18.8-2,28.2-2.7 c2.7-0.2,2.8-1.5,2.7-3.5c-0.3-7.4-0.6-14.7-0.7-22.1c0-2.3-0.8-3.2-3.1-3.1C104.3,75.9,99.7,75.8,95.1,75.8z M321.4,124 c0,0,0-0.1,0-0.1c5.4,0,10.8,0,16.2,0c1.5,0,3.4,0.2,3.1-2.5c-0.6-7-1.1-14-1.6-21c-0.2-2.2-1.2-3-3.5-3c-10.5-0.2-20.9,0.6-31.4,1 c-1.7,0.1-2.8,0.4-2.6,2.5c0.6,6.3,0,12.7,0.7,19.1c0.4,3.7,1.9,4.4,5.3,4.2C312.2,123.8,316.8,124,321.4,124z M318.8,75.7 c0-0.1,0-0.2,0-0.3c4.9,0,9.8-0.2,14.7,0.1c3.1,0.2,3.9-1,3.8-3.9c-0.2-6.4-0.3-12.8-0.1-19.2c0-2.6-0.8-3.4-3.4-3.3 c-10,0.2-20,0.3-30,0.3c-2.9,0-4.1,0.7-3.9,3.9c0.5,6.5,0.7,13.1,0.8,19.6c0,2.5,1.1,3,3.3,2.9C309,75.6,313.9,75.7,318.8,75.7z M75.5,92.3c0,0-0.1,0-0.1,0c0-4.1,0-8.2,0-12.3c0-3-0.8-4.4-4.3-4.2c-8,0.5-16,0.7-24,0.9c-2.3,0-3.1,0.6-3,3.1 c0.5,8.8,0.8,17.6,1,26.4c0.1,2.4,0.8,3.4,3.2,2.9c5.7-1.2,11.4-0.6,17.1-1c10.2-0.7,10.1-0.8,10.1-10.9 C75.5,95.5,75.5,93.9,75.5,92.3z M171.4,127.9C171.4,127.9,171.4,127.9,171.4,127.9c5.6-0.1,11.1-0.1,16.7-0.1c1.4,0,3.1,0.3,3-2.1 c-0.2-7-0.4-14-0.6-21.1c-0.1-2.1-0.7-3.2-3.3-2.9c-3.7,0.5-7.5,0.3-11.2,0.6c-7,0.5-14,1.3-20.9,1.8c-2.1,0.2-2.8,0.9-2.7,3 c0.1,5.9,0.2,11.8,0,17.7c-0.1,2.8,1.1,3.2,3.5,3.2C160.9,127.8,166.2,127.9,171.4,127.9z M212.3,126.9c5.1,0,9.9-0.1,14.6,0 c3.1,0.1,4.4-0.8,4.1-4.1c-0.5-6.3-0.7-12.7-0.8-19.1c0-2.8-1-3.5-3.7-3.5c-10,0-19.9,0.6-29.9,1.1c-3.1,0.1-3.2,1.8-2.8,3.8 c1.1,6.3,0.7,12.7,0.9,19.1c0.1,2.8,0.9,3.7,3.8,3.4C203.1,127.2,207.9,127.1,212.3,126.9z M131.6,23.4 C131.6,23.4,131.6,23.4,131.6,23.4c-4.8-0.1-9.5,0-14.3-0.1c-2.5-0.1-3.8,0.6-3.3,3.3c1.3,6.3,0.7,12.8,0.8,19.1 c0,3.3,0.8,4.6,4.4,4.4c9-0.5,18-0.8,27-1c2.4,0,3.1-0.8,3-3.2c-0.2-6.4-0.3-12.8-0.1-19.2c0.1-3-1.2-3.6-3.8-3.5 C140.8,23.5,136.2,23.4,131.6,23.4z M209.7,48.2c0-0.2,0-0.3,0-0.5c5.4,0,10.8,0,16.2,0c2.3,0,3.3-1.1,3-3.3 c-0.8-6-0.9-12.1-0.8-18.1c0-1.8-0.6-2.6-2.5-2.6c-10.6,0.1-21.3,0.2-31.9,0.3c-1.6,0-3,0.2-2.6,2.4c1.1,5.8,0.5,11.7,0.7,17.6 c0.1,3.4,1.4,4.5,4.8,4.3C200.9,48,205.3,48.2,209.7,48.2z M94,23.4c0,0.1,0,0.1,0,0.2c-4.4,0-8.9,0.1-13.3-0.1 c-2.6-0.1-3.4,0.8-3.3,3.4c0.4,7,0.7,14.1,0.9,21.1c0.1,2.4,1,3.1,3.3,3c9-0.3,18-0.6,27-0.8c1.7,0,2.7-0.3,2.6-2.4 c-0.3-7-0.4-14.1-0.4-21.1c0-2.8-1.2-3.3-3.6-3.2C102.8,23.5,98.4,23.4,94,23.4z M357.1,75c4.4,0,8.8-0.1,13.2,0 c2.1,0,3.3-0.5,3.3-3c-0.1-7.4-0.1-14.7,0-22.1c0-2.3-1-2.9-3-2.5c-8.1,1.3-16.3,0.6-24.5,0.8c-3.9,0.1-6.3,0.8-5.1,5.5 c0.5,2,0.1,4.2,0.2,6.4c0.4,5-2.2,11.6,1.2,14.5C345.6,77.5,352.1,75.3,357.1,75z M336.4,33.6c0,0-0.1,0-0.1,0c0-3.3-0.1-6.5,0-9.8 c0.1-2.3-0.7-3.2-3.1-3c-10.4,0.7-20.9,1.3-31.3,1.7c-2.4,0.1-3,1-2.8,3.2c0.4,6,0.7,12.1,0.9,18.1c0.1,2.5,1.6,2.4,3.2,2.4 c7.4-0.2,14.7-0.3,22.1-0.7c3.7-0.2,8.8,1.4,10.8-1.1C337.8,42.1,336.4,37.3,336.4,33.6z M251,126c0-0.1,0-0.1,0-0.2 c4.4,0,8.8,0,13.2,0c1.7,0,3.4,0.1,3.3-2.4c-0.4-7.3,0.3-14.7-0.8-22c-0.3-2.3-1.1-3.2-3.4-2.9c-8.6,1.2-17.3,0.8-26,0.9 c-3,0-3.5,1.3-3.3,3.8c0.4,6.7,0.7,13.4,0.8,20.1c0,2.6,1.3,2.8,3.4,2.8C242.5,125.9,246.7,126,251,126z M170,23.7 c0-0.1,0-0.1,0-0.2c-4.7,0-9.5,0.2-14.2-0.1c-2.9-0.1-3.6,0.9-3.4,3.7c0.4,6.4,0.8,12.7,0.9,19.1c0,2.5,1.1,3,3.3,2.9 c9.8-0.4,19.6-0.8,29.4-1c2.7-0.1,3-1.5,2.7-3.4c-1.1-5.7-0.8-11.4-0.8-17.1c0-2.9-0.9-4.1-4-4C179.1,23.9,174.5,23.7,170,23.7z M149.2,89.3c0,0,0.1,0,0.1,0c0-3.3-0.1-6.6,0-9.8c0-1.8-0.4-2.7-2.4-2.7c-9.2-0.2-18.3-0.5-27.5-0.9c-2.5-0.1-3.5,0.6-3.5,3.3 c0.2,7.2-0.1,14.4,0.7,21.6c0.3,2.3,0.9,3,3.3,2.8c6.3-0.6,12.7-0.9,19.1-1.2c10.2-0.4,10.2-0.3,10.2-10.6 C149.2,90.9,149.2,90.1,149.2,89.3z M229.1,64.1C229.1,64.1,229,64.1,229.1,64.1c-0.1-3.3-0.1-6.6,0-9.8c0.1-2.3-0.8-3.2-3.2-3.1 c-10,0.1-20,0.2-30,0.2c-2.6,0-3.4,0.9-3.3,3.5c0.2,5.4,0.3,10.8,0.1,16.2c-0.1,3.2,1.1,3.8,4,3.8c8.4,0,16.7-0.3,25.1,0.7 c7.5,0.9,7.5,0.7,7.4-6.9C229.1,67,229.1,65.5,229.1,64.1z M57.9,50.9c5.2,0,9.1-0.1,13.1,0c2.3,0.1,3.7-0.3,3.5-3.2 c-0.5-7.2-0.7-14.4-0.9-21.6c-0.1-2.3-1.2-2.6-3.1-2.6c-4.9,0.1-9.8,0.1-14.8,0.1c-11.9,0-12,0-12,12c0,4.9-2,11.3,0.8,14.3 C47.6,53.2,54.2,50.6,57.9,50.9z M373.6,31.5c0-2.8-0.2-5.6,0-8.4c0.2-2.9-1-3.6-3.7-3.5c-9.3,0.4-18.7,0.7-28,1 c-1.8,0.1-2.8,0.5-2.4,2.6c1.3,6,0.7,12.1,0.7,18.1c0,3.4,1.3,4.2,4.3,3.9c5.4-0.4,10.8-0.9,16.2-1C373.6,44,373.6,44.1,373.6,31.5z M189.5,88.1c0-2.5-0.1-4.9,0-7.4c0.1-1.9-0.4-3.1-2.7-3.1c-10.3,0.1-20.6,0-30.9-0.9c-1.7-0.2-2.7,0.2-2.8,2.3 c-0.1,5.9-0.4,11.8-0.8,17.7c-0.2,2.9,0.6,4,3.8,3.7c7.5-0.6,15-0.9,22.5-1.1C189.7,99,189.7,99.1,189.5,88.1z M358.3,97.3 c0,0,0,0.1,0,0.1c-4.4,0-8.8,0-13.2,0c-1.7,0-2.8,0.3-2.5,2.5c0.7,6.8,1.3,13.6,1.8,20.4c0.1,2,0.7,3,2.9,2.9 c8.3-0.2,16.7-0.2,25-0.3c1.8,0,3.1-0.3,3-2.7c-0.3-6.4-0.5-12.7-0.6-19.1c0-2.8-1-4.1-4.1-3.9C366.4,97.5,362.3,97.3,358.3,97.3z M249.1,75.7c4.1,0,8.2-0.2,12.3,0.1c3.1,0.2,4.4-0.6,4.1-4c-0.6-6-0.9-12.1-1-18.1c0-2.9-1.2-3.5-3.8-3.4 c-8.2,0.4-16.4,0.7-24.6,0.8c-2.7,0-3.3,1.1-3.2,3.5c0.2,4.1,0,8.2,0.1,12.3c0.1,8.9,0.1,8.9,9.2,8.9 C244.5,75.7,246.8,75.7,249.1,75.7z M171.5,73.6c0,0.2,0,0.3,0,0.5c4.7,0,9.5-0.1,14.2,0c2.1,0,3.4-0.2,3.3-2.9 c-0.3-5.5-0.3-11.1-0.3-16.7c0-2.1-0.7-2.9-2.9-2.8c-9.8,0.2-19.6,0.4-29.4,0.4c-2.7,0-3.3,1.1-3.2,3.5c0.1,4.7,0.2,9.5,0,14.2 c-0.1,2.7,0.8,3.8,3.6,3.8C161.7,73.5,166.6,73.6,171.5,73.6z M391.5,74.5c0,0.1,0,0.2,0,0.3c3.6,0,7.2-0.1,10.8,0 c2.4,0.1,3.2-0.9,3-3.2c-0.4-4.4-0.9-8.8-0.9-13.2c-0.1-13.9-0.1-14.1-14.3-11.9c-4.1,0.6-9.7-1.6-11.8,1.8 c-1.9,3.1-0.6,8.3-0.5,12.5c0.2,4.5-2.1,10.5,1,13.1C381.3,76.3,387.1,74.5,391.5,74.5z M394.9,122c3.1,0,7,0,10.9,0 c1.6,0,2.8-0.2,2.6-2.4c-0.5-7-0.9-14-1.2-21c-0.1-1.8-0.9-2.2-2.5-2.1c-7.9,0.1-15.7,0-23.6,0.1c-1.6,0-2.9,0.2-2.8,2.4 c0.3,6.7,0.4,13.4,0.5,20.1c0.1,3.3,1.8,4.1,4.8,3.8C387.1,122.4,390.6,122.3,394.9,122z M247.7,47.3c0,0,0-0.1,0-0.1 c4.3,0,8.5-0.1,12.8,0c2.4,0.1,3.2-0.8,3-3.1c-0.5-6-0.8-12.1-1.1-18.1c-0.1-2.3-1.5-2.5-3.3-2.5c-8,0.1-16.1,0.2-24.1,0.1 c-2.4,0-3.1,0.9-3,3.1c0.2,5.6,0.3,11.1,0.1,16.7c-0.1,3.5,1.3,4.1,4.3,4C240.1,47.1,243.9,47.3,247.7,47.3z M284.5,125.1 c0-0.1,0-0.2,0-0.2c3.4,0,6.9-0.1,10.3,0c3.3,0.1,4.5-1.4,3.9-4.4c-1.2-6.2-0.8-12.4-0.9-18.6c0-2.5-0.7-3.5-3.3-3.4 c-6.9,0.2-13.8,0.2-20.7,0c-3-0.1-3.7,1.2-3.3,3.7c0.9,6,1.1,12.1,0.8,18.1c-0.3,4.3,1.4,5.4,5.4,4.9 C279.3,124.8,281.9,125.1,284.5,125.1z M283,75.7c3.6,0,7.2-0.1,10.8,0c2.4,0.1,3.1-0.9,3-3.1c-0.3-6.7-0.6-13.4-0.8-20.1 c-0.1-1.8-0.7-2.6-2.6-2.6c-7.7,0.1-15.4,0.2-23.1,0.2c-2.1,0-2.3,1-2.2,2.8c0.2,4.2,0.2,8.5,0.4,12.8c0.4,10,0.4,10,10.5,10 C280.4,75.7,281.7,75.7,283,75.7z M210.1,78.8c-4-0.3-9-0.6-14.1-1c-2.2-0.2-3.2,0.2-2.9,2.9c0.5,4.7,0.5,9.5,0.4,14.2 c-0.1,2.9,1,3.8,3.7,3.4c9.7-1.3,19.6-0.9,29.3-1.1c2.9-0.1,3.7-1.2,3.5-3.9c-0.2-3.4-0.3-6.9-0.1-10.3c0.3-3.6-1.4-4.5-4.6-4.3 C220.6,79,215.9,78.8,210.1,78.8z M279.9,46.2c5.2,0,9.1,0,13,0c1.4,0,3.1,0.3,3.1-2c-0.1-6.4,0.3-12.7-0.5-19.1 c-0.2-1.7-0.9-2.6-2.8-2.5c-8,0.2-16,0.3-24,0.4c-2.1,0-3.2,0.8-2.9,3.3c0.7,6,1.3,12,1.7,18c0.1,2.2,0.9,2.9,3,2.7 C273.9,46.6,277.5,46.4,279.9,46.2z M132.6,127.9C132.6,127.9,132.6,127.9,132.6,127.9c4.1,0,8.2-0.2,12.3,0 c2.9,0.2,3.6-0.9,3.5-3.6c-0.1-5.4,0-10.8,0.1-16.2c0.1-2.4-0.4-3.4-3.3-3.1c-6.2,0.7-12.4,0.9-18.6,1.3 c-10.1,0.5-10.1,0.5-9.8,10.8c0,0.7,0,1.3,0,2c0.5,8.9,0.5,8.9,9.2,8.9C128.3,127.9,130.4,127.9,132.6,127.9z M132.8,72.6 c0,0.1,0,0.1,0,0.2c4.4,0,8.9,0,13.3,0c1.7,0,3.3,0.1,3.2-2.4c-0.1-5.1-0.1-10.2,0-15.2c0-1.6-0.6-2.4-2.3-2.3 c-9.3,0.2-18.7,0.3-28,0.4c-2.5,0-3.4,1-3.3,3.6c0.2,3.9,0.3,7.9,0.1,11.8c-0.1,2.9,0.6,4.2,3.8,4C124,72.4,128.4,72.6,132.8,72.6z M96.9,127.9c4.6,0,9.2-0.1,13.8,0c2.6,0.1,3.4-0.8,3.2-3.4c-0.5-4.7-0.8-9.4-0.9-14.2c-0.1-2.3-0.9-2.6-3-2.4 c-5.7,0.6-11.4,1-17.1,1.2c-13.7,0.6-13.7,0.5-12.6,14.4c0,0.2,0,0.3,0,0.5c-0.4,2.9,0.8,4.1,3.9,3.9 C88.3,127.7,92.6,127.9,96.9,127.9z M95.2,72.6C95.2,72.6,95.2,72.6,95.2,72.6c4.6-0.1,9.2-0.1,13.8,0c2,0,3.1-0.5,3-2.7 c-0.1-4.3-0.2-8.5-0.1-12.8c0.1-2.8-1.3-3.2-3.6-3.1c-5.2,0.2-10.5,0-15.7,0.2c-4.5,0.2-10.6-2-13.2,0.9c-2.8,3.1-0.6,9.1-0.8,13.8 c0,0.2,0,0.3,0,0.5c-0.2,2.5,0.8,3.5,3.4,3.4C86.3,72.5,90.7,72.6,95.2,72.6z M403.2,30.7C403.2,30.7,403.2,30.7,403.2,30.7 c0-3.1,0-6.2,0.1-9.3c0.1-2.1-0.6-2.8-2.8-2.8c-7,0-14.1,0.3-21.1,0.9c-2.2,0.2-2.8,0.9-2.6,3c0.4,6,0.6,12.1,0.7,18.1 c0,2.1,0.8,2.9,2.9,2.7c4.2-0.3,8.5,0.3,12.7-0.8c3.3-0.8,8.1,1.3,9.7-1.3C404.5,38.7,403.2,34.3,403.2,30.7z M319.8,78.7 c0,0,0,0.1,0,0.1c-2.3,0-4.6,0-6.9,0c-12.7,0.1-12.7,0.1-12,13c0.1,2.7,0.8,3.7,3.7,3.6c10.3-0.4,20.6-0.7,30.9-1 c1.7,0,2.9-0.2,2.8-2.4c-0.2-3.6,0-7.2-0.6-10.8c-0.3-2-1.1-2.7-3.2-2.7C329.6,78.8,324.7,78.7,319.8,78.7z M59.3,54.1 c0,0.1,0,0.2,0,0.3c-4.9,0-11.4-1.9-14.3,0.5c-3.3,2.8-0.5,9.5-1.1,14.5c-0.3,3.2,1.1,3.8,4,3.6c5.2-0.3,10.5-0.3,15.7-0.3 c10.8,0,10.8,0,10.8-10.6c0-1.6-0.2-3.3,0-4.9c0.3-2.7-1-3.3-3.4-3.2C67.1,54.2,63.2,54.1,59.3,54.1z M249.7,79.6 C249.7,79.6,249.7,79.6,249.7,79.6c-1,0-2,0-2.9,0c-4.2,0.3-9.9-2-12.1,0.8c-2.1,2.7-0.5,8.1-0.7,12.4c-0.1,2.6,0.5,3.8,3.5,3.7 c5.7-0.3,11.5-0.1,17.2-0.2c12.8-0.3,13.1-0.9,11.1-13.6c-0.4-2.6-1.4-3.2-3.7-3.1C257.9,79.7,253.8,79.6,249.7,79.6z M357.8,78.7 c-1.5,0-2.9,0-4.4,0c-3.7,0.1-8.4-1.2-11,0.6c-3.1,2.2,0.3,6.9-0.2,10.6c-0.1,0.6,0.1,1.3,0,2c-0.2,1.9,0.7,2.6,2.6,2.5 c8.7-0.1,17.3-0.1,26-0.1c1.5,0,2.7-0.1,3-2.2c1.8-11.8,0.6-13.4-11.1-13.4C361.1,78.7,359.5,78.7,357.8,78.7z M65.7,111.2 c-4.6,0.3-10.8,0.7-17,0.9c-2.1,0.1-2.9,0.7-2.8,2.8c0.1,3.6,0.6,7.2,0.8,10.7c0.2,3.1,1.5,3.4,4,3.2c6-0.4,12.1-0.8,18.1-0.9 c7.6-0.2,7.6-0.1,7.5-7.5C76.2,111.1,76.2,111.1,65.7,111.2z M283.3,79.4c0,0.1,0,0.1,0,0.2c-3.8,0-7.5,0-11.3,0c-1.4,0-2.7,0-2.5,2 c0.4,4.4-0.4,9.4,1.5,12.9c1.4,2.6,6.7,0.6,10.2,0.9c1.3,0.1,2.6,0,3.9,0c12.2,0,12.2,0,11.8-12.3c0-0.3,0-0.7,0-1 c0.2-2.1-0.7-2.9-2.8-2.8C290.5,79.5,286.9,79.4,283.3,79.4z M392.1,93.5c0,0,0-0.1,0-0.1c3.9,0,7.9,0,11.8,0c1,0,2.6,0.3,2.6-1.4 c-0.1-3.8-0.3-7.5-0.6-11.3c-0.2-2-1.8-2-3.3-2c-7.4,0-14.8,0-22.1,0c-1,0-2.6-0.4-2.7,1.3c-0.1,4.1,0,8.2,0.2,12.3 c0.1,1.5,1.7,1.2,2.8,1.2C384.5,93.5,388.3,93.5,392.1,93.5z\" style=\"fill: rgb(69, 105, 81);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

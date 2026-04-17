@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>0b5588a8-e7a2-4e8c-9b1d-e7fa9049dfc0_ca4c5826d5f040e8 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>smiling coffee cup character, hand-drawn style</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: complex | ID: 0b5588a8-e7a2-4e8c-9b1d-e7fa9049dfc0_ca4c5826d5f040e8 | 31 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.546</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.546</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.507</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.026</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.440</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.897</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/0b5588a8-e7a2-4e8c-9b1d-e7fa9049dfc0_ca4c5826d5f040e8/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">smiling coffee cup character</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">hand-drawn</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.530</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.138</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.122</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.519</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.097</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.085</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.092</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.081</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">hand-drawn</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.513</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.512</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:76px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.519</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.010</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.522</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">hand-drawn</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:59px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.599</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.527</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.517</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.037</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.525</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.531</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.067</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.059</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.529</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.054</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.048</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.515</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.511</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.083</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.073</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.073</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.064</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.533</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.017</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">hand-drawn</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.528</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.056</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.050</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:69px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.508</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.028</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.506</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.053</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.052</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">hand-drawn</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.100</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.516</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.036</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">smiling coffee cup c</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.519</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">smiling coff</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">hand-drawn</span><div style="background:#3498db;width:74px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.033</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-11.6 -4.2 485.2 501.0" zoomAndPan="magnify" style="fill: rgb(123, 87, 71);" original_string_length="17705" width="113.47194486029396px" height="117.31122119015353px"&gt;&lt;g id="__id2_snyp2t6h2"&gt;&lt;path d="M160.0864,103.9791c-15.9879-1.3935-32.4316-5.088-45.4874-14.8746c-2.3573-1.6933-4.6239-3.5123-6.9467-5.2534 c-2.1179-1.6328-4.4981-3.2576-4.9785-6.0889c-0.8209-3.6651-0.8593-9.4864,2.8901-11.5103 c2.1848-0.5187,3.5746,2.0814,5.3044,3.0294c2.4872,1.878,4.9324,3.8069,7.4858,5.5956 c9.3587,6.8011,20.7338,10.1525,32.0292,12.0292c45.6584,7.2109,92.2108-7.9591,131.1323-31.3411 c8.8348-5.9735,21.9975-14.1474,26.464-23.921c-5.8163-9.8151-33.3782-12.5913-44.3755-13.9298 c-14.1692-1.1577-28.3979-2.4975-42.6132-1.3121c-34.6792,2.8444-68.4625,18.3088-94.7906,40.8186 c3.8233,2.7041,4.2846,14.7983-1.0772,15.8025c-2.4729-0.4386-3.6885-3.2726-5.3179-4.9487 c-3.4782-3.3979-4.4345-8.5114-4.0487-13.2072c0.1868-4.2416,2.5228-7.8314,5.6062-10.5977 c4.5886-4.6948,9.8913-8.648,15.2566-12.4044C176.7797,4.998,214.3429-4.1569,262.2134,1.6892 c14.7648,1.8012,45.347,4.0518,51.7033,19.3323c13.493,30.0743-34.7168,53.3878-56.467,63.7212 C227.0316,98.3227,193.6034,107.3274,160.0864,103.9791z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id3_snyp2t6h2"&gt;&lt;path d="M99.2496,133.0841c-3.2245-2.6867-2.874-7.5994-2.3529-11.3687c0.4633-4.1418,0.9789-8.2832,1.2101-12.4457 c0.1556-4.4124-0.0941-8.8224-0.5365-13.2119c-0.0931-5.2041-2.8386-13.5814,2.5478-16.8722 c3.3653-0.5513,4.2939,4.0468,4.5716,6.5624c0.5343,5.3576,1.0937,10.7133,1.3162,16.0947 c0.3591,7.4563-0.332,14.8862-1.2378,22.2808C104.3884,127.1692,103.981,134.9823,99.2496,133.0841z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id4_snyp2t6h2"&gt;&lt;path d="M330.046,83.5509c-8.878-4.9542-17.8376-21.4998-22.6034-30.6041c-1.8981-4.145-4.8585-8.1382-4.7397-12.8774 c0.0818-2.8226,0.6172-7.3701,3.9791-7.9572c3.0192,0.1953,4.1427,6.0252,5.7108,8.271 c3.1685,6.3254,6.6261,12.5159,10.7757,18.2562c1.6656,2.3927,3.3788,4.7791,5.459,6.8327 c1.6902,1.9815,4.5588,2.8115,5.2753,5.5262C335.3145,74.2315,335.0934,84.1597,330.046,83.5509z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id5_snyp2t6h2"&gt;&lt;path d="M195.7728,99.653c-2.2864-5.7293-0.7471-12.2384-1.0764-18.2694c0.3565-6.5868-0.1482-20.3256,4.6082-25.0576 c5.1862-2.1184,5.8613,8.0539,4.7917,11.2085c-2.3047,8.5818-1.2041,17.6909-1.5314,26.492 C202.9942,97.977,199.3578,106.0236,195.7728,99.653z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id6_snyp2t6h2"&gt;&lt;path d="M272.2357,69.9915c-7.1075-3.7105-13.8249-8.0696-20.4195-12.6178c-3.0818-1.7689-5.9947-4.764-9.5973-5.1921 c-2.1243,0.783-4.2143,1.6951-6.3309,2.5085c-8.8129,3.5287-17.4993,7.3628-26.229,11.0862 c-2.4938,0.8068-4.8442,2.1855-7.3241,2.9065c-2.5132-0.2506-3.3985-3.3412-3.7757-5.442 c-0.4727-2.9992-0.2156-6.3165,1.4262-8.9371c1.7919-2.216,5.0161-2.6659,7.4929-3.8839 c10.6662-4.4812,21.2292-9.2198,32.0296-13.3802c4.8945-2.5255,9.5837,2.0329,13.595,4.4037 c4.9296,3.2827,9.7563,6.7324,14.8944,9.6869c2.2419,1.2696,4.4894,2.5288,6.7535,3.7579c1.2681,0.8987,1.8873,2.4428,2.2769,3.8948 C278.1033,61.9549,277.4115,72.1275,272.2357,69.9915z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id7_snyp2t6h2"&gt;&lt;path d="M147.2977,159.7983c-25.1836-0.8083-51.8742-4.1806-72.4593-19.9451c-3.6275-3.2928-9.0799-5.8869-9.7648-11.1977 c-0.4859-3.3591-0.2868-7.7514,2.5184-10.0668c2.3358-1.6656,5.0169,2.6832,6.9004,3.8369 c4.6196,3.9585,9.7942,7.2379,15.2157,9.9837c21.1872,10.4812,45.3604,11.2902,68.5557,11.7577 c57.2181,1.3426,135.4909-25.187,173.0244-69.667c5.8832-7.1654,8.0715-11.9365,9.6588-21.0751 c0.642-2.5637,3.6147-4.8323,5.5609-1.7225c2.0838,3.24,1.7998,7.3986,1.2207,11.0462 c-5.7636,28.4706-35.7327,49.4631-59.5361,63.1312C245.1947,149.0959,196.395,162.8336,147.2977,159.7983z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id8_snyp2t6h2"&gt;&lt;path d="M133.8397,187.9223c-20.1911-2.0542-41.9063-5.1337-58.8736-16.8748c-2.3791-3.6772-2.5673-11.9876,1.7049-14.275 c1.5511-0.5515,5.8539,2.7348,7.7269,3.3523c30.8403,14.0835,70.5086,14.9364,103.7903,10.9056 c49.4528-9.8198,98.8973-30.5385,136.6446-64.494c4.4912-4.2796,8.4881-9.0267,12.346-13.8754 c1.8442-1.7873,4.1953-7.412,6.821-6.5293c3.1622,1.5628,3.4266,6.0233,3.2812,9.1442c-0.357,5.8433-5.537,9.7721-8.6842,14.2966 c-15.136,18.7713-35.5714,32.5093-56.6514,43.8105C236.6619,177.6293,185.6805,194.0915,133.8397,187.9223z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id9_snyp2t6h2"&gt;&lt;path d="M347.3423,97.4703c-4.1686-2.202-3.895-9.7607-2.1679-13.5275c-1.195-8.2156-6.6258-17.5329-4.7637-25.4878 c1.8044-7.0262,6.7786-4.4455,7.3771,1.4991c2.3564,10.2859,7.4257,20.3716,4.6942,30.9726 C351.7169,93.3844,350.6865,97.995,347.3423,97.4703z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id10_snyp2t6h2"&gt;&lt;path d="M75.7661,167.7798c-3.177-1.2727-5.0181-10.918-6.6252-14.2683c-1.6792-4.7014-3.3824-9.4177-4.313-14.3357 c-0.6667-4.75-1.2461-9.572,0.6111-13.9802c1.3432-3.029,4.2754-3.0576,5.6268-0.0002c1.353,2.5538,1.0944,5.4577,1.191,8.2354 c0.7689,4.1437,2.4222,8.0585,3.7841,12.0297c1.4748,5.2148,4.8263,10.1797,4.298,15.7569 C80.1257,163.7354,79.0723,168.3438,75.7661,167.7798z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id11_snyp2t6h2"&gt;&lt;path d="M65.0335,130.0708c-3.0696-5.0002-1.4547-11.3855,1.4891-16.0606c6.9725-10.3466,19.1732-15.3104,30.6191-19.0174 c5.9329-0.6913,5.9616,14.0522,1.2903,15.7064c-9.5661,3.0749-19.5116,6.8834-26.2192,14.7157 c-0.6948,0.8811-1.2731,1.863-1.6187,2.9335C69.8646,131.047,66.9667,133.0945,65.0335,130.0708z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id12_snyp2t6h2"&gt;&lt;path d="M312.0178,60.8407c-2.0161-3.2418-2.049-7.5737-0.8612-11.1215c0.4604-1.2413,1.2228-2.6922,2.5659-3.154 c2.6683-0.9168,5.351-1.7119,8.1313-2.2099c6.9099-1.2505,14.1158-1.5678,20.9019,0.4941c5.1798,0.4443,6.1134,5.4735,5.8177,9.8336 c-0.2226,2.5248-1.2361,7.0953-4.5724,6.5622c-4.4272-1.364-8.9971-2.2932-13.6511-1.9342 c-3.6574,0.153-7.3187,0.6104-10.8611,1.5508C316.9919,61.284,313.7896,63.8534,312.0178,60.8407z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id13_snyp2t6h2"&gt;&lt;path d="M346.169,94.4604c-1.716-3.4618-0.9995-7.4582-1.2884-11.1809c-0.1855-3.1079-0.4326-6.2135-0.8315-9.3024 c-0.7997-5.6975-2.4975-11.2111-3.6033-16.8508c-0.3273-2.0436-0.2739-4.1636,0.2414-6.172c0.3768-2.3972,2.92-5.9391,5.3626-3.4125 c2.1275,2.405,2.0114,5.9032,2.9153,8.8413c2.8871,10.7707,3.9793,21.3849,3.9955,32.451 C353.3883,92.7832,349.7556,100.8319,346.169,94.4604z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id14_snyp2t6h2"&gt;&lt;path d="M339.9885,105.3792c-4.2657-2.1776-4.0549-10.7206-1.7041-14.275c2.225-2.85,4.5333-5.6202,6.9332-8.3247 c0.8088-0.912,2.0528-1.1504,3.0859-0.4824c2.8336,2.3182,2.9651,6.703,2.5178,10.0668c-0.4099,3.9348-3.7992,6.3467-6.031,9.3025 C343.4226,103.0559,342.366,105.9948,339.9885,105.3792z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id15_snyp2t6h2"&gt;&lt;path d="M173.3471,398.5619c-20.6026-41.9237-35.0885-86.6181-51.5328-130.2835c-7.7589-21.1943-15.358-42.451-23.7182-63.4178 c-2.8385-6.8773-5.6965-13.749-8.48-20.6484c-0.6839-1.957-0.939-4.0615-0.7857-6.1261c0.6025-7.3609,5.6408-7.6729,7.7347-0.4125 c22.014,52.6731,39.6976,107.0187,60.4328,160.1933c6.8659,17.1326,13.4867,34.4297,21.8529,50.8862 c0.9941,2.9656,1.214,6.3484,0.1023,9.3108C177.8727,401.081,175.0516,401.5922,173.3471,398.5619z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id16_snyp2t6h2"&gt;&lt;path d="M371.7342,342.8355c-3.2222-3.4106-3.0764-8.6815-3.9371-13.0474c-3.638-22.5602-6.8204-45.1875-9.8804-67.8327 c-5.9677-46.9192-12.9799-93.4042-17.4333-140.4463c-0.5098-5.9127-0.6344-11.836-0.6465-17.7684 c0.0986-3.1508-0.4123-6.5486,1.1402-9.4289c1.6999-3.0562,4.6072-1.5721,5.6913,1.2231c0.8546,1.7987,1.2672,3.9171,1.2427,5.9037 c-0.0782,6.8493,0.0042,13.6968,0.5762,20.5256c1.8273,23.2673,5.4336,46.3665,8.277,69.5266 c5.7221,44.8833,11.3955,89.7747,18.5399,134.4562c0.3311,4.3598,2.2257,8.6234,1.4703,13.015 C376.6058,341.373,374.4019,345.1425,371.7342,342.8355z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id17_snyp2t6h2"&gt;&lt;path d="M234.3214,420.8734c-16.253-0.1294-32.9946-2.3767-47.4425-10.2444c-1.8335-1.024-3.6705-2.0433-5.4933-3.0869 c-3.0114-2.0931-3.5567-6.3959-3.3985-9.8053c0.0306-2.3445,1.4654-6.8756,4.5687-5.4611 c45.9883,30.1605,148.7197,3.3737,176.2666-43.2163c2.6644-4.763,4.7372-9.8276,6.8799-14.8384 c0.4679-1.1149,1.2426-2.4504,2.5962-2.5703c4.8621,0.5272,5.5038,9.7244,4.002,13.2813 c-6.7999,18.5942-18.4866,34.8657-35.6029,45.2154C306.2884,409.4829,270.545,421.3515,234.3214,420.8734z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id18_snyp2t6h2"&gt;&lt;path d="M239.0339,442.9737c-12.7384-0.5227-25.8541-0.7254-38.016-4.9433c-3.2833-1.3071-3.9498-5.6801-4.077-8.8183 c-0.0587-2.4914,0.6614-7.2639,3.9741-6.9405c3.4069,1.241,6.9272,2.151,10.5106,2.702 c32.0871,5.1016,65.5735,1.4706,94.9339-12.8323c17.2578-8.4125,34.9095-17.0816,49.3414-29.945 c2.9012-2.7202,5.6689-5.5833,8.5117-8.3651c1.4927-1.2353,2.8059-4.0354,5.0708-2.8405c3.964,2.7651,4.4728,10.7116,1.8612,14.5134 c-5.1888,5.1597-10.1803,10.5568-15.868,15.1799c-10.0946,8.2804-21.7735,14.239-33.1412,20.5359 C296.6626,435.0792,268.221,443.787,239.0339,442.9737z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id19_snyp2t6h2"&gt;&lt;path d="M364.8651,380.3768c-1.6775-2.6539-1.6342-5.902-2.0678-8.9073c-0.6149-4.5306-1.3513-9.0406-2.1304-13.5455 c-0.9998-3.352,0.7692-13.057,5.5699-8.2373c3.118,4.6253,2.9613,12.7762,4.0382,17.6531 c0.4163,4.1311,1.7353,8.5036,0.1945,12.5395C369.4016,383.0145,366.4822,383.3045,364.8651,380.3768z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id20_snyp2t6h2"&gt;&lt;path d="M201.4749,431.0957c-1.5766-2.7371-3.0227-5.5565-4.7584-8.197c-1.9514-2.4136-4.2309-4.7645-4.5183-8.0263 c-0.9976-3.3507,0.766-13.0562,5.5692-8.237c2.1814,2.4639,4.1153,5.1321,5.6598,8.0425c1.7648,3.2605,4.106,6.3805,4.3151,10.2129 C208.5227,428.7949,205.5851,437.1313,201.4749,431.0957z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id21_snyp2t6h2"&gt;&lt;path d="M151.9839,242.3274c-12.2283,0.0869-24.4747-0.7253-36.4624-3.2325c-1.367-0.2664-2.2912-1.7714-2.8346-2.9144 c-1.7273-3.1206-2.3449-12.9117,2.7314-12.8441c18.3218,3.8445,37.1808,3.4916,55.7884,2.6417 c12.3236-0.8504,24.6905-2.0012,36.6889-5.0628c47.7392-13.0695,90.476-41.2833,126.8568-74.2814 c1.7681-1.7378,3.5369-3.4758,5.2223-5.2948c2.1293-2.7431,5.1002,0.5626,5.6438,2.9243c1.0292,2.9648,1.1746,6.34,0.1026,9.3113 c-1.1436,2.5092-3.6206,4.1542-5.418,6.1914c-26.7891,25.5136-57.9613,46.4151-91.2142,62.5599 C219.0198,237.352,185.4004,243.0165,151.9839,242.3274z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id22_snyp2t6h2"&gt;&lt;path d="M191.4686,372.5565c-7.8575-0.97-15.6745-2.5923-23.1269-5.2936c-3.7519-1.7159-9.1636-1.9592-10.3867-6.611 c-1.1873-3.3357-1.729-10.6112,2.494-11.8818c20.2534,8.2649,42.3932,10.2676,64.1201,8.3222 c52.4014-4.2599,101.1392-34.4621,133.5167-75.1334c1.1897-1.5659,2.4398-3.1029,3.5591-4.7216 c1.1117-1.4483,1.8594-4.0489,4.1155-3.6429c3.2903,1.2762,3.9441,5.6968,4.0765,8.8181c0.2313,3.428-1.5699,6.3273-3.5553,8.9538 C326.3947,344.9144,259.0543,380.7368,191.4686,372.5565z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id23_snyp2t6h2"&gt;&lt;path d="M238.2351,273.9156c-9.4532-1.9012-18.4516-11.5324-21.6805-20.3708c-0.6991-2.9343-0.8192-6.2958,0.6299-9.0281 c1.7034-3.181,4.6449-1.4175,5.6911,1.2241c2.8663,4.9538,7.1537,9.3906,12.4704,11.6627 c11.3508,3.4136,9.1203-4.1199,4.1346-10.5513c-2.238-3.1054-2.7432-7.3308-1.8409-11.002 c3.7282-12.0704,12.9792,10.5234,13.3605,14.6397C253.0817,259.6992,251.2339,276.4142,238.2351,273.9156z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id24_snyp2t6h2"&gt;&lt;path d="M274.1634,259.7002c-12.0595-2.8353-22.4031-15.617-20.1801-28.2236c0.5233-2.7754,3.185-5.0396,5.3867-2.2076 c2.3799,3.1888,1.3555,5.9473,4.8426,9.1087c1.9178,2.6059,14.0711,9.5575,14.3842,3.2826 c0.2638-2.9645-0.7448-5.7784-2.4547-8.1708c-7.4503-1.0791-5.7848-23.7012,3.5883-13.1687 c4.6561,6.2874,6.8917,14.0886,6.9187,21.8711C286.9916,249.8755,284.4738,262.407,274.1634,259.7002z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id25_snyp2t6h2"&gt;&lt;path d="M221.6646,325.8114c-18.8498-5.1628-33.2702-21.4117-38.6726-39.8872c-1.2954-3.7752-4.2578-21.2653,2.998-19.4378 c3.3165,2.2638,3.505,6.9603,3.3978,10.6042c0.2062,2.0128,0.9195,3.9348,1.6497,5.8089 c11.3403,27.3627,42.0692,33.7188,68.6015,27.9547c33.4275-8.6498,50.4995-40.8317,52.1039-73.4644 c0.0668-1.7688,0.2708-3.5383,0.1841-5.3087c-1.1647-2.5294-1.6838-5.363-1.4301-8.1373c0.0469-3.7736,3.1033-8.9967,6.3608-3.9256 c1.4766,2.7207,2.0334,5.9439,2.6966,8.9554c1.5005,16.6745-1.984,33.6916-7.4601,49.4086 C298.5856,316.7915,260.9586,336.6735,221.6646,325.8114z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id26_snyp2t6h2"&gt;&lt;path d="M302.3067,235.4749c-4.6059-1.9166-5.1729-11.0898-2.4974-14.759c1.6901-1.7128,5.0289-1.6656,7.2516-2.6161 c6.2047-1.9608,12.2493-4.3627,18.3117-6.7202c5.0802-0.9017,6.0227,8.7391,4.9505,12.1622 c-0.3334,1.2221-0.9776,2.8637-2.2762,3.3685c-4.0701,1.5808-8.1451,3.1465-12.2302,4.6873 C311.3737,232.9513,306.8984,234.9353,302.3067,235.4749z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id27_snyp2t6h2"&gt;&lt;path d="M175.815,280.596c-2.6731-3.3882-3.6128-11.7391,0.4361-14.3701c6.9012-3.1538,14.2549-6.0626,21.6784-7.4487 c4.5045,1.9397,4.9586,10.179,2.9598,14.069c-1.1179,2.3352-4.9228,2.2322-7.1471,3.2255 c-3.4852,1.0853-6.9512,2.242-10.3153,3.6623C180.907,280.4285,177.9461,283.5595,175.815,280.596z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id28_snyp2t6h2"&gt;&lt;path d="M442.295,257.7895c-1.7157-2.0708-1.9456-4.8474-2.5159-7.37c-1.3371-6.4523-3.1442-12.8547-6.2827-18.6837 c-12.5667-22.2955-40.0654-36.598-64.8624-39.9913c-2.0687-0.1172-4.152,0.0047-6.1985,0.3096 c-4.8244-0.4595-5.5057-9.7533-4.0039-13.2821c2.7148-7.9709,30.5845,1.9,36.293,4.6178 c20.9488,9.1693,40.4513,24.7634,48.089,46.9798c2.2378,7.2984,6.2552,17.7415,4.8678,25.2124 C447.1486,258.3141,444.5317,260.6528,442.295,257.7895z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id29_snyp2t6h2"&gt;&lt;path d="M399.9774,312.3103c-15.9619-4.0676-11.0691-32.858-2.0241-41.7408c-3.0872-9.4039-7.4734-18.6281-14.3405-25.8756 c-4.0121-4.0745-8.7707-7.4734-14.0918-9.6111c-1.5568-0.5842-3.1443-1.0815-4.7454-1.5265 c-3.2848-1.3226-3.9503-5.6728-4.0769-8.8184c-0.0156-2.53,0.6264-7.2204,3.9739-6.941c6.4962,1.7142,12.5644,4.851,17.7094,9.1744 c12.4417,9.9071,25.6216,35.8548,24.3717,51.8343c-0.6591,3.7114-1.3942,4.8049-4.751,6.3746 c-2.5672,2.8764-3.7547,6.7215-4.262,10.4808c6.9189,3.6957,14.144-1.1401,17.9017-7.0496 c1.4562-2.2479,2.6769-4.6404,3.9147-7.0129c0.5851-1.1618,1.9319-2.194,3.2563-1.5644c3.4421,1.1004,3.5414,5.2444,4.878,7.961 c3.056,3.8214,8.968,3.9018,10.3052-1.4524c1.6428-4.4125-0.3353-10.34,3.4638-13.7984c2.7108-1.8665,5.6177,0.4898,8.2287,1.3918 c4.3874,1.6207,10.7972,2.0114,13.1423-2.9266c-4.2459-3.7222-10.023-4.7879-15.3521-6.0916 c-3.2934-1.2695-3.942-5.7009-4.0769-8.8177c-0.0012-2.5369,0.6067-7.1885,3.9739-6.9412 c4.7577,1.1023,9.6054,2.2584,13.9059,4.6468c10.4291,5.3836,12.2933,19.6759,7.4181,29.4899 c-4.3273,8.9378-14.2151,8.9945-22.1739,5.0863c-0.8871,6.8768-3.1001,16.5968-11.1166,17.9639 c-5.2844,0.5805-10.256-3.0525-12.733-7.5214C418.2464,307.1075,409.8596,314.8642,399.9774,312.3103z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id30_snyp2t6h2"&gt;&lt;path d="M46.8035,386.1917c-10.299-2.9595-13.1165-14.6809-13.2692-24.1554c-5.851,3.4393-12.6858,5.7257-19.5312,4.8504 c-25.6035-2.8202-14.348-52.3904,19.5634-47.2646c7.6071-27.118,15.1552-73.3643,48.3576-79.3305 c8.2741-0.9104,17.1219-0.5458,24.4171,3.863c3.9004,2.632,4.5184,10.8503,1.8612,14.5129c-2.1292,2.67-5.0827-0.8181-7.4716-1.4005 c-9.1567-2.5987-19.773-2.249-28.0501,2.793c-23.4491,16.6493-24.7566,48.5177-33.6781,73.3967 c-0.8463,1.87-2.9724,2.9269-4.9172,1.9951c-5.5837-0.9402-11.5128,0.0341-16.3514,3.0262 c-4.0988,2.6134-7.8807,6.2968-9.2332,11.0888c9.4846,4.6331,19.8917-1.1158,27.7729-6.4795 c8.1763-14.8255,16.2926,8.6157,5.6635,13.5141c-0.2765,3.5396-1.4813,10.3802,1.9534,12.4565 c7.2961,4.2542,17.5235,3.2035,15.8176-7.4612c-0.3788-3.1673-1.0491-6.5479,0.2065-9.6102 c0.5253-1.3137,1.6067-2.889,3.2484-2.5242c3.3257,0.3766,5.5319,3.1772,8.4208,4.5837c6.9409,4.0575,18.629,5.6425,21.7286-3.8398 c-2.9984-0.8472-6.1537-0.6012-9.2331-0.5707c-2.966,0.4948-5.5022-1.2867-6.619-3.9898 c-5.2473-11.7418-0.5435-39.1103,4.7282-50.7971c3.3814-8.2104,10.4332-14.7805,19.3318-16.3047 c2.85-0.6818,5.7746-1.0856,8.6758-1.4891c2.7688-0.6291,6.0471,0.0919,7.5531,2.6908c2.0732,3.7826,2.8064,9.9175-0.385,13.2635 c-1.274,1.2037-2.549-0.0315-3.7536-0.317c-1.5766,0.0617-3.1308,0.3916-4.6906,0.5974c-5.6876,0.862-11.7788,2.0143-15.9867,6.2678 c-8.0278,8.9161-8.9129,22.7373-9.6936,34.211c4.3175-0.0191,9.0721-0.4106,12.8852,1.9786 c7.0213,4.9013,6.8431,15.0634,4.708,22.5081c-1.674,5.606-4.9194,11.402-10.5087,13.8213 c-7.5876,2.5784-16.0766-0.0315-22.5106-4.3636C67.5596,380.6279,60.8007,390.6033,46.8035,386.1917z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id31_snyp2t6h2"&gt;&lt;path d="M228.1535,496.2618c-7.5327-0.2578-15.7762-2.5847-20.142-9.1874c-3.6028-5.5894-4.9563-14.6186,0.2345-19.6296 c6.4232-3.7961,14.1991-4.8224,20.5633-8.8508c7.5376-4.4858,12.6087-11.476,12.3676-20.4825 c0.1477-5.8571,4.9432-8.3596,7.1809-1.7839c2.0983,7.5258-0.211,18.515-4.0462,25.2465 c-5.1987,9.2413-14.9034,14.5347-24.6938,17.6988c7.1241,2.0717,28.4718,1.8439,34.1294-3.0394 c2.1519-2.6162,1.0477-8.2054,1.3533-11.5427c0.0329-3.315,0.0373-6.628,0.1566-9.9419c0.7427-4.7747-0.9754-21.9158,4.3524-22.9337 c4.6627,0.5435,5.2922,8.7452,4.3045,12.3413c-0.2126,3.5877-0.388,7.1781-0.5383,10.7686 C262.7024,488.0851,266.395,496.8909,228.1535,496.2618z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;g id="__id32_snyp2t6h2"&gt;&lt;path d="M346.3154,466.3928c-10.113,0.2537-15.4179-9.6404-18.9142-17.7284c-3.175-7.5611-5.5848-15.4204-7.8177-23.3033 c-0.8176-2.5834-1.3344-5.3633-0.8278-8.0636c0.1642-2.4205,2.3825-6.174,5.0393-3.8729c1.2727,1.0794,1.9148,2.8057,2.3425,4.3639 c1.1087,4.1445,2.3775,8.2417,3.6852,12.3274c2.4552,6.5552,4.306,14.1242,9.7489,18.8957 c9.3166,4.7219,20.3693-2.4354,28.3658-7.1531c-4.5415-0.8484-9.0905-1.6645-13.6527-2.396 c-4.8791-0.7447-10.1475-1.5878-13.8317-5.1691c-3.2924-3.2948-8.1129-10.5455-8.3684-15.2002 c-0.1706-2.8145-0.0348-7.3991,3.2595-8.2781c1.2918-0.1148,2.4361,1.0336,3.0085,2.0727c1.3564,2.3026,2.5741,4.7343,4.2854,6.7985 c4.5692,4.229,11.48,3.5633,17.1981,4.9653c6.0116,1.4469,14.4894,1.282,18.9065,5.9752c4.0048,4.904,4.3047,12.3542,1.3819,17.8635 c-2.2217,3.8772-5.9368,6.6351-9.626,9.0223C363.1576,461.891,355.1203,466.5852,346.3154,466.3928z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/0b5588a8-e7a2-4e8c-9b1d-e7fa9049dfc0_ca4c5826d5f040e8';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M160.0864,103.9791c-15.9879-1.3935-32.4316-5.088-45.4874-14.8746c-2.3573-1.6933-4.6239-3.5123-6.9467-5.2534 c-2.1179-1.6328-4.4981-3.2576-4.9785-6.0889c-0.8209-3.6651-0.8593-9.4864,2.8901-11.5103 c2.1848-0.5187,3.5746,2.0814,5.3044,3.0294c2.4872,1.878,4.9324,3.8069,7.4858,5.5956 c9.3587,6.8011,20.7338,10.1525,32.0292,12.0292c45.6584,7.2109,92.2108-7.9591,131.1323-31.3411 c8.8348-5.9735,21.9975-14.1474,26.464-23.921c-5.8163-9.8151-33.3782-12.5913-44.3755-13.9298 c-14.1692-1.1577-28.3979-2.4975-42.6132-1.3121c-34.6792,2.8444-68.4625,18.3088-94.7906,40.8186 c3.8233,2.7041,4.2846,14.7983-1.0772,15.8025c-2.4729-0.4386-3.6885-3.2726-5.3179-4.9487 c-3.4782-3.3979-4.4345-8.5114-4.0487-13.2072c0.1868-4.2416,2.5228-7.8314,5.6062-10.5977 c4.5886-4.6948,9.8913-8.648,15.2566-12.4044C176.7797,4.998,214.3429-4.1569,262.2134,1.6892 c14.7648,1.8012,45.347,4.0518,51.7033,19.3323c13.493,30.0743-34.7168,53.3878-56.467,63.7212 C227.0316,98.3227,193.6034,107.3274,160.0864,103.9791z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M99.2496,133.0841c-3.2245-2.6867-2.874-7.5994-2.3529-11.3687c0.4633-4.1418,0.9789-8.2832,1.2101-12.4457 c0.1556-4.4124-0.0941-8.8224-0.5365-13.2119c-0.0931-5.2041-2.8386-13.5814,2.5478-16.8722 c3.3653-0.5513,4.2939,4.0468,4.5716,6.5624c0.5343,5.3576,1.0937,10.7133,1.3162,16.0947 c0.3591,7.4563-0.332,14.8862-1.2378,22.2808C104.3884,127.1692,103.981,134.9823,99.2496,133.0841z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M330.046,83.5509c-8.878-4.9542-17.8376-21.4998-22.6034-30.6041c-1.8981-4.145-4.8585-8.1382-4.7397-12.8774 c0.0818-2.8226,0.6172-7.3701,3.9791-7.9572c3.0192,0.1953,4.1427,6.0252,5.7108,8.271 c3.1685,6.3254,6.6261,12.5159,10.7757,18.2562c1.6656,2.3927,3.3788,4.7791,5.459,6.8327 c1.6902,1.9815,4.5588,2.8115,5.2753,5.5262C335.3145,74.2315,335.0934,84.1597,330.046,83.5509z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M195.7728,99.653c-2.2864-5.7293-0.7471-12.2384-1.0764-18.2694c0.3565-6.5868-0.1482-20.3256,4.6082-25.0576 c5.1862-2.1184,5.8613,8.0539,4.7917,11.2085c-2.3047,8.5818-1.2041,17.6909-1.5314,26.492 C202.9942,97.977,199.3578,106.0236,195.7728,99.653z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M272.2357,69.9915c-7.1075-3.7105-13.8249-8.0696-20.4195-12.6178c-3.0818-1.7689-5.9947-4.764-9.5973-5.1921 c-2.1243,0.783-4.2143,1.6951-6.3309,2.5085c-8.8129,3.5287-17.4993,7.3628-26.229,11.0862 c-2.4938,0.8068-4.8442,2.1855-7.3241,2.9065c-2.5132-0.2506-3.3985-3.3412-3.7757-5.442 c-0.4727-2.9992-0.2156-6.3165,1.4262-8.9371c1.7919-2.216,5.0161-2.6659,7.4929-3.8839 c10.6662-4.4812,21.2292-9.2198,32.0296-13.3802c4.8945-2.5255,9.5837,2.0329,13.595,4.4037 c4.9296,3.2827,9.7563,6.7324,14.8944,9.6869c2.2419,1.2696,4.4894,2.5288,6.7535,3.7579c1.2681,0.8987,1.8873,2.4428,2.2769,3.8948 C278.1033,61.9549,277.4115,72.1275,272.2357,69.9915z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M147.2977,159.7983c-25.1836-0.8083-51.8742-4.1806-72.4593-19.9451c-3.6275-3.2928-9.0799-5.8869-9.7648-11.1977 c-0.4859-3.3591-0.2868-7.7514,2.5184-10.0668c2.3358-1.6656,5.0169,2.6832,6.9004,3.8369 c4.6196,3.9585,9.7942,7.2379,15.2157,9.9837c21.1872,10.4812,45.3604,11.2902,68.5557,11.7577 c57.2181,1.3426,135.4909-25.187,173.0244-69.667c5.8832-7.1654,8.0715-11.9365,9.6588-21.0751 c0.642-2.5637,3.6147-4.8323,5.5609-1.7225c2.0838,3.24,1.7998,7.3986,1.2207,11.0462 c-5.7636,28.4706-35.7327,49.4631-59.5361,63.1312C245.1947,149.0959,196.395,162.8336,147.2977,159.7983z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M133.8397,187.9223c-20.1911-2.0542-41.9063-5.1337-58.8736-16.8748c-2.3791-3.6772-2.5673-11.9876,1.7049-14.275 c1.5511-0.5515,5.8539,2.7348,7.7269,3.3523c30.8403,14.0835,70.5086,14.9364,103.7903,10.9056 c49.4528-9.8198,98.8973-30.5385,136.6446-64.494c4.4912-4.2796,8.4881-9.0267,12.346-13.8754 c1.8442-1.7873,4.1953-7.412,6.821-6.5293c3.1622,1.5628,3.4266,6.0233,3.2812,9.1442c-0.357,5.8433-5.537,9.7721-8.6842,14.2966 c-15.136,18.7713-35.5714,32.5093-56.6514,43.8105C236.6619,177.6293,185.6805,194.0915,133.8397,187.9223z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M347.3423,97.4703c-4.1686-2.202-3.895-9.7607-2.1679-13.5275c-1.195-8.2156-6.6258-17.5329-4.7637-25.4878 c1.8044-7.0262,6.7786-4.4455,7.3771,1.4991c2.3564,10.2859,7.4257,20.3716,4.6942,30.9726 C351.7169,93.3844,350.6865,97.995,347.3423,97.4703z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M75.7661,167.7798c-3.177-1.2727-5.0181-10.918-6.6252-14.2683c-1.6792-4.7014-3.3824-9.4177-4.313-14.3357 c-0.6667-4.75-1.2461-9.572,0.6111-13.9802c1.3432-3.029,4.2754-3.0576,5.6268-0.0002c1.353,2.5538,1.0944,5.4577,1.191,8.2354 c0.7689,4.1437,2.4222,8.0585,3.7841,12.0297c1.4748,5.2148,4.8263,10.1797,4.298,15.7569 C80.1257,163.7354,79.0723,168.3438,75.7661,167.7798z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M65.0335,130.0708c-3.0696-5.0002-1.4547-11.3855,1.4891-16.0606c6.9725-10.3466,19.1732-15.3104,30.6191-19.0174 c5.9329-0.6913,5.9616,14.0522,1.2903,15.7064c-9.5661,3.0749-19.5116,6.8834-26.2192,14.7157 c-0.6948,0.8811-1.2731,1.863-1.6187,2.9335C69.8646,131.047,66.9667,133.0945,65.0335,130.0708z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M312.0178,60.8407c-2.0161-3.2418-2.049-7.5737-0.8612-11.1215c0.4604-1.2413,1.2228-2.6922,2.5659-3.154 c2.6683-0.9168,5.351-1.7119,8.1313-2.2099c6.9099-1.2505,14.1158-1.5678,20.9019,0.4941c5.1798,0.4443,6.1134,5.4735,5.8177,9.8336 c-0.2226,2.5248-1.2361,7.0953-4.5724,6.5622c-4.4272-1.364-8.9971-2.2932-13.6511-1.9342 c-3.6574,0.153-7.3187,0.6104-10.8611,1.5508C316.9919,61.284,313.7896,63.8534,312.0178,60.8407z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M346.169,94.4604c-1.716-3.4618-0.9995-7.4582-1.2884-11.1809c-0.1855-3.1079-0.4326-6.2135-0.8315-9.3024 c-0.7997-5.6975-2.4975-11.2111-3.6033-16.8508c-0.3273-2.0436-0.2739-4.1636,0.2414-6.172c0.3768-2.3972,2.92-5.9391,5.3626-3.4125 c2.1275,2.405,2.0114,5.9032,2.9153,8.8413c2.8871,10.7707,3.9793,21.3849,3.9955,32.451 C353.3883,92.7832,349.7556,100.8319,346.169,94.4604z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M339.9885,105.3792c-4.2657-2.1776-4.0549-10.7206-1.7041-14.275c2.225-2.85,4.5333-5.6202,6.9332-8.3247 c0.8088-0.912,2.0528-1.1504,3.0859-0.4824c2.8336,2.3182,2.9651,6.703,2.5178,10.0668c-0.4099,3.9348-3.7992,6.3467-6.031,9.3025 C343.4226,103.0559,342.366,105.9948,339.9885,105.3792z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M173.3471,398.5619c-20.6026-41.9237-35.0885-86.6181-51.5328-130.2835c-7.7589-21.1943-15.358-42.451-23.7182-63.4178 c-2.8385-6.8773-5.6965-13.749-8.48-20.6484c-0.6839-1.957-0.939-4.0615-0.7857-6.1261c0.6025-7.3609,5.6408-7.6729,7.7347-0.4125 c22.014,52.6731,39.6976,107.0187,60.4328,160.1933c6.8659,17.1326,13.4867,34.4297,21.8529,50.8862 c0.9941,2.9656,1.214,6.3484,0.1023,9.3108C177.8727,401.081,175.0516,401.5922,173.3471,398.5619z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M371.7342,342.8355c-3.2222-3.4106-3.0764-8.6815-3.9371-13.0474c-3.638-22.5602-6.8204-45.1875-9.8804-67.8327 c-5.9677-46.9192-12.9799-93.4042-17.4333-140.4463c-0.5098-5.9127-0.6344-11.836-0.6465-17.7684 c0.0986-3.1508-0.4123-6.5486,1.1402-9.4289c1.6999-3.0562,4.6072-1.5721,5.6913,1.2231c0.8546,1.7987,1.2672,3.9171,1.2427,5.9037 c-0.0782,6.8493,0.0042,13.6968,0.5762,20.5256c1.8273,23.2673,5.4336,46.3665,8.277,69.5266 c5.7221,44.8833,11.3955,89.7747,18.5399,134.4562c0.3311,4.3598,2.2257,8.6234,1.4703,13.015 C376.6058,341.373,374.4019,345.1425,371.7342,342.8355z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M234.3214,420.8734c-16.253-0.1294-32.9946-2.3767-47.4425-10.2444c-1.8335-1.024-3.6705-2.0433-5.4933-3.0869 c-3.0114-2.0931-3.5567-6.3959-3.3985-9.8053c0.0306-2.3445,1.4654-6.8756,4.5687-5.4611 c45.9883,30.1605,148.7197,3.3737,176.2666-43.2163c2.6644-4.763,4.7372-9.8276,6.8799-14.8384 c0.4679-1.1149,1.2426-2.4504,2.5962-2.5703c4.8621,0.5272,5.5038,9.7244,4.002,13.2813 c-6.7999,18.5942-18.4866,34.8657-35.6029,45.2154C306.2884,409.4829,270.545,421.3515,234.3214,420.8734z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M239.0339,442.9737c-12.7384-0.5227-25.8541-0.7254-38.016-4.9433c-3.2833-1.3071-3.9498-5.6801-4.077-8.8183 c-0.0587-2.4914,0.6614-7.2639,3.9741-6.9405c3.4069,1.241,6.9272,2.151,10.5106,2.702 c32.0871,5.1016,65.5735,1.4706,94.9339-12.8323c17.2578-8.4125,34.9095-17.0816,49.3414-29.945 c2.9012-2.7202,5.6689-5.5833,8.5117-8.3651c1.4927-1.2353,2.8059-4.0354,5.0708-2.8405c3.964,2.7651,4.4728,10.7116,1.8612,14.5134 c-5.1888,5.1597-10.1803,10.5568-15.868,15.1799c-10.0946,8.2804-21.7735,14.239-33.1412,20.5359 C296.6626,435.0792,268.221,443.787,239.0339,442.9737z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M364.8651,380.3768c-1.6775-2.6539-1.6342-5.902-2.0678-8.9073c-0.6149-4.5306-1.3513-9.0406-2.1304-13.5455 c-0.9998-3.352,0.7692-13.057,5.5699-8.2373c3.118,4.6253,2.9613,12.7762,4.0382,17.6531 c0.4163,4.1311,1.7353,8.5036,0.1945,12.5395C369.4016,383.0145,366.4822,383.3045,364.8651,380.3768z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M201.4749,431.0957c-1.5766-2.7371-3.0227-5.5565-4.7584-8.197c-1.9514-2.4136-4.2309-4.7645-4.5183-8.0263 c-0.9976-3.3507,0.766-13.0562,5.5692-8.237c2.1814,2.4639,4.1153,5.1321,5.6598,8.0425c1.7648,3.2605,4.106,6.3805,4.3151,10.2129 C208.5227,428.7949,205.5851,437.1313,201.4749,431.0957z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M151.9839,242.3274c-12.2283,0.0869-24.4747-0.7253-36.4624-3.2325c-1.367-0.2664-2.2912-1.7714-2.8346-2.9144 c-1.7273-3.1206-2.3449-12.9117,2.7314-12.8441c18.3218,3.8445,37.1808,3.4916,55.7884,2.6417 c12.3236-0.8504,24.6905-2.0012,36.6889-5.0628c47.7392-13.0695,90.476-41.2833,126.8568-74.2814 c1.7681-1.7378,3.5369-3.4758,5.2223-5.2948c2.1293-2.7431,5.1002,0.5626,5.6438,2.9243c1.0292,2.9648,1.1746,6.34,0.1026,9.3113 c-1.1436,2.5092-3.6206,4.1542-5.418,6.1914c-26.7891,25.5136-57.9613,46.4151-91.2142,62.5599 C219.0198,237.352,185.4004,243.0165,151.9839,242.3274z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M191.4686,372.5565c-7.8575-0.97-15.6745-2.5923-23.1269-5.2936c-3.7519-1.7159-9.1636-1.9592-10.3867-6.611 c-1.1873-3.3357-1.729-10.6112,2.494-11.8818c20.2534,8.2649,42.3932,10.2676,64.1201,8.3222 c52.4014-4.2599,101.1392-34.4621,133.5167-75.1334c1.1897-1.5659,2.4398-3.1029,3.5591-4.7216 c1.1117-1.4483,1.8594-4.0489,4.1155-3.6429c3.2903,1.2762,3.9441,5.6968,4.0765,8.8181c0.2313,3.428-1.5699,6.3273-3.5553,8.9538 C326.3947,344.9144,259.0543,380.7368,191.4686,372.5565z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M238.2351,273.9156c-9.4532-1.9012-18.4516-11.5324-21.6805-20.3708c-0.6991-2.9343-0.8192-6.2958,0.6299-9.0281 c1.7034-3.181,4.6449-1.4175,5.6911,1.2241c2.8663,4.9538,7.1537,9.3906,12.4704,11.6627 c11.3508,3.4136,9.1203-4.1199,4.1346-10.5513c-2.238-3.1054-2.7432-7.3308-1.8409-11.002 c3.7282-12.0704,12.9792,10.5234,13.3605,14.6397C253.0817,259.6992,251.2339,276.4142,238.2351,273.9156z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M274.1634,259.7002c-12.0595-2.8353-22.4031-15.617-20.1801-28.2236c0.5233-2.7754,3.185-5.0396,5.3867-2.2076 c2.3799,3.1888,1.3555,5.9473,4.8426,9.1087c1.9178,2.6059,14.0711,9.5575,14.3842,3.2826 c0.2638-2.9645-0.7448-5.7784-2.4547-8.1708c-7.4503-1.0791-5.7848-23.7012,3.5883-13.1687 c4.6561,6.2874,6.8917,14.0886,6.9187,21.8711C286.9916,249.8755,284.4738,262.407,274.1634,259.7002z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M221.6646,325.8114c-18.8498-5.1628-33.2702-21.4117-38.6726-39.8872c-1.2954-3.7752-4.2578-21.2653,2.998-19.4378 c3.3165,2.2638,3.505,6.9603,3.3978,10.6042c0.2062,2.0128,0.9195,3.9348,1.6497,5.8089 c11.3403,27.3627,42.0692,33.7188,68.6015,27.9547c33.4275-8.6498,50.4995-40.8317,52.1039-73.4644 c0.0668-1.7688,0.2708-3.5383,0.1841-5.3087c-1.1647-2.5294-1.6838-5.363-1.4301-8.1373c0.0469-3.7736,3.1033-8.9967,6.3608-3.9256 c1.4766,2.7207,2.0334,5.9439,2.6966,8.9554c1.5005,16.6745-1.984,33.6916-7.4601,49.4086 C298.5856,316.7915,260.9586,336.6735,221.6646,325.8114z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M302.3067,235.4749c-4.6059-1.9166-5.1729-11.0898-2.4974-14.759c1.6901-1.7128,5.0289-1.6656,7.2516-2.6161 c6.2047-1.9608,12.2493-4.3627,18.3117-6.7202c5.0802-0.9017,6.0227,8.7391,4.9505,12.1622 c-0.3334,1.2221-0.9776,2.8637-2.2762,3.3685c-4.0701,1.5808-8.1451,3.1465-12.2302,4.6873 C311.3737,232.9513,306.8984,234.9353,302.3067,235.4749z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M175.815,280.596c-2.6731-3.3882-3.6128-11.7391,0.4361-14.3701c6.9012-3.1538,14.2549-6.0626,21.6784-7.4487 c4.5045,1.9397,4.9586,10.179,2.9598,14.069c-1.1179,2.3352-4.9228,2.2322-7.1471,3.2255 c-3.4852,1.0853-6.9512,2.242-10.3153,3.6623C180.907,280.4285,177.9461,283.5595,175.815,280.596z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M442.295,257.7895c-1.7157-2.0708-1.9456-4.8474-2.5159-7.37c-1.3371-6.4523-3.1442-12.8547-6.2827-18.6837 c-12.5667-22.2955-40.0654-36.598-64.8624-39.9913c-2.0687-0.1172-4.152,0.0047-6.1985,0.3096 c-4.8244-0.4595-5.5057-9.7533-4.0039-13.2821c2.7148-7.9709,30.5845,1.9,36.293,4.6178 c20.9488,9.1693,40.4513,24.7634,48.089,46.9798c2.2378,7.2984,6.2552,17.7415,4.8678,25.2124 C447.1486,258.3141,444.5317,260.6528,442.295,257.7895z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M399.9774,312.3103c-15.9619-4.0676-11.0691-32.858-2.0241-41.7408c-3.0872-9.4039-7.4734-18.6281-14.3405-25.8756 c-4.0121-4.0745-8.7707-7.4734-14.0918-9.6111c-1.5568-0.5842-3.1443-1.0815-4.7454-1.5265 c-3.2848-1.3226-3.9503-5.6728-4.0769-8.8184c-0.0156-2.53,0.6264-7.2204,3.9739-6.941c6.4962,1.7142,12.5644,4.851,17.7094,9.1744 c12.4417,9.9071,25.6216,35.8548,24.3717,51.8343c-0.6591,3.7114-1.3942,4.8049-4.751,6.3746 c-2.5672,2.8764-3.7547,6.7215-4.262,10.4808c6.9189,3.6957,14.144-1.1401,17.9017-7.0496 c1.4562-2.2479,2.6769-4.6404,3.9147-7.0129c0.5851-1.1618,1.9319-2.194,3.2563-1.5644c3.4421,1.1004,3.5414,5.2444,4.878,7.961 c3.056,3.8214,8.968,3.9018,10.3052-1.4524c1.6428-4.4125-0.3353-10.34,3.4638-13.7984c2.7108-1.8665,5.6177,0.4898,8.2287,1.3918 c4.3874,1.6207,10.7972,2.0114,13.1423-2.9266c-4.2459-3.7222-10.023-4.7879-15.3521-6.0916 c-3.2934-1.2695-3.942-5.7009-4.0769-8.8177c-0.0012-2.5369,0.6067-7.1885,3.9739-6.9412 c4.7577,1.1023,9.6054,2.2584,13.9059,4.6468c10.4291,5.3836,12.2933,19.6759,7.4181,29.4899 c-4.3273,8.9378-14.2151,8.9945-22.1739,5.0863c-0.8871,6.8768-3.1001,16.5968-11.1166,17.9639 c-5.2844,0.5805-10.256-3.0525-12.733-7.5214C418.2464,307.1075,409.8596,314.8642,399.9774,312.3103z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M46.8035,386.1917c-10.299-2.9595-13.1165-14.6809-13.2692-24.1554c-5.851,3.4393-12.6858,5.7257-19.5312,4.8504 c-25.6035-2.8202-14.348-52.3904,19.5634-47.2646c7.6071-27.118,15.1552-73.3643,48.3576-79.3305 c8.2741-0.9104,17.1219-0.5458,24.4171,3.863c3.9004,2.632,4.5184,10.8503,1.8612,14.5129c-2.1292,2.67-5.0827-0.8181-7.4716-1.4005 c-9.1567-2.5987-19.773-2.249-28.0501,2.793c-23.4491,16.6493-24.7566,48.5177-33.6781,73.3967 c-0.8463,1.87-2.9724,2.9269-4.9172,1.9951c-5.5837-0.9402-11.5128,0.0341-16.3514,3.0262 c-4.0988,2.6134-7.8807,6.2968-9.2332,11.0888c9.4846,4.6331,19.8917-1.1158,27.7729-6.4795 c8.1763-14.8255,16.2926,8.6157,5.6635,13.5141c-0.2765,3.5396-1.4813,10.3802,1.9534,12.4565 c7.2961,4.2542,17.5235,3.2035,15.8176-7.4612c-0.3788-3.1673-1.0491-6.5479,0.2065-9.6102 c0.5253-1.3137,1.6067-2.889,3.2484-2.5242c3.3257,0.3766,5.5319,3.1772,8.4208,4.5837c6.9409,4.0575,18.629,5.6425,21.7286-3.8398 c-2.9984-0.8472-6.1537-0.6012-9.2331-0.5707c-2.966,0.4948-5.5022-1.2867-6.619-3.9898 c-5.2473-11.7418-0.5435-39.1103,4.7282-50.7971c3.3814-8.2104,10.4332-14.7805,19.3318-16.3047 c2.85-0.6818,5.7746-1.0856,8.6758-1.4891c2.7688-0.6291,6.0471,0.0919,7.5531,2.6908c2.0732,3.7826,2.8064,9.9175-0.385,13.2635 c-1.274,1.2037-2.549-0.0315-3.7536-0.317c-1.5766,0.0617-3.1308,0.3916-4.6906,0.5974c-5.6876,0.862-11.7788,2.0143-15.9867,6.2678 c-8.0278,8.9161-8.9129,22.7373-9.6936,34.211c4.3175-0.0191,9.0721-0.4106,12.8852,1.9786 c7.0213,4.9013,6.8431,15.0634,4.708,22.5081c-1.674,5.606-4.9194,11.402-10.5087,13.8213 c-7.5876,2.5784-16.0766-0.0315-22.5106-4.3636C67.5596,380.6279,60.8007,390.6033,46.8035,386.1917z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M228.1535,496.2618c-7.5327-0.2578-15.7762-2.5847-20.142-9.1874c-3.6028-5.5894-4.9563-14.6186,0.2345-19.6296 c6.4232-3.7961,14.1991-4.8224,20.5633-8.8508c7.5376-4.4858,12.6087-11.476,12.3676-20.4825 c0.1477-5.8571,4.9432-8.3596,7.1809-1.7839c2.0983,7.5258-0.211,18.515-4.0462,25.2465 c-5.1987,9.2413-14.9034,14.5347-24.6938,17.6988c7.1241,2.0717,28.4718,1.8439,34.1294-3.0394 c2.1519-2.6162,1.0477-8.2054,1.3533-11.5427c0.0329-3.315,0.0373-6.628,0.1566-9.9419c0.7427-4.7747-0.9754-21.9158,4.3524-22.9337 c4.6627,0.5435,5.2922,8.7452,4.3045,12.3413c-0.2126,3.5877-0.388,7.1781-0.5383,10.7686 C262.7024,488.0851,266.395,496.8909,228.1535,496.2618z\" style=\"fill: inherit;\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M346.3154,466.3928c-10.113,0.2537-15.4179-9.6404-18.9142-17.7284c-3.175-7.5611-5.5848-15.4204-7.8177-23.3033 c-0.8176-2.5834-1.3344-5.3633-0.8278-8.0636c0.1642-2.4205,2.3825-6.174,5.0393-3.8729c1.2727,1.0794,1.9148,2.8057,2.3425,4.3639 c1.1087,4.1445,2.3775,8.2417,3.6852,12.3274c2.4552,6.5552,4.306,14.1242,9.7489,18.8957 c9.3166,4.7219,20.3693-2.4354,28.3658-7.1531c-4.5415-0.8484-9.0905-1.6645-13.6527-2.396 c-4.8791-0.7447-10.1475-1.5878-13.8317-5.1691c-3.2924-3.2948-8.1129-10.5455-8.3684-15.2002 c-0.1706-2.8145-0.0348-7.3991,3.2595-8.2781c1.2918-0.1148,2.4361,1.0336,3.0085,2.0727c1.3564,2.3026,2.5741,4.7343,4.2854,6.7985 c4.5692,4.229,11.48,3.5633,17.1981,4.9653c6.0116,1.4469,14.4894,1.282,18.9065,5.9752c4.0048,4.904,4.3047,12.3542,1.3819,17.8635 c-2.2217,3.8772-5.9368,6.6351-9.626,9.0223C363.1576,461.891,355.1203,466.5852,346.3154,466.3928z\" style=\"fill: inherit;\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

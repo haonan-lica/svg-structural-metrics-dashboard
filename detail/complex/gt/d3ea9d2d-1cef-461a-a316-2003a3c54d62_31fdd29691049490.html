@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>d3ea9d2d-1cef-461a-a316-2003a3c54d62_31fdd29691049490 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>pink sparkle stars and diamond shapes</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: complex | ID: d3ea9d2d-1cef-461a-a316-2003a3c54d62_31fdd29691049490 | 41 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.500</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.500</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.500</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/d3ea9d2d-1cef-461a-a316-2003a3c54d62_31fdd29691049490/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button><button class="view-btn" onclick="showElem(39)" id="btn-39">E39</button><button class="view-btn" onclick="showElem(40)" id="btn-40">E40</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">pink sparkle stars</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(39)">39</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(40)">40</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">diamond shapes</span>: </div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="39"
+            onmouseenter="showElem(39)" onmouseleave="showFull()"
+            onclick="toggleElem(39)">
+            <td>39</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="40"
+            onmouseenter="showElem(40)" onmouseleave="showFull()"
+            onclick="toggleElem(40)">
+            <td>40</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink sparkle stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink sparkle</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">diamond shap</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="79.19" height="83.598" style="fill:#000" viewBox="-0.6 0 237.6 251.4"&gt;&lt;path d="M120.854 122.038c4.644-4.769 10.595-7.955 16.579-10.722 7.07-3.27 14.39-6.032 21.125-9.987 1.792-1.052.907-3.595-1.01-3.727-6.127-.424-12.226-1.635-17.914-3.999-4.843-2.012-9.334-4.88-13.322-8.275-4.18-3.558-8.222-7.654-11.467-12.09-3.708-5.072-6.177-10.818-7.717-16.89-1.482-5.84-2.169-11.832-2.706-17.825a35 35 0 0 0-.302-3.482l-.014-.171c-.003-.037-.015-.069-.02-.104-.02-.143-.029-.286-.052-.428-.17-1.067-1.5-1.66-2.46-1.397-.106.03-.199.071-.293.113-.712.223-1.258.825-1.175 1.816q.191 2.303.406 4.622c.042 3.998-.698 8.028-1.783 11.839-1.594 5.598-4.047 10.93-7.146 15.852-2.985 4.74-6.622 9.043-11.065 12.478-5.14 3.973-10.974 7.08-17.014 9.445-7.098 2.779-14.516 4.644-21.998 6.047-.965.18-1.568 1.288-1.432 2.194.16 1.06.946 1.609 1.964 1.734 6.55.81 13.089 2.455 18.96 5.53 5.52 2.891 10.253 6.914 14.425 11.513 10.22 11.268 18.24 25.026 21.8 39.874a75.4 75.4 0 0 1 1.976 13.775 161 161 0 0 0-.658 14.575c-.003 2.173 3.618 2.823 3.928.531.024-.177.039-.355.061-.533l.01.002.001-.097c.58-4.555.77-9.105.59-13.62.949-10.77 3.152-21.426 7.354-31.422 2.548-6.062 5.743-12.421 10.369-17.171m-19.633 33.918c-1.632-7.284-4.252-14.367-7.807-21.099-3.706-7.017-8.332-13.607-13.477-19.643-4.348-5.1-9.344-9.712-15.163-13.088-4.043-2.345-8.368-3.992-12.834-5.167 10.565-2.673 20.866-6.669 29.663-13.143 9.959-7.33 16.889-18.275 20.56-30.006.071-.228.13-.459.2-.687 1.404 7.173 3.676 14.11 7.779 20.333 3.323 5.04 7.627 9.615 12.12 13.633 4.19 3.748 8.843 7.001 13.96 9.355 4.71 2.167 9.662 3.563 14.735 4.39-10.725 5.218-22.491 8.769-31.418 16.912-5.219 4.762-8.777 11.16-11.669 17.532-3.003 6.617-5.187 13.565-6.649 20.678M201.99 45.616a3 3 0 0 0-.155-.073c.196.101.21.102.155.072m.501.315-.005-.005q-.085-.053-.168-.107.046.034.173.112m-4.304 6.93c2.028 1.077 4.653.934 6.575-.327a6.1 6.1 0 0 0 2.382-2.908c.463-1.152.444-2.584.013-3.744-1.105-2.97-4.116-5.018-7.318-4.312-.028.006-.053.02-.08.029-.034.007-.067.008-.1.018-2.226.657-3.882 2.684-4.233 4.963-.19 1.234-.12 2.438.37 3.598.474 1.125 1.302 2.105 2.391 2.683m1.76-3.613c-.025-.016-.053-.028-.078-.045-.239-.163-.04-.05.078.045m.048.042q.022.021.025.035c-.001-.009-.014-.022-.025-.035m3.179-.615-.022.021c.087-.108.182-.202.022-.02m-.115.162a.4.4 0 0 1 .055-.092c-.022.031-.047.063-.055.092m-.596-2.933.023.022.09.058-.085-.053q.127.11.245.23c.074.073.141.152.213.229.108.158.215.317.306.486.023.043.047.103.068.156l-.073-.215c.029.087.067.171.096.259q.007.027.014.056.01.027.002.01c.045.142.074.288.103.433q.009.179.001.356c-.03.142-.062.283-.105.423q-.059.113-.125.223c-.025.04-.066.089-.104.138q-.168.178-.352.34a5 5 0 0 1-.24.151c-.068.04-.139.07-.208.105-.01-.004-.354.145-.497.183-.117.031-.236.048-.354.07a5 5 0 0 1-.694.003c-.098-.02-.197-.033-.294-.06a4 4 0 0 1-.207-.064 5 5 0 0 1-.321-.185c-.062-.056-.156-.124-.183-.15q-.062-.063-.117-.129a4 4 0 0 1-.214-.374 4 4 0 0 1-.055-.173c-.032-.11-.046-.222-.068-.333a5 5 0 0 1 .003-.682q.078-.39.206-.77.038-.08.08-.16c.08-.148.176-.284.267-.424q.07-.08.146-.157.078-.079.16-.153c.116-.075.23-.15.352-.216l-.125.039q.069-.022.136-.046l.016-.01a.7.7 0 0 1 .213-.071l.023-.01q.023-.002.044-.005c.19-.015.38-.007.57.006.124.027.249.046.37.086q.022.006.046.017l-.138-.072q.1.052.202.099.055.026.09.045l.04.019c.1.055.194.12.289.184-.107-.075.052.006.145.087m-1.74-.43q-.087.026-.17.056l-.011.007c.182-.057.246-.084.24-.088-.02.007-.039.019-.06.025m2.637 1.658.002.01zm5.39 52.398c-4.43-2.223-8.042-5.642-10.464-9.97-1.05-1.877-3.624-.779-3.713.945-.03.085-.065.165-.086.26-1.053 4.689-4.213 8.497-8.584 10.473-1.535.695-1.153 3.349.478 3.656 4.971.937 9.229 3.978 11.657 8.426.69 1.263 2.787 1.343 3.454 0a40 40 0 0 1 7.663-10.649c.867-.86.757-2.558-.404-3.14m-13.617 83.261c-8.1-1.788-15.117-6.532-20.48-12.781-2.64-3.074-4.955-6.554-6.476-10.32-1.667-4.128-2.607-8.526-3.241-12.919-.711-4.923-.987-9.9-1.35-14.858-.188-2.552-4.19-2.572-4 0 .212 2.903.396 5.841.647 8.778-.495.435-.784 1.1-.576 1.928.742 2.966.103 6.34-.748 9.332-1.09 3.827-2.742 7.475-4.708 10.929-1.805 3.172-3.876 6.25-6.433 8.87-3.045 3.12-6.99 5.34-10.925 7.137-5.135 2.347-10.618 3.877-16.053 5.352-2.106.572-1.773 4.151.532 3.929 8.825-.852 18.951-1.421 24.783 6.592 2.47 3.393 3.912 7.386 4.916 11.427 1.233 4.969 1.907 10.095 2.275 15.196.452 6.25.345 12.528-.278 18.763-.094 1.077.987 2 2 2 1.171 0 1.893-.92 2-2 1.621-18.46 7.845-38.347 24.527-48.55 4.172-2.551 8.744-4.25 13.588-4.947 1.98-.286 1.833-3.453 0-3.858m-24.998 12.962c-6.118 6.403-10.317 14.332-13.02 22.718a94 94 0 0 0-2.106-12.806c-2.143-9.006-6.788-17.844-16.178-20.786-1.248-.39-2.52-.656-3.802-.849 5.49-2.08 10.709-4.794 14.907-8.797 5.752-5.486 9.952-13.25 12.381-20.776a49 49 0 0 0 1.71 5.546c3.141 8.307 9.154 15.56 16.418 20.617a39.5 39.5 0 0 0 6.874 3.828c-6.524 2.272-12.417 6.315-17.184 11.305m-88.755 40.642c-.357-.408-.864-.675-1.456-.66-3.29.083-6.293 2.271-7.287 5.427-.999 3.172.34 6.663 2.979 8.576 2.353 1.707 5.663 1.563 8.089.086 2.624-1.599 3.978-4.491 3.384-7.52-.56-2.861-2.915-5.22-5.709-5.909m1.867 7.015-.021-.154c.013.02.019.089.021.154m-4.929 3.32.224.092c-.02.017-.116-.031-.224-.093M55.235 55.715h.005c.051-.016.129-.024.193-.031-.032-.013-.124-.011-.198.03m1.52 3.77c2.685-.7 5.024-3.07 4.99-5.962-.02-1.605-.73-3.212-1.88-4.33a6 6 0 0 0-2.106-1.317 4.1 4.1 0 0 0-1.258-.253c-2.234-1.365-5.32-.635-7.07 1.199-2.029 2.128-2.084 5.46-.361 7.804 1.79 2.435 4.715 3.636 7.686 2.86m-4.929-6.348c.005.095.003.154 0 0m-.026-.179c.006 0 .01.018.014.041a.2.2 0 0 0-.014-.041m1.92 2.557c.058.021.113.04.112.042-.014.007-.06-.014-.112-.041m3.21-.474-.014.009c.1-.07.217-.14.014-.009m-.107.086q0-.007.021-.023c-.008.008-.021.02-.02.023m.916-1.257c0 .042 0 .032 0 0m-3.34-2.863.02.013a.36.36 0 0 1-.164-.053c.051.02.094.028.143.04m-2.58 1.561.008-.022.006-.112c.013.003.016.026.014.054.044-.13.097-.28.12-.411q.008-.018.017-.034.061-.107.128-.208c.091-.073.206-.246.272-.31.05-.048.104-.093.154-.14q.273-.168.553-.32c.113-.029.226-.078.338-.107.07-.018.142-.031.212-.049.109 0 .226.007.343.013-.067-.018 0-.049.135-.006l.013.005h.034l.004.004h-.025l.041.016c.484.536 1.21.72 2.013.612-.622.083-.079.085.136.063l.017.004q.086.024.17.052c.072.05.167.087.239.132-.007-.005.083.059.146.1q.066.059.13.118.089.087.173.18c.054.059.329.268.084.088-.223-.165.002.012.062.106q.067.106.13.217c.009.016.035.078.064.143-.003-.044.011-.049.045.07l.02.066c.017.033.032.057.041.06q-.015-.006-.03-.019c.027.084.055.168.076.254l.01.042c-.01.14.013.336.022.475-.022.098-.041.24-.052.278l-.018.055c.03-.043.037-.03-.046.132a.3.3 0 0 0-.015.053q-.003-.006-.003-.017c-.051.094-.274.36-.309.478l-.016.018q-.084.09-.173.178c-.018.017-.165.136-.238.203-.154.1-.306.201-.47.288q-.096.05-.193.098l-.142.052a6 6 0 0 1-.552.154l-.074.01c.023.01.018.022-.086.028q-.053 0-.107.003a.1.1 0 0 0-.046.02c.01-.01.028-.013.041-.02-.174.01-.348.021-.524.016-.026 0-.086-.01-.15-.02.027.016-.008.025-.183-.012-.018 0-.038 0-.047.006q.014-.007.03-.01c-.217-.047-.422-.115-.632-.183l-.042-.014c-.091-.05-.193-.115-.216-.128a5 5 0 0 1-.233-.14l-.113-.076q-.263-.188.076.072c-.186-.08-.366-.313-.505-.456-.096-.097-.183-.201-.275-.301a.4.4 0 0 0-.078-.074c-.089-.142-.177-.335-.22-.413-.043-.079-.08-.16-.12-.24l-.004-.014c-.024-.076-.128-.517-.175-.693-.003-.09-.008-.18-.007-.27l.007-.153c-.023.078-.046.119-.005-.044m2.54 3.127h.003l.016.004c.047-.003.114.003.183.013a.3.3 0 0 0-.201-.017m3.24-1.49.004-.005.015-.03.046-.133c-.03.042-.072.128-.065.168m-3.454-3.28q-.007 0-.013-.004c-.05 0-.097.004-.148.001a.7.7 0 0 0 .16.004m3.481 2.008-.012-.041a2 2 0 0 1-.064-.136c.003.047.028.137.077.177m-5.779-.445-.02.058-.004.066a.6.6 0 0 0 .024-.124M204.627 234c-2.573 0-2.578 4 0 4 2.574 0 2.579-4 0-4m-175.455-9.588-.782-.783a1.5 1.5 0 0 0-.644-.413 1.5 1.5 0 0 0-.77-.173 1.5 1.5 0 0 0-.771.173 1.5 1.5 0 0 0-.644.413l-.313.405a2 2 0 0 0-.273 1.01l.072.531a2 2 0 0 0 .514.883l.783.782a1.5 1.5 0 0 0 .643.414q.359.188.77.172.414.015.772-.172a1.5 1.5 0 0 0 .643-.414l.313-.404a2 2 0 0 0 .273-1.01l-.071-.531a2 2 0 0 0-.515-.883M1.932 129.13c-2.574 0-2.578 4 0 4 2.574 0 2.578-4 0-4M154.54 62.696c2.573 0 2.578-4 0-4-2.574 0-2.578 4 0 4M125.584 4c2.574 0 2.578-4 0-4-2.574 0-2.578 4 0 4m108.783 152.522c-2.574 0-2.578 4 0 4 2.574 0 2.578-4 0-4M8.976 43.044c-2.574 0-2.579 4 0 4 2.573 0 2.577-4 0-4M49.52 154.76l-.405-.313a2 2 0 0 0-1.01-.273h-.782a1.5 1.5 0 0 0-.77.172 1.5 1.5 0 0 0-.644.414 1.5 1.5 0 0 0-.414.643 1.5 1.5 0 0 0-.172.77l.072.533a2 2 0 0 0 .514.882l.405.313q.468.27 1.01.273h.782q.413.015.77-.172.372-.12.644-.414a1.5 1.5 0 0 0 .414-.643q.187-.358.172-.771l-.072-.532a2 2 0 0 0-.514-.882" style="fill:#e97474"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/d3ea9d2d-1cef-461a-a316-2003a3c54d62_31fdd29691049490';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M120.854 122.038c4.644-4.769 10.595-7.955 16.579-10.722 7.07-3.27 14.39-6.032 21.125-9.987 1.792-1.052.907-3.595-1.01-3.727-6.127-.424-12.226-1.635-17.914-3.999-4.843-2.012-9.334-4.88-13.322-8.275-4.18-3.558-8.222-7.654-11.467-12.09-3.708-5.072-6.177-10.818-7.717-16.89-1.482-5.84-2.169-11.832-2.706-17.825a35 35 0 0 0-.302-3.482l-.014-.171c-.003-.037-.015-.069-.02-.104-.02-.143-.029-.286-.052-.428-.17-1.067-1.5-1.66-2.46-1.397-.106.03-.199.071-.293.113-.712.223-1.258.825-1.175 1.816q.191 2.303.406 4.622c.042 3.998-.698 8.028-1.783 11.839-1.594 5.598-4.047 10.93-7.146 15.852-2.985 4.74-6.622 9.043-11.065 12.478-5.14 3.973-10.974 7.08-17.014 9.445-7.098 2.779-14.516 4.644-21.998 6.047-.965.18-1.568 1.288-1.432 2.194.16 1.06.946 1.609 1.964 1.734 6.55.81 13.089 2.455 18.96 5.53 5.52 2.891 10.253 6.914 14.425 11.513 10.22 11.268 18.24 25.026 21.8 39.874a75.4 75.4 0 0 1 1.976 13.775 161 161 0 0 0-.658 14.575c-.003 2.173 3.618 2.823 3.928.531.024-.177.039-.355.061-.533l.01.002.001-.097c.58-4.555.77-9.105.59-13.62.949-10.77 3.152-21.426 7.354-31.422 2.548-6.062 5.743-12.421 10.369-17.171m-19.633 33.918c-1.632-7.284-4.252-14.367-7.807-21.099-3.706-7.017-8.332-13.607-13.477-19.643-4.348-5.1-9.344-9.712-15.163-13.088-4.043-2.345-8.368-3.992-12.834-5.167 10.565-2.673 20.866-6.669 29.663-13.143 9.959-7.33 16.889-18.275 20.56-30.006.071-.228.13-.459.2-.687 1.404 7.173 3.676 14.11 7.779 20.333 3.323 5.04 7.627 9.615 12.12 13.633 4.19 3.748 8.843 7.001 13.96 9.355 4.71 2.167 9.662 3.563 14.735 4.39-10.725 5.218-22.491 8.769-31.418 16.912-5.219 4.762-8.777 11.16-11.669 17.532-3.003 6.617-5.187 13.565-6.649 20.678M201.99 45.616a3 3 0 0 0-.155-.073c.196.101.21.102.155.072m.501.315-.005-.005q-.085-.053-.168-.107.046.034.173.112m-4.304 6.93c2.028 1.077 4.653.934 6.575-.327a6.1 6.1 0 0 0 2.382-2.908c.463-1.152.444-2.584.013-3.744-1.105-2.97-4.116-5.018-7.318-4.312-.028.006-.053.02-.08.029-.034.007-.067.008-.1.018-2.226.657-3.882 2.684-4.233 4.963-.19 1.234-.12 2.438.37 3.598.474 1.125 1.302 2.105 2.391 2.683m1.76-3.613c-.025-.016-.053-.028-.078-.045-.239-.163-.04-.05.078.045m.048.042q.022.021.025.035c-.001-.009-.014-.022-.025-.035m3.179-.615-.022.021c.087-.108.182-.202.022-.02m-.115.162a.4.4 0 0 1 .055-.092c-.022.031-.047.063-.055.092m-.596-2.933.023.022.09.058-.085-.053q.127.11.245.23c.074.073.141.152.213.229.108.158.215.317.306.486.023.043.047.103.068.156l-.073-.215c.029.087.067.171.096.259q.007.027.014.056.01.027.002.01c.045.142.074.288.103.433q.009.179.001.356c-.03.142-.062.283-.105.423q-.059.113-.125.223c-.025.04-.066.089-.104.138q-.168.178-.352.34a5 5 0 0 1-.24.151c-.068.04-.139.07-.208.105-.01-.004-.354.145-.497.183-.117.031-.236.048-.354.07a5 5 0 0 1-.694.003c-.098-.02-.197-.033-.294-.06a4 4 0 0 1-.207-.064 5 5 0 0 1-.321-.185c-.062-.056-.156-.124-.183-.15q-.062-.063-.117-.129a4 4 0 0 1-.214-.374 4 4 0 0 1-.055-.173c-.032-.11-.046-.222-.068-.333a5 5 0 0 1 .003-.682q.078-.39.206-.77.038-.08.08-.16c.08-.148.176-.284.267-.424q.07-.08.146-.157.078-.079.16-.153c.116-.075.23-.15.352-.216l-.125.039q.069-.022.136-.046l.016-.01a.7.7 0 0 1 .213-.071l.023-.01q.023-.002.044-.005c.19-.015.38-.007.57.006.124.027.249.046.37.086q.022.006.046.017l-.138-.072q.1.052.202.099.055.026.09.045l.04.019c.1.055.194.12.289.184-.107-.075.052.006.145.087m-1.74-.43q-.087.026-.17.056l-.011.007c.182-.057.246-.084.24-.088-.02.007-.039.019-.06.025m2.637 1.658.002.01zm5.39 52.398c-4.43-2.223-8.042-5.642-10.464-9.97-1.05-1.877-3.624-.779-3.713.945-.03.085-.065.165-.086.26-1.053 4.689-4.213 8.497-8.584 10.473-1.535.695-1.153 3.349.478 3.656 4.971.937 9.229 3.978 11.657 8.426.69 1.263 2.787 1.343 3.454 0a40 40 0 0 1 7.663-10.649c.867-.86.757-2.558-.404-3.14m-13.617 83.261c-8.1-1.788-15.117-6.532-20.48-12.781-2.64-3.074-4.955-6.554-6.476-10.32-1.667-4.128-2.607-8.526-3.241-12.919-.711-4.923-.987-9.9-1.35-14.858-.188-2.552-4.19-2.572-4 0 .212 2.903.396 5.841.647 8.778-.495.435-.784 1.1-.576 1.928.742 2.966.103 6.34-.748 9.332-1.09 3.827-2.742 7.475-4.708 10.929-1.805 3.172-3.876 6.25-6.433 8.87-3.045 3.12-6.99 5.34-10.925 7.137-5.135 2.347-10.618 3.877-16.053 5.352-2.106.572-1.773 4.151.532 3.929 8.825-.852 18.951-1.421 24.783 6.592 2.47 3.393 3.912 7.386 4.916 11.427 1.233 4.969 1.907 10.095 2.275 15.196.452 6.25.345 12.528-.278 18.763-.094 1.077.987 2 2 2 1.171 0 1.893-.92 2-2 1.621-18.46 7.845-38.347 24.527-48.55 4.172-2.551 8.744-4.25 13.588-4.947 1.98-.286 1.833-3.453 0-3.858m-24.998 12.962c-6.118 6.403-10.317 14.332-13.02 22.718a94 94 0 0 0-2.106-12.806c-2.143-9.006-6.788-17.844-16.178-20.786-1.248-.39-2.52-.656-3.802-.849 5.49-2.08 10.709-4.794 14.907-8.797 5.752-5.486 9.952-13.25 12.381-20.776a49 49 0 0 0 1.71 5.546c3.141 8.307 9.154 15.56 16.418 20.617a39.5 39.5 0 0 0 6.874 3.828c-6.524 2.272-12.417 6.315-17.184 11.305m-88.755 40.642c-.357-.408-.864-.675-1.456-.66-3.29.083-6.293 2.271-7.287 5.427-.999 3.172.34 6.663 2.979 8.576 2.353 1.707 5.663 1.563 8.089.086 2.624-1.599 3.978-4.491 3.384-7.52-.56-2.861-2.915-5.22-5.709-5.909m1.867 7.015-.021-.154c.013.02.019.089.021.154m-4.929 3.32.224.092c-.02.017-.116-.031-.224-.093M55.235 55.715h.005c.051-.016.129-.024.193-.031-.032-.013-.124-.011-.198.03m1.52 3.77c2.685-.7 5.024-3.07 4.99-5.962-.02-1.605-.73-3.212-1.88-4.33a6 6 0 0 0-2.106-1.317 4.1 4.1 0 0 0-1.258-.253c-2.234-1.365-5.32-.635-7.07 1.199-2.029 2.128-2.084 5.46-.361 7.804 1.79 2.435 4.715 3.636 7.686 2.86m-4.929-6.348c.005.095.003.154 0 0m-.026-.179c.006 0 .01.018.014.041a.2.2 0 0 0-.014-.041m1.92 2.557c.058.021.113.04.112.042-.014.007-.06-.014-.112-.041m3.21-.474-.014.009c.1-.07.217-.14.014-.009m-.107.086q0-.007.021-.023c-.008.008-.021.02-.02.023m.916-1.257c0 .042 0 .032 0 0m-3.34-2.863.02.013a.36.36 0 0 1-.164-.053c.051.02.094.028.143.04m-2.58 1.561.008-.022.006-.112c.013.003.016.026.014.054.044-.13.097-.28.12-.411q.008-.018.017-.034.061-.107.128-.208c.091-.073.206-.246.272-.31.05-.048.104-.093.154-.14q.273-.168.553-.32c.113-.029.226-.078.338-.107.07-.018.142-.031.212-.049.109 0 .226.007.343.013-.067-.018 0-.049.135-.006l.013.005h.034l.004.004h-.025l.041.016c.484.536 1.21.72 2.013.612-.622.083-.079.085.136.063l.017.004q.086.024.17.052c.072.05.167.087.239.132-.007-.005.083.059.146.1q.066.059.13.118.089.087.173.18c.054.059.329.268.084.088-.223-.165.002.012.062.106q.067.106.13.217c.009.016.035.078.064.143-.003-.044.011-.049.045.07l.02.066c.017.033.032.057.041.06q-.015-.006-.03-.019c.027.084.055.168.076.254l.01.042c-.01.14.013.336.022.475-.022.098-.041.24-.052.278l-.018.055c.03-.043.037-.03-.046.132a.3.3 0 0 0-.015.053q-.003-.006-.003-.017c-.051.094-.274.36-.309.478l-.016.018q-.084.09-.173.178c-.018.017-.165.136-.238.203-.154.1-.306.201-.47.288q-.096.05-.193.098l-.142.052a6 6 0 0 1-.552.154l-.074.01c.023.01.018.022-.086.028q-.053 0-.107.003a.1.1 0 0 0-.046.02c.01-.01.028-.013.041-.02-.174.01-.348.021-.524.016-.026 0-.086-.01-.15-.02.027.016-.008.025-.183-.012-.018 0-.038 0-.047.006q.014-.007.03-.01c-.217-.047-.422-.115-.632-.183l-.042-.014c-.091-.05-.193-.115-.216-.128a5 5 0 0 1-.233-.14l-.113-.076q-.263-.188.076.072c-.186-.08-.366-.313-.505-.456-.096-.097-.183-.201-.275-.301a.4.4 0 0 0-.078-.074c-.089-.142-.177-.335-.22-.413-.043-.079-.08-.16-.12-.24l-.004-.014c-.024-.076-.128-.517-.175-.693-.003-.09-.008-.18-.007-.27l.007-.153c-.023.078-.046.119-.005-.044m2.54 3.127h.003l.016.004c.047-.003.114.003.183.013a.3.3 0 0 0-.201-.017m3.24-1.49.004-.005.015-.03.046-.133c-.03.042-.072.128-.065.168m-3.454-3.28q-.007 0-.013-.004c-.05 0-.097.004-.148.001a.7.7 0 0 0 .16.004m3.481 2.008-.012-.041a2 2 0 0 1-.064-.136c.003.047.028.137.077.177m-5.779-.445-.02.058-.004.066a.6.6 0 0 0 .024-.124M204.627 234c-2.573 0-2.578 4 0 4 2.574 0 2.579-4 0-4m-175.455-9.588-.782-.783a1.5 1.5 0 0 0-.644-.413 1.5 1.5 0 0 0-.77-.173 1.5 1.5 0 0 0-.771.173 1.5 1.5 0 0 0-.644.413l-.313.405a2 2 0 0 0-.273 1.01l.072.531a2 2 0 0 0 .514.883l.783.782a1.5 1.5 0 0 0 .643.414q.359.188.77.172.414.015.772-.172a1.5 1.5 0 0 0 .643-.414l.313-.404a2 2 0 0 0 .273-1.01l-.071-.531a2 2 0 0 0-.515-.883M1.932 129.13c-2.574 0-2.578 4 0 4 2.574 0 2.578-4 0-4M154.54 62.696c2.573 0 2.578-4 0-4-2.574 0-2.578 4 0 4M125.584 4c2.574 0 2.578-4 0-4-2.574 0-2.578 4 0 4m108.783 152.522c-2.574 0-2.578 4 0 4 2.574 0 2.578-4 0-4M8.976 43.044c-2.574 0-2.579 4 0 4 2.573 0 2.577-4 0-4M49.52 154.76l-.405-.313a2 2 0 0 0-1.01-.273h-.782a1.5 1.5 0 0 0-.77.172 1.5 1.5 0 0 0-.644.414 1.5 1.5 0 0 0-.414.643 1.5 1.5 0 0 0-.172.77l.072.533a2 2 0 0 0 .514.882l.405.313q.468.27 1.01.273h.782q.413.015.77-.172.372-.12.644-.414a1.5 1.5 0 0 0 .414-.643q.187-.358.172-.771l-.072-.532a2 2 0 0 0-.514-.882\" style=\"fill:#e97474\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

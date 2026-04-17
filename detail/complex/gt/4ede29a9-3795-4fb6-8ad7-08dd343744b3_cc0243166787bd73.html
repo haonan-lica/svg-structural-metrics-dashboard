@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>4ede29a9-3795-4fb6-8ad7-08dd343744b3_cc0243166787bd73 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>six periwinkle arrows pointing right</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: complex | ID: 4ede29a9-3795-4fb6-8ad7-08dd343744b3_cc0243166787bd73 | 25 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.545</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.545</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.279</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.369</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.869</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/4ede29a9-3795-4fb6-8ad7-08dd343744b3_cc0243166787bd73/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">leftmost periwinkle arrow</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">fourth periwinkle arrow from left</span>: </div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">rightmost periwinkle arrow</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">rightmost periwinkle</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.527</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:71px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.579</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.645</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.731</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:56px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.563</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.997</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:33px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.419</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:28px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.354</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.731</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.731</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.628</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:30px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:18px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">leftmost periwinkle </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">leftmost per</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fourth periw</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">rightmost pe</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="163" height="40.602" style="fill:#a2b0ff" viewBox="-0.3 -0.2 311.6 78.3"&gt;&lt;path d="M309.76 35.713c-1.216-1.572-2.54-3.058-3.892-4.514-3.36-3.619-7.24-6.707-10.564-10.357-1.63-1.792-3.16-3.676-4.853-5.41-1.787-1.83-3.681-3.56-5.545-5.31-3.034-2.849-6.009-5.779-9.235-8.414-.853-.696-1.649-1.516-2.842-1.26-1.806.387-3.552 1.846-5.016 2.88-4.316 3.05-8.722 5.868-13.403 8.329-.819.43-1.012 1.733-.303 2.356 2.473 2.174 4.776 4.528 7.202 6.753 2.378 2.182 5.115 3.935 7.348 6.28 2.176 2.286 4.003 4.872 6.163 7.174a125 125 0 0 1 4.894 5.517c-.508.663-1.052 1.301-1.592 1.939-1.513 1.786-3.048 3.574-4.696 5.237-1.634 1.649-3.374 3.19-4.98 4.866-1.747 1.823-3.352 3.777-4.997 5.69-2.546 2.96-5.395 5.75-7.6 8.988-1.84 2.703 2.755 5.042 4.689 5.934 2.454 1.131 5.116 1.938 7.642 2.907 1.354.52 2.712.947 4.15 1.154.91.13 1.835.177 2.747.292.527.553 1.43.776 2.148.104 3.443-3.218 6.692-6.641 10.17-9.817 3.74-3.417 7.146-7.152 10.529-10.92 3.116-3.474 5.754-7.355 8.744-10.939 1.187-1.422 2.369-2.853 3.477-4.338.489-.655 1.171-1.436 1.153-2.306-.022-1.046-.939-2.041-1.538-2.815M273.37 3.4c.115-.087.117.091 0 0m-15.106 63.865c-.023-.023-.044-.044-.045-.043.024-.007.037.011.045.043m46.684-24.696c-1.386 1.67-2.815 3.3-4.12 5.037-1.302 1.736-2.542 3.52-3.954 5.17-3.43 4.01-7.053 7.98-10.95 11.54-3.385 3.093-6.585 6.38-9.91 9.54-1.856-.29-3.725-.324-5.544-.915-2.2-.716-4.312-1.684-6.503-2.433-1.874-.64-3.806-1.454-5.283-2.82.09-.15.166-.28.202-.327 2.476-3.255 5.346-6.202 8-9.31 1.492-1.746 2.992-3.486 4.622-5.105 1.522-1.513 3.127-2.943 4.61-4.496 1.662-1.742 3.243-3.579 4.779-5.433.767-.926 1.669-1.862 2.138-2.983.215-.513-.075-1.073-.386-1.46-1.756-2.178-3.634-4.259-5.545-6.301-2.211-2.363-4.096-5.005-6.325-7.347-2.185-2.296-4.855-4.02-7.194-6.141-1.987-1.8-3.882-3.698-5.848-5.521 3.17-1.735 6.267-3.603 9.23-5.676 1.732-1.21 3.418-2.506 5.243-3.574.214-.115.664-.359.927-.496a.5.5 0 0 1 .096.055c2.863 2.257 5.478 4.832 8.126 7.33 3.388 3.196 6.798 6.33 9.866 9.843 3.033 3.474 6.406 6.503 9.72 9.695 2.51 2.417 5.29 5.093 7.16 8.067-.135.215-.265.424-.29.459-.898 1.243-1.889 2.422-2.867 3.602m3.362-4.38c-.003-.13.03-.217.138-.194a1.2 1.2 0 0 0-.138.193M52.792 30.98c-3.152-3.582-6.883-6.683-10.35-9.954-3.628-3.423-7.321-6.74-10.868-10.253-3.04-3.013-6.13-5.988-9.3-8.864-.76-.689-1.565-1.638-2.672-1.622-1.892.028-3.903 1.216-5.431 2.2C11.877 3.963 9.603 5.5 7.425 7.14 5.303 8.74 3.079 10.368.74 11.638c-.812.44-1.018 1.724-.304 2.355 2.426 2.144 4.597 4.553 6.96 6.763 2.35 2.198 5.053 3.988 7.294 6.307 2.189 2.264 3.973 4.88 6.125 7.178a125 125 0 0 1 5.033 5.708l-.036.059c-.45.686-.934 1.35-1.432 2.002-1.419 1.856-2.94 3.692-4.662 5.275-1.698 1.56-3.55 2.949-5.163 4.604-1.802 1.851-3.454 3.855-5.163 5.792-2.466 2.794-5.353 5.61-7.055 8.978-1.362 2.694 3.078 4.488 4.89 5.412 2.371 1.21 4.819 2.34 7.447 2.834 2.328.437 4.567 1.182 6.848 1.8.386.85 1.562 1.396 2.45.553 1.685-1.597 3.204-3.357 4.764-5.074 1.666-1.834 3.369-3.607 4.916-5.547 1.467-1.838 2.887-3.751 4.595-5.378 1.646-1.568 3.527-2.863 5.212-4.386 1.868-1.687 3.472-3.695 5.152-5.567 1.632-1.818 3.259-3.642 4.765-5.567 1.146-1.465 2.254-2.968 3.228-4.555.46-.75 1.153-1.704 1.151-2.624-.001-.987-.748-2.008-1.262-2.796-1.099-1.688-2.372-3.273-3.7-4.784M19.13 3.116l.014.017-.016-.004c.008.001.002-.008.002-.013m.52.153-.009-.003c.085-.041.056-.022.01.003M4.828 67.062l-.012-.009c-.24-.083-.027-.09.012.009m.072 1.14c-.034.04-.042.044 0 0m46.635-24.95c-2.786 3.663-5.966 7.179-9.153 10.495-1.665 1.732-3.663 3.095-5.465 4.673-1.884 1.65-3.422 3.624-4.974 5.579-1.584 1.996-3.295 3.836-5.012 5.716-1.305 1.43-2.578 2.893-3.93 4.28-2.035-.529-4.028-1.263-6.08-1.707-2.296-.498-4.342-.995-6.492-1.99-1.69-.78-3.402-1.624-4.931-2.696q-.082-.06-.163-.12c2.025-3.32 4.809-6.11 7.356-9.02 1.59-1.816 3.14-3.7 4.906-5.349 1.565-1.462 3.284-2.752 4.818-4.248 1.747-1.704 3.294-3.657 4.757-5.607.715-.953 1.513-1.942 1.95-3.064.204-.523-.068-1.065-.386-1.46-1.79-2.222-3.686-4.358-5.637-6.44-2.207-2.357-4.046-5.029-6.286-7.352-2.191-2.272-4.832-4.028-7.144-6.165-1.946-1.8-3.756-3.739-5.672-5.568 3.214-1.987 6.186-4.424 9.302-6.534 1.729-1.17 3.468-2.51 5.475-3.164.182-.06.403-.099.603-.155.122.102.248.2.36.3 6.33 5.629 12.093 11.858 18.407 17.503a392 392 0 0 1 9.79 9.075c2.498 2.392 5.148 5.187 6.725 8.313-.132.239-.26.479-.399.714-.815 1.388-1.751 2.71-2.725 3.991m69.255-8.204a113 113 0 0 0-4.37-5.316c-1.52-1.724-3.234-3.264-4.85-4.895-2-2.018-3.86-4.175-5.808-6.244-1.926-2.045-3.835-4.08-5.565-6.296-3.32-4.256-7.031-8.15-10.965-11.85-.618-.58-1.375-.496-1.91-.107-2.267.597-4.481 1.424-6.731 2.085-2.4.706-4.61 1.577-6.775 2.83-1.894 1.097-3.931 1.83-5.885 2.799-1.142.566-2.298 1.544-1.509 2.921.642 1.12 1.71 2.121 2.554 3.082 1.559 1.775 3.101 3.598 4.784 5.256 1.702 1.677 3.594 3.148 5.282 4.84 1.743 1.746 3.127 3.762 4.6 5.73 1.616 2.157 3.464 4.1 5.31 6.06.63.67 1.265 1.335 1.887 2.012q.086.096.173.194c-1.281 1.77-2.449 3.62-3.875 5.284-2.18 2.544-4.617 4.903-6.977 7.28-2.327 2.342-4.718 4.62-7.112 6.894-2.306 2.191-4.825 4.122-7.226 6.203-.717.621-.507 1.923.304 2.356 4.152 2.213 7.944 5.098 11.887 7.652 1.622 1.05 3.259 2.158 5.008 2.987.923.438 1.887.83 2.83.236.96-.604 1.808-1.502 2.643-2.258a255 255 0 0 0 4.745-4.423c3.595-3.425 7.053-6.991 10.68-10.384 3.705-3.465 7.123-7.1 10.547-10.837 2.593-2.83 5.653-5.297 8.106-8.245.719-.863 1.027-1.69.465-2.737-.598-1.113-1.476-2.117-2.248-3.109m-36.524 39.48c0-.005-.004-.01-.022-.013-.162-.02-.061-.047.103-.071a.5.5 0 0 0-.08.084m34.517-34.015c-1.429 1.416-2.875 2.812-4.285 4.246-3.27 3.325-6.22 6.936-9.588 10.167-6.377 6.115-12.597 12.443-19.192 18.324q-.553.494-1.12.972c-.45-.29-1.067-.529-1.544-.805a74 74 0 0 1-2.785-1.713c-3.609-2.307-7.078-4.906-10.776-7.084 1.86-1.551 3.748-3.067 5.51-4.734 2.455-2.32 4.897-4.656 7.278-7.053 2.306-2.322 4.676-4.63 6.824-7.102 1.797-2.067 3.165-4.424 4.85-6.57.46-.587.533-1.139.234-1.817-.358-.813-1.268-1.558-1.863-2.192-1.4-1.494-2.813-2.976-4.191-4.49-3.013-3.312-5.24-7.134-8.593-10.162-1.644-1.485-3.332-2.901-4.83-4.537a227 227 0 0 1-4.285-4.795c-.187-.217-.367-.44-.554-.658.367-.187.732-.395 1.07-.542 1.038-.454 2.097-.876 3.103-1.399 1.087-.566 2.112-1.246 3.212-1.79 1.174-.58 2.444-.958 3.695-1.332 2.31-.691 4.599-1.52 6.927-2.147 2.95 2.79 5.906 5.695 8.432 8.858 1.39 1.74 2.7 3.544 4.194 5.199 1.616 1.79 3.3 3.52 4.943 5.287 1.596 1.718 3.14 3.474 4.81 5.12 1.575 1.552 3.176 3.07 4.61 4.755a128 128 0 0 1 3.865 4.735c.382.496.76.997 1.12 1.51.052.074.136.238.23.414-.423.456-.86.898-1.301 1.336m65.225-4.96c-1.556-1.467-3.122-2.922-4.626-4.443-1.613-1.631-2.998-3.413-4.41-5.215-1.484-1.892-3.114-3.598-4.799-5.308-1.828-1.856-3.637-3.733-5.501-5.553-1.768-1.725-3.702-3.25-5.609-4.817-3.155-2.591-5.944-5.583-8.816-8.477-.767-.772-1.483-1.58-2.69-1.292-1.652.395-3.235 1.613-4.64 2.511a173 173 0 0 0-6.877 4.603c-2.03 1.438-4.02 2.98-6.217 4.161-.82.44-1.011 1.724-.304 2.356 2.227 1.991 4.017 4.413 6.168 6.484 2.43 2.34 4.944 4.589 7.313 6.993 3.94 4 7.595 8.166 11.108 12.526l-.02.036c-.398.69-.84 1.357-1.297 2.01-1.29 1.838-2.77 3.53-4.318 5.153-1.788 1.876-3.623 3.706-5.397 5.597-1.611 1.716-3.429 3.199-5.161 4.786-1.791 1.64-3.376 3.496-4.882 5.397-.896 1.132-1.87 2.29-2.58 3.553-1.564 2.787 3.127 4.133 4.943 4.905 2.598 1.105 5.232 2.108 7.791 3.302 2.41 1.124 4.963 2.13 7.541 2.794.248.064.476.065.682.024.314-.018.634-.14.924-.417 1.603-1.537 2.92-3.335 4.327-5.045 1.554-1.889 3.257-3.603 5.042-5.271 3.686-3.445 7.175-7.113 10.58-10.836 3.34-3.652 6.67-7.346 9.777-11.2 1.114-1.38 2.226-2.776 3.225-4.244.505-.741 1.142-1.6.86-2.548-.302-1.011-1.406-1.836-2.137-2.526m-.715 2.622c.05-.066.094-.103 0 0m-50.467 28.786c-.022 0-.027.014-.042.018-.014-.01-.01-.019.042-.018m.143 1.27c.011-.002-.165.17.043-.048.012-.013.022-.034.034-.05-.005.05-.024.088-.077.098m47.348-25.953c-2.87 3.599-5.977 6.997-9.04 10.43-3.524 3.952-7.183 7.865-11.053 11.478-1.89 1.764-3.74 3.536-5.398 5.524-1.338 1.606-2.592 3.293-4.045 4.799-3.243-.943-6.23-2.476-9.352-3.746-2.608-1.062-5.433-1.96-7.888-3.382a37 37 0 0 1 1.851-2.497c2.197-2.74 4.631-5.063 7.24-7.4 2.698-2.417 5.153-5.155 7.662-7.767 2.169-2.258 4.23-4.654 5.91-7.305.345-.544.712-1.106.959-1.705.555-1.349-.53-2.258-1.305-3.262-2.08-2.694-4.31-5.207-6.632-7.694a191 191 0 0 0-9.058-9.087c-1.581-1.48-3.159-2.953-4.612-4.562-.837-.928-1.655-1.871-2.517-2.773 3.164-1.933 6.107-4.31 9.188-6.344 1.61-1.062 3.22-2.145 4.91-3.08q.336-.184.677-.355c2.527 2.473 4.898 5.11 7.55 7.455 1.616 1.428 3.342 2.727 4.979 4.131 1.834 1.573 3.52 3.309 5.213 5.03 1.69 1.719 3.45 3.393 5.071 5.177 1.433 1.576 2.68 3.302 4.01 4.963 2.432 3.035 5.426 5.5 8.161 8.243.053.053.106.113.158.172-.795 1.24-1.72 2.406-2.639 3.557m3.05-3.116-.004-.033c.025.036.001.036.004.033m63.57-4.108c-1.414-1.783-2.857-3.556-4.37-5.255-1.585-1.78-3.356-3.385-5.016-5.092-1.889-1.941-3.51-4.062-5.157-6.205-1.75-2.277-3.689-4.371-5.602-6.51-1.821-2.034-3.639-4.078-5.614-5.965-1.768-1.689-3.638-3.264-5.439-4.917-.215-.702-.871-1.282-1.79-1.063-2.308.55-4.443 1.161-6.599 2.175-2.227 1.046-4.517 1.946-6.717 3.05-1.944.976-4.003 1.7-5.938 2.69-1.115.571-2.448 1.586-1.626 2.984.62 1.052 1.692 1.965 2.515 2.849 1.562 1.68 3.136 3.35 4.669 5.056 3.362 3.744 6.683 7.5 10.148 11.15 1.851 1.95 3.65 3.95 5.481 5.919.74.796 1.484 1.588 2.211 2.395l.197.217c-1.6 1.895-3.295 3.713-4.994 5.518-2.141 2.274-4.778 3.929-7.063 6.04-2.504 2.312-4.784 4.869-7.255 7.219-2.385 2.268-4.939 4.344-7.42 6.503-.72.625-.506 1.919.303 2.356 2.117 1.142 4.004 2.655 6.107 3.816 2.163 1.194 4.228 2.46 6.327 3.763 1.645 1.022 3.322 2.045 5.098 2.824.993.436 1.924.789 2.951.25 2.98-1.56 5.719-4.144 8.113-6.452 1.622-1.563 3.038-3.322 4.527-5.01a51 51 0 0 1 5.372-5.23c1.924-1.627 3.85-3.229 5.62-5.027 1.769-1.798 3.47-3.66 5.196-5.498 2.655-2.828 5.663-5.57 7.816-8.825.563-.85.764-1.659.257-2.593-.61-1.123-1.518-2.137-2.308-3.132M195.625 9.392c.017.007.019.037.024.063-.052-.053-.082-.09-.024-.063m15.103 64.892c.042-.25.23-.27.399-.232l-.06.04c-.051.036-.33.143-.339.192m.475-.201-.034-.019c.23.066.394.22.034.019m29.977-28.84c-3.224 3.398-6.303 7.011-9.82 10.112-1.706 1.503-3.5 2.904-5.175 4.443-1.721 1.582-3.247 3.347-4.775 5.112-2.67 3.086-5.626 5.904-8.965 8.264-.428.303-.879.574-1.31.872-1.504-.836-3.092-1.528-4.578-2.43-2.237-1.357-4.39-2.78-6.698-4.018-1.629-.873-3.129-1.957-4.686-2.95 1.945-1.66 3.903-3.305 5.762-5.063 2.532-2.396 4.862-5.006 7.418-7.374 2.221-2.058 4.809-3.66 6.9-5.866 2.067-2.183 4.133-4.388 6.024-6.728.463-.573.539-1.152.235-1.818-.4-.875-1.36-1.679-2-2.373-1.42-1.543-2.859-3.071-4.275-4.619-3.14-3.43-6.418-6.73-9.485-10.228-2.822-3.218-5.703-6.371-8.611-9.512q-.279-.304-.555-.609c.43-.228.857-.485 1.257-.66 1.063-.463 2.147-.88 3.193-1.382 2.184-1.05 4.396-2.011 6.596-3.028 1.192-.551 2.36-1.164 3.614-1.567.769-.246 1.553-.432 2.34-.613 3.145 2.908 6.35 5.679 9.24 8.858 3.122 3.431 6.128 6.887 8.966 10.556 2.73 3.53 6.135 6.377 9.04 9.741a147 147 0 0 1 4.084 4.94c.396.501.788 1.007 1.16 1.526.051.073.16.283.28.493-.32.474-.69.916-1.055 1.354-1.314 1.574-2.71 3.08-4.12 4.567" style="fill:inherit"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/4ede29a9-3795-4fb6-8ad7-08dd343744b3_cc0243166787bd73';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M309.76 35.713c-1.216-1.572-2.54-3.058-3.892-4.514-3.36-3.619-7.24-6.707-10.564-10.357-1.63-1.792-3.16-3.676-4.853-5.41-1.787-1.83-3.681-3.56-5.545-5.31-3.034-2.849-6.009-5.779-9.235-8.414-.853-.696-1.649-1.516-2.842-1.26-1.806.387-3.552 1.846-5.016 2.88-4.316 3.05-8.722 5.868-13.403 8.329-.819.43-1.012 1.733-.303 2.356 2.473 2.174 4.776 4.528 7.202 6.753 2.378 2.182 5.115 3.935 7.348 6.28 2.176 2.286 4.003 4.872 6.163 7.174a125 125 0 0 1 4.894 5.517c-.508.663-1.052 1.301-1.592 1.939-1.513 1.786-3.048 3.574-4.696 5.237-1.634 1.649-3.374 3.19-4.98 4.866-1.747 1.823-3.352 3.777-4.997 5.69-2.546 2.96-5.395 5.75-7.6 8.988-1.84 2.703 2.755 5.042 4.689 5.934 2.454 1.131 5.116 1.938 7.642 2.907 1.354.52 2.712.947 4.15 1.154.91.13 1.835.177 2.747.292.527.553 1.43.776 2.148.104 3.443-3.218 6.692-6.641 10.17-9.817 3.74-3.417 7.146-7.152 10.529-10.92 3.116-3.474 5.754-7.355 8.744-10.939 1.187-1.422 2.369-2.853 3.477-4.338.489-.655 1.171-1.436 1.153-2.306-.022-1.046-.939-2.041-1.538-2.815M273.37 3.4c.115-.087.117.091 0 0m-15.106 63.865c-.023-.023-.044-.044-.045-.043.024-.007.037.011.045.043m46.684-24.696c-1.386 1.67-2.815 3.3-4.12 5.037-1.302 1.736-2.542 3.52-3.954 5.17-3.43 4.01-7.053 7.98-10.95 11.54-3.385 3.093-6.585 6.38-9.91 9.54-1.856-.29-3.725-.324-5.544-.915-2.2-.716-4.312-1.684-6.503-2.433-1.874-.64-3.806-1.454-5.283-2.82.09-.15.166-.28.202-.327 2.476-3.255 5.346-6.202 8-9.31 1.492-1.746 2.992-3.486 4.622-5.105 1.522-1.513 3.127-2.943 4.61-4.496 1.662-1.742 3.243-3.579 4.779-5.433.767-.926 1.669-1.862 2.138-2.983.215-.513-.075-1.073-.386-1.46-1.756-2.178-3.634-4.259-5.545-6.301-2.211-2.363-4.096-5.005-6.325-7.347-2.185-2.296-4.855-4.02-7.194-6.141-1.987-1.8-3.882-3.698-5.848-5.521 3.17-1.735 6.267-3.603 9.23-5.676 1.732-1.21 3.418-2.506 5.243-3.574.214-.115.664-.359.927-.496a.5.5 0 0 1 .096.055c2.863 2.257 5.478 4.832 8.126 7.33 3.388 3.196 6.798 6.33 9.866 9.843 3.033 3.474 6.406 6.503 9.72 9.695 2.51 2.417 5.29 5.093 7.16 8.067-.135.215-.265.424-.29.459-.898 1.243-1.889 2.422-2.867 3.602m3.362-4.38c-.003-.13.03-.217.138-.194a1.2 1.2 0 0 0-.138.193M52.792 30.98c-3.152-3.582-6.883-6.683-10.35-9.954-3.628-3.423-7.321-6.74-10.868-10.253-3.04-3.013-6.13-5.988-9.3-8.864-.76-.689-1.565-1.638-2.672-1.622-1.892.028-3.903 1.216-5.431 2.2C11.877 3.963 9.603 5.5 7.425 7.14 5.303 8.74 3.079 10.368.74 11.638c-.812.44-1.018 1.724-.304 2.355 2.426 2.144 4.597 4.553 6.96 6.763 2.35 2.198 5.053 3.988 7.294 6.307 2.189 2.264 3.973 4.88 6.125 7.178a125 125 0 0 1 5.033 5.708l-.036.059c-.45.686-.934 1.35-1.432 2.002-1.419 1.856-2.94 3.692-4.662 5.275-1.698 1.56-3.55 2.949-5.163 4.604-1.802 1.851-3.454 3.855-5.163 5.792-2.466 2.794-5.353 5.61-7.055 8.978-1.362 2.694 3.078 4.488 4.89 5.412 2.371 1.21 4.819 2.34 7.447 2.834 2.328.437 4.567 1.182 6.848 1.8.386.85 1.562 1.396 2.45.553 1.685-1.597 3.204-3.357 4.764-5.074 1.666-1.834 3.369-3.607 4.916-5.547 1.467-1.838 2.887-3.751 4.595-5.378 1.646-1.568 3.527-2.863 5.212-4.386 1.868-1.687 3.472-3.695 5.152-5.567 1.632-1.818 3.259-3.642 4.765-5.567 1.146-1.465 2.254-2.968 3.228-4.555.46-.75 1.153-1.704 1.151-2.624-.001-.987-.748-2.008-1.262-2.796-1.099-1.688-2.372-3.273-3.7-4.784M19.13 3.116l.014.017-.016-.004c.008.001.002-.008.002-.013m.52.153-.009-.003c.085-.041.056-.022.01.003M4.828 67.062l-.012-.009c-.24-.083-.027-.09.012.009m.072 1.14c-.034.04-.042.044 0 0m46.635-24.95c-2.786 3.663-5.966 7.179-9.153 10.495-1.665 1.732-3.663 3.095-5.465 4.673-1.884 1.65-3.422 3.624-4.974 5.579-1.584 1.996-3.295 3.836-5.012 5.716-1.305 1.43-2.578 2.893-3.93 4.28-2.035-.529-4.028-1.263-6.08-1.707-2.296-.498-4.342-.995-6.492-1.99-1.69-.78-3.402-1.624-4.931-2.696q-.082-.06-.163-.12c2.025-3.32 4.809-6.11 7.356-9.02 1.59-1.816 3.14-3.7 4.906-5.349 1.565-1.462 3.284-2.752 4.818-4.248 1.747-1.704 3.294-3.657 4.757-5.607.715-.953 1.513-1.942 1.95-3.064.204-.523-.068-1.065-.386-1.46-1.79-2.222-3.686-4.358-5.637-6.44-2.207-2.357-4.046-5.029-6.286-7.352-2.191-2.272-4.832-4.028-7.144-6.165-1.946-1.8-3.756-3.739-5.672-5.568 3.214-1.987 6.186-4.424 9.302-6.534 1.729-1.17 3.468-2.51 5.475-3.164.182-.06.403-.099.603-.155.122.102.248.2.36.3 6.33 5.629 12.093 11.858 18.407 17.503a392 392 0 0 1 9.79 9.075c2.498 2.392 5.148 5.187 6.725 8.313-.132.239-.26.479-.399.714-.815 1.388-1.751 2.71-2.725 3.991m69.255-8.204a113 113 0 0 0-4.37-5.316c-1.52-1.724-3.234-3.264-4.85-4.895-2-2.018-3.86-4.175-5.808-6.244-1.926-2.045-3.835-4.08-5.565-6.296-3.32-4.256-7.031-8.15-10.965-11.85-.618-.58-1.375-.496-1.91-.107-2.267.597-4.481 1.424-6.731 2.085-2.4.706-4.61 1.577-6.775 2.83-1.894 1.097-3.931 1.83-5.885 2.799-1.142.566-2.298 1.544-1.509 2.921.642 1.12 1.71 2.121 2.554 3.082 1.559 1.775 3.101 3.598 4.784 5.256 1.702 1.677 3.594 3.148 5.282 4.84 1.743 1.746 3.127 3.762 4.6 5.73 1.616 2.157 3.464 4.1 5.31 6.06.63.67 1.265 1.335 1.887 2.012q.086.096.173.194c-1.281 1.77-2.449 3.62-3.875 5.284-2.18 2.544-4.617 4.903-6.977 7.28-2.327 2.342-4.718 4.62-7.112 6.894-2.306 2.191-4.825 4.122-7.226 6.203-.717.621-.507 1.923.304 2.356 4.152 2.213 7.944 5.098 11.887 7.652 1.622 1.05 3.259 2.158 5.008 2.987.923.438 1.887.83 2.83.236.96-.604 1.808-1.502 2.643-2.258a255 255 0 0 0 4.745-4.423c3.595-3.425 7.053-6.991 10.68-10.384 3.705-3.465 7.123-7.1 10.547-10.837 2.593-2.83 5.653-5.297 8.106-8.245.719-.863 1.027-1.69.465-2.737-.598-1.113-1.476-2.117-2.248-3.109m-36.524 39.48c0-.005-.004-.01-.022-.013-.162-.02-.061-.047.103-.071a.5.5 0 0 0-.08.084m34.517-34.015c-1.429 1.416-2.875 2.812-4.285 4.246-3.27 3.325-6.22 6.936-9.588 10.167-6.377 6.115-12.597 12.443-19.192 18.324q-.553.494-1.12.972c-.45-.29-1.067-.529-1.544-.805a74 74 0 0 1-2.785-1.713c-3.609-2.307-7.078-4.906-10.776-7.084 1.86-1.551 3.748-3.067 5.51-4.734 2.455-2.32 4.897-4.656 7.278-7.053 2.306-2.322 4.676-4.63 6.824-7.102 1.797-2.067 3.165-4.424 4.85-6.57.46-.587.533-1.139.234-1.817-.358-.813-1.268-1.558-1.863-2.192-1.4-1.494-2.813-2.976-4.191-4.49-3.013-3.312-5.24-7.134-8.593-10.162-1.644-1.485-3.332-2.901-4.83-4.537a227 227 0 0 1-4.285-4.795c-.187-.217-.367-.44-.554-.658.367-.187.732-.395 1.07-.542 1.038-.454 2.097-.876 3.103-1.399 1.087-.566 2.112-1.246 3.212-1.79 1.174-.58 2.444-.958 3.695-1.332 2.31-.691 4.599-1.52 6.927-2.147 2.95 2.79 5.906 5.695 8.432 8.858 1.39 1.74 2.7 3.544 4.194 5.199 1.616 1.79 3.3 3.52 4.943 5.287 1.596 1.718 3.14 3.474 4.81 5.12 1.575 1.552 3.176 3.07 4.61 4.755a128 128 0 0 1 3.865 4.735c.382.496.76.997 1.12 1.51.052.074.136.238.23.414-.423.456-.86.898-1.301 1.336m65.225-4.96c-1.556-1.467-3.122-2.922-4.626-4.443-1.613-1.631-2.998-3.413-4.41-5.215-1.484-1.892-3.114-3.598-4.799-5.308-1.828-1.856-3.637-3.733-5.501-5.553-1.768-1.725-3.702-3.25-5.609-4.817-3.155-2.591-5.944-5.583-8.816-8.477-.767-.772-1.483-1.58-2.69-1.292-1.652.395-3.235 1.613-4.64 2.511a173 173 0 0 0-6.877 4.603c-2.03 1.438-4.02 2.98-6.217 4.161-.82.44-1.011 1.724-.304 2.356 2.227 1.991 4.017 4.413 6.168 6.484 2.43 2.34 4.944 4.589 7.313 6.993 3.94 4 7.595 8.166 11.108 12.526l-.02.036c-.398.69-.84 1.357-1.297 2.01-1.29 1.838-2.77 3.53-4.318 5.153-1.788 1.876-3.623 3.706-5.397 5.597-1.611 1.716-3.429 3.199-5.161 4.786-1.791 1.64-3.376 3.496-4.882 5.397-.896 1.132-1.87 2.29-2.58 3.553-1.564 2.787 3.127 4.133 4.943 4.905 2.598 1.105 5.232 2.108 7.791 3.302 2.41 1.124 4.963 2.13 7.541 2.794.248.064.476.065.682.024.314-.018.634-.14.924-.417 1.603-1.537 2.92-3.335 4.327-5.045 1.554-1.889 3.257-3.603 5.042-5.271 3.686-3.445 7.175-7.113 10.58-10.836 3.34-3.652 6.67-7.346 9.777-11.2 1.114-1.38 2.226-2.776 3.225-4.244.505-.741 1.142-1.6.86-2.548-.302-1.011-1.406-1.836-2.137-2.526m-.715 2.622c.05-.066.094-.103 0 0m-50.467 28.786c-.022 0-.027.014-.042.018-.014-.01-.01-.019.042-.018m.143 1.27c.011-.002-.165.17.043-.048.012-.013.022-.034.034-.05-.005.05-.024.088-.077.098m47.348-25.953c-2.87 3.599-5.977 6.997-9.04 10.43-3.524 3.952-7.183 7.865-11.053 11.478-1.89 1.764-3.74 3.536-5.398 5.524-1.338 1.606-2.592 3.293-4.045 4.799-3.243-.943-6.23-2.476-9.352-3.746-2.608-1.062-5.433-1.96-7.888-3.382a37 37 0 0 1 1.851-2.497c2.197-2.74 4.631-5.063 7.24-7.4 2.698-2.417 5.153-5.155 7.662-7.767 2.169-2.258 4.23-4.654 5.91-7.305.345-.544.712-1.106.959-1.705.555-1.349-.53-2.258-1.305-3.262-2.08-2.694-4.31-5.207-6.632-7.694a191 191 0 0 0-9.058-9.087c-1.581-1.48-3.159-2.953-4.612-4.562-.837-.928-1.655-1.871-2.517-2.773 3.164-1.933 6.107-4.31 9.188-6.344 1.61-1.062 3.22-2.145 4.91-3.08q.336-.184.677-.355c2.527 2.473 4.898 5.11 7.55 7.455 1.616 1.428 3.342 2.727 4.979 4.131 1.834 1.573 3.52 3.309 5.213 5.03 1.69 1.719 3.45 3.393 5.071 5.177 1.433 1.576 2.68 3.302 4.01 4.963 2.432 3.035 5.426 5.5 8.161 8.243.053.053.106.113.158.172-.795 1.24-1.72 2.406-2.639 3.557m3.05-3.116-.004-.033c.025.036.001.036.004.033m63.57-4.108c-1.414-1.783-2.857-3.556-4.37-5.255-1.585-1.78-3.356-3.385-5.016-5.092-1.889-1.941-3.51-4.062-5.157-6.205-1.75-2.277-3.689-4.371-5.602-6.51-1.821-2.034-3.639-4.078-5.614-5.965-1.768-1.689-3.638-3.264-5.439-4.917-.215-.702-.871-1.282-1.79-1.063-2.308.55-4.443 1.161-6.599 2.175-2.227 1.046-4.517 1.946-6.717 3.05-1.944.976-4.003 1.7-5.938 2.69-1.115.571-2.448 1.586-1.626 2.984.62 1.052 1.692 1.965 2.515 2.849 1.562 1.68 3.136 3.35 4.669 5.056 3.362 3.744 6.683 7.5 10.148 11.15 1.851 1.95 3.65 3.95 5.481 5.919.74.796 1.484 1.588 2.211 2.395l.197.217c-1.6 1.895-3.295 3.713-4.994 5.518-2.141 2.274-4.778 3.929-7.063 6.04-2.504 2.312-4.784 4.869-7.255 7.219-2.385 2.268-4.939 4.344-7.42 6.503-.72.625-.506 1.919.303 2.356 2.117 1.142 4.004 2.655 6.107 3.816 2.163 1.194 4.228 2.46 6.327 3.763 1.645 1.022 3.322 2.045 5.098 2.824.993.436 1.924.789 2.951.25 2.98-1.56 5.719-4.144 8.113-6.452 1.622-1.563 3.038-3.322 4.527-5.01a51 51 0 0 1 5.372-5.23c1.924-1.627 3.85-3.229 5.62-5.027 1.769-1.798 3.47-3.66 5.196-5.498 2.655-2.828 5.663-5.57 7.816-8.825.563-.85.764-1.659.257-2.593-.61-1.123-1.518-2.137-2.308-3.132M195.625 9.392c.017.007.019.037.024.063-.052-.053-.082-.09-.024-.063m15.103 64.892c.042-.25.23-.27.399-.232l-.06.04c-.051.036-.33.143-.339.192m.475-.201-.034-.019c.23.066.394.22.034.019m29.977-28.84c-3.224 3.398-6.303 7.011-9.82 10.112-1.706 1.503-3.5 2.904-5.175 4.443-1.721 1.582-3.247 3.347-4.775 5.112-2.67 3.086-5.626 5.904-8.965 8.264-.428.303-.879.574-1.31.872-1.504-.836-3.092-1.528-4.578-2.43-2.237-1.357-4.39-2.78-6.698-4.018-1.629-.873-3.129-1.957-4.686-2.95 1.945-1.66 3.903-3.305 5.762-5.063 2.532-2.396 4.862-5.006 7.418-7.374 2.221-2.058 4.809-3.66 6.9-5.866 2.067-2.183 4.133-4.388 6.024-6.728.463-.573.539-1.152.235-1.818-.4-.875-1.36-1.679-2-2.373-1.42-1.543-2.859-3.071-4.275-4.619-3.14-3.43-6.418-6.73-9.485-10.228-2.822-3.218-5.703-6.371-8.611-9.512q-.279-.304-.555-.609c.43-.228.857-.485 1.257-.66 1.063-.463 2.147-.88 3.193-1.382 2.184-1.05 4.396-2.011 6.596-3.028 1.192-.551 2.36-1.164 3.614-1.567.769-.246 1.553-.432 2.34-.613 3.145 2.908 6.35 5.679 9.24 8.858 3.122 3.431 6.128 6.887 8.966 10.556 2.73 3.53 6.135 6.377 9.04 9.741a147 147 0 0 1 4.084 4.94c.396.501.788 1.007 1.16 1.526.051.073.16.283.28.493-.32.474-.69.916-1.055 1.354-1.314 1.574-2.71 3.08-4.12 4.567\" style=\"fill:inherit\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

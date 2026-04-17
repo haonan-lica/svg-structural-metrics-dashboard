@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>433b4352-638c-4a7e-9f25-a7b2eed7c560_21659cf38fe1b10a — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>Bold orange "YO!" with layered outline</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: 433b4352-638c-4a7e-9f25-a7b2eed7c560_21659cf38fe1b10a | 9 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.680</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.680</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.314</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.104</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.437</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.896</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/433b4352-638c-4a7e-9f25-a7b2eed7c560_21659cf38fe1b10a/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">left orange y with thick red outline</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">inner peach-colored fill of o</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">inner peach-colored </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.630</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.177</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.302</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">left orange y with t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.982</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.395</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">left orange y with t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">left orange y with t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">inner peach-colored </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.617</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.131</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.211</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">inner peach-colored </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.617</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.202</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.326</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">left orange y with t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.579</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">inner peach-colored </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.618</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.042</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">inner peach-colored </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.620</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">left orange </span><div style="background:#e74c3c;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.069</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner peach-</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.112</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="0.0 -0.0 400.7 196.6" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="5875" width="225.2px" height="110.55272727272725px"&gt;&lt;g id="__id13_si2ztt6aj"&gt;&lt;path clip-rule="evenodd" d="M36.9,1.21l62.31-0.15c3.86,0,7.46,1.14,10.47,3.1 c3.08-2.23,6.86-3.58,10.95-3.64l0.21,0l0.09-0.07h51.98c6.93,0,13,3.66,16.4,9.15c0.75-0.4,1.51-0.8,2.28-1.2 c0.82-0.42,1.65-0.78,2.49-1.07l0.07-0.06c6.99-2.4,13.86-4.21,20.6-5.41c6.9-1.23,13.7-1.86,20.4-1.86h1.31 c19.98,0,37.25,3.97,51.8,11.91c2.96,1.62,5.79,3.38,8.49,5.3l13.71-11.91c0.05-0.04,0.1-0.08,0.15-0.13 c0.01-0.01,0.03-0.02,0.04-0.03c3.29-2.78,7.52-4.48,12.16-4.53c17.37,0.02,34.8,0.3,52.18,0.45c10.32,0.08,18.68,8.3,19.03,18.52 l0.01,0l0.36,9.35c0.18,5.11-1.65,9.82-4.78,13.37c-0.7,0.89,0.97,1.47,0.43,6.98c-0.85,8.7-1.28,21.6-1.28,38.71 c0,7.39,0.15,13.8,0.46,19.23c0.32,5.72,0.75,10.87,1.31,15.44c0.44,0.89,0.81,1.81,1.12,2.77c1.54,3.72,2.87,7.24,4,10.56 c1.32,3.89,2.57,8.09,3.74,12.58c1.33,5.13,0.46,10.3-2.03,14.54c-2.31,4.27-5.1,7.85-8.34,10.76l-0.01,0.01 c-0.13,0.12-0.26,0.24-0.4,0.35c-5.33,4.62-10.65,9.25-15.98,13.87c-1.14,0.99-2.34,1.9-3.59,2.73c-5.7,3.77-12.16,5.66-19.38,5.7 l-0.09,0.08h-31.94c-0.84,0-1.66-0.05-2.47-0.16c-6.25-0.4-11.91-2.27-16.97-5.62c-5.31-3.5-9.6-8.42-12.88-14.76 c-0.38-0.74-0.71-1.5-0.99-2.26l-2.93,2.55c-0.97,0.84-1.99,1.56-3.07,2.18c-8.68,5.52-17.88,9.68-27.59,12.45 c-10.02,2.86-20.55,4.3-31.57,4.3h-7.89c-1.2,0-2.37-0.11-3.51-0.32c-23.62-2.68-42.64-9.91-57.07-21.71 c-0.66,0.8-1.39,1.54-2.18,2.22l-15.98,13.87c-3.38,2.94-7.8,4.71-12.63,4.71H57.78c-10.64,0-19.27-8.63-19.27-19.27v-9.98 c0-5.81,2.57-11.02,6.64-14.56l2.22-1.92l0.1-25.82c-5.08-10.65-9.97-20.23-14.68-28.76c-4.87-8.8-9.27-15.87-13.19-21.21 c-0.34-0.47-0.66-0.95-0.96-1.44l-0.02,0.01c-1.58-2.6-2.99-4.48-4.24-5.61c0,0,0,0,0-0.01l0.03-0.02l0.04-0.05 c-8.6-2.22-14.42-10-14.42-18.62H0V34.28c0-5.81,2.57-11.02,6.64-14.56L22.62,5.85c3.38-2.94,7.8-4.71,12.63-4.71 C35.8,1.14,36.36,1.16,36.9,1.21L36.9,1.21z" fill-rule="evenodd" style="fill: rgb(254, 182, 112);"/&gt;&lt;/g&gt;&lt;g id="__id14_si2ztt6aj"&gt;&lt;path d="M36.9,1.21l62.31-0.15c3.86,0,7.46,1.14,10.47,3.1c3.08-2.23,6.86-3.58,10.95-3.64l0.3,0V0.45h51.98 c6.93,0,13,3.66,16.4,9.15c0.75-0.4,1.51-0.8,2.28-1.2c0.84-0.43,1.7-0.8,2.57-1.1l-0.01-0.03c6.99-2.4,13.86-4.21,20.6-5.41 c6.9-1.23,13.7-1.86,20.4-1.86h1.31c19.98,0,37.25,3.97,51.8,11.91c5.7,3.11,10.91,6.78,15.63,11.02l-0.04-2.9 c-0.12-10.6,8.37-19.3,18.97-19.42c17.37,0.02,34.8,0.3,52.18,0.45c10.32,0.08,18.68,8.3,19.03,18.52l0.01,0l0.36,9.35 c0.18,5.11-1.65,9.82-4.78,13.37c-0.7,0.89,0.97,1.47,0.43,6.98c-0.85,8.7-1.28,21.6-1.28,38.71c0,7.39,0.15,13.8,0.46,19.23 c0.32,5.72,0.75,10.87,1.31,15.44c0.44,0.89,0.81,1.81,1.12,2.77c1.54,3.72,2.87,7.24,4,10.56c1.32,3.89,2.57,8.09,3.74,12.58 c1.33,5.13,0.46,10.3-2.03,14.54c-3.21,5.92-7.33,10.54-12.34,13.85c-5.71,3.77-12.17,5.66-19.39,5.7l-0.08,0v0.08h-31.94 c-0.84,0-1.66-0.05-2.47-0.16c-6.25-0.4-11.91-2.27-16.98-5.62c-5.3-3.5-9.6-8.42-12.88-14.76c-0.41-0.79-0.75-1.6-1.04-2.41 c-0.81,0.78-1.62,1.55-2.46,2.32c-1.09,1-2.26,1.85-3.49,2.55c-8.68,5.52-17.88,9.68-27.59,12.45c-10.02,2.86-20.55,4.3-31.57,4.3 h-7.89c-1.2,0-2.37-0.11-3.51-0.32c-26.9-3.05-47.84-12.01-62.81-26.89c-2.19-2.18-4.24-4.46-6.14-6.86 c0.2,1.12,0.31,2.26,0.31,3.42h0.07v10.16c0,10.64-8.63,19.27-19.27,19.27H73.76c-10.64,0-19.27-8.63-19.27-19.27v-9.98 c0-6.81,3.53-12.79,8.86-16.22l0.11-26.09c-5.08-10.65-9.97-20.23-14.68-28.76C43.9,71.07,39.5,64,35.58,58.66 c-0.34-0.47-0.66-0.95-0.96-1.44l-0.02,0.01c-1.58-2.6-2.99-4.48-4.24-5.61c0,0,0-0.01,0.01-0.01l0.06-0.07 c-8.6-2.22-14.42-10-14.42-18.62h-0.03V20.4c0-10.64,8.63-19.27,19.27-19.27C35.81,1.14,36.36,1.16,36.9,1.21L36.9,1.21z M30.36,51.61c0.12-0.02,1.52,0.26,0.89,0.13c-0.28-0.06-0.56-0.13-0.83-0.2L30.36,51.61z M228.44,121.21l0.48-0.66 c2.56-3.52,4.79-7.67,6.7-12.44c2.11-5.27,3.85-11.25,5.21-17.93l0.03-0.14l-0.03-0.01c0.77-3.59,1.35-7.07,1.74-10.45 c0.35-3.1,0.53-6.23,0.53-9.37c0-2.57-0.17-5.14-0.52-7.71c-0.16-1.15-0.36-2.4-0.62-3.75l-0.43,0.59 c-2.55,3.52-4.79,7.66-6.71,12.44c-2.13,5.3-3.88,11.28-5.26,17.96l-0.03,0.14l0.03,0.01c-0.77,3.59-1.35,7.07-1.74,10.45 c-0.35,3.1-0.53,6.23-0.53,9.37C227.29,113.06,227.67,116.9,228.44,121.21z" style="fill: rgb(221, 95, 59);"/&gt;&lt;/g&gt;&lt;g id="__id15_si2ztt6aj"&gt;&lt;path d="M35.25,20.4l63.96-0.15l0.45,10.22c-3.05,1.64-4.57,4.24-4.57,7.8c0,1.7,0.63,4.93,1.85,9.71 c1.23,4.78,7.8,16.19,19.69,34.24c2.03-1.23,6.39-11.26,13.06-30.11c0.69-2.87,1.37-5.2,2-6.99c-0.12-7.02-3.64-11.8-10.58-14.37 l-0.18-11.02h51.98l-0.36,8.75c-16.85,16.85-32.06,41.62-45.59,74.21c-0.24,4.96-0.36,9.65-0.36,14.01c0,7.17,0.33,13.35,0.96,18.55 c0.6,9.23,3.38,14.4,8.34,15.51v10.16H73.76v-9.98c5.83-2.24,8.75-5.32,8.75-9.29l0.15-37.29C70.47,78.39,59.95,59.36,51.08,47.29 C46,38.9,40.71,34.09,35.25,32.92L35.25,20.4L35.25,20.4z M235.15,19.27h1.31c33.61,0,56.82,12.67,69.67,38 c5.32,12.55,7.95,23.54,7.95,32.98c0,20.44-9.77,39.65-29.31,57.69c-14.52,9.44-31.07,14.19-49.62,14.19h-7.89 c-46.28-4.81-70.36-28.74-72.3-71.88C154.96,46.99,194.64,19.27,235.15,19.27L235.15,19.27z M223.58,145.94 c0.6,0.09,1.2,0.15,1.85,0.15c5.83,0,12.19-4.75,19.06-14.25c6.9-9.5,11.95-22.11,15.15-37.82c1.82-8.45,2.72-16.4,2.72-23.81 c0-6.3-0.99-13.65-2.99-22.05c-1.97-8.39-6.15-13.12-12.52-14.19c-0.69-0.09-1.34-0.15-2-0.15c-5.71,0-12.01,4.72-18.91,14.22 c-6.87,9.47-11.95,22.08-15.21,37.85c-1.82,8.45-2.72,16.4-2.72,23.81c0,6.3,0.99,13.65,2.96,22.05 C212.98,140.15,217.16,144.87,223.58,145.94z M333.62,163.45c-6.69-0.03-11.77-3.38-15.24-10.07c2-7.59,4.51-14.97,7.53-22.17h47.35 c3.05,7.2,5.56,14.58,7.53,22.17c-3.44,6.69-8.51,10.04-15.24,10.07H333.62z M327.04,126.14c0.72-8.4,1.08-17.45,1.08-27.22V92.7 c0.03-3.97,0.06-7.74,0.06-11.38c0-26.02-1.64-43.26-4.99-51.71l-0.15-9.8l51.8,0.45l0.36,9.35c-3.79,4.33-5.71,23.78-5.71,58.38 c0,14.43,0.72,27.13,2.12,38.15L327.04,126.14L327.04,126.14z" style="fill: rgb(254, 182, 112);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/433b4352-638c-4a7e-9f25-a7b2eed7c560_21659cf38fe1b10a';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" clip-rule=\"evenodd\" d=\"M36.9,1.21l62.31-0.15c3.86,0,7.46,1.14,10.47,3.1 c3.08-2.23,6.86-3.58,10.95-3.64l0.21,0l0.09-0.07h51.98c6.93,0,13,3.66,16.4,9.15c0.75-0.4,1.51-0.8,2.28-1.2 c0.82-0.42,1.65-0.78,2.49-1.07l0.07-0.06c6.99-2.4,13.86-4.21,20.6-5.41c6.9-1.23,13.7-1.86,20.4-1.86h1.31 c19.98,0,37.25,3.97,51.8,11.91c2.96,1.62,5.79,3.38,8.49,5.3l13.71-11.91c0.05-0.04,0.1-0.08,0.15-0.13 c0.01-0.01,0.03-0.02,0.04-0.03c3.29-2.78,7.52-4.48,12.16-4.53c17.37,0.02,34.8,0.3,52.18,0.45c10.32,0.08,18.68,8.3,19.03,18.52 l0.01,0l0.36,9.35c0.18,5.11-1.65,9.82-4.78,13.37c-0.7,0.89,0.97,1.47,0.43,6.98c-0.85,8.7-1.28,21.6-1.28,38.71 c0,7.39,0.15,13.8,0.46,19.23c0.32,5.72,0.75,10.87,1.31,15.44c0.44,0.89,0.81,1.81,1.12,2.77c1.54,3.72,2.87,7.24,4,10.56 c1.32,3.89,2.57,8.09,3.74,12.58c1.33,5.13,0.46,10.3-2.03,14.54c-2.31,4.27-5.1,7.85-8.34,10.76l-0.01,0.01 c-0.13,0.12-0.26,0.24-0.4,0.35c-5.33,4.62-10.65,9.25-15.98,13.87c-1.14,0.99-2.34,1.9-3.59,2.73c-5.7,3.77-12.16,5.66-19.38,5.7 l-0.09,0.08h-31.94c-0.84,0-1.66-0.05-2.47-0.16c-6.25-0.4-11.91-2.27-16.97-5.62c-5.31-3.5-9.6-8.42-12.88-14.76 c-0.38-0.74-0.71-1.5-0.99-2.26l-2.93,2.55c-0.97,0.84-1.99,1.56-3.07,2.18c-8.68,5.52-17.88,9.68-27.59,12.45 c-10.02,2.86-20.55,4.3-31.57,4.3h-7.89c-1.2,0-2.37-0.11-3.51-0.32c-23.62-2.68-42.64-9.91-57.07-21.71 c-0.66,0.8-1.39,1.54-2.18,2.22l-15.98,13.87c-3.38,2.94-7.8,4.71-12.63,4.71H57.78c-10.64,0-19.27-8.63-19.27-19.27v-9.98 c0-5.81,2.57-11.02,6.64-14.56l2.22-1.92l0.1-25.82c-5.08-10.65-9.97-20.23-14.68-28.76c-4.87-8.8-9.27-15.87-13.19-21.21 c-0.34-0.47-0.66-0.95-0.96-1.44l-0.02,0.01c-1.58-2.6-2.99-4.48-4.24-5.61c0,0,0,0,0-0.01l0.03-0.02l0.04-0.05 c-8.6-2.22-14.42-10-14.42-18.62H0V34.28c0-5.81,2.57-11.02,6.64-14.56L22.62,5.85c3.38-2.94,7.8-4.71,12.63-4.71 C35.8,1.14,36.36,1.16,36.9,1.21L36.9,1.21z\" fill-rule=\"evenodd\" style=\"fill: rgb(254, 182, 112);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M36.9,1.21l62.31-0.15c3.86,0,7.46,1.14,10.47,3.1c3.08-2.23,6.86-3.58,10.95-3.64l0.3,0V0.45h51.98 c6.93,0,13,3.66,16.4,9.15c0.75-0.4,1.51-0.8,2.28-1.2c0.84-0.43,1.7-0.8,2.57-1.1l-0.01-0.03c6.99-2.4,13.86-4.21,20.6-5.41 c6.9-1.23,13.7-1.86,20.4-1.86h1.31c19.98,0,37.25,3.97,51.8,11.91c5.7,3.11,10.91,6.78,15.63,11.02l-0.04-2.9 c-0.12-10.6,8.37-19.3,18.97-19.42c17.37,0.02,34.8,0.3,52.18,0.45c10.32,0.08,18.68,8.3,19.03,18.52l0.01,0l0.36,9.35 c0.18,5.11-1.65,9.82-4.78,13.37c-0.7,0.89,0.97,1.47,0.43,6.98c-0.85,8.7-1.28,21.6-1.28,38.71c0,7.39,0.15,13.8,0.46,19.23 c0.32,5.72,0.75,10.87,1.31,15.44c0.44,0.89,0.81,1.81,1.12,2.77c1.54,3.72,2.87,7.24,4,10.56c1.32,3.89,2.57,8.09,3.74,12.58 c1.33,5.13,0.46,10.3-2.03,14.54c-3.21,5.92-7.33,10.54-12.34,13.85c-5.71,3.77-12.17,5.66-19.39,5.7l-0.08,0v0.08h-31.94 c-0.84,0-1.66-0.05-2.47-0.16c-6.25-0.4-11.91-2.27-16.98-5.62c-5.3-3.5-9.6-8.42-12.88-14.76c-0.41-0.79-0.75-1.6-1.04-2.41 c-0.81,0.78-1.62,1.55-2.46,2.32c-1.09,1-2.26,1.85-3.49,2.55c-8.68,5.52-17.88,9.68-27.59,12.45c-10.02,2.86-20.55,4.3-31.57,4.3 h-7.89c-1.2,0-2.37-0.11-3.51-0.32c-26.9-3.05-47.84-12.01-62.81-26.89c-2.19-2.18-4.24-4.46-6.14-6.86 c0.2,1.12,0.31,2.26,0.31,3.42h0.07v10.16c0,10.64-8.63,19.27-19.27,19.27H73.76c-10.64,0-19.27-8.63-19.27-19.27v-9.98 c0-6.81,3.53-12.79,8.86-16.22l0.11-26.09c-5.08-10.65-9.97-20.23-14.68-28.76C43.9,71.07,39.5,64,35.58,58.66 c-0.34-0.47-0.66-0.95-0.96-1.44l-0.02,0.01c-1.58-2.6-2.99-4.48-4.24-5.61c0,0,0-0.01,0.01-0.01l0.06-0.07 c-8.6-2.22-14.42-10-14.42-18.62h-0.03V20.4c0-10.64,8.63-19.27,19.27-19.27C35.81,1.14,36.36,1.16,36.9,1.21L36.9,1.21z M30.36,51.61c0.12-0.02,1.52,0.26,0.89,0.13c-0.28-0.06-0.56-0.13-0.83-0.2L30.36,51.61z M228.44,121.21l0.48-0.66 c2.56-3.52,4.79-7.67,6.7-12.44c2.11-5.27,3.85-11.25,5.21-17.93l0.03-0.14l-0.03-0.01c0.77-3.59,1.35-7.07,1.74-10.45 c0.35-3.1,0.53-6.23,0.53-9.37c0-2.57-0.17-5.14-0.52-7.71c-0.16-1.15-0.36-2.4-0.62-3.75l-0.43,0.59 c-2.55,3.52-4.79,7.66-6.71,12.44c-2.13,5.3-3.88,11.28-5.26,17.96l-0.03,0.14l0.03,0.01c-0.77,3.59-1.35,7.07-1.74,10.45 c-0.35,3.1-0.53,6.23-0.53,9.37C227.29,113.06,227.67,116.9,228.44,121.21z\" style=\"fill: rgb(221, 95, 59);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M35.25,20.4l63.96-0.15l0.45,10.22c-3.05,1.64-4.57,4.24-4.57,7.8c0,1.7,0.63,4.93,1.85,9.71 c1.23,4.78,7.8,16.19,19.69,34.24c2.03-1.23,6.39-11.26,13.06-30.11c0.69-2.87,1.37-5.2,2-6.99c-0.12-7.02-3.64-11.8-10.58-14.37 l-0.18-11.02h51.98l-0.36,8.75c-16.85,16.85-32.06,41.62-45.59,74.21c-0.24,4.96-0.36,9.65-0.36,14.01c0,7.17,0.33,13.35,0.96,18.55 c0.6,9.23,3.38,14.4,8.34,15.51v10.16H73.76v-9.98c5.83-2.24,8.75-5.32,8.75-9.29l0.15-37.29C70.47,78.39,59.95,59.36,51.08,47.29 C46,38.9,40.71,34.09,35.25,32.92L35.25,20.4L35.25,20.4z M235.15,19.27h1.31c33.61,0,56.82,12.67,69.67,38 c5.32,12.55,7.95,23.54,7.95,32.98c0,20.44-9.77,39.65-29.31,57.69c-14.52,9.44-31.07,14.19-49.62,14.19h-7.89 c-46.28-4.81-70.36-28.74-72.3-71.88C154.96,46.99,194.64,19.27,235.15,19.27L235.15,19.27z M223.58,145.94 c0.6,0.09,1.2,0.15,1.85,0.15c5.83,0,12.19-4.75,19.06-14.25c6.9-9.5,11.95-22.11,15.15-37.82c1.82-8.45,2.72-16.4,2.72-23.81 c0-6.3-0.99-13.65-2.99-22.05c-1.97-8.39-6.15-13.12-12.52-14.19c-0.69-0.09-1.34-0.15-2-0.15c-5.71,0-12.01,4.72-18.91,14.22 c-6.87,9.47-11.95,22.08-15.21,37.85c-1.82,8.45-2.72,16.4-2.72,23.81c0,6.3,0.99,13.65,2.96,22.05 C212.98,140.15,217.16,144.87,223.58,145.94z M333.62,163.45c-6.69-0.03-11.77-3.38-15.24-10.07c2-7.59,4.51-14.97,7.53-22.17h47.35 c3.05,7.2,5.56,14.58,7.53,22.17c-3.44,6.69-8.51,10.04-15.24,10.07H333.62z M327.04,126.14c0.72-8.4,1.08-17.45,1.08-27.22V92.7 c0.03-3.97,0.06-7.74,0.06-11.38c0-26.02-1.64-43.26-4.99-51.71l-0.15-9.8l51.8,0.45l0.36,9.35c-3.79,4.33-5.71,23.78-5.71,58.38 c0,14.43,0.72,27.13,2.12,38.15L327.04,126.14L327.04,126.14z\" style=\"fill: rgb(254, 182, 112);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

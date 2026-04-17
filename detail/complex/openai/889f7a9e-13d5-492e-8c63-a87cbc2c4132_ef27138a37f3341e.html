@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>889f7a9e-13d5-492e-8c63-a87cbc2c4132_ef27138a37f3341e — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>rust-red line art woman, contemplative pose</h1>
+<p style="color:#8b949e;font-size:12px">Model: openai | Tier: complex | ID: 889f7a9e-13d5-492e-8c63-a87cbc2c4132_ef27138a37f3341e | 6 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.601</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.601</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.713</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.816</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.803</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.850</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/889f7a9e-13d5-492e-8c63-a87cbc2c4132_ef27138a37f3341e/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">rust-red line</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">contemplative pose</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">rust-red line</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.506</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">rust-red lin</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.930</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">contemplativ</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.909</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">contemplative pose</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:70px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.708</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">rust-red lin</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">contemplativ</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.017</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">contemplative pose</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.689</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">rust-red lin</span><div style="background:#e74c3c;width:35px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">contemplativ</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">contemplative pose</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:66px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.669</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">rust-red lin</span><div style="background:#e74c3c;width:39px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">contemplativ</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.016</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">rust-red line</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.505</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">rust-red lin</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.021</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">contemplativ</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">rust-red line</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.532</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">rust-red lin</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.029</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">contemplativ</span><div style="background:#3498db;width:70px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800"&gt;
+  &lt;!-- Transparent background by default --&gt;
+  &lt;g fill="none" stroke="#B04A3A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"&gt;
+    &lt;!--
+      Step-by-step analysis (mapped to the path below):
+      1) Minimalist continuous line: single flowing stroke, no fills.
+      2) Head tilted back: neck line curves upward to a face contour leaning back.
+      3) Curly hair: a few looping curls around/behind the head.
+      4) Torso: organic S-curve down into hips.
+      5) Bent leg: one knee raised, forming a prominent curve.
+      6) Hands resting on bent leg: two small hand-like curves placed on the thigh/knee area.
+      7) Overall pose: serene, contemplative, sensual curves with ample negative space.
+    --&gt;
+
+    &lt;!-- Continuous figure line --&gt;
+    &lt;path d="
+      M 470 120
+      C 520 110, 565 145, 560 190
+      C 555 235, 505 260, 465 245
+      C 435 234, 420 205, 430 175
+      C 440 145, 455 130, 470 120
+
+      C 445 135, 420 160, 402 190
+      C 385 218, 380 250, 392 285
+      C 408 330, 452 360, 498 372
+      C 540 383, 575 404, 595 445
+      C 616 489, 606 536, 576 570
+      C 548 602, 512 620, 486 646
+      C 455 678, 452 718, 470 750
+
+      C 430 735, 405 700, 405 660
+      C 405 618, 432 585, 470 565
+      C 500 549, 530 536, 548 510
+      C 566 484, 558 452, 530 440
+      C 505 429, 476 438, 456 456
+      C 434 476, 418 505, 400 532
+      C 378 566, 350 595, 318 614
+      C 285 634, 250 632, 230 610
+      C 210 588, 214 556, 242 538
+      C 272 519, 312 524, 350 535
+      C 388 546, 426 548, 462 534
+      C 500 520, 526 490, 520 452
+      C 514 416, 476 396, 438 396
+      C 395 396, 356 418, 330 450
+      C 305 480, 292 520, 300 560
+
+      C 305 590, 325 612, 350 626
+      C 372 638, 398 642, 420 632
+
+      C 446 620, 460 598, 470 575
+      C 482 548, 492 522, 506 498
+      C 516 480, 532 470, 548 472
+
+      C 535 490, 520 505, 505 520
+      C 492 532, 480 545, 470 565
+
+      C 460 545, 448 530, 432 520
+      C 418 512, 404 508, 392 510
+
+      C 410 492, 428 476, 448 462
+      C 468 448, 490 438, 512 438
+
+      C 490 420, 466 408, 440 404
+      C 412 400, 384 404, 360 414
+      C 334 424, 314 442, 300 466
+
+      C 288 488, 284 512, 288 536
+      C 292 560, 300 582, 310 604
+
+      C 325 635, 350 660, 378 680
+      C 410 702, 446 718, 470 750
+    "/&gt;
+
+    &lt;!-- Curly hair accents (loops near head) --&gt;
+    &lt;path d="M 520 150 C 545 140, 560 160, 545 175 C 532 188, 510 180, 520 165" /&gt;
+    &lt;path d="M 505 135 C 520 120, 545 125, 545 145 C 545 165, 520 170, 510 155" /&gt;
+    &lt;path d="M 535 205 C 560 200, 570 220, 552 235 C 538 246, 518 238, 525 222" /&gt;
+
+    &lt;!-- Hands resting on bent leg (simple organic strokes) --&gt;
+    &lt;path d="M 420 540 C 440 528, 458 530, 472 545 C 452 555, 435 556, 420 540" /&gt;
+    &lt;path d="M 458 520 C 478 506, 500 510, 512 528 C 492 540, 474 540, 458 520" /&gt;
+  &lt;/g&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/889f7a9e-13d5-492e-8c63-a87cbc2c4132_ef27138a37f3341e';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"       M 470 120       C 520 110, 565 145, 560 190       C 555 235, 505 260, 465 245       C 435 234, 420 205, 430 175       C 440 145, 455 130, 470 120        C 445 135, 420 160, 402 190       C 385 218, 380 250, 392 285       C 408 330, 452 360, 498 372       C 540 383, 575 404, 595 445       C 616 489, 606 536, 576 570       C 548 602, 512 620, 486 646       C 455 678, 452 718, 470 750        C 430 735, 405 700, 405 660       C 405 618, 432 585, 470 565       C 500 549, 530 536, 548 510       C 566 484, 558 452, 530 440       C 505 429, 476 438, 456 456       C 434 476, 418 505, 400 532       C 378 566, 350 595, 318 614       C 285 634, 250 632, 230 610       C 210 588, 214 556, 242 538       C 272 519, 312 524, 350 535       C 388 546, 426 548, 462 534       C 500 520, 526 490, 520 452       C 514 416, 476 396, 438 396       C 395 396, 356 418, 330 450       C 305 480, 292 520, 300 560        C 305 590, 325 612, 350 626       C 372 638, 398 642, 420 632        C 446 620, 460 598, 470 575       C 482 548, 492 522, 506 498       C 516 480, 532 470, 548 472        C 535 490, 520 505, 505 520       C 492 532, 480 545, 470 565        C 460 545, 448 530, 432 520       C 418 512, 404 508, 392 510        C 410 492, 428 476, 448 462       C 468 448, 490 438, 512 438        C 490 420, 466 408, 440 404       C 412 400, 384 404, 360 414       C 334 424, 314 442, 300 466        C 288 488, 284 512, 288 536       C 292 560, 300 582, 310 604        C 325 635, 350 660, 378 680       C 410 702, 446 718, 470 750     \"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 520 150 C 545 140, 560 160, 545 175 C 532 188, 510 180, 520 165\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 505 135 C 520 120, 545 125, 545 145 C 545 165, 520 170, 510 155\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 535 205 C 560 200, 570 220, 552 235 C 538 246, 518 238, 525 222\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 420 540 C 440 528, 458 530, 472 545 C 452 555, 435 556, 420 540\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M 458 520 C 478 506, 500 510, 512 528 C 492 540, 474 540, 458 520\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

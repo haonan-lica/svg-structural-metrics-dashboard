@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>ba99ded2-01fe-4df0-9e81-da619c6a19a7_f03b6894ffe369a3 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>playful purple background with whimsical shapes</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: complex | ID: ba99ded2-01fe-4df0-9e81-da619c6a19a7_f03b6894ffe369a3 | 39 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.602</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.602</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.783</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.856</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.998</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.971</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/ba99ded2-01fe-4df0-9e81-da619c6a19a7_f03b6894ffe369a3/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">playful purple</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">whimsical shapes</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.508</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.955</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:77px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.926</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.601</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:53px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.010</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.621</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:64px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.641</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:44px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.620</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.010</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.600</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.631</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.634</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.637</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.657</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:64px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.643</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:81px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.813</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.605</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:51px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.604</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.650</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:42px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:58px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.588</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.605</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:52px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.610</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.636</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.504</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:64px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.648</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.636</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:45px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.685</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:37px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.657</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:41px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:69px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.697</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:35px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.624</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.650</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:43px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">whimsical shapes</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.630</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.535</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">playful purple</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">playful purp</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">whimsical sh</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="0.0 -0.0 500.0 281.3" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="17657" width="836.1116595569795px" height="469.7427323692846px"&gt;&lt;g id="__id10_s31stkxckv"&gt;&lt;path d="M500,281.25H380.4341l-4.9402-1.958l-2.0714,1.958H165.474l-1.7865-1.7169l-2.351,1.7169H0v-51.4102 l9.4571-18.4818L0,186.2294V0h161.3511l1.301,2.6041L165.4885,0h208.2953l6.5833,2.9693L380.4341,0H500v186.2294l-7.5502,33.7447 L500,229.8398V281.25z" style="fill: rgb(140, 111, 209);"/&gt;&lt;/g&gt;&lt;g id="__id11_s31stkxckv"&gt;&lt;path d="M240.6601,188.4114c-0.5298,9.0229-5.0879,17.3193-11.895,21.6519 c-3.4692,2.208-7.5044,3.2925-11.4609,3.2925c-4.8521,0-9.5864-1.6299-13.0186-4.8164c-5.0352-4.6753-6.6089-11.5347-7.0425-16.4653 c-0.4678-5.3115,0.2134-9.604,2.0825-13.1226c2.9155-5.4883,8.9976-8.9277,15.124-8.5635 c6.2129,0.3716,11.8936,4.7139,13.8149,10.5601c1.9468,5.9233-0.2222,12.9087-5.1577,16.6099 c-3.0293,2.2729-7.6641,3.1689-10.6611,0.4814c-1.0298-0.9229-1.7925-2.2129-2.3315-3.9443 c-1.0479-3.3633-0.6387-6.5093,1.1235-8.6313c1.2456-1.5005,3.3647-2.3145,5.397-2.0708c0.3962,0.0473,0.7753,0.1326,1.1331,0.2531 c1.6572,0.5581,1.7173,2.9099,0.1471,3.6793c-0.4736,0.232-1.0187,0.2655-1.5182,0.0963c-0.7877-0.267-1.7776,0.2312-2.0818,0.5978 c-0.8672,1.0439-1.0098,2.8706-0.3813,4.8857c0.3184,1.0234,0.7051,1.728,1.1821,2.1558c1.3271,1.1885,3.8853,0.5762,5.5913-0.7031 c3.5469-2.6597,5.1621-7.8877,3.7578-12.1606c-1.3994-4.2573-5.7114-7.5444-10.2534-7.8159 c-4.5352-0.269-9.1934,2.3809-11.3535,6.4473c-1.4946,2.814-2.0283,6.3779-1.6304,10.895 c0.3721,4.2314,1.6772,10.0752,5.7798,13.8843c4.9404,4.5864,13.3711,5.0518,19.6104,1.0811 c5.7427-3.6553,9.5933-10.7485,10.0493-18.5117c0.4619-7.8696-2.6069-15.6982-8.0093-20.4316 c-5.7559-5.0425-14.2769-6.4468-20.7207-3.417c-3.5854,1.6855-6.9331,4.7959-10.2334,9.5098 c-2.8486,4.0698-4.4731,7.5576-5.1128,10.9771c-0.7476,3.9985-0.1772,8.1714,0.5552,12.2654 c0.1934,1.0809-0.5226,2.114-1.6022,2.3146h-0.0001c-1.0927,0.2029-2.1404-0.5208-2.3358-1.615 c-0.772-4.3228-1.4178-9.0529-0.5488-13.7003c0.7476-3.9995,2.5806-7.9824,5.7676-12.5356 c3.7119-5.3013,7.5742-8.8457,11.8081-10.8359c7.8403-3.6865,18.1445-2.0293,25.0586,4.0283 C237.6996,170.3489,241.2011,179.1995,240.6601,188.4114z M414.6562,208.1494c-2.647-0.563-5.6245,0.1353-8.8525,2.0806 c-5.6851,3.4248-10.6357,10.0146-8.8799,17.0166c0.9478,3.7773,3.8242,6.9111,7.5073,8.1777 c2.9288,1.0082,6.1808,0.7703,8.934-0.5739c1.1226-0.548,1.4191-2.0211,0.6505-3.0059l-0.006-0.0077 c-0.5777-0.7402-1.5892-0.9717-2.4366-0.5673c-1.8015,0.8599-3.9581,1.0193-5.8411,0.3724 c-2.3809-0.8193-4.3154-2.9268-4.9282-5.3687c-1.2515-4.9912,2.7847-10.0391,7.0645-12.6172 c2.3296-1.4038,4.3325-1.9414,5.9536-1.5947c1.5518,0.3311,3.0903,1.5317,4.5737,3.5688c4.9282,6.77,5.1504,16.4385,0.5283,22.9893 c-4.7295,6.7051-14.3594,9.3486-21.4688,5.8911c-2.244-1.0914-3.9193-2.6272-4.7852-4.346c-0.415-0.8237-1.324-1.2676-2.2239-1.0651 c-1.2838,0.2888-1.9319,1.7108-1.3358,2.8839c1.267,2.493,3.5696,4.653,6.5959,6.1249c2.6387,1.2827,5.5552,1.8906,8.5024,1.8906 c6.875,0,13.917-3.3086,17.9839-9.0737c5.5796-7.9077,5.3428-19.5361-0.5635-27.6494 C419.5479,210.4175,417.2021,208.6924,414.6562,208.1494z M465.7202,49.5889c-2.2946-4.2178-6.3026-7.2081-10.3544-9.7845 c-12.1981-7.7565-21.6769,6.5534-17.854,18.1995c0.4799,1.462,1.2744,2.9647,2.6815,3.5875 c2.0195,0.8937,4.2782-0.3631,6.4592-0.7098c2.8486-0.4528,5.7084,0.6984,8.2134,2.1281c1.7967,1.0254,3.6507,2.248,5.7182,2.1766 c1.6365-0.0565,3.1594-0.951,4.2792-2.1458C468.1471,59.5369,468.015,53.8068,465.7202,49.5889z M77.7427,45.8168 c0.9594-1.1279,1.6705-2.4688,1.8865-4.048c0.3517-2.5724-0.7717-5.2958-2.6006-6.8405c-1.8289-1.5448-4.2559-1.9594-6.4309-1.3674 c-2.175,0.5918-4.0999,2.1215-5.5691,4.0662c-0.0712,0.0942-0.1289,0.198-0.196,0.2952c-0.84-4.4094-4.0884-8.5598-9.5707-7.3916 c-7.5137,1.6012-9.6187,10.4257-6.8055,15.9252c0.4897,0.9574,1.1309,1.8783,2.0476,2.5476c0.3425,0.25,0.7192,0.4532,1.1146,0.6229 c-1.1083,0.6882-2.0748,1.5428-2.7557,2.4003c-1.3329,1.6782-1.8596,3.7272-1.9299,5.7391 c-0.0906,2.5905,0.5835,5.2764,2.4476,7.3501s5.0536,3.4146,8.1136,2.9617c1.6934-0.2507,3.2188-1.022,4.4427-2.0402 c1.1705,2.7529,3.2717,5.14,5.8104,6.0248c0.6819,0.2377,1.3967,0.4031,2.1188,0.396c2.0035-0.0195,3.7838-1.3672,4.9664-2.9846 c1.7485-2.3918,2.0643-5.5208,1.3082-8.322c0.1027,0.0322,0.2023,0.0693,0.3073,0.0979c1.3386,0.3625,2.7902,0.4438,4.0968-0.0212 C87.7364,58.6682,84.527,46.6865,77.7427,45.8168z M103.868,98.3644c-0.5396-1.0189-1.8315-1.3757-2.8141-0.7726 c-2.0499,1.2582-3.9509,2.7302-5.6818,4.4c-0.8298,0.8005-0.8075,2.1406,0.0439,2.9179l0.0052,0.0048 c0.7722,0.705,1.9606,0.6972,2.7127-0.0292c1.5314-1.4794,3.2145-2.7825,5.0303-3.8952c0.8916-0.5463,1.1965-1.6951,0.7072-2.6192 L103.868,98.3644z M268.0217,232.1584c-0.7898-0.6887-1.9763-0.6483-2.715,0.095c-2.2781,2.2921-4.9463,4.2007-7.8517,5.6163 c-0.942,0.459-1.3635,1.5687-0.967,2.5386l0.0023,0.0057c0.4382,1.0718,1.6948,1.55,2.7354,1.0421 c3.2932-1.6074,6.3182-3.771,8.9033-6.3682c0.8168-0.8207,0.7703-2.1643-0.1024-2.9254L268.0217,232.1584z M298.1023,126.0981 c-2.5198,3.5331-3.2501,6.2725-3.3784,10.6107c-0.0347,1.1703,0.9776,2.1057,2.1454,2.0219l0.0098-0.0007 c1.0308-0.0739,1.8115-0.9229,1.8486-1.9557c0.1251-3.4818,0.5988-5.4591,2.6035-8.3087c0.596-0.8472,0.4872-1.998-0.291-2.6817 C300.1586,125.0095,298.7836,125.1428,298.1023,126.0981z M389.84,171.8768l-0.0046-0.0054 c-0.6871-0.8052-1.8918-0.9451-2.7246-0.2916c-1.7391,1.3647-3.5782,2.6048-5.4965,3.7064 c-0.9179,0.5271-1.2398,1.6964-0.7509,2.6352l0.0032,0.0063c0.5298,1.0173,1.7994,1.369,2.7933,0.7966 c2.0475-1.1791,4.0118-2.5037,5.8715-3.9592C390.4347,174.0582,390.5845,172.7493,389.84,171.8768z M318.9963,20.1913 c-1.0874-0.549-2.4098-0.052-2.819,1.0953l-0.0025,0.0071c-0.3448,0.9666,0.1129,2.0101,1.0287,2.4733 c1.1708,0.5922,2.2567,1.3422,3.2248,2.2275c0.7573,0.6926,1.8952,0.7513,2.6772,0.0867l0.0054-0.0046 c0.9282-0.7887,0.9251-2.2014,0.0269-3.0241C321.8953,21.9144,320.5007,20.9509,318.9963,20.1913z M450.3814,187.208l-0.0063,0.0023 c-0.9967,0.3567-1.5508,1.4324-1.238,2.4437c1.0703,3.4603,1.6947,7.0265,1.8633,10.6435c0.0493,1.0574,0.9359,1.881,1.9944,1.8779 l0.007-0.0001c1.1469-0.0034,2.0465-0.97,1.9919-2.1155c-0.187-3.9207-0.8636-7.7864-2.0203-11.5387 C452.6356,187.4251,451.4611,186.8216,450.3814,187.208z M29.3671,265.4177c-0.5082-0.7708-1.4893-1.1198-2.3456-0.7748 c-1.7578,0.7082-3.7775,0.7957-5.5898,0.2429c-0.883-0.2693-1.8299,0.1633-2.2694,0.9752l-0.0048,0.0089 c-0.594,1.0972-0.0554,2.4915,1.1382,2.8548c1.1633,0.3541,2.3737,0.5298,3.5837,0.5298c1.5669,0,3.1334-0.2952,4.5952-0.8812 c1.1627-0.466,1.5867-1.9029,0.8972-2.9486L29.3671,265.4177z" style="fill: rgb(250, 205, 204);"/&gt;&lt;/g&gt;&lt;g id="__id12_s31stkxckv"&gt;&lt;path d="M109.1099,174.9062c-0.1714-0.3237-0.3418-0.6602-0.5088-1.0068c3.9834-1.4932,7.0625-4.8149,7.6963-8.6738 c0.3643-2.2207-0.0884-5.1885-2.4502-6.8589c-1.269-0.8975-2.8691-1.2017-4.5068-0.8569c-2.0508,0.4321-4.0146,1.8511-5.125,3.7031 c-1.5723,2.623-1.9062,5.8511-1.0161,9.5186c-3.6968-0.1968-7.1377-2.104-9.4854-3.7817 c-4.5828-3.2747-7.6239-7.4764-8.5635-11.7478c-0.2195-0.9982-1.1047-1.7036-2.1233-1.6208 c-1.2166,0.0989-2.0502,1.2528-1.7894,2.4452c1.1486,5.2512,4.7507,10.3196,10.151,14.1783 c4.4419,3.1743,8.9961,4.7417,13.1909,4.5239c0.2964,0.6719,0.6279,1.355,0.9941,2.0479 c2.6888,5.0825,6.1022,9.6968,10.1631,13.7422c0.8098,0.8066,2.121,0.7986,2.8975-0.04l0.0029-0.0031 c0.723-0.7809,0.717-2.0016-0.0378-2.7518C114.8057,183.9525,111.6184,179.6485,109.1099,174.9062z M107.6461,163.2695 c0.5396-0.9004,1.5522-1.6421,2.519-1.8457c0.1719-0.0361,0.335-0.0542,0.4893-0.0542c0.3398,0,0.6357,0.0879,0.8833,0.2627 c0.7979,0.5645,0.9805,1.9224,0.8125,2.9453c-0.4341,2.6431-2.6792,4.6372-5.1768,5.5723 C106.5298,167.7583,106.44,165.2817,107.6461,163.2695z M476.4706,169.7106L476.4706,169.7106 c-0.8353,0.8073-2.1912,0.7427-2.932-0.152c-7.4991-9.0573-8.3129-21.6382-8.4731-33.811 c-0.135-10.2394-0.3011-22.8502-6.8713-31.6461c-0.6249-0.8367-0.5062-2.0096,0.2798-2.6973l0.0002-0.0002 c0.8753-0.7657,2.2263-0.6312,2.9235,0.2996c7.3484,9.811,7.5247,23.1533,7.6677,33.9911 c0.1504,11.4357,0.8808,23.2195,7.5488,31.3047C477.2796,167.8063,477.2225,168.9839,476.4706,169.7106z M296.5167,53.5804 c1.8309,2.3955,3.0684,5.3854,2.7736,8.386s-2.3857,5.9157-5.3267,6.5794c-1.5818,0.357-3.2261,0.0648-4.8444-0.0378 c-4.9839-0.3158-10.0651,1.264-13.9914,4.35c-2.2041,1.7324-4.6173,4.0786-7.3358,3.3935c-0.8686-0.2189-1.629-0.7389-2.33-1.2966 c-3.759-2.9907-6.4205-7.6433-6.1144-12.4371c0.6093-9.5394,14.8698-16.8065,23.2628-16.2568 C287.9993,46.6142,293.2373,49.2897,296.5167,53.5804z M32.7567,103.2288l16.0964,16.9306l-19.149,6.6597L32.7567,103.2288z M241.7594,125.4278c0.573,0.9418,0.274,2.1698-0.6678,2.7429l-0.0063,0.0038c-0.9419,0.5731-2.17,0.2741-2.743-0.6678 l-3.2843-5.3983c-0.573-0.9418-0.274-2.1699,0.6678-2.7429l0.0063-0.0038c0.9419-0.5731,2.17-0.2741,2.743,0.6678L241.7594,125.4278 z M28.8847,29.249c0.8727,0.761,0.9193,2.1046,0.1024,2.9253c-2.585,2.5972-5.61,4.7608-8.9033,6.3682 c-1.0405,0.5079-2.2971,0.0297-2.7354-1.0421l-0.0023-0.0056c-0.3965-0.9699,0.025-2.0797,0.967-2.5386 c2.9055-1.4156,5.5736-3.3242,7.8517-5.6163c0.7387-0.7432,1.9252-0.7836,2.715-0.0949L28.8847,29.249z M374.1076,87.5129 c0.7756,0.8529,0.6518,2.1916-0.2533,2.9056l-0.0068,0.0054c-0.8223,0.6487-2.0013,0.5474-2.7061-0.2274 c-1.7024-1.8713-3.6793-3.5112-5.8331-4.8388c-0.8917-0.5496-1.2089-1.6898-0.723-2.6179l0.004-0.0078 c0.5347-1.0212,1.8273-1.39,2.8087-0.7853C369.8757,83.4733,372.1498,85.3599,374.1076,87.5129z" style="fill: rgb(255, 164, 221);"/&gt;&lt;/g&gt;&lt;g id="__id13_s31stkxckv"&gt;&lt;path d="M165.474,281.25h-4.1375c0.9324-4.1702,3.3891-7.884,7.6086-8.4088 c2.8091-0.3511,5.2202,0.9243,7.3457,2.0474c1.0532,0.5566,2.0483,1.0825,3.0332,1.4014c0.9707,0.3135,1.8042,0.3384,2.3516,0.0737 c1.0532-0.5146,1.4336-2.2754,1.438-3.752c0.0015-0.4976-0.0195-1.0005-0.04-1.5039c-0.0698-1.7393-0.1494-3.7109,0.6104-5.6128 c1.5874-3.9707,5.9404-5.6533,9.5479-5.542c2.8182,0.0806,5.4191,1.0302,7.7874,2.076c1.0201,0.4505,1.4644,1.6554,0.9945,2.6667 l-0.0021,0.0046c-0.4569,0.9835-1.6168,1.4259-2.6088,0.9876c-2.0546-0.9078-4.1566-1.676-6.2847-1.7369 c-2.2104-0.0454-4.8911,0.9565-5.7197,3.0283c-0.4429,1.1094-0.3872,2.4976-0.3276,3.9673c0.0225,0.561,0.0444,1.1216,0.043,1.6763 c-0.0103,3.5239-1.353,6.1973-3.6836,7.3354c-1.5029,0.7334-3.3486,0.7812-5.3379,0.1372 c-1.3149-0.4253-2.5122-1.0586-3.6704-1.6704c-1.8364-0.9702-3.4185-1.8086-4.9834-1.6143 C167.5139,277.0502,166.1764,278.9219,165.474,281.25z M379.722,130.7287c-1.0347-2.0919-3.1329-3.7704-5.4666-3.785 c-2.9004-0.0181-5.548,2.4151-8.3969,1.8705c-5.7271-1.0949-5.9684-8.9188-13.2672-7.4225 c-4.0834,0.8372-9.776,6.1217-11.3121,9.8304c-1.4902,3.5981-1.2693,7.6765-0.5586,11.5057 c0.3975,2.1411,1.1243,4.5023,3.0527,5.5141c2.4164,1.2678,5.2903-0.2264,7.6693-1.5631c4.6869-2.6336,10.0352-4.827,15.32-3.8405 c3.8125,0.7117,8.0688,2.9467,11.2142,0.6779c1.8174-1.3109,2.4617-3.7103,2.6777-5.9407 C380.8796,135.2526,380.7567,132.8206,379.722,130.7287z M70.4468,56.4708c1.0711-1.4368,1.4742-3.3043,1.3226-5.09 c-0.1714-2.0195-1.0326-3.9742-2.4072-5.4639c-3.9284-4.2568-9.0163-0.5044-9.571,4.4141 c-0.2818,2.4991,0.7092,5.1088,2.5789,6.7908c0.9561,0.8601,2.1566,1.4918,3.4387,1.5912 C67.5956,58.8516,69.3757,57.9076,70.4468,56.4708z M141.3762,6.0198l-1.061,8.5166c-0.2686,2.1606-0.7461,2.6411-1.0078,2.7358 c-0.1162,0.04-0.5781,0.1274-1.6899-0.5112c-2.0917-1.2012-3.8275-3.0415-4.9358-5.1914c-0.4659-0.9041-1.4904-1.3658-2.4524-1.0358 h-0.0001c-1.1581,0.3973-1.6841,1.731-1.1256,2.8206c1.4595,2.8475,3.7544,5.2859,6.5212,6.8754 c1.2422,0.7139,2.4111,1.0723,3.4917,1.0723c0.5396,0,1.0571-0.0898,1.5508-0.2686c3.0054-1.085,3.4502-4.6582,3.6177-6.0024 l1.061-8.5171c0.2642-2.123,0.7295-2.603,0.9834-2.6997c0.6421-0.2485,2.1021,0.936,2.7246,1.4404 c2.2939,1.8594,4.7896,3.4873,7.418,4.8398c0.9316,0.4785,3.4058,1.749,5.7139,0.563c2.7612-1.4199,2.7402-4.7925,2.729-6.6045 c-0.0089-1.3611,0.1881-2.7749,0.5737-4.053h-4.1375c-0.3003,1.3428-0.4451,2.7321-0.4363,4.0784 c0.0049,0.7456,0.0171,2.7261-0.5581,3.0215c-0.144,0.0757-0.6338,0.1685-2.0552-0.5625c-2.3843-1.2266-4.6484-2.7036-6.729-4.3901 C150.7412,1.4734,149.4692,0.447,147.9651,0h-2.8176c-0.0818,0.0261-0.1628,0.0461-0.2449,0.0774 C141.9768,1.1941,141.5408,4.7,141.3762,6.0198z M99.7556,247.597c0.1782-0.0615,0.3906-0.1736,0.3798-0.3619 c-0.0079-0.1371-0.216-0.1275-0.2795-0.0606c-0.3088-6.4714-2.1995-14.3812-6.3264-19.3568 c-1.9521-2.3536-4.3681-4.4656-7.3035-5.3221c-4.1313-1.2056-8.7757,0.3608-11.8322,3.3906 c-3.0565,3.0297-4.6409,7.3233-5.0032,11.6117c-0.3622,4.2884,0.4083,8.598,1.5223,12.7549 c0.2728,1.0176,0.7748,2.1433,1.0682,3.1552c1.5612-0.3713,3.0746-0.9434,4.4912-1.6975 c-0.8555-4.2638-1.0394-8.6616-0.5429-12.9819c0.244-2.1232,0.6724-4.2834,1.8047-6.0959c1.1323-1.8126,3.094-3.2285,5.231-3.202 c2.8632,0.0355,5.0701,2.4924,6.5973,4.9146c2.7655,4.3864,4.6053,9.3533,5.3646,14.4828 C96.567,248.5518,98.1838,248.1396,99.7556,247.597z M85.5198,239.9793c-0.3926-0.2811-0.8562-0.5316-1.3345-0.4644 c-0.3601,0.0508-0.6714,0.2759-0.9368,0.5245c-1.0264,0.9623-1.5747,2.3531-1.7437,3.7499s0.011,2.8119,0.2563,4.1973 c0.0957,0.5413,0.2642,1.1621,0.7698,1.3777l7.4951-1.2651C89.1337,245.0714,88.0859,241.8177,85.5198,239.9793z M155.4174,147.7303 l0.0138,0.0002c1.164,0.0219,2.1287-0.9549,2.0311-2.115c-0.2469-2.9368-1.1054-5.8263-2.5021-8.4218 c-0.5517-1.0252-1.8933-1.3168-2.8565-0.6628l-0.0117,0.008c-0.8521,0.5785-1.107,1.7009-0.622,2.6094 c1.1098,2.079,1.7958,4.3878,2.0014,6.7355C153.5612,146.9099,154.3876,147.711,155.4174,147.7303z M227.4495,33.9984 c-1.0012-0.5532-2.2487-0.1473-2.7634,0.8741c-1.4135,2.8047-2.5877,5.7283-3.5073,8.7315 c-0.3348,1.0936,0.285,2.2496,1.3906,2.5428l0.0066,0.0018c1.0262,0.2722,2.1006-0.3019,2.4103-1.3174 c0.8617-2.8254,1.9662-5.5749,3.2983-8.211c0.4788-0.9474,0.1002-2.1051-0.8289-2.6185L227.4495,33.9984z M315.9766,202.7844 l-0.0058,0.0051c-0.8318,0.7234-0.9199,1.9841-0.1965,2.8161l5.2531,7.3351c0.7233,0.8319,1.9841,0.92,2.8161,0.1968l0.0056-0.0048 c0.832-0.7233,0.9202-1.9843,0.1968-2.8163l-5.2528-7.3354C318.0697,202.1489,316.8087,202.0608,315.9766,202.7844z M423.7415,109.1467c1.1011,0.0546,2.038-0.7936,2.0927-1.8947l0.3864-7.7747c0.0547-1.1012-0.7936-2.0382-1.8948-2.0928 l-0.0076-0.0004c-1.1011-0.0546-2.038,0.7936-2.0927,1.8947l-0.3864,7.7747c-0.0547,1.1012,0.7936,2.0382,1.8948,2.0928 L423.7415,109.1467z" style="fill: rgb(140, 111, 209);"/&gt;&lt;/g&gt;&lt;g id="__id14_s31stkxckv"&gt;&lt;path d="M149.1465,85.9676c-0.8958-4.2665-0.6565-9.0585,1.8381-12.7767c2.4581-3.6639,6.5861-5.4095,10.9173-5.4227 c7.287-0.022,7.5925,5.0547,12.3342,8.7208c1.1273,0.8715,2.5505,1.2542,3.7936,1.9507c3.075,1.7231,4.8231,5.5335,4.1235,8.9883 s-3.7924,6.2849-7.2955,6.676c-4.2681,0.4764-8.2229-2.3043-12.4917-2.7742c-2.8058-0.3089-7.4277,1.8339-9.921,0.9142 C150.2029,91.4169,149.5941,88.0998,149.1465,85.9676z M379.3431,16.4012c-0.2993,2.7754-0.6084,5.645-0.3086,8.5664 c0.4487,4.374,2.8813,10.0586,8.2593,11.6836c2.5693,0.7773,5.0684,0.4067,7.4854,0.0464c1.6416-0.2441,3.1929-0.4751,4.6411-0.3213 c2.1167,0.2236,4.1309,1.4868,5.5259,3.4648c1.0701,1.5169,1.6216,3.2358,1.5947,4.8878c-0.0146,0.904,0.6455,1.6798,1.5244,1.8921 l0.009,0.0022c1.2203,0.2948,2.4486-0.5948,2.466-1.8501c0.0346-2.4875-0.7679-5.0296-2.3256-7.2377 c-2.0591-2.9199-5.1118-4.792-8.3745-5.1367c-1.9541-0.207-3.833,0.0723-5.6489,0.3423c-2.0728,0.3076-4.0293,0.5972-5.7402,0.0811 c-3.272-0.9888-5.0884-4.8623-5.437-8.2627c-0.2573-2.5029,0.0161-5.042,0.3057-7.7295c0.168-1.5547,0.3408-3.1626,0.4058-4.7798 C383.871,8.3986,383.368,3.5424,380.4341,0h-7.0115c1.1561,0.3815,2.2116,0.9093,3.1052,1.6932 c2.8809,2.5273,3.3306,6.9404,3.2007,10.1973C379.6693,13.3729,379.5106,14.8441,379.3431,16.4012z M16.9203,222.0729 c1.9373-2.8255,2.6592-6.621,1.2795-9.7568c-0.7117-1.6176-1.9182-2.9683-2.7311-4.5375 c-2.8939-5.586-0.5056-13.1785-4.4232-18.1009C8.4934,186.4713,4.1923,185.6697,0,186.2294v43.6104 c2.9733,0.1431,6.0469-0.5339,8.818-1.6802C11.9837,226.8502,14.9831,224.8984,16.9203,222.0729z M500,186.2294 c-1.6321,0.2179-3.2484,0.6356-4.7377,1.2078c-4.5166,1.7353-8.7019,4.5915-11.4193,8.595 c-5.8965,8.6876-1.324,18.9115,4.2582,26.5312c1.7319,2.364,3.7938,4.5757,6.411,5.894c1.7167,0.8647,3.5818,1.2906,5.4877,1.3824 V186.2294z M379.1654,279.9364c-3.6743-3.2231-8.5166-3.4746-13.1992-3.7178c-4.355-0.2266-8.4683-0.4399-10.9507-3.0884 c-1.1704-1.2485-1.9272-3.0835-2.1309-5.1665c-0.3077-3.143,0.6982-6.4178,2.6681-8.8932c0.6058-0.7612,0.5267-1.8616-0.1406-2.5694 c-0.8376-0.8886-2.2743-0.828-3.0289,0.132c-2.5736,3.2743-3.8843,7.5834-3.4796,11.7203c0.2896,2.9561,1.4233,5.624,3.1934,7.5122 c3.584,3.8242,8.7075,4.0903,13.6616,4.3477c2.7637,0.1434,5.4167,0.295,7.6639,1.0367h7.0115 C380.0522,280.7888,379.6339,280.3474,379.1654,279.9364z M323.8094,252.3638l-31.9224-10.7042 C286.2904,260.5959,315.2845,269.2545,323.8094,252.3638z M128.1769,56.5815c2.5305-2.2021,5.2279-4.2227,8.0531-6.0322 c0.9188-0.5885,1.2206-1.7882,0.6587-2.7236l-0.0036-0.006c-0.5735-0.9548-1.8261-1.2692-2.7645-0.6693 c-3.0228,1.9326-5.9078,4.0935-8.6124,6.4508c-0.8398,0.7319-0.8901,2.0226-0.1349,2.8414l0.0049,0.0053 C126.1179,57.2501,127.3539,57.2978,128.1769,56.5815z M470.6949,252.3723c-0.9716-0.0891-1.8932,0.5303-2.1123,1.481 c-0.7371,3.1989-2.7164,6.1229-5.413,7.9959c-0.8014,0.5566-1.034,1.6425-0.5902,2.5115c0.5546,1.0859,1.9443,1.4252,2.9409,0.7227 c3.4366-2.4232,5.9657-6.1584,6.9385-10.2491c0.2821-1.1862-0.5495-2.3505-1.7637-2.4618L470.6949,252.3723z M483.4894,22.1489 l-0.0043,0.0049c-0.6932,0.7913-0.6482,1.9791,0.0955,2.7231c1.7195,1.7204,3.2343,3.6747,4.4715,5.7694 c0.535,0.9058,1.674,1.2457,2.6132,0.7719l0.0058-0.0029c1.03-0.5197,1.4142-1.8057,0.8275-2.799 c-1.4092-2.3856-3.1342-4.6114-5.0924-6.5706C485.5907,21.2299,484.2496,21.2812,483.4894,22.1489z" style="fill: rgb(156, 178, 134);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/ba99ded2-01fe-4df0-9e81-da619c6a19a7_f03b6894ffe369a3';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M500,281.25H380.4341l-4.9402-1.958l-2.0714,1.958H165.474l-1.7865-1.7169l-2.351,1.7169H0v-51.4102 l9.4571-18.4818L0,186.2294V0h161.3511l1.301,2.6041L165.4885,0h208.2953l6.5833,2.9693L380.4341,0H500v186.2294l-7.5502,33.7447 L500,229.8398V281.25z\" style=\"fill: rgb(140, 111, 209);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M240.6601,188.4114c-0.5298,9.0229-5.0879,17.3193-11.895,21.6519 c-3.4692,2.208-7.5044,3.2925-11.4609,3.2925c-4.8521,0-9.5864-1.6299-13.0186-4.8164c-5.0352-4.6753-6.6089-11.5347-7.0425-16.4653 c-0.4678-5.3115,0.2134-9.604,2.0825-13.1226c2.9155-5.4883,8.9976-8.9277,15.124-8.5635 c6.2129,0.3716,11.8936,4.7139,13.8149,10.5601c1.9468,5.9233-0.2222,12.9087-5.1577,16.6099 c-3.0293,2.2729-7.6641,3.1689-10.6611,0.4814c-1.0298-0.9229-1.7925-2.2129-2.3315-3.9443 c-1.0479-3.3633-0.6387-6.5093,1.1235-8.6313c1.2456-1.5005,3.3647-2.3145,5.397-2.0708c0.3962,0.0473,0.7753,0.1326,1.1331,0.2531 c1.6572,0.5581,1.7173,2.9099,0.1471,3.6793c-0.4736,0.232-1.0187,0.2655-1.5182,0.0963c-0.7877-0.267-1.7776,0.2312-2.0818,0.5978 c-0.8672,1.0439-1.0098,2.8706-0.3813,4.8857c0.3184,1.0234,0.7051,1.728,1.1821,2.1558c1.3271,1.1885,3.8853,0.5762,5.5913-0.7031 c3.5469-2.6597,5.1621-7.8877,3.7578-12.1606c-1.3994-4.2573-5.7114-7.5444-10.2534-7.8159 c-4.5352-0.269-9.1934,2.3809-11.3535,6.4473c-1.4946,2.814-2.0283,6.3779-1.6304,10.895 c0.3721,4.2314,1.6772,10.0752,5.7798,13.8843c4.9404,4.5864,13.3711,5.0518,19.6104,1.0811 c5.7427-3.6553,9.5933-10.7485,10.0493-18.5117c0.4619-7.8696-2.6069-15.6982-8.0093-20.4316 c-5.7559-5.0425-14.2769-6.4468-20.7207-3.417c-3.5854,1.6855-6.9331,4.7959-10.2334,9.5098 c-2.8486,4.0698-4.4731,7.5576-5.1128,10.9771c-0.7476,3.9985-0.1772,8.1714,0.5552,12.2654 c0.1934,1.0809-0.5226,2.114-1.6022,2.3146h-0.0001c-1.0927,0.2029-2.1404-0.5208-2.3358-1.615 c-0.772-4.3228-1.4178-9.0529-0.5488-13.7003c0.7476-3.9995,2.5806-7.9824,5.7676-12.5356 c3.7119-5.3013,7.5742-8.8457,11.8081-10.8359c7.8403-3.6865,18.1445-2.0293,25.0586,4.0283 C237.6996,170.3489,241.2011,179.1995,240.6601,188.4114z M414.6562,208.1494c-2.647-0.563-5.6245,0.1353-8.8525,2.0806 c-5.6851,3.4248-10.6357,10.0146-8.8799,17.0166c0.9478,3.7773,3.8242,6.9111,7.5073,8.1777 c2.9288,1.0082,6.1808,0.7703,8.934-0.5739c1.1226-0.548,1.4191-2.0211,0.6505-3.0059l-0.006-0.0077 c-0.5777-0.7402-1.5892-0.9717-2.4366-0.5673c-1.8015,0.8599-3.9581,1.0193-5.8411,0.3724 c-2.3809-0.8193-4.3154-2.9268-4.9282-5.3687c-1.2515-4.9912,2.7847-10.0391,7.0645-12.6172 c2.3296-1.4038,4.3325-1.9414,5.9536-1.5947c1.5518,0.3311,3.0903,1.5317,4.5737,3.5688c4.9282,6.77,5.1504,16.4385,0.5283,22.9893 c-4.7295,6.7051-14.3594,9.3486-21.4688,5.8911c-2.244-1.0914-3.9193-2.6272-4.7852-4.346c-0.415-0.8237-1.324-1.2676-2.2239-1.0651 c-1.2838,0.2888-1.9319,1.7108-1.3358,2.8839c1.267,2.493,3.5696,4.653,6.5959,6.1249c2.6387,1.2827,5.5552,1.8906,8.5024,1.8906 c6.875,0,13.917-3.3086,17.9839-9.0737c5.5796-7.9077,5.3428-19.5361-0.5635-27.6494 C419.5479,210.4175,417.2021,208.6924,414.6562,208.1494z M465.7202,49.5889c-2.2946-4.2178-6.3026-7.2081-10.3544-9.7845 c-12.1981-7.7565-21.6769,6.5534-17.854,18.1995c0.4799,1.462,1.2744,2.9647,2.6815,3.5875 c2.0195,0.8937,4.2782-0.3631,6.4592-0.7098c2.8486-0.4528,5.7084,0.6984,8.2134,2.1281c1.7967,1.0254,3.6507,2.248,5.7182,2.1766 c1.6365-0.0565,3.1594-0.951,4.2792-2.1458C468.1471,59.5369,468.015,53.8068,465.7202,49.5889z M77.7427,45.8168 c0.9594-1.1279,1.6705-2.4688,1.8865-4.048c0.3517-2.5724-0.7717-5.2958-2.6006-6.8405c-1.8289-1.5448-4.2559-1.9594-6.4309-1.3674 c-2.175,0.5918-4.0999,2.1215-5.5691,4.0662c-0.0712,0.0942-0.1289,0.198-0.196,0.2952c-0.84-4.4094-4.0884-8.5598-9.5707-7.3916 c-7.5137,1.6012-9.6187,10.4257-6.8055,15.9252c0.4897,0.9574,1.1309,1.8783,2.0476,2.5476c0.3425,0.25,0.7192,0.4532,1.1146,0.6229 c-1.1083,0.6882-2.0748,1.5428-2.7557,2.4003c-1.3329,1.6782-1.8596,3.7272-1.9299,5.7391 c-0.0906,2.5905,0.5835,5.2764,2.4476,7.3501s5.0536,3.4146,8.1136,2.9617c1.6934-0.2507,3.2188-1.022,4.4427-2.0402 c1.1705,2.7529,3.2717,5.14,5.8104,6.0248c0.6819,0.2377,1.3967,0.4031,2.1188,0.396c2.0035-0.0195,3.7838-1.3672,4.9664-2.9846 c1.7485-2.3918,2.0643-5.5208,1.3082-8.322c0.1027,0.0322,0.2023,0.0693,0.3073,0.0979c1.3386,0.3625,2.7902,0.4438,4.0968-0.0212 C87.7364,58.6682,84.527,46.6865,77.7427,45.8168z M103.868,98.3644c-0.5396-1.0189-1.8315-1.3757-2.8141-0.7726 c-2.0499,1.2582-3.9509,2.7302-5.6818,4.4c-0.8298,0.8005-0.8075,2.1406,0.0439,2.9179l0.0052,0.0048 c0.7722,0.705,1.9606,0.6972,2.7127-0.0292c1.5314-1.4794,3.2145-2.7825,5.0303-3.8952c0.8916-0.5463,1.1965-1.6951,0.7072-2.6192 L103.868,98.3644z M268.0217,232.1584c-0.7898-0.6887-1.9763-0.6483-2.715,0.095c-2.2781,2.2921-4.9463,4.2007-7.8517,5.6163 c-0.942,0.459-1.3635,1.5687-0.967,2.5386l0.0023,0.0057c0.4382,1.0718,1.6948,1.55,2.7354,1.0421 c3.2932-1.6074,6.3182-3.771,8.9033-6.3682c0.8168-0.8207,0.7703-2.1643-0.1024-2.9254L268.0217,232.1584z M298.1023,126.0981 c-2.5198,3.5331-3.2501,6.2725-3.3784,10.6107c-0.0347,1.1703,0.9776,2.1057,2.1454,2.0219l0.0098-0.0007 c1.0308-0.0739,1.8115-0.9229,1.8486-1.9557c0.1251-3.4818,0.5988-5.4591,2.6035-8.3087c0.596-0.8472,0.4872-1.998-0.291-2.6817 C300.1586,125.0095,298.7836,125.1428,298.1023,126.0981z M389.84,171.8768l-0.0046-0.0054 c-0.6871-0.8052-1.8918-0.9451-2.7246-0.2916c-1.7391,1.3647-3.5782,2.6048-5.4965,3.7064 c-0.9179,0.5271-1.2398,1.6964-0.7509,2.6352l0.0032,0.0063c0.5298,1.0173,1.7994,1.369,2.7933,0.7966 c2.0475-1.1791,4.0118-2.5037,5.8715-3.9592C390.4347,174.0582,390.5845,172.7493,389.84,171.8768z M318.9963,20.1913 c-1.0874-0.549-2.4098-0.052-2.819,1.0953l-0.0025,0.0071c-0.3448,0.9666,0.1129,2.0101,1.0287,2.4733 c1.1708,0.5922,2.2567,1.3422,3.2248,2.2275c0.7573,0.6926,1.8952,0.7513,2.6772,0.0867l0.0054-0.0046 c0.9282-0.7887,0.9251-2.2014,0.0269-3.0241C321.8953,21.9144,320.5007,20.9509,318.9963,20.1913z M450.3814,187.208l-0.0063,0.0023 c-0.9967,0.3567-1.5508,1.4324-1.238,2.4437c1.0703,3.4603,1.6947,7.0265,1.8633,10.6435c0.0493,1.0574,0.9359,1.881,1.9944,1.8779 l0.007-0.0001c1.1469-0.0034,2.0465-0.97,1.9919-2.1155c-0.187-3.9207-0.8636-7.7864-2.0203-11.5387 C452.6356,187.4251,451.4611,186.8216,450.3814,187.208z M29.3671,265.4177c-0.5082-0.7708-1.4893-1.1198-2.3456-0.7748 c-1.7578,0.7082-3.7775,0.7957-5.5898,0.2429c-0.883-0.2693-1.8299,0.1633-2.2694,0.9752l-0.0048,0.0089 c-0.594,1.0972-0.0554,2.4915,1.1382,2.8548c1.1633,0.3541,2.3737,0.5298,3.5837,0.5298c1.5669,0,3.1334-0.2952,4.5952-0.8812 c1.1627-0.466,1.5867-1.9029,0.8972-2.9486L29.3671,265.4177z\" style=\"fill: rgb(250, 205, 204);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M109.1099,174.9062c-0.1714-0.3237-0.3418-0.6602-0.5088-1.0068c3.9834-1.4932,7.0625-4.8149,7.6963-8.6738 c0.3643-2.2207-0.0884-5.1885-2.4502-6.8589c-1.269-0.8975-2.8691-1.2017-4.5068-0.8569c-2.0508,0.4321-4.0146,1.8511-5.125,3.7031 c-1.5723,2.623-1.9062,5.8511-1.0161,9.5186c-3.6968-0.1968-7.1377-2.104-9.4854-3.7817 c-4.5828-3.2747-7.6239-7.4764-8.5635-11.7478c-0.2195-0.9982-1.1047-1.7036-2.1233-1.6208 c-1.2166,0.0989-2.0502,1.2528-1.7894,2.4452c1.1486,5.2512,4.7507,10.3196,10.151,14.1783 c4.4419,3.1743,8.9961,4.7417,13.1909,4.5239c0.2964,0.6719,0.6279,1.355,0.9941,2.0479 c2.6888,5.0825,6.1022,9.6968,10.1631,13.7422c0.8098,0.8066,2.121,0.7986,2.8975-0.04l0.0029-0.0031 c0.723-0.7809,0.717-2.0016-0.0378-2.7518C114.8057,183.9525,111.6184,179.6485,109.1099,174.9062z M107.6461,163.2695 c0.5396-0.9004,1.5522-1.6421,2.519-1.8457c0.1719-0.0361,0.335-0.0542,0.4893-0.0542c0.3398,0,0.6357,0.0879,0.8833,0.2627 c0.7979,0.5645,0.9805,1.9224,0.8125,2.9453c-0.4341,2.6431-2.6792,4.6372-5.1768,5.5723 C106.5298,167.7583,106.44,165.2817,107.6461,163.2695z M476.4706,169.7106L476.4706,169.7106 c-0.8353,0.8073-2.1912,0.7427-2.932-0.152c-7.4991-9.0573-8.3129-21.6382-8.4731-33.811 c-0.135-10.2394-0.3011-22.8502-6.8713-31.6461c-0.6249-0.8367-0.5062-2.0096,0.2798-2.6973l0.0002-0.0002 c0.8753-0.7657,2.2263-0.6312,2.9235,0.2996c7.3484,9.811,7.5247,23.1533,7.6677,33.9911 c0.1504,11.4357,0.8808,23.2195,7.5488,31.3047C477.2796,167.8063,477.2225,168.9839,476.4706,169.7106z M296.5167,53.5804 c1.8309,2.3955,3.0684,5.3854,2.7736,8.386s-2.3857,5.9157-5.3267,6.5794c-1.5818,0.357-3.2261,0.0648-4.8444-0.0378 c-4.9839-0.3158-10.0651,1.264-13.9914,4.35c-2.2041,1.7324-4.6173,4.0786-7.3358,3.3935c-0.8686-0.2189-1.629-0.7389-2.33-1.2966 c-3.759-2.9907-6.4205-7.6433-6.1144-12.4371c0.6093-9.5394,14.8698-16.8065,23.2628-16.2568 C287.9993,46.6142,293.2373,49.2897,296.5167,53.5804z M32.7567,103.2288l16.0964,16.9306l-19.149,6.6597L32.7567,103.2288z M241.7594,125.4278c0.573,0.9418,0.274,2.1698-0.6678,2.7429l-0.0063,0.0038c-0.9419,0.5731-2.17,0.2741-2.743-0.6678 l-3.2843-5.3983c-0.573-0.9418-0.274-2.1699,0.6678-2.7429l0.0063-0.0038c0.9419-0.5731,2.17-0.2741,2.743,0.6678L241.7594,125.4278 z M28.8847,29.249c0.8727,0.761,0.9193,2.1046,0.1024,2.9253c-2.585,2.5972-5.61,4.7608-8.9033,6.3682 c-1.0405,0.5079-2.2971,0.0297-2.7354-1.0421l-0.0023-0.0056c-0.3965-0.9699,0.025-2.0797,0.967-2.5386 c2.9055-1.4156,5.5736-3.3242,7.8517-5.6163c0.7387-0.7432,1.9252-0.7836,2.715-0.0949L28.8847,29.249z M374.1076,87.5129 c0.7756,0.8529,0.6518,2.1916-0.2533,2.9056l-0.0068,0.0054c-0.8223,0.6487-2.0013,0.5474-2.7061-0.2274 c-1.7024-1.8713-3.6793-3.5112-5.8331-4.8388c-0.8917-0.5496-1.2089-1.6898-0.723-2.6179l0.004-0.0078 c0.5347-1.0212,1.8273-1.39,2.8087-0.7853C369.8757,83.4733,372.1498,85.3599,374.1076,87.5129z\" style=\"fill: rgb(255, 164, 221);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M165.474,281.25h-4.1375c0.9324-4.1702,3.3891-7.884,7.6086-8.4088 c2.8091-0.3511,5.2202,0.9243,7.3457,2.0474c1.0532,0.5566,2.0483,1.0825,3.0332,1.4014c0.9707,0.3135,1.8042,0.3384,2.3516,0.0737 c1.0532-0.5146,1.4336-2.2754,1.438-3.752c0.0015-0.4976-0.0195-1.0005-0.04-1.5039c-0.0698-1.7393-0.1494-3.7109,0.6104-5.6128 c1.5874-3.9707,5.9404-5.6533,9.5479-5.542c2.8182,0.0806,5.4191,1.0302,7.7874,2.076c1.0201,0.4505,1.4644,1.6554,0.9945,2.6667 l-0.0021,0.0046c-0.4569,0.9835-1.6168,1.4259-2.6088,0.9876c-2.0546-0.9078-4.1566-1.676-6.2847-1.7369 c-2.2104-0.0454-4.8911,0.9565-5.7197,3.0283c-0.4429,1.1094-0.3872,2.4976-0.3276,3.9673c0.0225,0.561,0.0444,1.1216,0.043,1.6763 c-0.0103,3.5239-1.353,6.1973-3.6836,7.3354c-1.5029,0.7334-3.3486,0.7812-5.3379,0.1372 c-1.3149-0.4253-2.5122-1.0586-3.6704-1.6704c-1.8364-0.9702-3.4185-1.8086-4.9834-1.6143 C167.5139,277.0502,166.1764,278.9219,165.474,281.25z M379.722,130.7287c-1.0347-2.0919-3.1329-3.7704-5.4666-3.785 c-2.9004-0.0181-5.548,2.4151-8.3969,1.8705c-5.7271-1.0949-5.9684-8.9188-13.2672-7.4225 c-4.0834,0.8372-9.776,6.1217-11.3121,9.8304c-1.4902,3.5981-1.2693,7.6765-0.5586,11.5057 c0.3975,2.1411,1.1243,4.5023,3.0527,5.5141c2.4164,1.2678,5.2903-0.2264,7.6693-1.5631c4.6869-2.6336,10.0352-4.827,15.32-3.8405 c3.8125,0.7117,8.0688,2.9467,11.2142,0.6779c1.8174-1.3109,2.4617-3.7103,2.6777-5.9407 C380.8796,135.2526,380.7567,132.8206,379.722,130.7287z M70.4468,56.4708c1.0711-1.4368,1.4742-3.3043,1.3226-5.09 c-0.1714-2.0195-1.0326-3.9742-2.4072-5.4639c-3.9284-4.2568-9.0163-0.5044-9.571,4.4141 c-0.2818,2.4991,0.7092,5.1088,2.5789,6.7908c0.9561,0.8601,2.1566,1.4918,3.4387,1.5912 C67.5956,58.8516,69.3757,57.9076,70.4468,56.4708z M141.3762,6.0198l-1.061,8.5166c-0.2686,2.1606-0.7461,2.6411-1.0078,2.7358 c-0.1162,0.04-0.5781,0.1274-1.6899-0.5112c-2.0917-1.2012-3.8275-3.0415-4.9358-5.1914c-0.4659-0.9041-1.4904-1.3658-2.4524-1.0358 h-0.0001c-1.1581,0.3973-1.6841,1.731-1.1256,2.8206c1.4595,2.8475,3.7544,5.2859,6.5212,6.8754 c1.2422,0.7139,2.4111,1.0723,3.4917,1.0723c0.5396,0,1.0571-0.0898,1.5508-0.2686c3.0054-1.085,3.4502-4.6582,3.6177-6.0024 l1.061-8.5171c0.2642-2.123,0.7295-2.603,0.9834-2.6997c0.6421-0.2485,2.1021,0.936,2.7246,1.4404 c2.2939,1.8594,4.7896,3.4873,7.418,4.8398c0.9316,0.4785,3.4058,1.749,5.7139,0.563c2.7612-1.4199,2.7402-4.7925,2.729-6.6045 c-0.0089-1.3611,0.1881-2.7749,0.5737-4.053h-4.1375c-0.3003,1.3428-0.4451,2.7321-0.4363,4.0784 c0.0049,0.7456,0.0171,2.7261-0.5581,3.0215c-0.144,0.0757-0.6338,0.1685-2.0552-0.5625c-2.3843-1.2266-4.6484-2.7036-6.729-4.3901 C150.7412,1.4734,149.4692,0.447,147.9651,0h-2.8176c-0.0818,0.0261-0.1628,0.0461-0.2449,0.0774 C141.9768,1.1941,141.5408,4.7,141.3762,6.0198z M99.7556,247.597c0.1782-0.0615,0.3906-0.1736,0.3798-0.3619 c-0.0079-0.1371-0.216-0.1275-0.2795-0.0606c-0.3088-6.4714-2.1995-14.3812-6.3264-19.3568 c-1.9521-2.3536-4.3681-4.4656-7.3035-5.3221c-4.1313-1.2056-8.7757,0.3608-11.8322,3.3906 c-3.0565,3.0297-4.6409,7.3233-5.0032,11.6117c-0.3622,4.2884,0.4083,8.598,1.5223,12.7549 c0.2728,1.0176,0.7748,2.1433,1.0682,3.1552c1.5612-0.3713,3.0746-0.9434,4.4912-1.6975 c-0.8555-4.2638-1.0394-8.6616-0.5429-12.9819c0.244-2.1232,0.6724-4.2834,1.8047-6.0959c1.1323-1.8126,3.094-3.2285,5.231-3.202 c2.8632,0.0355,5.0701,2.4924,6.5973,4.9146c2.7655,4.3864,4.6053,9.3533,5.3646,14.4828 C96.567,248.5518,98.1838,248.1396,99.7556,247.597z M85.5198,239.9793c-0.3926-0.2811-0.8562-0.5316-1.3345-0.4644 c-0.3601,0.0508-0.6714,0.2759-0.9368,0.5245c-1.0264,0.9623-1.5747,2.3531-1.7437,3.7499s0.011,2.8119,0.2563,4.1973 c0.0957,0.5413,0.2642,1.1621,0.7698,1.3777l7.4951-1.2651C89.1337,245.0714,88.0859,241.8177,85.5198,239.9793z M155.4174,147.7303 l0.0138,0.0002c1.164,0.0219,2.1287-0.9549,2.0311-2.115c-0.2469-2.9368-1.1054-5.8263-2.5021-8.4218 c-0.5517-1.0252-1.8933-1.3168-2.8565-0.6628l-0.0117,0.008c-0.8521,0.5785-1.107,1.7009-0.622,2.6094 c1.1098,2.079,1.7958,4.3878,2.0014,6.7355C153.5612,146.9099,154.3876,147.711,155.4174,147.7303z M227.4495,33.9984 c-1.0012-0.5532-2.2487-0.1473-2.7634,0.8741c-1.4135,2.8047-2.5877,5.7283-3.5073,8.7315 c-0.3348,1.0936,0.285,2.2496,1.3906,2.5428l0.0066,0.0018c1.0262,0.2722,2.1006-0.3019,2.4103-1.3174 c0.8617-2.8254,1.9662-5.5749,3.2983-8.211c0.4788-0.9474,0.1002-2.1051-0.8289-2.6185L227.4495,33.9984z M315.9766,202.7844 l-0.0058,0.0051c-0.8318,0.7234-0.9199,1.9841-0.1965,2.8161l5.2531,7.3351c0.7233,0.8319,1.9841,0.92,2.8161,0.1968l0.0056-0.0048 c0.832-0.7233,0.9202-1.9843,0.1968-2.8163l-5.2528-7.3354C318.0697,202.1489,316.8087,202.0608,315.9766,202.7844z M423.7415,109.1467c1.1011,0.0546,2.038-0.7936,2.0927-1.8947l0.3864-7.7747c0.0547-1.1012-0.7936-2.0382-1.8948-2.0928 l-0.0076-0.0004c-1.1011-0.0546-2.038,0.7936-2.0927,1.8947l-0.3864,7.7747c-0.0547,1.1012,0.7936,2.0382,1.8948,2.0928 L423.7415,109.1467z\" style=\"fill: rgb(140, 111, 209);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M149.1465,85.9676c-0.8958-4.2665-0.6565-9.0585,1.8381-12.7767c2.4581-3.6639,6.5861-5.4095,10.9173-5.4227 c7.287-0.022,7.5925,5.0547,12.3342,8.7208c1.1273,0.8715,2.5505,1.2542,3.7936,1.9507c3.075,1.7231,4.8231,5.5335,4.1235,8.9883 s-3.7924,6.2849-7.2955,6.676c-4.2681,0.4764-8.2229-2.3043-12.4917-2.7742c-2.8058-0.3089-7.4277,1.8339-9.921,0.9142 C150.2029,91.4169,149.5941,88.0998,149.1465,85.9676z M379.3431,16.4012c-0.2993,2.7754-0.6084,5.645-0.3086,8.5664 c0.4487,4.374,2.8813,10.0586,8.2593,11.6836c2.5693,0.7773,5.0684,0.4067,7.4854,0.0464c1.6416-0.2441,3.1929-0.4751,4.6411-0.3213 c2.1167,0.2236,4.1309,1.4868,5.5259,3.4648c1.0701,1.5169,1.6216,3.2358,1.5947,4.8878c-0.0146,0.904,0.6455,1.6798,1.5244,1.8921 l0.009,0.0022c1.2203,0.2948,2.4486-0.5948,2.466-1.8501c0.0346-2.4875-0.7679-5.0296-2.3256-7.2377 c-2.0591-2.9199-5.1118-4.792-8.3745-5.1367c-1.9541-0.207-3.833,0.0723-5.6489,0.3423c-2.0728,0.3076-4.0293,0.5972-5.7402,0.0811 c-3.272-0.9888-5.0884-4.8623-5.437-8.2627c-0.2573-2.5029,0.0161-5.042,0.3057-7.7295c0.168-1.5547,0.3408-3.1626,0.4058-4.7798 C383.871,8.3986,383.368,3.5424,380.4341,0h-7.0115c1.1561,0.3815,2.2116,0.9093,3.1052,1.6932 c2.8809,2.5273,3.3306,6.9404,3.2007,10.1973C379.6693,13.3729,379.5106,14.8441,379.3431,16.4012z M16.9203,222.0729 c1.9373-2.8255,2.6592-6.621,1.2795-9.7568c-0.7117-1.6176-1.9182-2.9683-2.7311-4.5375 c-2.8939-5.586-0.5056-13.1785-4.4232-18.1009C8.4934,186.4713,4.1923,185.6697,0,186.2294v43.6104 c2.9733,0.1431,6.0469-0.5339,8.818-1.6802C11.9837,226.8502,14.9831,224.8984,16.9203,222.0729z M500,186.2294 c-1.6321,0.2179-3.2484,0.6356-4.7377,1.2078c-4.5166,1.7353-8.7019,4.5915-11.4193,8.595 c-5.8965,8.6876-1.324,18.9115,4.2582,26.5312c1.7319,2.364,3.7938,4.5757,6.411,5.894c1.7167,0.8647,3.5818,1.2906,5.4877,1.3824 V186.2294z M379.1654,279.9364c-3.6743-3.2231-8.5166-3.4746-13.1992-3.7178c-4.355-0.2266-8.4683-0.4399-10.9507-3.0884 c-1.1704-1.2485-1.9272-3.0835-2.1309-5.1665c-0.3077-3.143,0.6982-6.4178,2.6681-8.8932c0.6058-0.7612,0.5267-1.8616-0.1406-2.5694 c-0.8376-0.8886-2.2743-0.828-3.0289,0.132c-2.5736,3.2743-3.8843,7.5834-3.4796,11.7203c0.2896,2.9561,1.4233,5.624,3.1934,7.5122 c3.584,3.8242,8.7075,4.0903,13.6616,4.3477c2.7637,0.1434,5.4167,0.295,7.6639,1.0367h7.0115 C380.0522,280.7888,379.6339,280.3474,379.1654,279.9364z M323.8094,252.3638l-31.9224-10.7042 C286.2904,260.5959,315.2845,269.2545,323.8094,252.3638z M128.1769,56.5815c2.5305-2.2021,5.2279-4.2227,8.0531-6.0322 c0.9188-0.5885,1.2206-1.7882,0.6587-2.7236l-0.0036-0.006c-0.5735-0.9548-1.8261-1.2692-2.7645-0.6693 c-3.0228,1.9326-5.9078,4.0935-8.6124,6.4508c-0.8398,0.7319-0.8901,2.0226-0.1349,2.8414l0.0049,0.0053 C126.1179,57.2501,127.3539,57.2978,128.1769,56.5815z M470.6949,252.3723c-0.9716-0.0891-1.8932,0.5303-2.1123,1.481 c-0.7371,3.1989-2.7164,6.1229-5.413,7.9959c-0.8014,0.5566-1.034,1.6425-0.5902,2.5115c0.5546,1.0859,1.9443,1.4252,2.9409,0.7227 c3.4366-2.4232,5.9657-6.1584,6.9385-10.2491c0.2821-1.1862-0.5495-2.3505-1.7637-2.4618L470.6949,252.3723z M483.4894,22.1489 l-0.0043,0.0049c-0.6932,0.7913-0.6482,1.9791,0.0955,2.7231c1.7195,1.7204,3.2343,3.6747,4.4715,5.7694 c0.535,0.9058,1.674,1.2457,2.6132,0.7719l0.0058-0.0029c1.03-0.5197,1.4142-1.8057,0.8275-2.799 c-1.4092-2.3856-3.1342-4.6114-5.0924-6.5706C485.5907,21.2299,484.2496,21.2812,483.4894,22.1489z\" style=\"fill: rgb(156, 178, 134);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

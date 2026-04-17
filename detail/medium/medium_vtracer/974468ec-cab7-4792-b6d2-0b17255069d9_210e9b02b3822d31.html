@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>974468ec-cab7-4792-b6d2-0b17255069d9_210e9b02b3822d31 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>scalloped navy blue cloud silhouette</h1>
+<p style="color:#8b949e;font-size:12px">Model: medium_vtracer | Tier: medium | ID: 974468ec-cab7-4792-b6d2-0b17255069d9_210e9b02b3822d31 | 6 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.200</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.200</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.576</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.980</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/974468ec-cab7-4792-b6d2-0b17255069d9_210e9b02b3822d31/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">top-left scalloped bump</span>: </div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">top-center scalloped bump</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">top-right scalloped bump</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">bottom-center scalloped bump</span>: <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#9b59b6;font-weight:bold">bottom-right scalloped bump</span>: <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#9b59b633;color:#9b59b6;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#f39c12">bottom-center scallo</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:38px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.386</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left sca</span><div style="background:#e74c3c;width:38px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">top-center s</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right sc</span><div style="background:#2ecc71;width:41px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">bottom-cente</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">bottom-right</span><div style="background:#9b59b6;width:45px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">top-center scalloped</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:20px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.200</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left sca</span><div style="background:#e74c3c;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.999</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">top-center s</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right sc</span><div style="background:#2ecc71;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.999</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">bottom-cente</span><div style="background:#f39c12;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.997</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">bottom-right</span><div style="background:#9b59b6;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.998</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">bottom-right scallop</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.258</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left sca</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">top-center s</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right sc</span><div style="background:#2ecc71;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">bottom-cente</span><div style="background:#f39c12;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">bottom-right</span><div style="background:#9b59b6;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">top-right scalloped </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.250</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left sca</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">top-center s</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right sc</span><div style="background:#2ecc71;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">bottom-cente</span><div style="background:#f39c12;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">bottom-right</span><div style="background:#9b59b6;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">bottom-right scallop</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:24px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.249</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left sca</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">top-center s</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right sc</span><div style="background:#2ecc71;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">bottom-cente</span><div style="background:#f39c12;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">bottom-right</span><div style="background:#9b59b6;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#9b59b6">bottom-right scallop</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:25px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.254</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left sca</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">top-center s</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right sc</span><div style="background:#2ecc71;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">bottom-cente</span><div style="background:#f39c12;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#9b59b6">bottom-right</span><div style="background:#9b59b6;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!-- Generator: visioncortex VTracer 0.6.4 --&gt;
+&lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="512" height="512"&gt;
+&lt;path d="M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z " fill="#FEFEFE" transform="translate(0,0)"/&gt;
+&lt;path d="M0 0 C5.41 4.879 10.355 10.973 11.375 18.312 C12.035 18.312 12.695 18.312 13.375 18.312 C13.581 17.653 13.787 16.993 14 16.312 C19.243 4.873 29.407 -4.19 41.039 -8.727 C52.663 -12.311 65.207 -11.754 76.176 -6.293 C83.061 -2.264 88.353 1.929 93.062 8.438 C96.015 12.55 96.015 12.55 99.375 16.312 C99.776 15.611 100.177 14.91 100.59 14.188 C107.461 2.72 116.487 -5.64 129.664 -9.328 C144.167 -11.251 157.165 -10.047 169.309 -1.379 C175.531 3.714 179.927 9.602 182.375 17.312 C182.375 18.303 182.375 19.292 182.375 20.312 C182.848 19.888 183.321 19.464 183.809 19.027 C185.98 17.101 188.172 15.202 190.375 13.312 C191.072 12.714 191.77 12.116 192.488 11.5 C203.412 2.553 214.256 -1.665 228.268 -0.914 C236.499 -0.029 245.081 3.85 250.375 10.312 C256.89 18.577 256.497 29.274 255.375 39.312 C254.839 41.72 254.156 43.968 253.375 46.312 C254.303 45.983 255.231 45.653 256.188 45.312 C264.616 42.951 273.405 43.806 281.375 47.312 C289.116 51.688 296.192 59.311 298.938 67.891 C301.194 80.38 299.005 90.062 292.125 100.438 C287.951 106.14 283.275 111.379 277.375 115.312 C278.221 116.089 279.066 116.865 279.938 117.664 C290.026 127.174 298.93 137.686 300.711 152.016 C300.888 163.528 296.854 172.57 288.938 180.809 C281.93 187.226 274.825 187.736 265.742 187.551 C261.702 187.265 258.224 186.544 254.375 185.312 C254.699 186.305 255.022 187.298 255.355 188.32 C257.671 196.463 257.72 207.498 254.465 215.359 C249.48 224.294 242.597 227.954 233.09 231.059 C221.685 234.06 211.246 232.631 200.969 226.992 C195.37 223.483 190.881 219.11 186.375 214.312 C185.715 213.653 185.055 212.993 184.375 212.312 C183.974 213.207 183.573 214.102 183.16 215.023 C178.142 225.844 171.744 236.278 160.375 241.312 C154.985 243.18 150.198 243.667 144.562 243.625 C143.766 243.619 142.97 243.614 142.15 243.608 C129.986 243.357 118.879 238.933 110 230.438 C105.199 225.292 101.888 219.867 99.375 213.312 C99.081 214.221 99.081 214.221 98.781 215.148 C95.173 225.258 89.49 233 79.93 238.129 C66.461 244.369 52.114 243.565 38.312 238.625 C28.791 234.566 20.32 227.168 16.184 217.539 C15.917 216.804 15.65 216.07 15.375 215.312 C14.648 216.473 14.648 216.473 13.906 217.656 C5.836 230.196 -2.842 239.554 -17.625 243.312 C-20.764 243.721 -23.837 243.791 -27 243.75 C-27.831 243.741 -28.663 243.732 -29.52 243.723 C-41.249 243.393 -49.845 239.053 -58.625 231.312 C-64.017 225.608 -68.11 219.309 -71.625 212.312 C-72.037 212.881 -72.45 213.449 -72.875 214.035 C-80.245 223.889 -88.992 232.324 -101.625 234.312 C-110.832 235.372 -118.99 232.507 -126.438 227.125 C-133.718 221.002 -138.718 212.649 -140.625 203.312 C-141.06 197.316 -140.863 191.314 -140.625 185.312 C-141.774 185.359 -142.922 185.405 -144.105 185.453 C-156.5 185.804 -168.132 185.181 -178.051 176.801 C-185.048 170.185 -187.826 162.608 -188.312 153.062 C-187.952 141.162 -181.988 131.852 -173.914 123.445 C-170.683 120.435 -167.291 117.77 -163.625 115.312 C-164.326 114.79 -165.028 114.268 -165.75 113.73 C-175.238 106.37 -183.859 97.397 -186.625 85.312 C-187.708 75.533 -186.763 67.253 -181.082 59.098 C-175.512 52.253 -169.239 48.26 -160.625 46.312 C-157.306 46.091 -154.012 46.122 -150.688 46.188 C-149.813 46.197 -148.938 46.206 -148.037 46.215 C-145.9 46.238 -143.762 46.274 -141.625 46.312 C-141.955 45.322 -142.285 44.333 -142.625 43.312 C-143.489 30.956 -142.542 20.054 -134.371 10.09 C-127.281 2.873 -117.146 -1.713 -107 -2.125 C-95.326 -1.472 -86.084 4.216 -78.133 12.5 C-75.846 15.249 -74.248 18.131 -72.625 21.312 C-72.478 20.611 -72.331 19.91 -72.18 19.188 C-69.685 8.634 -64.396 1.661 -55.625 -4.688 C-38.097 -15.204 -15.616 -12.312 0 0 Z " fill="#011956" transform="translate(200.625,139.6875)"/&gt;
+&lt;path d="M0 0 C0.66 1.32 1.32 2.64 2 4 C-0.97 6.475 -0.97 6.475 -4 9 C-4.66 8.67 -5.32 8.34 -6 8 C-4.02 5.36 -2.04 2.72 0 0 Z " fill="#E2D0E6" transform="translate(129,351)"/&gt;
+&lt;path d="M0 0 C2 3 2 3 2 6 C-0.5 7.688 -0.5 7.688 -3 9 C-2.01 6.03 -1.02 3.06 0 0 Z " fill="#D8C3DF" transform="translate(300,352)"/&gt;
+&lt;path d="M0 0 C1.65 1.65 3.3 3.3 5 5 C2 5 2 5 -1 4 C-1 4.99 -1 5.98 -1 7 C-1.66 7 -2.32 7 -3 7 C-1.125 1.125 -1.125 1.125 0 0 Z " fill="#E2CBE5" transform="translate(385,351)"/&gt;
+&lt;path d="M0 0 C0.66 0.33 1.32 0.66 2 1 C2.625 3.562 2.625 3.562 3 6 C1.35 6 -0.3 6 -2 6 C-1.34 4.02 -0.68 2.04 0 0 Z " fill="#E7D1E9" transform="translate(215,354)"/&gt;
+&lt;/svg&gt;
+</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/974468ec-cab7-4792-b6d2-0b17255069d9_210e9b02b3822d31';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(0,0)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.41 4.879 10.355 10.973 11.375 18.312 C12.035 18.312 12.695 18.312 13.375 18.312 C13.581 17.653 13.787 16.993 14 16.312 C19.243 4.873 29.407 -4.19 41.039 -8.727 C52.663 -12.311 65.207 -11.754 76.176 -6.293 C83.061 -2.264 88.353 1.929 93.062 8.438 C96.015 12.55 96.015 12.55 99.375 16.312 C99.776 15.611 100.177 14.91 100.59 14.188 C107.461 2.72 116.487 -5.64 129.664 -9.328 C144.167 -11.251 157.165 -10.047 169.309 -1.379 C175.531 3.714 179.927 9.602 182.375 17.312 C182.375 18.303 182.375 19.292 182.375 20.312 C182.848 19.888 183.321 19.464 183.809 19.027 C185.98 17.101 188.172 15.202 190.375 13.312 C191.072 12.714 191.77 12.116 192.488 11.5 C203.412 2.553 214.256 -1.665 228.268 -0.914 C236.499 -0.029 245.081 3.85 250.375 10.312 C256.89 18.577 256.497 29.274 255.375 39.312 C254.839 41.72 254.156 43.968 253.375 46.312 C254.303 45.983 255.231 45.653 256.188 45.312 C264.616 42.951 273.405 43.806 281.375 47.312 C289.116 51.688 296.192 59.311 298.938 67.891 C301.194 80.38 299.005 90.062 292.125 100.438 C287.951 106.14 283.275 111.379 277.375 115.312 C278.221 116.089 279.066 116.865 279.938 117.664 C290.026 127.174 298.93 137.686 300.711 152.016 C300.888 163.528 296.854 172.57 288.938 180.809 C281.93 187.226 274.825 187.736 265.742 187.551 C261.702 187.265 258.224 186.544 254.375 185.312 C254.699 186.305 255.022 187.298 255.355 188.32 C257.671 196.463 257.72 207.498 254.465 215.359 C249.48 224.294 242.597 227.954 233.09 231.059 C221.685 234.06 211.246 232.631 200.969 226.992 C195.37 223.483 190.881 219.11 186.375 214.312 C185.715 213.653 185.055 212.993 184.375 212.312 C183.974 213.207 183.573 214.102 183.16 215.023 C178.142 225.844 171.744 236.278 160.375 241.312 C154.985 243.18 150.198 243.667 144.562 243.625 C143.766 243.619 142.97 243.614 142.15 243.608 C129.986 243.357 118.879 238.933 110 230.438 C105.199 225.292 101.888 219.867 99.375 213.312 C99.081 214.221 99.081 214.221 98.781 215.148 C95.173 225.258 89.49 233 79.93 238.129 C66.461 244.369 52.114 243.565 38.312 238.625 C28.791 234.566 20.32 227.168 16.184 217.539 C15.917 216.804 15.65 216.07 15.375 215.312 C14.648 216.473 14.648 216.473 13.906 217.656 C5.836 230.196 -2.842 239.554 -17.625 243.312 C-20.764 243.721 -23.837 243.791 -27 243.75 C-27.831 243.741 -28.663 243.732 -29.52 243.723 C-41.249 243.393 -49.845 239.053 -58.625 231.312 C-64.017 225.608 -68.11 219.309 -71.625 212.312 C-72.037 212.881 -72.45 213.449 -72.875 214.035 C-80.245 223.889 -88.992 232.324 -101.625 234.312 C-110.832 235.372 -118.99 232.507 -126.438 227.125 C-133.718 221.002 -138.718 212.649 -140.625 203.312 C-141.06 197.316 -140.863 191.314 -140.625 185.312 C-141.774 185.359 -142.922 185.405 -144.105 185.453 C-156.5 185.804 -168.132 185.181 -178.051 176.801 C-185.048 170.185 -187.826 162.608 -188.312 153.062 C-187.952 141.162 -181.988 131.852 -173.914 123.445 C-170.683 120.435 -167.291 117.77 -163.625 115.312 C-164.326 114.79 -165.028 114.268 -165.75 113.73 C-175.238 106.37 -183.859 97.397 -186.625 85.312 C-187.708 75.533 -186.763 67.253 -181.082 59.098 C-175.512 52.253 -169.239 48.26 -160.625 46.312 C-157.306 46.091 -154.012 46.122 -150.688 46.188 C-149.813 46.197 -148.938 46.206 -148.037 46.215 C-145.9 46.238 -143.762 46.274 -141.625 46.312 C-141.955 45.322 -142.285 44.333 -142.625 43.312 C-143.489 30.956 -142.542 20.054 -134.371 10.09 C-127.281 2.873 -117.146 -1.713 -107 -2.125 C-95.326 -1.472 -86.084 4.216 -78.133 12.5 C-75.846 15.249 -74.248 18.131 -72.625 21.312 C-72.478 20.611 -72.331 19.91 -72.18 19.188 C-69.685 8.634 -64.396 1.661 -55.625 -4.688 C-38.097 -15.204 -15.616 -12.312 0 0 Z \" fill=\"#011956\" transform=\"translate(200.625,139.6875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.66 1.32 1.32 2.64 2 4 C-0.97 6.475 -0.97 6.475 -4 9 C-4.66 8.67 -5.32 8.34 -6 8 C-4.02 5.36 -2.04 2.72 0 0 Z \" fill=\"#E2D0E6\" transform=\"translate(129,351)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C2 3 2 3 2 6 C-0.5 7.688 -0.5 7.688 -3 9 C-2.01 6.03 -1.02 3.06 0 0 Z \" fill=\"#D8C3DF\" transform=\"translate(300,352)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.65 1.65 3.3 3.3 5 5 C2 5 2 5 -1 4 C-1 4.99 -1 5.98 -1 7 C-1.66 7 -2.32 7 -3 7 C-1.125 1.125 -1.125 1.125 0 0 Z \" fill=\"#E2CBE5\" transform=\"translate(385,351)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C0.66 0.33 1.32 0.66 2 1 C2.625 3.562 2.625 3.562 3 6 C1.35 6 -0.3 6 -2 6 C-1.34 4.02 -0.68 2.04 0 0 Z \" fill=\"#E7D1E9\" transform=\"translate(215,354)\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

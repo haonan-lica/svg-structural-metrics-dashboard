@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>ff8ae21c-7126-48f2-ae71-3302ea01db62_f12d993e31587c7c — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>pale yellow flower with purple center and stem</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: medium | ID: ff8ae21c-7126-48f2-ae71-3302ea01db62_f12d993e31587c7c | 7 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.499</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.499</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.251</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.750</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.842</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.979</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt/ff8ae21c-7126-48f2-ae71-3302ea01db62_f12d993e31587c7c/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">top-left pale yellow petal</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">bottom-left pale yellow petal</span>: </div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">central dark brown stamen</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">curved dark brown stem with two small leaves</span>: <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left pale yellow</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:49px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.493</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left pal</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">central dark</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved dark </span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left pale yellow</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left pal</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">central dark</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved dark </span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">central dark brown s</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.502</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left pal</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">central dark</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.796</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved dark </span><div style="background:#f39c12;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.791</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left pale yellow</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left pal</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">central dark</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved dark </span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left pale yellow</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left pal</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">central dark</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved dark </span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">curved dark brown st</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.501</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left pal</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">central dark</span><div style="background:#2ecc71;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.193</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved dark </span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.194</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">top-left pale yellow</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left pal</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">bottom-left </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">central dark</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">curved dark </span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="88.165" height="105.876" style="fill:#000" viewBox="0 0 364.1 436.9"&gt;&lt;path d="M160.1 195.9c-.2-.4-.3-.7-.5-1-.9-1.6-2-3-4.2-2.8s-2.3 2.1-2.8 3.6c-1.9.1-2.9 1.6-3.8 3-5 7.5-8 15.8-10.7 24.2-1.9 6-4 11.9-5.9 17.9-2.2 6.7-5.9 12.5-9.9 18.2-2.8 4-6 7.7-9.3 11.3-6.9 7.2-14 14.3-21.3 21.6-1.5-1.5-2.7-1.8-4.6-1.3-5.8 1.5-11.3-.6-13.5-6.5-.9-2.3-2-4.5-2.8-6.8-1.3-3.7-3.9-6-7.5-7.3-5.3-1.9-10.7-3.6-16.1-5.2-7.3-2.2-14.3-4.8-20.9-8.7-4.3-2.6-8.4-5.3-11.8-9.2C9 240.4 5.3 233.1 2.8 225c-3.1-9.9-3.8-19.9-1.3-30 3.2-12.7 10-23.1 21.2-30.1 6.5-4.1 13.8-6.3 21.3-7.6 8.8-1.6 17.6-2 26.5-1.5 2.8.1 5.6.5 8.7.2-1.6-1.1-3.2-2.2-4.9-3.2-20.9-12.1-35.4-29.6-44.3-52-3.8-9.6-6.6-19.5-8.1-29.7-1.3-8.8-2.5-17.8-1.1-26.9.4-2.4.6-4.7-2.4-5.6.4-2.2 2-2.6 3.5-2.7 4.7-.3 9.5-1 14.2-.5 8.2.7 16.3 1.8 24.4 3.4 9.5 2 18.6 5.5 27.3 10.2 10.3 5.6 19.2 13 27.1 21.3 11.5 12.1 21.3 25.6 28.4 41.1 1.9-5.1 3.7-9.9 5.5-14.7 5.6-14.9 13.4-28.6 22.7-41.4 11.7-16 25.5-29.8 41.2-41.9 6.4-4.9 12.9-9.3 20.5-12.1 1.3-.5 2.6-.7 4.7-1.2-1.1 2-1.2 3.3-.2 4.9 4.6 7.4 7.2 15.5 8.9 24s2.2 17.1 2 25.7c-.4 17.3-4.3 33.8-12.2 49.3-4.9 9.5-11.3 18.1-17.9 26.5-.5.7-1.4 1-2.1 1.6-.9.8-1.8 1.8-2.7 2.6l-.9.9c.4-.2.8-.3 1.2-.5 3.5-1.9 7.1-3.6 10.5-5.6 15.1-9.1 30.7-17.4 47.3-23.3 10.6-3.8 21.5-6.8 32.5-9.6 9.8-2.5 19.8-4.2 29.8-6 2.9-.5 5.9-.5 8.8-.2 7.1.8 11.8 4.8 15.1 11.1 3.6 7 5.5 14.2 6 22.1.7 11.3-1.6 21.9-5.8 32.3-4.3 10.7-11.4 19.1-21.9 24.3-4.1 2-7.9 4.6-12.1 6.3-10.8 4.4-15.7 13.1-16.7 24.3-.5 5.8-.8 11.5-1.6 17.2-.8 6.2-3 11.8-6.6 17.1-9.1 13.4-22.4 20.2-37.6 22.5-16.2 2.4-30.2-3-40-16.8-3.1-4.4-5.5-9.2-8.2-13.9-4.6-7.9-10.2-15.1-16.6-21.6-2.8-2.8-6.7-4.7-10.4-6.5-5.6-2.8-11.5-5.1-17.2-7.8-3.2-1.6-6.2-3.5-9.2-5.1m15.5-37.9c-6.6.8-10.9 6-16.4 8.9 1.6-7.5 6.3-14 6.9-22.1-3.7 1-5 3.7-6.4 6.2-1.4 2.4-2.8 4.9-4 7.5-1.2 2.5-2 5.2-3 7.8-1.4-5.7-2.2-11.3-3-16.9-.2-1.3.1-2.9-2.1-3.7-1.8 7.7-1.5 15.3-1.4 23.4-1.9-1.6-3.4-3-5-4.2-1.8-1.3-3.6-2.6-5.5-3.5-1.7-.8-3.3-2.3-5.7-1.5.5 2.8 2.8 4.1 4.3 5.9 1.7 1.9 3.9 3.3 5.6 5.3 1.5 1.8 4.3 2.2 5.2 5.1-5.3-.2-10.4-.9-15.3.6-.1 2 1 2.4 2.1 2.6 3.8.8 7.5 1.8 11.3 2.2 3.4.4 7 .8 10.2-.1 9.5-2.7 18.8-6.1 28.2-9.3 1-.3 1.9-1 2.8-1.6 0-.3-.1-.6-.1-.9-1.4-.5-2.8-1.4-4.1-1.4-2.7 0-5.4.3-8 .7-2.5.5-4.9 1.4-8 2.3 4-5 8.8-8.2 11.4-13.3" style="fill:#f7d59c"/&gt;&lt;path d="M160 269c2.2-14.7 3.8-29.5 4.5-44.4.4-9.9-1.5-19.4-4.4-28.7-.2-.4-.3-.7-.5-1-.9-1.6-2-3-4.2-2.8s-2.3 2.1-2.8 3.6c.1 3.2.3 6.4.3 9.6-.2 9.6-.5 19.3-.8 28.9-.1 2.4-.2 4.9-.5 7.3-1.9 13.3-3.6 26.7-5.8 40-2 12.1-4.2 24.3-7 36.3-2.3 10.1-5.3 20.1-8.3 30-2.1 6.9-4.4 13.7-7 20.3-3.2 8-6.7 15.8-10.3 23.6-3.2 6.9-6.6 13.6-10.1 20.3-3 5.8-6.3 11.5-9.3 17.3-1.3 2.4-2.4 4.9-1.1 7.7h1.5c3.2-4 6.7-7.7 9.6-11.9 4.4-6.5 8.4-13.2 12.3-20 3.4-6 6.5-12.2 9.6-18.4 2.3-4.5 4.8-9 6.7-13.8 4.5-11.2 8.6-22.5 12.8-33.8 3.4-8.9 5.9-18 7.5-27.4 1.4-8 2.7-15.9 4.1-23.9 1.1-6.2 2.3-12.5 3.2-18.8m-34.8 72.1c2.4-.3 4.1-1.7 5.2-4.1 1.7-3.8.1-7.1-1.5-10.2-4.4-8.5-11.1-14.9-19-20.3-7.2-4.9-15.3-8.2-23.9-9.2-10-1.2-20-.2-29.3 4.5-5.8 2.9-11.6 5.6-16.1 10.3-1.8 1.8-2 2.4-.4 4.2 1.9 2.2 4 4.3 6.3 6.2 5.7 4.6 12.5 7.2 19.1 9.8 8.4 3.2 17 5.7 25.9 7.3 7.2 1.2 14.4 2.6 21.8 2.8 4-.5 7.9-.8 11.9-1.3m118.4-56.6c-2.7-.3-5.4-.6-8.1-.5-18 .9-35.4 4.5-52.1 11.2-11.5 4.7-22.4 10.3-30.4 20.5 1 2.6 2.5 4.8 5 6.4 4.5 2.9 9.3 4.9 14.5 6 11.4 2.4 22.7 1.7 33.9-1.4 3.3-.9 6.6-2 9.8-3.3 5.9-2.4 11.7-5.1 16.5-9.6 5.8-5.4 11-11.2 13.4-18.9.7-2.4 1.6-4.8 2.5-7.7-1-1.8-2.9-2.5-5-2.7M129.8 176.6c-.1 2 1 2.4 2.1 2.6 3.8.8 7.5 1.8 11.3 2.2 3.4.4 7 .8 10.2-.1 9.5-2.7 18.8-6.1 28.2-9.3 1-.3 1.9-1 2.8-1.6 0-.3-.1-.6-.1-.9-1.4-.5-2.8-1.4-4.1-1.4-2.7 0-5.4.3-8 .7-2.5.5-4.9 1.4-8 2.3 4.1-4.9 8.8-8.1 11.4-13.3-6.6.8-10.9 6-16.4 8.9 1.6-7.5 6.3-14 6.9-22.1-3.7 1-5 3.7-6.4 6.2-1.4 2.4-2.8 4.9-4 7.5-1.2 2.5-2 5.2-3 7.8-1.4-5.7-2.2-11.3-3-16.9-.2-1.3.1-2.9-2.1-3.7-1.8 7.7-1.5 15.3-1.4 23.4-1.9-1.6-3.4-3-5-4.2-1.8-1.3-3.6-2.6-5.5-3.5-1.7-.8-3.3-2.3-5.7-1.5.5 2.8 2.8 4.1 4.3 5.9 1.7 1.9 3.9 3.3 5.6 5.3 1.5 1.8 4.3 2.2 5.2 5.1-5.3-.1-10.4-.8-15.3.6m28.9-9.2c.1 0 .2.1.2.1v.3c-.2-.1-.3-.1-.5-.2.1 0 .2-.1.3-.2" style="fill:#5e454b"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt/ff8ae21c-7126-48f2-ae71-3302ea01db62_f12d993e31587c7c';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M160.1 195.9c-.2-.4-.3-.7-.5-1-.9-1.6-2-3-4.2-2.8s-2.3 2.1-2.8 3.6c-1.9.1-2.9 1.6-3.8 3-5 7.5-8 15.8-10.7 24.2-1.9 6-4 11.9-5.9 17.9-2.2 6.7-5.9 12.5-9.9 18.2-2.8 4-6 7.7-9.3 11.3-6.9 7.2-14 14.3-21.3 21.6-1.5-1.5-2.7-1.8-4.6-1.3-5.8 1.5-11.3-.6-13.5-6.5-.9-2.3-2-4.5-2.8-6.8-1.3-3.7-3.9-6-7.5-7.3-5.3-1.9-10.7-3.6-16.1-5.2-7.3-2.2-14.3-4.8-20.9-8.7-4.3-2.6-8.4-5.3-11.8-9.2C9 240.4 5.3 233.1 2.8 225c-3.1-9.9-3.8-19.9-1.3-30 3.2-12.7 10-23.1 21.2-30.1 6.5-4.1 13.8-6.3 21.3-7.6 8.8-1.6 17.6-2 26.5-1.5 2.8.1 5.6.5 8.7.2-1.6-1.1-3.2-2.2-4.9-3.2-20.9-12.1-35.4-29.6-44.3-52-3.8-9.6-6.6-19.5-8.1-29.7-1.3-8.8-2.5-17.8-1.1-26.9.4-2.4.6-4.7-2.4-5.6.4-2.2 2-2.6 3.5-2.7 4.7-.3 9.5-1 14.2-.5 8.2.7 16.3 1.8 24.4 3.4 9.5 2 18.6 5.5 27.3 10.2 10.3 5.6 19.2 13 27.1 21.3 11.5 12.1 21.3 25.6 28.4 41.1 1.9-5.1 3.7-9.9 5.5-14.7 5.6-14.9 13.4-28.6 22.7-41.4 11.7-16 25.5-29.8 41.2-41.9 6.4-4.9 12.9-9.3 20.5-12.1 1.3-.5 2.6-.7 4.7-1.2-1.1 2-1.2 3.3-.2 4.9 4.6 7.4 7.2 15.5 8.9 24s2.2 17.1 2 25.7c-.4 17.3-4.3 33.8-12.2 49.3-4.9 9.5-11.3 18.1-17.9 26.5-.5.7-1.4 1-2.1 1.6-.9.8-1.8 1.8-2.7 2.6l-.9.9c.4-.2.8-.3 1.2-.5 3.5-1.9 7.1-3.6 10.5-5.6 15.1-9.1 30.7-17.4 47.3-23.3 10.6-3.8 21.5-6.8 32.5-9.6 9.8-2.5 19.8-4.2 29.8-6 2.9-.5 5.9-.5 8.8-.2 7.1.8 11.8 4.8 15.1 11.1 3.6 7 5.5 14.2 6 22.1.7 11.3-1.6 21.9-5.8 32.3-4.3 10.7-11.4 19.1-21.9 24.3-4.1 2-7.9 4.6-12.1 6.3-10.8 4.4-15.7 13.1-16.7 24.3-.5 5.8-.8 11.5-1.6 17.2-.8 6.2-3 11.8-6.6 17.1-9.1 13.4-22.4 20.2-37.6 22.5-16.2 2.4-30.2-3-40-16.8-3.1-4.4-5.5-9.2-8.2-13.9-4.6-7.9-10.2-15.1-16.6-21.6-2.8-2.8-6.7-4.7-10.4-6.5-5.6-2.8-11.5-5.1-17.2-7.8-3.2-1.6-6.2-3.5-9.2-5.1m15.5-37.9c-6.6.8-10.9 6-16.4 8.9 1.6-7.5 6.3-14 6.9-22.1-3.7 1-5 3.7-6.4 6.2-1.4 2.4-2.8 4.9-4 7.5-1.2 2.5-2 5.2-3 7.8-1.4-5.7-2.2-11.3-3-16.9-.2-1.3.1-2.9-2.1-3.7-1.8 7.7-1.5 15.3-1.4 23.4-1.9-1.6-3.4-3-5-4.2-1.8-1.3-3.6-2.6-5.5-3.5-1.7-.8-3.3-2.3-5.7-1.5.5 2.8 2.8 4.1 4.3 5.9 1.7 1.9 3.9 3.3 5.6 5.3 1.5 1.8 4.3 2.2 5.2 5.1-5.3-.2-10.4-.9-15.3.6-.1 2 1 2.4 2.1 2.6 3.8.8 7.5 1.8 11.3 2.2 3.4.4 7 .8 10.2-.1 9.5-2.7 18.8-6.1 28.2-9.3 1-.3 1.9-1 2.8-1.6 0-.3-.1-.6-.1-.9-1.4-.5-2.8-1.4-4.1-1.4-2.7 0-5.4.3-8 .7-2.5.5-4.9 1.4-8 2.3 4-5 8.8-8.2 11.4-13.3\" style=\"fill:#f7d59c\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M160 269c2.2-14.7 3.8-29.5 4.5-44.4.4-9.9-1.5-19.4-4.4-28.7-.2-.4-.3-.7-.5-1-.9-1.6-2-3-4.2-2.8s-2.3 2.1-2.8 3.6c.1 3.2.3 6.4.3 9.6-.2 9.6-.5 19.3-.8 28.9-.1 2.4-.2 4.9-.5 7.3-1.9 13.3-3.6 26.7-5.8 40-2 12.1-4.2 24.3-7 36.3-2.3 10.1-5.3 20.1-8.3 30-2.1 6.9-4.4 13.7-7 20.3-3.2 8-6.7 15.8-10.3 23.6-3.2 6.9-6.6 13.6-10.1 20.3-3 5.8-6.3 11.5-9.3 17.3-1.3 2.4-2.4 4.9-1.1 7.7h1.5c3.2-4 6.7-7.7 9.6-11.9 4.4-6.5 8.4-13.2 12.3-20 3.4-6 6.5-12.2 9.6-18.4 2.3-4.5 4.8-9 6.7-13.8 4.5-11.2 8.6-22.5 12.8-33.8 3.4-8.9 5.9-18 7.5-27.4 1.4-8 2.7-15.9 4.1-23.9 1.1-6.2 2.3-12.5 3.2-18.8m-34.8 72.1c2.4-.3 4.1-1.7 5.2-4.1 1.7-3.8.1-7.1-1.5-10.2-4.4-8.5-11.1-14.9-19-20.3-7.2-4.9-15.3-8.2-23.9-9.2-10-1.2-20-.2-29.3 4.5-5.8 2.9-11.6 5.6-16.1 10.3-1.8 1.8-2 2.4-.4 4.2 1.9 2.2 4 4.3 6.3 6.2 5.7 4.6 12.5 7.2 19.1 9.8 8.4 3.2 17 5.7 25.9 7.3 7.2 1.2 14.4 2.6 21.8 2.8 4-.5 7.9-.8 11.9-1.3m118.4-56.6c-2.7-.3-5.4-.6-8.1-.5-18 .9-35.4 4.5-52.1 11.2-11.5 4.7-22.4 10.3-30.4 20.5 1 2.6 2.5 4.8 5 6.4 4.5 2.9 9.3 4.9 14.5 6 11.4 2.4 22.7 1.7 33.9-1.4 3.3-.9 6.6-2 9.8-3.3 5.9-2.4 11.7-5.1 16.5-9.6 5.8-5.4 11-11.2 13.4-18.9.7-2.4 1.6-4.8 2.5-7.7-1-1.8-2.9-2.5-5-2.7M129.8 176.6c-.1 2 1 2.4 2.1 2.6 3.8.8 7.5 1.8 11.3 2.2 3.4.4 7 .8 10.2-.1 9.5-2.7 18.8-6.1 28.2-9.3 1-.3 1.9-1 2.8-1.6 0-.3-.1-.6-.1-.9-1.4-.5-2.8-1.4-4.1-1.4-2.7 0-5.4.3-8 .7-2.5.5-4.9 1.4-8 2.3 4.1-4.9 8.8-8.1 11.4-13.3-6.6.8-10.9 6-16.4 8.9 1.6-7.5 6.3-14 6.9-22.1-3.7 1-5 3.7-6.4 6.2-1.4 2.4-2.8 4.9-4 7.5-1.2 2.5-2 5.2-3 7.8-1.4-5.7-2.2-11.3-3-16.9-.2-1.3.1-2.9-2.1-3.7-1.8 7.7-1.5 15.3-1.4 23.4-1.9-1.6-3.4-3-5-4.2-1.8-1.3-3.6-2.6-5.5-3.5-1.7-.8-3.3-2.3-5.7-1.5.5 2.8 2.8 4.1 4.3 5.9 1.7 1.9 3.9 3.3 5.6 5.3 1.5 1.8 4.3 2.2 5.2 5.1-5.3-.1-10.4-.8-15.3.6m28.9-9.2c.1 0 .2.1.2.1v.3c-.2-.1-.3-.1-.5-.2.1 0 .2-.1.3-.2\" style=\"fill:#5e454b\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

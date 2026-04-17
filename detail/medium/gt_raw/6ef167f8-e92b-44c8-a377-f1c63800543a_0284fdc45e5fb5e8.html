@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>6ef167f8-e92b-44c8-a377-f1c63800543a_0284fdc45e5fb5e8 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>olive green handwritten "eek" word</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: medium | ID: 6ef167f8-e92b-44c8-a377-f1c63800543a_0284fdc45e5fb5e8 | 3 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.333</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.333</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.498</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/6ef167f8-e92b-44c8-a377-f1c63800543a_0284fdc45e5fb5e8/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">olive green handwritten</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">eek</span>: </div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">word</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">word</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:33px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.333</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">olive green </span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">eek</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">word</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">word</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:35px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.350</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">olive green </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">eek</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">word</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">olive green handwrit</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.504</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">olive green </span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">eek</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">word</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="40.9 199.8 494.4 177.4" zoomAndPan="magnify" style="fill: rgb(74, 82, 56);" original_string_length="5745" width="169.53907603000084px" height="60.72581450529121px"&gt;&lt;g id="__id6_skgaj92j3o"&gt;&lt;path d="M367.9,329.3c-3.9,1.5-7.4,3.5-10.8,5.5c-5.2,3-10.8,5.2-16.4,7.4c-3.9,1.5-7.9,3.1-11.8,4.6c-1.4,0.6-2.9,1.3-4.4,1.7 c-6.2,1.7-12.4,3.6-18.6,5.1c-4.7,1.1-9.6,1.7-14.4,2.5c-2,0.3-4,0.5-5.9,0.7c-0.9,0.1-1.8,0.3-2.7,0.1c-4-0.6-8-0.4-12-0.6 c-7.6-0.5-14.1-3.7-20.1-8.1c-0.7-0.5-1.5-1.1-1.9-1.9c-2.6-4.4-6.2-8.2-8.3-12.8c-1.1-2.4-2.4-4.8-2.7-7.5 c-0.4-3.2-2.4-5.7-3.4-8.6c-0.1-0.2-0.8-0.4-1.1-0.3c-1.5,0.5-3,0.9-4.3,1.8c-2.4,1.6-5.3,2.1-7.9,3.5c-2.3,1.3-4.9,2.1-7.4,3.1 c-2.7,1.1-5.3,2.2-8,3.3c-1.7,0.6-3.3,1.2-5,1.8c-5.5,1.8-11,3.6-16.5,5.4c-2.1,0.7-4.3,1.1-6.5,1.3c-3.7,0.4-7.5,1-11.2,1.7 c-3.8,0.7-7.5,0.8-11.3-0.1c-1.3-0.3-2.6-0.6-3.9-0.7c-7-0.7-12.4-4.4-17.4-9c-2.3-2.1-4.3-4.5-6.1-7.1c-1.7-2.4-2.4-2.7-4.9-1.7 c-5.4,2.2-11.1,3.1-16.7,4.5c-4.5,1-9.2,1.3-13.9,0.2c-3.9-0.9-7.9-1.5-11.8-2.2c-0.7-0.1-1.3-0.1-2-0.3c-7.5-2.2-14.9-4.8-21.3-9.4 c-3.2-2.3-6.1-5.2-9-8c-1.1-1.1-2-2.4-2.6-3.8c-1.1-2.2-1.9-4.5-2.9-6.7c-1.2-2.9-1.9-5.9-1.2-9.1c0.2-0.9,0.3-1.8,0.2-2.6 c-0.7-3.7,0.7-7,1.3-10.5c0.4-2.8,2.5-4.7,3.9-6.9c0.4-0.7,1.4-1.1,2.2-1.4c1.3-0.4,2.6-0.5,3.9-0.6c0.6,0,1.4,0.1,1.9,0.4 c2.8,2.1,5.9,3.9,7.3,7.5c0.9,2.5,2.4,4.7,3.7,7.1c1.7,3.2,4,5.9,6.4,8.5c3,3.2,6.9,4.8,11,6c3.6,1,7.4,1.6,11.2,1.5 c2.9-0.1,5.8,0,8.7,0c0.4,0,0.9,0,1.3,0c0.4,0,0.9,0,1.3-0.2c3.7-1.8,7.9-1.1,11.7-2.5c2.1-0.8,4-1.8,6-2.6c0.1-0.6,0.3-1,0.3-1.4 c-0.1-7.1,2.2-13.6,5-19.9c1.4-3,3-6,4.6-8.9c2.6-4.7,5.1-9.4,8-13.9c4.4-7,9-13.8,13.6-20.6c0.7-1.1,1.6-2.1,2.6-3.1 c5.1-5,10-10.1,15.8-14.3c2.2-1.6,4.6-2.6,7.1-3.5c2.3-0.9,4.7-1.3,6.5-3.2c0.7-0.7,1.7-0.5,2.5-0.2c1.9,0.7,3.8,1.3,5.3,2.7 c2.9,2.6,6,3.6,9.8,2c0.3-0.1,1,0.1,1.1,0.4c1.3,2.1,2.4,4.3,2.4,6.8c0,4,0.2,8-0.6,12c-0.2,1.3-0.3,2.6-0.4,4 c-0.2,3.3-0.9,6.6-1.8,9.8c-0.5,1.7-0.8,3.5-1.1,5.2c-0.3,1.5-0.7,3-1.1,4.5c-0.6,2.2-1.7,4.1-2.5,6.1c-0.9,2-0.7,4.4-1.5,6.4 c-1.5,3.4-3.4,6.7-5.3,10c-1,1.7-2.3,3.3-3.7,4.7c-2.8,2.8-5.8,5.5-9,7.9c-0.9,0.7-1.8,1.4-2.5,2.2c-2.2,2.9-5.2,4.9-8.2,6.7 c-3.3,2-6.1,4.4-8.7,7c-0.9,2.9,0.2,5.4,1.4,7.8c0.8,1.7,2.4,2.6,4.3,2.9c2,0.3,4,0.5,6,0.4c3.1-0.2,6.2-0.2,9.2-1.3 c2.1-0.8,4.4-0.8,6.5,0.1c1.1,0.5,2.2,0.5,3.3,0.3c4.6-0.7,9.2-1.7,13.6-3.4c4.4-1.7,8.8-3.1,13.2-4.8c4.4-1.7,8.6-3.7,12.6-6.2 c0.9-0.6,1.8-1.4,2.8-1.8c3.7-1.5,5.1-4.5,5.8-8.3c0.7-3.9,1.9-7.8,3.1-11.6c0.6-1.9,1.2-3.9,2.3-5.5c3.6-5.4,5.8-11.5,8.9-17.2 c4.1-7.7,8.9-14.9,14.2-21.8c4.6-6.1,10-11.4,16.7-15.1c1.6-0.9,2.9-2,3.8-3.6c0.6-1.2,1.7-2,2.9-2.7c2.6-1.3,5.1-2.7,7.7-4 c1.1-0.6,2.8-0.2,3.7,0.7c0.2,0.2,0.4,0.3,0.5,0.5c1.8,3.3,3.5,6.6,4.7,10.2c0.4,1.2,0.6,2.6,0.9,3.9c0.3,1.3,0.8,2.4,1.7,3.5 c1.1,1.4,1.8,3.1,2.7,4.6c2.2,3.6,3,7.3,1.1,11.4c-1.2,2.6-1.9,5.4-3.1,8.1c-1.5,3.2-2.8,6.5-3.6,10c-0.4,2-1.4,3.8-2.7,5.3 c-3.2,4-6.4,8-9.7,11.9c-0.8,1-1.9,1.8-3,2.7c-3.4,2.8-6.9,5.6-9.8,9c-0.9,1-1.9,1.9-2.9,2.7c-3.7,2.8-7.5,5.5-11.3,8.3 c-1.3,0.9-2.6,1.8-3.8,2.8c-1.9,1.6-2.6,3.6-1.8,6c2.3,7.6,4.2,11.2,9.2,16.8c1.2,1.3,2.5,2.5,3.8,3.7c1.7,1.5,3.6,2.5,5.9,3 c1.7,0.4,3.5,0.7,5.1,1.5c3.1,1.5,6.4,1.7,9.7,1.7c6.1,0.1,12-0.9,17.9-2.1c13.6-2.9,26.5-7.6,39.1-13.4c4.2-1.9,8.3-4.4,12.4-6.6 c1-0.5,1.7-1.4,1.9-2.6c0.6-3.1,1.1-6.1,1.7-9.2c0.4-2,0.9-3.9,1.2-5.9c0.5-3.2,1.8-6,3.9-8.4c2-2.2,3.3-4.7,4.4-7.4 c0.5-1.2,1.3-2.3,2-3.5c0.9-1.4,3.2-1.3,3.8,0.2c0.7,1.6,1.4,3.3,1.9,5c0.3,1,0.2,2.2,0.1,3.3c-0.2,1.5-0.6,3.1-0.9,4.6 c-0.5,2.7-0.4,5.3,0.1,7.9c0.2,0.8,1.5,1.4,2.1,1c2-1.4,4.2-2.6,6-4.3c4.9-4.5,10.1-8.7,14.2-14.1c0.4-0.5,0.8-1.1,1.3-1.5 c5-4.5,8.8-10.1,13.4-14.8c1.5-1.6,2.7-3.5,4-5.3c1.7-2.4,2.6-5,2.8-8.1c0.2-3.3,0.9-6.6,1.4-9.9c0.5-3.4,2.3-6.2,4-9.1 c0.4-0.6,1.7-0.9,2.4-0.5c0.6,0.3,1.2,0.6,1.7,1.1c2.4,2.5,3.9,5.5,3.7,9c-0.1,2.2-0.5,4.4-1.1,6.6c-0.6,2.2-1.2,4.3-1.2,6.5 c0,2.6-0.9,4.8-2.4,6.8c-0.9,1.3-1.5,2.7-2.8,3.7c-0.5,0.4-0.8,1.1-1,1.7c-0.5,2.6-2.1,4.5-3.8,6.1c-3.1,2.9-5.7,6.3-8.3,9.6 c-5.5,7-11.3,13.7-17.6,20c-3.4,3.5-6.9,6.9-10.4,10.3c-1,1-1.5,2.2-1.2,3.6c0.2,1.1,0.4,2.2,0.8,3.2c1.9,5.2,4.2,10.3,7.3,14.9 c3.8,5.9,8.7,10.7,14.8,14.2c1,0.6,2,1,2.9,1.7c5.2,4.2,11.4,5.8,17.8,7.2c1.9,0.4,4,0.5,6,0.6c10.1,0.6,20-0.5,29.9-2.3 c5.5-1,10.9-1.9,16.4-3c5.2-1.1,10.2-3.1,15.2-4.8c7.2-2.5,13.8-6.2,20.5-9.7c1.8-1,3.7-1.5,5.7-1.7c1.2-0.1,2.1,0.5,2.9,1.3 c0.8,0.7,1,1.7,0.5,2.4c-1.7,2.3-3.3,4.8-5.1,6.9c-1.8,2.2-3.6,4.5-6.3,5.8c-1.4,1.8-3.7,2.5-5.3,4c-1.5,1.4-3.3,2.3-5,3.3 c-1.7,1.1-3.3,2.2-4.2,4.2c-0.7,1.5-2,2.4-3.5,3c-2.5,1-4.9,2-7.5,2.7c-6.4,1.7-12.9,3.3-19.4,4.8c-2.6,0.6-5.2,1-7.9,1.4 c-5.3,0.8-10.5,2.1-15.8,2.4c-1.5,0.1-3,0.7-4.6,0.9c-3.1,0.5-6.1,1.2-9.3,0.9c-0.7-0.1-1.4-0.1-2,0.1c-3.9,1.3-8,0.5-11.9,0.7 c-1.9,0.1-3.9-0.6-5.9-0.9c-5.3-0.7-10.4-2.1-15.6-3.7c-4.3-1.3-8.3-3.3-12.2-5.5c-3.3-1.9-6-4.6-8.4-7.5 c-5.2-6.2-8.9-13.3-11.9-20.8c-0.7-1.9-1.4-3.8-2.3-5.5C369.8,331.2,368.8,330.3,367.9,329.3z M292.3,232.5c0-1.1,0.1-1.8,0-2.4 c-0.5-2.4-1-4.7-1.6-7.1c-0.1-0.3-0.6-0.6-1-0.7c-1.1-0.3-2.2-0.2-3.2,0.3c-1.8,0.9-3.4,2.1-4.5,3.8c-2.6,3.8-5.3,7.6-7.9,11.5 c-1.2,1.8-1.8,4.1-3.2,5.8c-2,2.5-2.9,5.4-4.1,8.3c-0.5,1.2-0.9,2.6-0.8,3.8c0.2,2.7-0.3,5.3-1.1,7.9c-0.4,1.5-0.9,3-0.5,4.6 c0.1,0.5,0.5,0.8,1,0.6c0.8-0.3,1.6-0.7,2.3-1.2c5.4-4.2,10.6-8.7,15.5-13.6c1.4-1.4,2.8-2.8,4.2-4.3c1.2-1.3,2-2.8,2.4-4.7 c0.6-3.3,1.4-6.5,2.1-9.7C292.1,234.3,292.2,233.2,292.3,232.5z M153.9,271.2c0,0.1-0.1,0.4,0,0.6c0.2,0.4,0.3,0.9,0.7,1 c0.3,0.2,0.9,0.3,1.2,0.1c2.5-1.5,4.2-3.8,6.3-5.8c2.9-2.9,4.9-6.3,5.8-10.3c1.2-5.2,2.9-10.2,5.2-15c0.3-0.6,0.3-1.3,0.3-1.9 c0-0.4-0.3-0.8-0.5-1.1c-0.1-0.1-0.4-0.1-0.6,0c-1.8,0.4-3.1,1.7-4.2,3c-2.1,2.6-3.7,5.5-5,8.6c-1,2.5-2,4.9-2.9,7.4 c-0.7,1.9-1.7,3.6-3.4,4.8c-1.4,1-1.8,2.4-2,4C154.6,268.1,154.2,269.6,153.9,271.2z" style="fill: inherit;"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt_raw/6ef167f8-e92b-44c8-a377-f1c63800543a_0284fdc45e5fb5e8';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M367.9,329.3c-3.9,1.5-7.4,3.5-10.8,5.5c-5.2,3-10.8,5.2-16.4,7.4c-3.9,1.5-7.9,3.1-11.8,4.6c-1.4,0.6-2.9,1.3-4.4,1.7 c-6.2,1.7-12.4,3.6-18.6,5.1c-4.7,1.1-9.6,1.7-14.4,2.5c-2,0.3-4,0.5-5.9,0.7c-0.9,0.1-1.8,0.3-2.7,0.1c-4-0.6-8-0.4-12-0.6 c-7.6-0.5-14.1-3.7-20.1-8.1c-0.7-0.5-1.5-1.1-1.9-1.9c-2.6-4.4-6.2-8.2-8.3-12.8c-1.1-2.4-2.4-4.8-2.7-7.5 c-0.4-3.2-2.4-5.7-3.4-8.6c-0.1-0.2-0.8-0.4-1.1-0.3c-1.5,0.5-3,0.9-4.3,1.8c-2.4,1.6-5.3,2.1-7.9,3.5c-2.3,1.3-4.9,2.1-7.4,3.1 c-2.7,1.1-5.3,2.2-8,3.3c-1.7,0.6-3.3,1.2-5,1.8c-5.5,1.8-11,3.6-16.5,5.4c-2.1,0.7-4.3,1.1-6.5,1.3c-3.7,0.4-7.5,1-11.2,1.7 c-3.8,0.7-7.5,0.8-11.3-0.1c-1.3-0.3-2.6-0.6-3.9-0.7c-7-0.7-12.4-4.4-17.4-9c-2.3-2.1-4.3-4.5-6.1-7.1c-1.7-2.4-2.4-2.7-4.9-1.7 c-5.4,2.2-11.1,3.1-16.7,4.5c-4.5,1-9.2,1.3-13.9,0.2c-3.9-0.9-7.9-1.5-11.8-2.2c-0.7-0.1-1.3-0.1-2-0.3c-7.5-2.2-14.9-4.8-21.3-9.4 c-3.2-2.3-6.1-5.2-9-8c-1.1-1.1-2-2.4-2.6-3.8c-1.1-2.2-1.9-4.5-2.9-6.7c-1.2-2.9-1.9-5.9-1.2-9.1c0.2-0.9,0.3-1.8,0.2-2.6 c-0.7-3.7,0.7-7,1.3-10.5c0.4-2.8,2.5-4.7,3.9-6.9c0.4-0.7,1.4-1.1,2.2-1.4c1.3-0.4,2.6-0.5,3.9-0.6c0.6,0,1.4,0.1,1.9,0.4 c2.8,2.1,5.9,3.9,7.3,7.5c0.9,2.5,2.4,4.7,3.7,7.1c1.7,3.2,4,5.9,6.4,8.5c3,3.2,6.9,4.8,11,6c3.6,1,7.4,1.6,11.2,1.5 c2.9-0.1,5.8,0,8.7,0c0.4,0,0.9,0,1.3,0c0.4,0,0.9,0,1.3-0.2c3.7-1.8,7.9-1.1,11.7-2.5c2.1-0.8,4-1.8,6-2.6c0.1-0.6,0.3-1,0.3-1.4 c-0.1-7.1,2.2-13.6,5-19.9c1.4-3,3-6,4.6-8.9c2.6-4.7,5.1-9.4,8-13.9c4.4-7,9-13.8,13.6-20.6c0.7-1.1,1.6-2.1,2.6-3.1 c5.1-5,10-10.1,15.8-14.3c2.2-1.6,4.6-2.6,7.1-3.5c2.3-0.9,4.7-1.3,6.5-3.2c0.7-0.7,1.7-0.5,2.5-0.2c1.9,0.7,3.8,1.3,5.3,2.7 c2.9,2.6,6,3.6,9.8,2c0.3-0.1,1,0.1,1.1,0.4c1.3,2.1,2.4,4.3,2.4,6.8c0,4,0.2,8-0.6,12c-0.2,1.3-0.3,2.6-0.4,4 c-0.2,3.3-0.9,6.6-1.8,9.8c-0.5,1.7-0.8,3.5-1.1,5.2c-0.3,1.5-0.7,3-1.1,4.5c-0.6,2.2-1.7,4.1-2.5,6.1c-0.9,2-0.7,4.4-1.5,6.4 c-1.5,3.4-3.4,6.7-5.3,10c-1,1.7-2.3,3.3-3.7,4.7c-2.8,2.8-5.8,5.5-9,7.9c-0.9,0.7-1.8,1.4-2.5,2.2c-2.2,2.9-5.2,4.9-8.2,6.7 c-3.3,2-6.1,4.4-8.7,7c-0.9,2.9,0.2,5.4,1.4,7.8c0.8,1.7,2.4,2.6,4.3,2.9c2,0.3,4,0.5,6,0.4c3.1-0.2,6.2-0.2,9.2-1.3 c2.1-0.8,4.4-0.8,6.5,0.1c1.1,0.5,2.2,0.5,3.3,0.3c4.6-0.7,9.2-1.7,13.6-3.4c4.4-1.7,8.8-3.1,13.2-4.8c4.4-1.7,8.6-3.7,12.6-6.2 c0.9-0.6,1.8-1.4,2.8-1.8c3.7-1.5,5.1-4.5,5.8-8.3c0.7-3.9,1.9-7.8,3.1-11.6c0.6-1.9,1.2-3.9,2.3-5.5c3.6-5.4,5.8-11.5,8.9-17.2 c4.1-7.7,8.9-14.9,14.2-21.8c4.6-6.1,10-11.4,16.7-15.1c1.6-0.9,2.9-2,3.8-3.6c0.6-1.2,1.7-2,2.9-2.7c2.6-1.3,5.1-2.7,7.7-4 c1.1-0.6,2.8-0.2,3.7,0.7c0.2,0.2,0.4,0.3,0.5,0.5c1.8,3.3,3.5,6.6,4.7,10.2c0.4,1.2,0.6,2.6,0.9,3.9c0.3,1.3,0.8,2.4,1.7,3.5 c1.1,1.4,1.8,3.1,2.7,4.6c2.2,3.6,3,7.3,1.1,11.4c-1.2,2.6-1.9,5.4-3.1,8.1c-1.5,3.2-2.8,6.5-3.6,10c-0.4,2-1.4,3.8-2.7,5.3 c-3.2,4-6.4,8-9.7,11.9c-0.8,1-1.9,1.8-3,2.7c-3.4,2.8-6.9,5.6-9.8,9c-0.9,1-1.9,1.9-2.9,2.7c-3.7,2.8-7.5,5.5-11.3,8.3 c-1.3,0.9-2.6,1.8-3.8,2.8c-1.9,1.6-2.6,3.6-1.8,6c2.3,7.6,4.2,11.2,9.2,16.8c1.2,1.3,2.5,2.5,3.8,3.7c1.7,1.5,3.6,2.5,5.9,3 c1.7,0.4,3.5,0.7,5.1,1.5c3.1,1.5,6.4,1.7,9.7,1.7c6.1,0.1,12-0.9,17.9-2.1c13.6-2.9,26.5-7.6,39.1-13.4c4.2-1.9,8.3-4.4,12.4-6.6 c1-0.5,1.7-1.4,1.9-2.6c0.6-3.1,1.1-6.1,1.7-9.2c0.4-2,0.9-3.9,1.2-5.9c0.5-3.2,1.8-6,3.9-8.4c2-2.2,3.3-4.7,4.4-7.4 c0.5-1.2,1.3-2.3,2-3.5c0.9-1.4,3.2-1.3,3.8,0.2c0.7,1.6,1.4,3.3,1.9,5c0.3,1,0.2,2.2,0.1,3.3c-0.2,1.5-0.6,3.1-0.9,4.6 c-0.5,2.7-0.4,5.3,0.1,7.9c0.2,0.8,1.5,1.4,2.1,1c2-1.4,4.2-2.6,6-4.3c4.9-4.5,10.1-8.7,14.2-14.1c0.4-0.5,0.8-1.1,1.3-1.5 c5-4.5,8.8-10.1,13.4-14.8c1.5-1.6,2.7-3.5,4-5.3c1.7-2.4,2.6-5,2.8-8.1c0.2-3.3,0.9-6.6,1.4-9.9c0.5-3.4,2.3-6.2,4-9.1 c0.4-0.6,1.7-0.9,2.4-0.5c0.6,0.3,1.2,0.6,1.7,1.1c2.4,2.5,3.9,5.5,3.7,9c-0.1,2.2-0.5,4.4-1.1,6.6c-0.6,2.2-1.2,4.3-1.2,6.5 c0,2.6-0.9,4.8-2.4,6.8c-0.9,1.3-1.5,2.7-2.8,3.7c-0.5,0.4-0.8,1.1-1,1.7c-0.5,2.6-2.1,4.5-3.8,6.1c-3.1,2.9-5.7,6.3-8.3,9.6 c-5.5,7-11.3,13.7-17.6,20c-3.4,3.5-6.9,6.9-10.4,10.3c-1,1-1.5,2.2-1.2,3.6c0.2,1.1,0.4,2.2,0.8,3.2c1.9,5.2,4.2,10.3,7.3,14.9 c3.8,5.9,8.7,10.7,14.8,14.2c1,0.6,2,1,2.9,1.7c5.2,4.2,11.4,5.8,17.8,7.2c1.9,0.4,4,0.5,6,0.6c10.1,0.6,20-0.5,29.9-2.3 c5.5-1,10.9-1.9,16.4-3c5.2-1.1,10.2-3.1,15.2-4.8c7.2-2.5,13.8-6.2,20.5-9.7c1.8-1,3.7-1.5,5.7-1.7c1.2-0.1,2.1,0.5,2.9,1.3 c0.8,0.7,1,1.7,0.5,2.4c-1.7,2.3-3.3,4.8-5.1,6.9c-1.8,2.2-3.6,4.5-6.3,5.8c-1.4,1.8-3.7,2.5-5.3,4c-1.5,1.4-3.3,2.3-5,3.3 c-1.7,1.1-3.3,2.2-4.2,4.2c-0.7,1.5-2,2.4-3.5,3c-2.5,1-4.9,2-7.5,2.7c-6.4,1.7-12.9,3.3-19.4,4.8c-2.6,0.6-5.2,1-7.9,1.4 c-5.3,0.8-10.5,2.1-15.8,2.4c-1.5,0.1-3,0.7-4.6,0.9c-3.1,0.5-6.1,1.2-9.3,0.9c-0.7-0.1-1.4-0.1-2,0.1c-3.9,1.3-8,0.5-11.9,0.7 c-1.9,0.1-3.9-0.6-5.9-0.9c-5.3-0.7-10.4-2.1-15.6-3.7c-4.3-1.3-8.3-3.3-12.2-5.5c-3.3-1.9-6-4.6-8.4-7.5 c-5.2-6.2-8.9-13.3-11.9-20.8c-0.7-1.9-1.4-3.8-2.3-5.5C369.8,331.2,368.8,330.3,367.9,329.3z M292.3,232.5c0-1.1,0.1-1.8,0-2.4 c-0.5-2.4-1-4.7-1.6-7.1c-0.1-0.3-0.6-0.6-1-0.7c-1.1-0.3-2.2-0.2-3.2,0.3c-1.8,0.9-3.4,2.1-4.5,3.8c-2.6,3.8-5.3,7.6-7.9,11.5 c-1.2,1.8-1.8,4.1-3.2,5.8c-2,2.5-2.9,5.4-4.1,8.3c-0.5,1.2-0.9,2.6-0.8,3.8c0.2,2.7-0.3,5.3-1.1,7.9c-0.4,1.5-0.9,3-0.5,4.6 c0.1,0.5,0.5,0.8,1,0.6c0.8-0.3,1.6-0.7,2.3-1.2c5.4-4.2,10.6-8.7,15.5-13.6c1.4-1.4,2.8-2.8,4.2-4.3c1.2-1.3,2-2.8,2.4-4.7 c0.6-3.3,1.4-6.5,2.1-9.7C292.1,234.3,292.2,233.2,292.3,232.5z M153.9,271.2c0,0.1-0.1,0.4,0,0.6c0.2,0.4,0.3,0.9,0.7,1 c0.3,0.2,0.9,0.3,1.2,0.1c2.5-1.5,4.2-3.8,6.3-5.8c2.9-2.9,4.9-6.3,5.8-10.3c1.2-5.2,2.9-10.2,5.2-15c0.3-0.6,0.3-1.3,0.3-1.9 c0-0.4-0.3-0.8-0.5-1.1c-0.1-0.1-0.4-0.1-0.6,0c-1.8,0.4-3.1,1.7-4.2,3c-2.1,2.6-3.7,5.5-5,8.6c-1,2.5-2,4.9-2.9,7.4 c-0.7,1.9-1.7,3.6-3.4,4.8c-1.4,1-1.8,2.4-2,4C154.6,268.1,154.2,269.6,153.9,271.2z\" style=\"fill: inherit;\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

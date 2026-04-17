@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>320e51a6-3055-49b8-a898-262ca30c6530_6b1a3615a4f85aa8 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>vibrant pink calligraphy "Marhaban Ya Ramadan</h1>
+<p style="color:#8b949e;font-size:12px">Model: medium_vtracer | Tier: medium | ID: 320e51a6-3055-49b8-a898-262ca30c6530_6b1a3615a4f85aa8 | 14 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.560</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.560</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.860</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.060</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.679</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.942</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/320e51a6-3055-49b8-a898-262ca30c6530_6b1a3615a4f85aa8/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">vibrant pink calligraphy</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">marhaban ya ramadan</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">marhaban ya ramadan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:63px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.632</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:46px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.034</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.058</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">marhaban ya ramadan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.238</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.238</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">vibrant pink calligr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:53px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.539</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.194</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.166</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">vibrant pink calligr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.541</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.137</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.116</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">vibrant pink calligr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:51px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.514</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.099</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:75px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.093</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">vibrant pink calligr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.540</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.123</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:68px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.105</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">marhaban ya ramadan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.506</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.067</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.068</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">marhaban ya ramadan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.611</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:50px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.038</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.060</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">marhaban ya ramadan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.660</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:41px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">marhaban ya ramadan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.619</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.016</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.026</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">marhaban ya ramadan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:54px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.542</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:67px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.024</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">vibrant pink calligr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.520</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:73px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.012</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">vibrant pink calligr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:52px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.525</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">vibrant pink calligr</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.571</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">vibrant pink</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">marhaban ya </span><div style="background:#3498db;width:61px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!-- Generator: visioncortex VTracer 0.6.4 --&gt;
+&lt;svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="512" height="512"&gt;
+&lt;path d="M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z " fill="#FEFEFE" transform="translate(0,0)"/&gt;
+&lt;path d="M0 0 C1.093 0.003 2.186 0.005 3.312 0.008 C4.406 0.005 5.499 0.003 6.625 0 C9.312 0.133 9.312 0.133 10.312 1.133 C10.435 2.759 10.49 4.39 10.518 6.02 C10.538 7.061 10.558 8.102 10.578 9.174 C10.595 10.307 10.612 11.439 10.629 12.605 C10.65 13.758 10.67 14.911 10.692 16.099 C10.757 19.798 10.816 23.496 10.875 27.195 C10.918 29.696 10.962 32.197 11.006 34.697 C11.113 40.842 11.214 46.988 11.312 53.133 C17.252 53.133 23.192 53.133 29.312 53.133 C29.642 48.843 29.972 44.553 30.312 40.133 C32.292 40.133 34.273 40.133 36.312 40.133 C38.124 41.944 37.694 44.746 37.875 47.195 C37.959 48.3 38.043 49.405 38.129 50.543 C38.22 51.825 38.22 51.825 38.312 53.133 C39.963 53.463 41.613 53.793 43.312 54.133 C43.307 53.562 43.302 52.992 43.297 52.405 C43.276 49.835 43.263 47.265 43.25 44.695 C43.242 43.797 43.233 42.9 43.225 41.975 C43.221 41.121 43.218 40.267 43.215 39.387 C43.21 38.596 43.204 37.805 43.199 36.99 C43.312 35.133 43.312 35.133 44.312 34.133 C47.27 34.044 50.203 34.018 53.16 34.035 C54.49 34.037 54.49 34.037 55.846 34.039 C58.689 34.045 61.532 34.058 64.375 34.07 C66.298 34.075 68.22 34.08 70.143 34.084 C74.866 34.094 79.589 34.114 84.312 34.133 C84.808 43.538 84.808 43.538 85.312 53.133 C88.942 53.133 92.572 53.133 96.312 53.133 C96.373 51.845 96.434 50.557 96.496 49.23 C96.58 47.552 96.665 45.874 96.75 44.195 C96.789 43.345 96.829 42.495 96.869 41.619 C96.911 40.81 96.953 40.001 96.996 39.168 C97.033 38.419 97.069 37.67 97.107 36.899 C97.312 35.133 97.312 35.133 98.312 34.133 C100.239 34.045 102.169 34.026 104.098 34.035 C105.151 34.038 106.204 34.04 107.289 34.043 C108.638 34.052 109.986 34.061 111.375 34.07 C115.644 34.091 119.914 34.112 124.312 34.133 C124.312 42.713 124.312 51.293 124.312 60.133 C107.771 60.155 91.23 60.174 74.688 60.185 C67.008 60.19 59.328 60.197 51.648 60.208 C44.957 60.218 38.265 60.225 31.574 60.227 C28.029 60.228 24.483 60.231 20.938 60.239 C16.987 60.247 13.036 60.247 9.084 60.246 C7.9 60.25 6.716 60.254 5.497 60.257 C4.427 60.256 3.357 60.254 2.254 60.253 C0.851 60.254 0.851 60.254 -0.581 60.256 C-2.688 60.133 -2.688 60.133 -3.688 59.133 C-3.786 57.328 -3.815 55.519 -3.817 53.711 C-3.82 52.553 -3.823 51.395 -3.826 50.202 C-3.824 48.942 -3.822 47.681 -3.82 46.383 C-3.822 44.457 -3.822 44.457 -3.823 42.493 C-3.825 39.773 -3.823 37.052 -3.818 34.332 C-3.812 30.838 -3.815 27.344 -3.821 23.85 C-3.826 20.528 -3.823 17.205 -3.82 13.883 C-3.822 12.622 -3.824 11.362 -3.826 10.063 C-3.823 8.906 -3.82 7.748 -3.817 6.555 C-3.816 5.017 -3.816 5.017 -3.814 3.448 C-3.631 0.103 -3.376 0.167 0 0 Z " fill="#F7968B" transform="translate(97.6875,208.8671875)"/&gt;
+&lt;path d="M0 0 C4.29 0 8.58 0 13 0 C13.33 17.49 13.66 34.98 14 53 C20.27 53 26.54 53 33 53 C33.33 48.71 33.66 44.42 34 40 C35.98 40 37.96 40 40 40 C40.495 46.435 40.495 46.435 41 53 C53.87 53 66.74 53 80 53 C80 51.35 80 49.7 80 48 C67.13 47.505 67.13 47.505 54 47 C54 42.71 54 38.42 54 34 C67.2 34 80.4 34 94 34 C94.495 39.94 94.495 39.94 95 46 C96.959 46.144 98.919 46.289 100.938 46.438 C106.875 46.875 106.875 46.875 108 48 C108.099 49.831 108.13 51.666 108.125 53.5 C108.129 55 108.129 55 108.133 56.531 C108 59 108 59 107 60 C105.609 60.095 104.212 60.122 102.818 60.12 C101.465 60.122 101.465 60.122 100.085 60.124 C99.088 60.121 98.091 60.117 97.064 60.114 C96.02 60.114 94.977 60.114 93.901 60.114 C90.433 60.113 86.964 60.105 83.496 60.098 C81.099 60.096 78.701 60.094 76.303 60.093 C69.979 60.09 63.655 60.08 57.33 60.069 C49.749 60.057 42.169 60.052 34.588 60.046 C23.059 60.036 11.529 60.017 0 60 C0 40.2 0 20.4 0 0 Z " fill="#F79489" transform="translate(337,209)"/&gt;
+&lt;path d="M0 0 C8.91 0 17.82 0 27 0 C27 8.58 27 17.16 27 26 C14.13 26.33 1.26 26.66 -12 27 C-12.33 33.27 -12.66 39.54 -13 46 C-14.826 47.826 -17.705 47.128 -20.156 47.129 C-21.474 47.133 -22.792 47.136 -24.15 47.139 C-25.6 47.137 -27.05 47.135 -28.5 47.133 C-29.976 47.133 -31.452 47.134 -32.928 47.136 C-36.025 47.137 -39.122 47.135 -42.219 47.13 C-46.197 47.125 -50.175 47.128 -54.154 47.134 C-57.202 47.138 -60.251 47.136 -63.3 47.134 C-64.767 47.133 -66.235 47.134 -67.702 47.136 C-69.749 47.139 -71.796 47.134 -73.844 47.129 C-75.595 47.128 -75.595 47.128 -77.381 47.127 C-80 47 -80 47 -81 46 C-81.125 43.5 -81.125 43.5 -81 41 C-79.347 39.347 -77.39 39.833 -75.113 39.795 C-74.072 39.775 -73.031 39.755 -71.958 39.734 C-70.826 39.718 -69.694 39.701 -68.527 39.684 C-67.375 39.663 -66.222 39.642 -65.034 39.621 C-61.335 39.555 -57.636 39.496 -53.938 39.438 C-51.437 39.394 -48.936 39.351 -46.436 39.307 C-40.29 39.199 -34.145 39.098 -28 39 C-27.975 38.248 -27.95 37.496 -27.924 36.721 C-27.808 33.335 -27.686 29.949 -27.562 26.562 C-27.523 25.378 -27.484 24.194 -27.443 22.975 C-27.381 21.288 -27.381 21.288 -27.316 19.566 C-27.28 18.524 -27.243 17.482 -27.205 16.408 C-27 14 -27 14 -26 13 C-24.002 12.901 -22 12.87 -20 12.875 C-18.907 12.872 -17.814 12.87 -16.688 12.867 C-14 13 -14 13 -13 14 C-13 15.98 -13 17.96 -13 20 C-9.04 19.67 -5.08 19.34 -1 19 C-0.67 12.73 -0.34 6.46 0 0 Z " fill="#F7968C" transform="translate(485,243)"/&gt;
+&lt;path d="M0 0 C4.29 0 8.58 0 13 0 C13.33 17.49 13.66 34.98 14 53 C24.56 53 35.12 53 46 53 C46.33 49.04 46.66 45.08 47 41 C48 40 48 40 50.469 39.867 C51.969 39.871 51.969 39.871 53.5 39.875 C54.5 39.872 55.501 39.87 56.531 39.867 C59 40 59 40 60 41 C60 47.27 60 53.54 60 60 C40.2 60 20.4 60 0 60 C0 40.2 0 20.4 0 0 Z " fill="#F79489" transform="translate(263,209)"/&gt;
+&lt;path d="M0 0 C8.91 0 17.82 0 27 0 C27 3.96 27 7.92 27 12 C25.189 13.811 22.387 13.382 19.938 13.562 C18.833 13.646 17.728 13.73 16.59 13.816 C15.735 13.877 14.881 13.938 14 14 C14 15.65 14 17.3 14 19 C31.49 19.33 48.98 19.66 67 20 C67 17.69 67 15.38 67 13 C66.145 13.012 65.291 13.023 64.41 13.035 C63.305 13.044 62.201 13.053 61.062 13.062 C59.96 13.074 58.858 13.086 57.723 13.098 C55 13 55 13 54 12 C53.875 9.5 53.875 9.5 54 7 C55.745 5.255 58.161 5.87 60.531 5.867 C61.651 5.866 62.772 5.865 63.926 5.863 C65.105 5.867 66.285 5.871 67.5 5.875 C69.269 5.869 69.269 5.869 71.074 5.863 C72.755 5.865 72.755 5.865 74.469 5.867 C75.505 5.868 76.54 5.869 77.607 5.871 C80 6 80 6 81 7 C81 13.27 81 19.54 81 26 C54.27 26 27.54 26 0 26 C0 17.42 0 8.84 0 0 Z " fill="#F7958A" transform="translate(0,243)"/&gt;
+&lt;path d="M0 0 C1.5 0.004 1.5 0.004 3.031 0.008 C4.032 0.005 5.032 0.003 6.062 0 C8.531 0.133 8.531 0.133 9.531 1.133 C9.632 3.497 9.671 5.831 9.664 8.195 C9.665 8.902 9.666 9.608 9.667 10.336 C9.668 11.833 9.666 13.329 9.662 14.825 C9.656 17.123 9.662 19.421 9.668 21.719 C9.667 23.169 9.666 24.62 9.664 26.07 C9.666 26.762 9.668 27.454 9.67 28.166 C9.646 33.018 9.646 33.018 8.531 34.133 C6.604 34.232 4.672 34.261 2.742 34.262 C1.504 34.265 0.266 34.269 -1.009 34.272 C-2.371 34.27 -3.732 34.268 -5.094 34.266 C-6.48 34.266 -7.866 34.267 -9.252 34.269 C-12.161 34.27 -15.07 34.268 -17.979 34.263 C-21.715 34.257 -25.451 34.261 -29.187 34.267 C-32.051 34.27 -34.914 34.269 -37.778 34.267 C-39.155 34.266 -40.533 34.267 -41.911 34.269 C-43.834 34.272 -45.757 34.267 -47.68 34.262 C-49.324 34.261 -49.324 34.261 -51.001 34.26 C-53.469 34.133 -53.469 34.133 -54.469 33.133 C-54.594 30.633 -54.594 30.633 -54.469 28.133 C-52.856 26.52 -51.088 26.967 -48.857 26.927 C-47.876 26.908 -46.895 26.888 -45.885 26.867 C-44.818 26.85 -43.751 26.834 -42.652 26.816 C-41.566 26.796 -40.48 26.775 -39.361 26.753 C-35.876 26.688 -32.391 26.629 -28.906 26.57 C-26.55 26.527 -24.194 26.484 -21.838 26.439 C-16.048 26.332 -10.259 26.23 -4.469 26.133 C-4.431 25.005 -4.431 25.005 -4.393 23.854 C-4.277 20.467 -4.154 17.081 -4.031 13.695 C-3.992 12.511 -3.953 11.327 -3.912 10.107 C-3.849 8.42 -3.849 8.42 -3.785 6.699 C-3.748 5.657 -3.712 4.615 -3.674 3.541 C-3.395 0.268 -3.29 0.177 0 0 Z " fill="#F7978C" transform="translate(239.46875,255.8671875)"/&gt;
+&lt;path d="M0 0 C3.494 1.668 4.827 2.74 7 6 C7.436 5.567 7.871 5.134 8.32 4.688 C13.147 0.174 13.147 0.174 17.062 -0.625 C20.759 0.162 23.051 1.668 26 4 C27.752 7.503 27.684 11.187 27 15 C23.957 18.637 22.121 19.823 17.438 20.562 C12.565 19.765 10.384 17.384 7 14 C6.526 14.804 6.051 15.609 5.562 16.438 C2.424 19.576 0.513 19.947 -3.812 20.203 C-7.211 19.888 -8.772 18.498 -11 16 C-13.022 13.335 -13 11.97 -13 8.562 C-11.179 2.073 -6.701 -1.141 0 0 Z " fill="#F7968B" transform="translate(289,283)"/&gt;
+&lt;path d="M0 0 C5.579 3.158 5.579 3.158 7 6 C7.362 10.417 7.514 12.949 5.562 16.938 C1.934 19.858 -1.387 20.428 -6 20 C-9.461 18.012 -11.888 15.891 -13 12 C-13 7.337 -12.491 5.537 -9.312 2.062 C-5.641 -0.223 -4.216 -0.791 0 0 Z " fill="#F7968C" transform="translate(363,283)"/&gt;
+&lt;path d="M0 0 C3.539 1.651 4.811 2.716 7 6 C7.432 10.468 7.534 12.908 5.562 16.938 C1.934 19.858 -1.387 20.428 -6 20 C-9.461 18.012 -11.888 15.891 -13 12 C-12.922 7.724 -12.395 5.546 -9.875 2.062 C-6.233 -0.55 -4.399 -0.628 0 0 Z " fill="#F7968B" transform="translate(161,209)"/&gt;
+&lt;path d="M0 0 C2.977 1.773 5.428 3.856 7 7 C7.556 11.081 7.157 12.741 5 16.312 C2.33 19.171 -0.125 20.078 -4 20.312 C-7.7 19.734 -9.459 17.665 -12 15 C-13.55 11.9 -13.29 9.421 -13 6 C-9.334 0.379 -6.675 -0.667 0 0 Z " fill="#F7968B" transform="translate(47,209)"/&gt;
+&lt;path d="M0 0 C1.186 0.008 1.186 0.008 2.396 0.016 C3.677 0.021 3.677 0.021 4.984 0.026 C5.882 0.034 6.78 0.042 7.705 0.051 C8.607 0.056 9.508 0.06 10.437 0.065 C12.672 0.077 14.907 0.093 17.142 0.114 C17.185 2.113 17.183 4.114 17.142 6.114 C15.62 7.636 14.26 7.243 12.142 7.246 C11.338 7.248 10.534 7.249 9.705 7.25 C8.859 7.246 8.014 7.243 7.142 7.239 C6.297 7.242 5.451 7.246 4.58 7.25 C3.775 7.249 2.971 7.248 2.142 7.246 C1.4 7.245 0.657 7.244 -0.108 7.243 C-1.858 7.114 -1.858 7.114 -2.858 6.114 C-2.983 3.614 -2.983 3.614 -2.858 1.114 C-1.858 0.114 -1.858 0.114 0 0 Z " fill="#FEF9F8" transform="translate(150.857666015625,255.886474609375)"/&gt;
+&lt;path d="M0 0 C2.5 0.125 2.5 0.125 3.5 1.125 C3.625 3.625 3.625 3.625 3.5 6.125 C2.5 7.125 2.5 7.125 0 7.25 C-2.5 7.125 -2.5 7.125 -3.5 6.125 C-3.625 3.625 -3.625 3.625 -3.5 1.125 C-2.5 0.125 -2.5 0.125 0 0 Z " fill="#FEF5F4" transform="translate(205.5,255.875)"/&gt;
+&lt;path d="M0 0 C1.207 0.031 1.207 0.031 2.438 0.062 C2.438 2.373 2.438 4.683 2.438 7.062 C0.771 7.105 -0.896 7.103 -2.562 7.062 C-3.562 6.062 -3.562 6.062 -3.688 3.562 C-3.517 0.156 -3.419 0.083 0 0 Z " fill="#FEF9F8" transform="translate(495.5625,255.9375)"/&gt;
+&lt;/svg&gt;
+</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/medium_vtracer/320e51a6-3055-49b8-a898-262ca30c6530_6b1a3615a4f85aa8';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C168.96 0 337.92 0 512 0 C512 168.96 512 337.92 512 512 C343.04 512 174.08 512 0 512 C0 343.04 0 174.08 0 0 Z \" fill=\"#FEFEFE\" transform=\"translate(0,0)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.093 0.003 2.186 0.005 3.312 0.008 C4.406 0.005 5.499 0.003 6.625 0 C9.312 0.133 9.312 0.133 10.312 1.133 C10.435 2.759 10.49 4.39 10.518 6.02 C10.538 7.061 10.558 8.102 10.578 9.174 C10.595 10.307 10.612 11.439 10.629 12.605 C10.65 13.758 10.67 14.911 10.692 16.099 C10.757 19.798 10.816 23.496 10.875 27.195 C10.918 29.696 10.962 32.197 11.006 34.697 C11.113 40.842 11.214 46.988 11.312 53.133 C17.252 53.133 23.192 53.133 29.312 53.133 C29.642 48.843 29.972 44.553 30.312 40.133 C32.292 40.133 34.273 40.133 36.312 40.133 C38.124 41.944 37.694 44.746 37.875 47.195 C37.959 48.3 38.043 49.405 38.129 50.543 C38.22 51.825 38.22 51.825 38.312 53.133 C39.963 53.463 41.613 53.793 43.312 54.133 C43.307 53.562 43.302 52.992 43.297 52.405 C43.276 49.835 43.263 47.265 43.25 44.695 C43.242 43.797 43.233 42.9 43.225 41.975 C43.221 41.121 43.218 40.267 43.215 39.387 C43.21 38.596 43.204 37.805 43.199 36.99 C43.312 35.133 43.312 35.133 44.312 34.133 C47.27 34.044 50.203 34.018 53.16 34.035 C54.49 34.037 54.49 34.037 55.846 34.039 C58.689 34.045 61.532 34.058 64.375 34.07 C66.298 34.075 68.22 34.08 70.143 34.084 C74.866 34.094 79.589 34.114 84.312 34.133 C84.808 43.538 84.808 43.538 85.312 53.133 C88.942 53.133 92.572 53.133 96.312 53.133 C96.373 51.845 96.434 50.557 96.496 49.23 C96.58 47.552 96.665 45.874 96.75 44.195 C96.789 43.345 96.829 42.495 96.869 41.619 C96.911 40.81 96.953 40.001 96.996 39.168 C97.033 38.419 97.069 37.67 97.107 36.899 C97.312 35.133 97.312 35.133 98.312 34.133 C100.239 34.045 102.169 34.026 104.098 34.035 C105.151 34.038 106.204 34.04 107.289 34.043 C108.638 34.052 109.986 34.061 111.375 34.07 C115.644 34.091 119.914 34.112 124.312 34.133 C124.312 42.713 124.312 51.293 124.312 60.133 C107.771 60.155 91.23 60.174 74.688 60.185 C67.008 60.19 59.328 60.197 51.648 60.208 C44.957 60.218 38.265 60.225 31.574 60.227 C28.029 60.228 24.483 60.231 20.938 60.239 C16.987 60.247 13.036 60.247 9.084 60.246 C7.9 60.25 6.716 60.254 5.497 60.257 C4.427 60.256 3.357 60.254 2.254 60.253 C0.851 60.254 0.851 60.254 -0.581 60.256 C-2.688 60.133 -2.688 60.133 -3.688 59.133 C-3.786 57.328 -3.815 55.519 -3.817 53.711 C-3.82 52.553 -3.823 51.395 -3.826 50.202 C-3.824 48.942 -3.822 47.681 -3.82 46.383 C-3.822 44.457 -3.822 44.457 -3.823 42.493 C-3.825 39.773 -3.823 37.052 -3.818 34.332 C-3.812 30.838 -3.815 27.344 -3.821 23.85 C-3.826 20.528 -3.823 17.205 -3.82 13.883 C-3.822 12.622 -3.824 11.362 -3.826 10.063 C-3.823 8.906 -3.82 7.748 -3.817 6.555 C-3.816 5.017 -3.816 5.017 -3.814 3.448 C-3.631 0.103 -3.376 0.167 0 0 Z \" fill=\"#F7968B\" transform=\"translate(97.6875,208.8671875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.29 0 8.58 0 13 0 C13.33 17.49 13.66 34.98 14 53 C20.27 53 26.54 53 33 53 C33.33 48.71 33.66 44.42 34 40 C35.98 40 37.96 40 40 40 C40.495 46.435 40.495 46.435 41 53 C53.87 53 66.74 53 80 53 C80 51.35 80 49.7 80 48 C67.13 47.505 67.13 47.505 54 47 C54 42.71 54 38.42 54 34 C67.2 34 80.4 34 94 34 C94.495 39.94 94.495 39.94 95 46 C96.959 46.144 98.919 46.289 100.938 46.438 C106.875 46.875 106.875 46.875 108 48 C108.099 49.831 108.13 51.666 108.125 53.5 C108.129 55 108.129 55 108.133 56.531 C108 59 108 59 107 60 C105.609 60.095 104.212 60.122 102.818 60.12 C101.465 60.122 101.465 60.122 100.085 60.124 C99.088 60.121 98.091 60.117 97.064 60.114 C96.02 60.114 94.977 60.114 93.901 60.114 C90.433 60.113 86.964 60.105 83.496 60.098 C81.099 60.096 78.701 60.094 76.303 60.093 C69.979 60.09 63.655 60.08 57.33 60.069 C49.749 60.057 42.169 60.052 34.588 60.046 C23.059 60.036 11.529 60.017 0 60 C0 40.2 0 20.4 0 0 Z \" fill=\"#F79489\" transform=\"translate(337,209)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C8.91 0 17.82 0 27 0 C27 8.58 27 17.16 27 26 C14.13 26.33 1.26 26.66 -12 27 C-12.33 33.27 -12.66 39.54 -13 46 C-14.826 47.826 -17.705 47.128 -20.156 47.129 C-21.474 47.133 -22.792 47.136 -24.15 47.139 C-25.6 47.137 -27.05 47.135 -28.5 47.133 C-29.976 47.133 -31.452 47.134 -32.928 47.136 C-36.025 47.137 -39.122 47.135 -42.219 47.13 C-46.197 47.125 -50.175 47.128 -54.154 47.134 C-57.202 47.138 -60.251 47.136 -63.3 47.134 C-64.767 47.133 -66.235 47.134 -67.702 47.136 C-69.749 47.139 -71.796 47.134 -73.844 47.129 C-75.595 47.128 -75.595 47.128 -77.381 47.127 C-80 47 -80 47 -81 46 C-81.125 43.5 -81.125 43.5 -81 41 C-79.347 39.347 -77.39 39.833 -75.113 39.795 C-74.072 39.775 -73.031 39.755 -71.958 39.734 C-70.826 39.718 -69.694 39.701 -68.527 39.684 C-67.375 39.663 -66.222 39.642 -65.034 39.621 C-61.335 39.555 -57.636 39.496 -53.938 39.438 C-51.437 39.394 -48.936 39.351 -46.436 39.307 C-40.29 39.199 -34.145 39.098 -28 39 C-27.975 38.248 -27.95 37.496 -27.924 36.721 C-27.808 33.335 -27.686 29.949 -27.562 26.562 C-27.523 25.378 -27.484 24.194 -27.443 22.975 C-27.381 21.288 -27.381 21.288 -27.316 19.566 C-27.28 18.524 -27.243 17.482 -27.205 16.408 C-27 14 -27 14 -26 13 C-24.002 12.901 -22 12.87 -20 12.875 C-18.907 12.872 -17.814 12.87 -16.688 12.867 C-14 13 -14 13 -13 14 C-13 15.98 -13 17.96 -13 20 C-9.04 19.67 -5.08 19.34 -1 19 C-0.67 12.73 -0.34 6.46 0 0 Z \" fill=\"#F7968C\" transform=\"translate(485,243)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C4.29 0 8.58 0 13 0 C13.33 17.49 13.66 34.98 14 53 C24.56 53 35.12 53 46 53 C46.33 49.04 46.66 45.08 47 41 C48 40 48 40 50.469 39.867 C51.969 39.871 51.969 39.871 53.5 39.875 C54.5 39.872 55.501 39.87 56.531 39.867 C59 40 59 40 60 41 C60 47.27 60 53.54 60 60 C40.2 60 20.4 60 0 60 C0 40.2 0 20.4 0 0 Z \" fill=\"#F79489\" transform=\"translate(263,209)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C8.91 0 17.82 0 27 0 C27 3.96 27 7.92 27 12 C25.189 13.811 22.387 13.382 19.938 13.562 C18.833 13.646 17.728 13.73 16.59 13.816 C15.735 13.877 14.881 13.938 14 14 C14 15.65 14 17.3 14 19 C31.49 19.33 48.98 19.66 67 20 C67 17.69 67 15.38 67 13 C66.145 13.012 65.291 13.023 64.41 13.035 C63.305 13.044 62.201 13.053 61.062 13.062 C59.96 13.074 58.858 13.086 57.723 13.098 C55 13 55 13 54 12 C53.875 9.5 53.875 9.5 54 7 C55.745 5.255 58.161 5.87 60.531 5.867 C61.651 5.866 62.772 5.865 63.926 5.863 C65.105 5.867 66.285 5.871 67.5 5.875 C69.269 5.869 69.269 5.869 71.074 5.863 C72.755 5.865 72.755 5.865 74.469 5.867 C75.505 5.868 76.54 5.869 77.607 5.871 C80 6 80 6 81 7 C81 13.27 81 19.54 81 26 C54.27 26 27.54 26 0 26 C0 17.42 0 8.84 0 0 Z \" fill=\"#F7958A\" transform=\"translate(0,243)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.5 0.004 1.5 0.004 3.031 0.008 C4.032 0.005 5.032 0.003 6.062 0 C8.531 0.133 8.531 0.133 9.531 1.133 C9.632 3.497 9.671 5.831 9.664 8.195 C9.665 8.902 9.666 9.608 9.667 10.336 C9.668 11.833 9.666 13.329 9.662 14.825 C9.656 17.123 9.662 19.421 9.668 21.719 C9.667 23.169 9.666 24.62 9.664 26.07 C9.666 26.762 9.668 27.454 9.67 28.166 C9.646 33.018 9.646 33.018 8.531 34.133 C6.604 34.232 4.672 34.261 2.742 34.262 C1.504 34.265 0.266 34.269 -1.009 34.272 C-2.371 34.27 -3.732 34.268 -5.094 34.266 C-6.48 34.266 -7.866 34.267 -9.252 34.269 C-12.161 34.27 -15.07 34.268 -17.979 34.263 C-21.715 34.257 -25.451 34.261 -29.187 34.267 C-32.051 34.27 -34.914 34.269 -37.778 34.267 C-39.155 34.266 -40.533 34.267 -41.911 34.269 C-43.834 34.272 -45.757 34.267 -47.68 34.262 C-49.324 34.261 -49.324 34.261 -51.001 34.26 C-53.469 34.133 -53.469 34.133 -54.469 33.133 C-54.594 30.633 -54.594 30.633 -54.469 28.133 C-52.856 26.52 -51.088 26.967 -48.857 26.927 C-47.876 26.908 -46.895 26.888 -45.885 26.867 C-44.818 26.85 -43.751 26.834 -42.652 26.816 C-41.566 26.796 -40.48 26.775 -39.361 26.753 C-35.876 26.688 -32.391 26.629 -28.906 26.57 C-26.55 26.527 -24.194 26.484 -21.838 26.439 C-16.048 26.332 -10.259 26.23 -4.469 26.133 C-4.431 25.005 -4.431 25.005 -4.393 23.854 C-4.277 20.467 -4.154 17.081 -4.031 13.695 C-3.992 12.511 -3.953 11.327 -3.912 10.107 C-3.849 8.42 -3.849 8.42 -3.785 6.699 C-3.748 5.657 -3.712 4.615 -3.674 3.541 C-3.395 0.268 -3.29 0.177 0 0 Z \" fill=\"#F7978C\" transform=\"translate(239.46875,255.8671875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C3.494 1.668 4.827 2.74 7 6 C7.436 5.567 7.871 5.134 8.32 4.688 C13.147 0.174 13.147 0.174 17.062 -0.625 C20.759 0.162 23.051 1.668 26 4 C27.752 7.503 27.684 11.187 27 15 C23.957 18.637 22.121 19.823 17.438 20.562 C12.565 19.765 10.384 17.384 7 14 C6.526 14.804 6.051 15.609 5.562 16.438 C2.424 19.576 0.513 19.947 -3.812 20.203 C-7.211 19.888 -8.772 18.498 -11 16 C-13.022 13.335 -13 11.97 -13 8.562 C-11.179 2.073 -6.701 -1.141 0 0 Z \" fill=\"#F7968B\" transform=\"translate(289,283)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C5.579 3.158 5.579 3.158 7 6 C7.362 10.417 7.514 12.949 5.562 16.938 C1.934 19.858 -1.387 20.428 -6 20 C-9.461 18.012 -11.888 15.891 -13 12 C-13 7.337 -12.491 5.537 -9.312 2.062 C-5.641 -0.223 -4.216 -0.791 0 0 Z \" fill=\"#F7968C\" transform=\"translate(363,283)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C3.539 1.651 4.811 2.716 7 6 C7.432 10.468 7.534 12.908 5.562 16.938 C1.934 19.858 -1.387 20.428 -6 20 C-9.461 18.012 -11.888 15.891 -13 12 C-12.922 7.724 -12.395 5.546 -9.875 2.062 C-6.233 -0.55 -4.399 -0.628 0 0 Z \" fill=\"#F7968B\" transform=\"translate(161,209)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C2.977 1.773 5.428 3.856 7 7 C7.556 11.081 7.157 12.741 5 16.312 C2.33 19.171 -0.125 20.078 -4 20.312 C-7.7 19.734 -9.459 17.665 -12 15 C-13.55 11.9 -13.29 9.421 -13 6 C-9.334 0.379 -6.675 -0.667 0 0 Z \" fill=\"#F7968B\" transform=\"translate(47,209)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.186 0.008 1.186 0.008 2.396 0.016 C3.677 0.021 3.677 0.021 4.984 0.026 C5.882 0.034 6.78 0.042 7.705 0.051 C8.607 0.056 9.508 0.06 10.437 0.065 C12.672 0.077 14.907 0.093 17.142 0.114 C17.185 2.113 17.183 4.114 17.142 6.114 C15.62 7.636 14.26 7.243 12.142 7.246 C11.338 7.248 10.534 7.249 9.705 7.25 C8.859 7.246 8.014 7.243 7.142 7.239 C6.297 7.242 5.451 7.246 4.58 7.25 C3.775 7.249 2.971 7.248 2.142 7.246 C1.4 7.245 0.657 7.244 -0.108 7.243 C-1.858 7.114 -1.858 7.114 -2.858 6.114 C-2.983 3.614 -2.983 3.614 -2.858 1.114 C-1.858 0.114 -1.858 0.114 0 0 Z \" fill=\"#FEF9F8\" transform=\"translate(150.857666015625,255.886474609375)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C2.5 0.125 2.5 0.125 3.5 1.125 C3.625 3.625 3.625 3.625 3.5 6.125 C2.5 7.125 2.5 7.125 0 7.25 C-2.5 7.125 -2.5 7.125 -3.5 6.125 C-3.625 3.625 -3.625 3.625 -3.5 1.125 C-2.5 0.125 -2.5 0.125 0 0 Z \" fill=\"#FEF5F4\" transform=\"translate(205.5,255.875)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M0 0 C1.207 0.031 1.207 0.031 2.438 0.062 C2.438 2.373 2.438 4.683 2.438 7.062 C0.771 7.105 -0.896 7.103 -2.562 7.062 C-3.562 6.062 -3.562 6.062 -3.688 3.562 C-3.517 0.156 -3.419 0.083 0 0 Z \" fill=\"#FEF9F8\" transform=\"translate(495.5625,255.9375)\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

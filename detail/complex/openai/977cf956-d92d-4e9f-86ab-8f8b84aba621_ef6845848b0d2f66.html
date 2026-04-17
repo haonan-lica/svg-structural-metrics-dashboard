@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>977cf956-d92d-4e9f-86ab-8f8b84aba621_ef6845848b0d2f66 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>pastel plaid textile with sage green and pink</h1>
+<p style="color:#8b949e;font-size:12px">Model: openai | Tier: complex | ID: 977cf956-d92d-4e9f-86ab-8f8b84aba621_ef6845848b0d2f66 | 1 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.500</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.500</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.500</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/977cf956-d92d-4e9f-86ab-8f8b84aba621_ef6845848b0d2f66/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">top-left sage green square</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">left-side pink vertical stripe</span>: </div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#e74c3c">top-left sage green </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">top-left sag</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">left-side pi</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">1.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"&gt;
+  &lt;!--
+    Step-by-step analysis (from the description):
+    1) Overall motif: a soft pastel plaid/tartan pattern made from a repeating grid.
+    2) Base/dominant color: sage green squares/blocks forming the main field.
+    3) Overlaid stripes: light pink vertical stripes and muted blue horizontal stripes.
+    4) Outlines: thin cream-colored lines tracing the grid/intersections for a tartan feel.
+    5) Aesthetic: gentle, harmonious, textile-like repetition across the whole canvas.
+  --&gt;
+
+  &lt;defs&gt;
+    &lt;!-- Repeating tartan tile --&gt;
+    &lt;pattern id="plaid" patternUnits="userSpaceOnUse" width="200" height="200"&gt;
+      &lt;!-- Base sage green tile --&gt;
+      &lt;rect x="0" y="0" width="200" height="200" fill="#A9B8A0"/&gt;
+
+      &lt;!-- Subtle sage block variation to suggest "squares" --&gt;
+      &lt;rect x="0" y="0" width="100" height="100" fill="#A3B39A" opacity="0.55"/&gt;
+      &lt;rect x="100" y="100" width="100" height="100" fill="#A3B39A" opacity="0.55"/&gt;
+
+      &lt;!-- Light pink vertical stripes --&gt;
+      &lt;rect x="42" y="0" width="22" height="200" fill="#E9B7C6" opacity="0.55"/&gt;
+      &lt;rect x="136" y="0" width="16" height="200" fill="#E9B7C6" opacity="0.45"/&gt;
+
+      &lt;!-- Muted blue horizontal stripes --&gt;
+      &lt;rect x="0" y="58" width="200" height="20" fill="#9FB7C8" opacity="0.55"/&gt;
+      &lt;rect x="0" y="142" width="200" height="14" fill="#9FB7C8" opacity="0.45"/&gt;
+
+      &lt;!-- Thin cream grid lines (both directions) --&gt;
+      &lt;g stroke="#F3EAD6" stroke-width="2" opacity="0.9" shape-rendering="crispEdges"&gt;
+        &lt;!-- Major tile boundaries --&gt;
+        &lt;line x1="0" y1="0" x2="200" y2="0"/&gt;
+        &lt;line x1="0" y1="200" x2="200" y2="200"/&gt;
+        &lt;line x1="0" y1="0" x2="0" y2="200"/&gt;
+        &lt;line x1="200" y1="0" x2="200" y2="200"/&gt;
+
+        &lt;!-- Inner grid to outline blocks --&gt;
+        &lt;line x1="100" y1="0" x2="100" y2="200"/&gt;
+        &lt;line x1="0" y1="100" x2="200" y2="100"/&gt;
+
+        &lt;!-- Additional thin accents to enhance tartan look --&gt;
+        &lt;line x1="50" y1="0" x2="50" y2="200" opacity="0.7"/&gt;
+        &lt;line x1="150" y1="0" x2="150" y2="200" opacity="0.7"/&gt;
+        &lt;line x1="0" y1="70" x2="200" y2="70" opacity="0.7"/&gt;
+        &lt;line x1="0" y1="150" x2="200" y2="150" opacity="0.7"/&gt;
+      &lt;/g&gt;
+
+      &lt;!-- Cream outlines around stripe centers for definition --&gt;
+      &lt;g stroke="#F3EAD6" stroke-width="1.5" opacity="0.7" shape-rendering="crispEdges"&gt;
+        &lt;!-- Vertical stripe edges --&gt;
+        &lt;line x1="42" y1="0" x2="42" y2="200"/&gt;
+        &lt;line x1="64" y1="0" x2="64" y2="200"/&gt;
+        &lt;line x1="136" y1="0" x2="136" y2="200"/&gt;
+        &lt;line x1="152" y1="0" x2="152" y2="200"/&gt;
+
+        &lt;!-- Horizontal stripe edges --&gt;
+        &lt;line x1="0" y1="58" x2="200" y2="58"/&gt;
+        &lt;line x1="0" y1="78" x2="200" y2="78"/&gt;
+        &lt;line x1="0" y1="142" x2="200" y2="142"/&gt;
+        &lt;line x1="0" y1="156" x2="200" y2="156"/&gt;
+      &lt;/g&gt;
+    &lt;/pattern&gt;
+  &lt;/defs&gt;
+
+  &lt;!-- Fill the full canvas with the repeating pattern --&gt;
+  &lt;rect x="0" y="0" width="800" height="800" fill="url(#plaid)"/&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/openai/977cf956-d92d-4e9f-86ab-8f8b84aba621_ef6845848b0d2f66';
+const elemCodes = ["<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"0\" y=\"0\" width=\"200\" height=\"200\" fill=\"#A9B8A0\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"0\" y=\"0\" width=\"100\" height=\"100\" fill=\"#A3B39A\" opacity=\"0.55\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"100\" y=\"100\" width=\"100\" height=\"100\" fill=\"#A3B39A\" opacity=\"0.55\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"42\" y=\"0\" width=\"22\" height=\"200\" fill=\"#E9B7C6\" opacity=\"0.55\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"136\" y=\"0\" width=\"16\" height=\"200\" fill=\"#E9B7C6\" opacity=\"0.45\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"0\" y=\"58\" width=\"200\" height=\"20\" fill=\"#9FB7C8\" opacity=\"0.55\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"0\" y=\"142\" width=\"200\" height=\"14\" fill=\"#9FB7C8\" opacity=\"0.45\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"0\" x2=\"200\" y2=\"0\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"200\" x2=\"200\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"200\" y1=\"0\" x2=\"200\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"100\" y1=\"0\" x2=\"100\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"100\" x2=\"200\" y2=\"100\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"50\" y1=\"0\" x2=\"50\" y2=\"200\" opacity=\"0.7\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"150\" y1=\"0\" x2=\"150\" y2=\"200\" opacity=\"0.7\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"70\" x2=\"200\" y2=\"70\" opacity=\"0.7\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"150\" x2=\"200\" y2=\"150\" opacity=\"0.7\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"42\" y1=\"0\" x2=\"42\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"64\" y1=\"0\" x2=\"64\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"136\" y1=\"0\" x2=\"136\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"152\" y1=\"0\" x2=\"152\" y2=\"200\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"58\" x2=\"200\" y2=\"58\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"78\" x2=\"200\" y2=\"78\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"142\" x2=\"200\" y2=\"142\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"0\" y1=\"156\" x2=\"200\" y2=\"156\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"0\" y=\"0\" width=\"800\" height=\"800\" fill=\"url(#plaid)\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

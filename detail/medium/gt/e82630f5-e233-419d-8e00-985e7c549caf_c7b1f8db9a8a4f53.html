@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>e82630f5-e233-419d-8e00-985e7c549caf_c7b1f8db9a8a4f53 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>pink shopping bag with handles and sparkles</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: medium | ID: e82630f5-e233-419d-8e00-985e7c549caf_c7b1f8db9a8a4f53 | 10 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.678</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.678</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.297</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.547</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.730</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.914</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt/e82630f5-e233-419d-8e00-985e7c549caf_c7b1f8db9a8a4f53/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">pink shopping bag</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">handles</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">sparkles</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">handles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.602</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:19px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.246</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.996</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:33px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.412</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink shopping bag</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink shopping bag</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:65px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.655</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:41px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">sparkles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:67px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.678</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:37px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.027</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.058</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink shopping bag</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:57px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.576</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.652</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.475</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink shopping bag</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:61px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.617</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:50px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">sparkles</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:96px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.965</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:2px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink shopping bag</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink shopping bag</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:62px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.628</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.059</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:47px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.035</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">pink shopping bag</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">pink shoppin</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">handles</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">sparkles</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="53.099" height="74.691" style="fill:#000" viewBox="-0.4 0 355.2 500.4"&gt;&lt;path d="m352.21 114.05-6.92-2.34a44.98 44.98 0 0 1-28.45-29.01l-8.16-25.72c-.81-2.56-4.39-2.65-5.34-.15l-11.25 29.81a33.2 33.2 0 0 1-23.91 20.68l-11.85 2.61c-2.73.61-3.02 4.38-.42 5.4l8.54 3.32c1.14.44 2.25.95 3.35 1.47h-29.26c7.54-43.88 3.83-76.48-11.05-96.96C216.32 7.79 200 0 178.96 0c-18.6 0-33.65 6.06-44.73 18-9.47 3.91-17.38 10.15-23.53 18.58-13.33 18.28-17.76 46.36-13.19 83.54H67.09c-5.13 0-9.62 2.99-11.75 7.38l-8.62 2.25c-5.18 1.36-8.97 5.66-9.65 10.98L.11 428.79c-.5 3.92.77 7.81 3.49 10.67l33.7 35.42c2.46 2.58 5.91 4.06 9.47 4.06h32.32a25 25 0 0 1 1.45 3.81l4.67 16.15c.41 1.43 2.41 1.48 2.9.08l6.09-17.53c.3-.87.65-1.7 1.06-2.51H325.1c3.54 0 6.98-1.47 9.43-4.02 2.45-2.56 3.77-6.06 3.62-9.59l-13.96-330.36a39.25 39.25 0 0 1 19.33-12.98l8.59-2.56c2.64-.78 2.71-4.5.1-5.38m-195.6-63.92c1.04-.08 2.12-.12 3.23-.12 8.96 0 14.76 2.47 18.78 8 7.78 10.71 9.78 33.17 5.62 62.11h-28.25c-6.01-30.79-5.78-55.83.62-69.99" style="fill:#fbdf6e"/&gt;&lt;path d="m44.05 463.67-10.72-54.36L16 433.19c-.48.66-1.28.94-2.03.78l30.18 30.04c-.04-.11-.08-.22-.1-.34m16.82-324.12c.7.37 1.15 1.13 1.06 1.97L35.75 402.98c.3.29.52.65.61 1.08l8.52 43.2 19.87-308.72zM325.1 465.88l-12.83-303.63-5.9 17c-.91 2.6-4.62 2.5-5.38-.14l-8.67-29.97a46.55 46.55 0 0 0-8.22-15.95h-61.43c-2.04 9.29-4.12 16.89-5.5 21.6 5.48 1.64 15.41 6.7 17.42 21.82h5.93l8.59 9.34h.28v64.21h-32.84v-64.21h.29l8.75-9.34h4.98c-1.9-12.75-10.12-16.79-14.53-18.06-.22.69-.37 1.15-.43 1.36a5.33 5.33 0 0 1-5.06 3.67c-.54 0-1.1-.08-1.64-.26a5.33 5.33 0 0 1-3.42-6.7c.1-.28 3.11-9.71 6.23-23.43h-66.3c2.71 11.8 5.2 19.71 5.28 19.96.9 2.8-.64 5.79-3.44 6.69-2.79.89-5.79-.64-6.68-3.44-.36-1.12-3.22-10.16-6.12-23.21H67.08l-.17 2.83c1.1.07 1.93 1.02 1.86 2.12L47.91 462.28l-.03.18.08.44c.22 1.08-.49 2.13-1.57 2.34a1.963 1.963 0 0 1-1.11-.1l.75.74h18.35l-3.46-1.35c-1.4-.55-1.25-2.58.23-2.91l6.38-1.4c5.9-1.31 10.75-5.5 12.88-11.15l6.07-16.06c.51-1.35 2.44-1.3 2.88.08l4.39 13.86a24.26 24.26 0 0 0 15.34 15.63l3.73 1.26c.92.32 1.21 1.29.9 2.04zM50.03 142.39 13.07 430.45l18.47-25.46 26.43-263.87c.03-.33.15-.63.32-.89z" style="fill:#f883bd"/&gt;&lt;path d="m112.82 463.84-3.73-1.26c-7.31-2.47-13-8.28-15.34-15.63l-4.39-13.86c-.44-1.38-2.37-1.43-2.88-.08l-6.07 16.06a17.9 17.9 0 0 1-12.88 11.15l-6.38 1.4c-1.48.33-1.63 2.36-.23 2.91l3.46 1.35 1.14.44a25.12 25.12 0 0 1 13.57 12.62 25 25 0 0 1 1.45 3.81l4.67 16.15c.41 1.43 2.41 1.48 2.9.08l6.09-17.53c.3-.87.65-1.7 1.06-2.51a21.14 21.14 0 0 1 12.87-10.82l4.63-1.38c.49-.14.8-.47.96-.86.31-.75.02-1.72-.9-2.04m239.39-349.79-6.92-2.34a44.98 44.98 0 0 1-28.45-29.01l-8.16-25.72c-.81-2.56-4.39-2.65-5.34-.15l-11.25 29.81a33.2 33.2 0 0 1-23.91 20.68l-11.85 2.61c-2.73.61-3.02 4.38-.42 5.4l8.54 3.32c1.14.44 2.25.95 3.35 1.47 6.41 3.1 11.96 7.58 16.3 13.07 3.7 4.68 6.52 10.07 8.22 15.95l8.67 29.97c.76 2.64 4.47 2.74 5.38.14l5.9-17 5.39-15.53a39.2 39.2 0 0 1 6.53-11.75 39.25 39.25 0 0 1 19.33-12.98l8.59-2.56c2.64-.78 2.71-4.5.1-5.38M47.88 462.46l.03-.18 20.86-324.14c.07-1.1-.76-2.05-1.86-2.12h-.13c-1.04 0-1.92.8-1.99 1.86l-.04.66-19.87 308.72-8.52-43.2c-.09-.43-.31-.79-.61-1.08l26.18-261.46c.09-.84-.36-1.6-1.06-1.97a1.9 1.9 0 0 0-.72-.21c-.77-.1-1.47.28-1.86.89-.17.26-.29.56-.32.89L31.54 404.99l-18.47 25.46-.3.4a2 2 0 0 0 .45 2.79c.23.17.49.28.75.33.75.16 1.55-.12 2.03-.78l17.33-23.88 10.72 54.36c.02.12.06.23.1.34.2.53.62.93 1.13 1.13a1.96 1.96 0 0 0 1.11.1 1.985 1.985 0 0 0 1.57-2.34zm201.23-276.51-8.59-9.34h-5.93c-2.01-15.12-11.94-20.18-17.42-21.82 1.38-4.71 3.46-12.31 5.5-21.6 6.55-29.76 12.74-76.9-5.75-102.35-8.57-11.8-21.34-17.78-37.96-17.78-15.94 0-28.39 5.39-37.05 16-8.43 2.86-15.34 7.94-20.66 15.22-16.17 22.17-13.63 60.44-8.57 88.91h10.87c-4.97-26.77-7.98-63.07 6.3-82.64.78-1.07 1.6-2.06 2.46-3-8.33 26.51-3.02 62.42 2.15 85.64 2.9 13.05 5.76 22.09 6.12 23.21.89 2.8 3.89 4.33 6.68 3.44 2.8-.9 4.34-3.89 3.44-6.69-.08-.25-2.57-8.16-5.28-19.96-6.01-26.21-13.07-71.6 2.9-94.95 3.5-.86 7.33-1.29 11.52-1.29 13.2 0 22.8 4.38 29.34 13.38 14.07 19.36 11.22 55.39 6.14 82.86h10.86c5.16-29.14 7.54-67.18-8.39-89.11-8.01-11.02-19.69-16.96-34.75-17.69 4.6-1.8 9.89-2.69 15.92-2.69 13.21 0 22.81 4.38 29.35 13.38 16.48 22.68 9.74 68.25 3.41 96.11-3.12 13.72-6.13 23.15-6.23 23.43-.9 2.79.63 5.79 3.42 6.7.54.18 1.1.26 1.64.26a5.33 5.33 0 0 0 5.06-3.67c.06-.21.21-.67.43-1.36 4.41 1.27 12.63 5.31 14.53 18.06h-4.98l-8.75 9.34h-.29v64.21h32.84v-64.21z" style="fill:#000001"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/medium_assets/gt/e82630f5-e233-419d-8e00-985e7c549caf_c7b1f8db9a8a4f53';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"m352.21 114.05-6.92-2.34a44.98 44.98 0 0 1-28.45-29.01l-8.16-25.72c-.81-2.56-4.39-2.65-5.34-.15l-11.25 29.81a33.2 33.2 0 0 1-23.91 20.68l-11.85 2.61c-2.73.61-3.02 4.38-.42 5.4l8.54 3.32c1.14.44 2.25.95 3.35 1.47h-29.26c7.54-43.88 3.83-76.48-11.05-96.96C216.32 7.79 200 0 178.96 0c-18.6 0-33.65 6.06-44.73 18-9.47 3.91-17.38 10.15-23.53 18.58-13.33 18.28-17.76 46.36-13.19 83.54H67.09c-5.13 0-9.62 2.99-11.75 7.38l-8.62 2.25c-5.18 1.36-8.97 5.66-9.65 10.98L.11 428.79c-.5 3.92.77 7.81 3.49 10.67l33.7 35.42c2.46 2.58 5.91 4.06 9.47 4.06h32.32a25 25 0 0 1 1.45 3.81l4.67 16.15c.41 1.43 2.41 1.48 2.9.08l6.09-17.53c.3-.87.65-1.7 1.06-2.51H325.1c3.54 0 6.98-1.47 9.43-4.02 2.45-2.56 3.77-6.06 3.62-9.59l-13.96-330.36a39.25 39.25 0 0 1 19.33-12.98l8.59-2.56c2.64-.78 2.71-4.5.1-5.38m-195.6-63.92c1.04-.08 2.12-.12 3.23-.12 8.96 0 14.76 2.47 18.78 8 7.78 10.71 9.78 33.17 5.62 62.11h-28.25c-6.01-30.79-5.78-55.83.62-69.99\" style=\"fill:#fbdf6e\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"m44.05 463.67-10.72-54.36L16 433.19c-.48.66-1.28.94-2.03.78l30.18 30.04c-.04-.11-.08-.22-.1-.34m16.82-324.12c.7.37 1.15 1.13 1.06 1.97L35.75 402.98c.3.29.52.65.61 1.08l8.52 43.2 19.87-308.72zM325.1 465.88l-12.83-303.63-5.9 17c-.91 2.6-4.62 2.5-5.38-.14l-8.67-29.97a46.55 46.55 0 0 0-8.22-15.95h-61.43c-2.04 9.29-4.12 16.89-5.5 21.6 5.48 1.64 15.41 6.7 17.42 21.82h5.93l8.59 9.34h.28v64.21h-32.84v-64.21h.29l8.75-9.34h4.98c-1.9-12.75-10.12-16.79-14.53-18.06-.22.69-.37 1.15-.43 1.36a5.33 5.33 0 0 1-5.06 3.67c-.54 0-1.1-.08-1.64-.26a5.33 5.33 0 0 1-3.42-6.7c.1-.28 3.11-9.71 6.23-23.43h-66.3c2.71 11.8 5.2 19.71 5.28 19.96.9 2.8-.64 5.79-3.44 6.69-2.79.89-5.79-.64-6.68-3.44-.36-1.12-3.22-10.16-6.12-23.21H67.08l-.17 2.83c1.1.07 1.93 1.02 1.86 2.12L47.91 462.28l-.03.18.08.44c.22 1.08-.49 2.13-1.57 2.34a1.963 1.963 0 0 1-1.11-.1l.75.74h18.35l-3.46-1.35c-1.4-.55-1.25-2.58.23-2.91l6.38-1.4c5.9-1.31 10.75-5.5 12.88-11.15l6.07-16.06c.51-1.35 2.44-1.3 2.88.08l4.39 13.86a24.26 24.26 0 0 0 15.34 15.63l3.73 1.26c.92.32 1.21 1.29.9 2.04zM50.03 142.39 13.07 430.45l18.47-25.46 26.43-263.87c.03-.33.15-.63.32-.89z\" style=\"fill:#f883bd\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"m112.82 463.84-3.73-1.26c-7.31-2.47-13-8.28-15.34-15.63l-4.39-13.86c-.44-1.38-2.37-1.43-2.88-.08l-6.07 16.06a17.9 17.9 0 0 1-12.88 11.15l-6.38 1.4c-1.48.33-1.63 2.36-.23 2.91l3.46 1.35 1.14.44a25.12 25.12 0 0 1 13.57 12.62 25 25 0 0 1 1.45 3.81l4.67 16.15c.41 1.43 2.41 1.48 2.9.08l6.09-17.53c.3-.87.65-1.7 1.06-2.51a21.14 21.14 0 0 1 12.87-10.82l4.63-1.38c.49-.14.8-.47.96-.86.31-.75.02-1.72-.9-2.04m239.39-349.79-6.92-2.34a44.98 44.98 0 0 1-28.45-29.01l-8.16-25.72c-.81-2.56-4.39-2.65-5.34-.15l-11.25 29.81a33.2 33.2 0 0 1-23.91 20.68l-11.85 2.61c-2.73.61-3.02 4.38-.42 5.4l8.54 3.32c1.14.44 2.25.95 3.35 1.47 6.41 3.1 11.96 7.58 16.3 13.07 3.7 4.68 6.52 10.07 8.22 15.95l8.67 29.97c.76 2.64 4.47 2.74 5.38.14l5.9-17 5.39-15.53a39.2 39.2 0 0 1 6.53-11.75 39.25 39.25 0 0 1 19.33-12.98l8.59-2.56c2.64-.78 2.71-4.5.1-5.38M47.88 462.46l.03-.18 20.86-324.14c.07-1.1-.76-2.05-1.86-2.12h-.13c-1.04 0-1.92.8-1.99 1.86l-.04.66-19.87 308.72-8.52-43.2c-.09-.43-.31-.79-.61-1.08l26.18-261.46c.09-.84-.36-1.6-1.06-1.97a1.9 1.9 0 0 0-.72-.21c-.77-.1-1.47.28-1.86.89-.17.26-.29.56-.32.89L31.54 404.99l-18.47 25.46-.3.4a2 2 0 0 0 .45 2.79c.23.17.49.28.75.33.75.16 1.55-.12 2.03-.78l17.33-23.88 10.72 54.36c.02.12.06.23.1.34.2.53.62.93 1.13 1.13a1.96 1.96 0 0 0 1.11.1 1.985 1.985 0 0 0 1.57-2.34zm201.23-276.51-8.59-9.34h-5.93c-2.01-15.12-11.94-20.18-17.42-21.82 1.38-4.71 3.46-12.31 5.5-21.6 6.55-29.76 12.74-76.9-5.75-102.35-8.57-11.8-21.34-17.78-37.96-17.78-15.94 0-28.39 5.39-37.05 16-8.43 2.86-15.34 7.94-20.66 15.22-16.17 22.17-13.63 60.44-8.57 88.91h10.87c-4.97-26.77-7.98-63.07 6.3-82.64.78-1.07 1.6-2.06 2.46-3-8.33 26.51-3.02 62.42 2.15 85.64 2.9 13.05 5.76 22.09 6.12 23.21.89 2.8 3.89 4.33 6.68 3.44 2.8-.9 4.34-3.89 3.44-6.69-.08-.25-2.57-8.16-5.28-19.96-6.01-26.21-13.07-71.6 2.9-94.95 3.5-.86 7.33-1.29 11.52-1.29 13.2 0 22.8 4.38 29.34 13.38 14.07 19.36 11.22 55.39 6.14 82.86h10.86c5.16-29.14 7.54-67.18-8.39-89.11-8.01-11.02-19.69-16.96-34.75-17.69 4.6-1.8 9.89-2.69 15.92-2.69 13.21 0 22.81 4.38 29.35 13.38 16.48 22.68 9.74 68.25 3.41 96.11-3.12 13.72-6.13 23.15-6.23 23.43-.9 2.79.63 5.79 3.42 6.7.54.18 1.1.26 1.64.26a5.33 5.33 0 0 0 5.06-3.67c.06-.21.21-.67.43-1.36 4.41 1.27 12.63 5.31 14.53 18.06h-4.98l-8.75 9.34h-.29v64.21h32.84v-64.21z\" style=\"fill:#000001\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

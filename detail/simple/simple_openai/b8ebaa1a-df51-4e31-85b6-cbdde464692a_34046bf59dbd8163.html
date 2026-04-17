@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>b8ebaa1a-df51-4e31-85b6-cbdde464692a_34046bf59dbd8163 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>red scalloped ring with transparent center</h1>
+<p style="color:#8b949e;font-size:12px">Model: simple_openai | Tier: simple | ID: b8ebaa1a-df51-4e31-85b6-cbdde464692a_34046bf59dbd8163 | 2 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.502</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.502</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.992</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.748</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.748</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/simple_assets/simple_openai/b8ebaa1a-df51-4e31-85b6-cbdde464692a_34046bf59dbd8163/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">red scalloped ring</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">center</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">center</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.500</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:79px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.932</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">center</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.933</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>circle</code></td>
+            <td><span style="color:#e74c3c">red scalloped ring</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:50px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.504</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.068</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">center</span><div style="background:#3498db;width:78px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.067</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800"&gt;
+  &lt;!-- Step-by-Step Analysis (from description)
+       1) Subject: an abstract ring/donut shape centered in the canvas.
+       2) Outer boundary: scalloped/wavy edge (not a perfect circle).
+       3) Inner boundary: perfectly circular hole (transparent).
+       4) Color: vibrant red on the outer ring, fading toward soft white near the inner hole.
+       5) Background: transparent (no background rect).
+       6) Lighting/feel: gentle, luminous gradient into the inner edge.
+  --&gt;
+
+  &lt;defs&gt;
+    &lt;!-- Radial gradient: strong red at outer edge, fading to near-white at inner edge --&gt;
+    &lt;radialGradient id="ringGrad" cx="50%" cy="50%" r="50%"&gt;
+      &lt;!-- Inner edge (near the hole): soft white/pinkish --&gt;
+      &lt;stop offset="0%" stop-color="#ffffff"/&gt;
+      &lt;stop offset="35%" stop-color="#ffe6e6"/&gt;
+      &lt;stop offset="60%" stop-color="#ff6b6b"/&gt;
+      &lt;!-- Outer edge: vibrant red --&gt;
+      &lt;stop offset="100%" stop-color="#d10000"/&gt;
+    &lt;/radialGradient&gt;
+
+    &lt;!-- Mask to cut a perfectly circular transparent hole --&gt;
+    &lt;mask id="holeMask"&gt;
+      &lt;rect x="0" y="0" width="800" height="800" fill="white"/&gt;
+      &lt;!-- Transparent hole --&gt;
+      &lt;circle cx="400" cy="400" r="165" fill="black"/&gt;
+    &lt;/mask&gt;
+  &lt;/defs&gt;
+
+  &lt;!-- Scalloped ring body (single closed path), filled with the radial gradient --&gt;
+  &lt;path
+    mask="url(#holeMask)"
+    fill="url(#ringGrad)"
+    d="
+      M 640.00 400.00
+      C 637.79 427.50 666.04 452.95 653.25 477.37
+      C 640.45 501.79 602.80 495.42 584.56 516.12
+      C 566.32 536.83 577.15 573.41 553.88 588.94
+      C 530.61 604.47 502.66 578.46 476.88 586.31
+      C 451.10 594.15 442.97 630.00 415.00 630.00
+      C 387.03 630.00 378.90 594.15 353.12 586.31
+      C 327.34 578.46 299.39 604.47 276.12 588.94
+      C 252.85 573.41 263.68 536.83 245.44 516.12
+      C 227.20 495.42 189.55 501.79 176.75 477.37
+      C 163.96 452.95 192.21 427.50 190.00 400.00
+      C 187.79 372.50 159.54 347.05 172.33 322.63
+      C 185.13 298.21 222.78 304.58 241.02 283.88
+      C 259.26 263.17 248.43 226.59 271.70 211.06
+      C 294.97 195.53 322.92 221.54 348.70 213.69
+      C 374.48 205.85 382.61 170.00 410.58 170.00
+      C 438.55 170.00 446.68 205.85 472.46 213.69
+      C 498.24 221.54 526.19 195.53 549.46 211.06
+      C 572.73 226.59 561.90 263.17 580.14 283.88
+      C 598.38 304.58 636.03 298.21 648.83 322.63
+      C 661.62 347.05 633.37 372.50 635.58 400.00
+      C 637.00 400.00 638.50 400.00 640.00 400.00
+      Z
+    "
+  /&gt;
+
+  &lt;!-- Optional subtle inner glow to enhance the luminous fade near the hole --&gt;
+  &lt;circle cx="400" cy="400" r="190" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="18"/&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/simple_assets/simple_openai/b8ebaa1a-df51-4e31-85b6-cbdde464692a_34046bf59dbd8163';
+const elemCodes = ["<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"0\" y=\"0\" width=\"800\" height=\"800\" fill=\"white\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"400\" cy=\"400\" r=\"165\" fill=\"black\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" mask=\"url(#holeMask)\" fill=\"url(#ringGrad)\" d=\"       M 640.00 400.00       C 637.79 427.50 666.04 452.95 653.25 477.37       C 640.45 501.79 602.80 495.42 584.56 516.12       C 566.32 536.83 577.15 573.41 553.88 588.94       C 530.61 604.47 502.66 578.46 476.88 586.31       C 451.10 594.15 442.97 630.00 415.00 630.00       C 387.03 630.00 378.90 594.15 353.12 586.31       C 327.34 578.46 299.39 604.47 276.12 588.94       C 252.85 573.41 263.68 536.83 245.44 516.12       C 227.20 495.42 189.55 501.79 176.75 477.37       C 163.96 452.95 192.21 427.50 190.00 400.00       C 187.79 372.50 159.54 347.05 172.33 322.63       C 185.13 298.21 222.78 304.58 241.02 283.88       C 259.26 263.17 248.43 226.59 271.70 211.06       C 294.97 195.53 322.92 221.54 348.70 213.69       C 374.48 205.85 382.61 170.00 410.58 170.00       C 438.55 170.00 446.68 205.85 472.46 213.69       C 498.24 221.54 526.19 195.53 549.46 211.06       C 572.73 226.59 561.90 263.17 580.14 283.88       C 598.38 304.58 636.03 298.21 648.83 322.63       C 661.62 347.05 633.37 372.50 635.58 400.00       C 637.00 400.00 638.50 400.00 640.00 400.00       Z     \"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"400\" cy=\"400\" r=\"190\" fill=\"none\" stroke=\"#ffffff\" stroke-opacity=\"0.35\" stroke-width=\"18\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

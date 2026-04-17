@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>be174585-849c-40f9-90d0-43e0831afb8d_3b1a4cd088912317 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>cartoon hamburger and fries</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: complex | ID: be174585-849c-40f9-90d0-43e0831afb8d_3b1a4cd088912317 | 63 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.999</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.999</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.003</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.116</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.686</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.977</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/be174585-849c-40f9-90d0-43e0831afb8d_3b1a4cd088912317/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button><button class="view-btn" onclick="showElem(39)" id="btn-39">E39</button><button class="view-btn" onclick="showElem(40)" id="btn-40">E40</button><button class="view-btn" onclick="showElem(41)" id="btn-41">E41</button><button class="view-btn" onclick="showElem(42)" id="btn-42">E42</button><button class="view-btn" onclick="showElem(43)" id="btn-43">E43</button><button class="view-btn" onclick="showElem(44)" id="btn-44">E44</button><button class="view-btn" onclick="showElem(45)" id="btn-45">E45</button><button class="view-btn" onclick="showElem(46)" id="btn-46">E46</button><button class="view-btn" onclick="showElem(47)" id="btn-47">E47</button><button class="view-btn" onclick="showElem(48)" id="btn-48">E48</button><button class="view-btn" onclick="showElem(49)" id="btn-49">E49</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">hamburger</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(39)">39</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(40)">40</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(41)">41</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(42)">42</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(55)">55</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(57)">57</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(58)">58</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(62)">62</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">fries</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(43)">43</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(44)">44</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(45)">45</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(46)">46</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(47)">47</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(48)">48</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(49)">49</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(50)">50</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(51)">51</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(52)">52</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(53)">53</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(54)">54</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(56)">56</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(59)">59</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(60)">60</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(61)">61</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.022</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.052</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.051</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:83px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.837</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.089</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.061</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.150</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.010</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.121</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.050</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.085</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.998</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.032</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:98px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.989</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="39"
+            onmouseenter="showElem(39)" onmouseleave="showFull()"
+            onclick="toggleElem(39)">
+            <td>39</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="40"
+            onmouseenter="showElem(40)" onmouseleave="showFull()"
+            onclick="toggleElem(40)">
+            <td>40</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="41"
+            onmouseenter="showElem(41)" onmouseleave="showFull()"
+            onclick="toggleElem(41)">
+            <td>41</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="42"
+            onmouseenter="showElem(42)" onmouseleave="showFull()"
+            onclick="toggleElem(42)">
+            <td>42</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="43"
+            onmouseenter="showElem(43)" onmouseleave="showFull()"
+            onclick="toggleElem(43)">
+            <td>43</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.142</span></div></td>
+        </tr><tr class="elem-row" data-idx="44"
+            onmouseenter="showElem(44)" onmouseleave="showFull()"
+            onclick="toggleElem(44)">
+            <td>44</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div></td>
+        </tr><tr class="elem-row" data-idx="45"
+            onmouseenter="showElem(45)" onmouseleave="showFull()"
+            onclick="toggleElem(45)">
+            <td>45</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div></td>
+        </tr><tr class="elem-row" data-idx="46"
+            onmouseenter="showElem(46)" onmouseleave="showFull()"
+            onclick="toggleElem(46)">
+            <td>46</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div></td>
+        </tr><tr class="elem-row" data-idx="47"
+            onmouseenter="showElem(47)" onmouseleave="showFull()"
+            onclick="toggleElem(47)">
+            <td>47</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.197</span></div></td>
+        </tr><tr class="elem-row" data-idx="48"
+            onmouseenter="showElem(48)" onmouseleave="showFull()"
+            onclick="toggleElem(48)">
+            <td>48</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div></td>
+        </tr><tr class="elem-row" data-idx="49"
+            onmouseenter="showElem(49)" onmouseleave="showFull()"
+            onclick="toggleElem(49)">
+            <td>49</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.011</span></div></td>
+        </tr><tr class="elem-row" data-idx="50"
+            onmouseenter="showElem(50)" onmouseleave="showFull()"
+            onclick="toggleElem(50)">
+            <td>50</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="51"
+            onmouseenter="showElem(51)" onmouseleave="showFull()"
+            onclick="toggleElem(51)">
+            <td>51</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.027</span></div></td>
+        </tr><tr class="elem-row" data-idx="52"
+            onmouseenter="showElem(52)" onmouseleave="showFull()"
+            onclick="toggleElem(52)">
+            <td>52</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.031</span></div></td>
+        </tr><tr class="elem-row" data-idx="53"
+            onmouseenter="showElem(53)" onmouseleave="showFull()"
+            onclick="toggleElem(53)">
+            <td>53</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.403</span></div></td>
+        </tr><tr class="elem-row" data-idx="54"
+            onmouseenter="showElem(54)" onmouseleave="showFull()"
+            onclick="toggleElem(54)">
+            <td>54</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.014</span></div></td>
+        </tr><tr class="elem-row" data-idx="55"
+            onmouseenter="showElem(55)" onmouseleave="showFull()"
+            onclick="toggleElem(55)">
+            <td>55</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="56"
+            onmouseenter="showElem(56)" onmouseleave="showFull()"
+            onclick="toggleElem(56)">
+            <td>56</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.030</span></div></td>
+        </tr><tr class="elem-row" data-idx="57"
+            onmouseenter="showElem(57)" onmouseleave="showFull()"
+            onclick="toggleElem(57)">
+            <td>57</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="58"
+            onmouseenter="showElem(58)" onmouseleave="showFull()"
+            onclick="toggleElem(58)">
+            <td>58</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:96px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.968</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.194</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:2px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div></td>
+        </tr><tr class="elem-row" data-idx="59"
+            onmouseenter="showElem(59)" onmouseleave="showFull()"
+            onclick="toggleElem(59)">
+            <td>59</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.041</span></div></td>
+        </tr><tr class="elem-row" data-idx="60"
+            onmouseenter="showElem(60)" onmouseleave="showFull()"
+            onclick="toggleElem(60)">
+            <td>60</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.040</span></div></td>
+        </tr><tr class="elem-row" data-idx="61"
+            onmouseenter="showElem(61)" onmouseleave="showFull()"
+            onclick="toggleElem(61)">
+            <td>61</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">fries</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div></td>
+        </tr><tr class="elem-row" data-idx="62"
+            onmouseenter="showElem(62)" onmouseleave="showFull()"
+            onclick="toggleElem(62)">
+            <td>62</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">hamburger</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">hamburger</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">fries</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-4.4 -3.8 80.4 65.4" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="14060" width="323.9760016534275px" height="263.30413225287657px"&gt;&lt;g data-name="Layer 2"&gt;&lt;g data-name="1" fill-rule="evenodd"&gt;&lt;g&gt;&lt;path d="M28.26,57.24C13.31,55.36-.71,43.46,13.82,30.9A19.18,19.18,0,0,1,18,28.17C-3.52,40.59,18.39,52,37.29,50.61,54.61,49.34,59.85,39,52.4,31.23c3.62,2.9,6.37,6.85,6.23,11.38C58.39,50.92,45.36,58.87,28.26,57.24Z" style="fill: rgb(229, 133, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M6.5,42.38a13.54,13.54,0,0,0,6.74,9.46c6.11,3.56,13.29,4.3,21.52,4.62S58.62,53,58.62,44.72,46.67,32.13,42.87,33,6.5,42.38,6.5,42.38Z" style="fill: rgb(229, 133, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M6.5,42.38a13.54,13.54,0,0,0,6.74,9.46,32,32,0,0,0,11.25,3.75c-.19-.05-9.1-2.08-11.67-5.08s-3.72-5-2.71-5.53,1.06,1.54,3.45,1.7,1.06.59,3.24.06,1.7-1.86,3.83-.91,2.55,1.12,3.5,2.34.22,1.75,1.76,1.65,2.65-.06,3.82-1,5.69-3.61,6.86-2.71,1.17,2,2.55,1.7,2.44-2,4.51-1,2.39,2.39,4,2.45,5.63,3.18.3,5.17c5.75-1.88,10.65-5.1,10.65-9.74,0-5.77-5.79-9.6-10.59-11.13-1.4-.25-2.83-.5-4.27-.73a4.61,4.61,0,0,0-.89.09C39.07,33.77,6.5,42.38,6.5,42.38Z" style="fill: rgb(219, 125, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M6.55,38.5c-.59.32-2.45.72-2.95,1.44S.69,40.46.48,41.31s-1,3.59.17,4,5.21,1.84,6.06,1.38,2.36-1.27,3.05-1.14.72,0,1,.35,1.27.4,1.38,1a1.6,1.6,0,0,0,1.06,1.39c.67.13,1.52.77,2.37.29s.72-1,1.49-1a12.54,12.54,0,0,0,3.29-.31c.74-.3,1.17-.54,1.91,0s.8.21,1.06.82-.26,1.52.3,1.84,1.48,0,1.91.66.58,1.54,1.54.88a4.36,4.36,0,0,0,1.54-1.46,3.09,3.09,0,0,1,1.14-1c.35-.27-.58-.59,2.18-1.07s2.92-.21,3.67-.05a3.92,3.92,0,0,0,2.12-.16c.48-.21,6.06-1.27,8-.42s1.28,1.8,2.18,2.44.16.64,1.81.64A16.24,16.24,0,0,0,52,50c.8,0,.53.16,1.65.58S55,51.78,55.91,51s-1.76-1.33,1.91-1.86,3.45-4.09,3.51-4.89,4-.79,3.34-2.49-3.4-3.19-5.79-4S13.51,37.39,6.55,38.5Z" style="fill: rgb(117, 140, 18);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M40.21,47.14c1.89-.26,4.31-.43,5.44.08a3.46,3.46,0,0,1,2.88,1c.66.69.8.1,2.28-.16s1.57.82,2.18,1.16.8-.1.83-.9.74-.5,1.27-.74a3.14,3.14,0,0,0,1.38-1.36c.53-.79,0-.5-.24-1s-.13-.69.56-1.78,1.83-.63,1.91-.87,2,.55,2.4.4-.93-1.47-1.28-2,.8-.83,1.14-1.12,1,.58,1.78.61.8.61,1.22,1.17-.47,1.67-.47,1.67c.81-.31,1.48-.73,1.18-1.5-.63-1.7-3.4-3.19-5.79-4a27.16,27.16,0,0,0-4.57-.33c0,.3.08.55-.1.59-.63.13-4.06,1.67-4.83,1.84s-5,1.71-5,1.71l-4.88,4.07S39.84,46.39,40.21,47.14Z" style="fill: rgb(100, 118, 13);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M42.11,46.94a15.13,15.13,0,0,1,2.12,0l1.94-.27a12.32,12.32,0,0,0,3.21-.53,3.43,3.43,0,0,1,2-.21c.85,0,1.11.45,1.83.34s.83-.55,1.54-1.27.53-1,.93-1.65,1.22-.66,2.1-1S59,42,59.1,41.6s-.34-.66.11-1.17a7.59,7.59,0,0,0,.87-2.17s0,0,0,0c-.4-.17-.81-.33-1.21-.47a13.16,13.16,0,0,0-2.39-.25c-3.11,1.13-10.72,3.89-11.33,4-.77.19-4.4,4-4.4,4a4.88,4.88,0,0,0,1.35,1.42Z" style="fill: rgb(83, 98, 8);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M6.53,38.51c-.61.32-2.43.72-2.93,1.43S.69,40.46.48,41.31s-1,3.59.17,4a33.33,33.33,0,0,0,5.17,1.45l.89-.07A14.43,14.43,0,0,1,3,45.51C1.92,44.82,1.07,44,1.57,43.2s.16-.13.72-1a2.2,2.2,0,0,1,2-1.14c.8,0-.08,0,.61-.11a3.3,3.3,0,0,1,2.29.43c1,.5.66,1.14,2,1.41s2,.17,2.68,1,3.65,1.89,4.5,1.83,1.64,0,1.52.44-1.31,1.06-.4,1.05,2.06-.58,2.76-.61a2.52,2.52,0,0,1,1.69.2,4.65,4.65,0,0,0,2.47,1.1c1.91.4,1.83,0,2.84.85s.85.24,1.81-.1a3.35,3.35,0,0,1,.88-.18,5.6,5.6,0,0,1,1.91-.54c2.76-.48,2.92-.21,3.67-.05a3.92,3.92,0,0,0,2.12-.16,16,16,0,0,1,2.26-.46V44.29S25.24,39,23.4,38.48C22.42,38.21,14.1,38.33,6.53,38.51Z" style="fill: rgb(100, 118, 13);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M6.47,31.09a22.61,22.61,0,0,0-1,5.05c0,1.86,0,2.39.69,3a25,25,0,0,0,5.37,3,39.39,39.39,0,0,0,16.07,5.23,53.4,53.4,0,0,0,20.07-1.92c7-1.29,11.32-3.76,12-7a11.48,11.48,0,0,0,1.39-2H59.82c0-4.58-2.43-7.94-4.32-8.24C53.38,27.9,6.47,31.09,6.47,31.09Z" style="fill: rgb(85, 33, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M6.47,31.09a22.61,22.61,0,0,0-1,5.05c0,1.86,0,2.39.69,3a25,25,0,0,0,5.37,3A34.84,34.84,0,0,0,20,45.88s-3.65-1.67-5.19-2.52-1.49.43-1.92-1.7-.21-1.7-.47-2.6-.64-2,.21-2,.85,1.49,2.71,1.86a6.27,6.27,0,0,0,3.19.21c2.18-.15,1.86-1.27,3.29-1.06a43.54,43.54,0,0,1,4.41,1.28c2.18.58,4.09,2.33,6.7,2.23a10.84,10.84,0,0,0,4.51-.85c.75-.37,3.35-.21,4.57-1.33s2.87-2.55,4.41-2.55a29.06,29.06,0,0,0,5.15-.27,5.43,5.43,0,0,1,2.36-.38c1.1.07,1.41,2.45,1.2,4-.14,1,.15,2.12-.51,3.22,2.87-1.31,4.62-3,5-5a11.48,11.48,0,0,0,1.39-2H59.82c0-4.58-2.43-7.94-4.32-8.24C53.38,27.9,6.47,31.09,6.47,31.09Z" style="fill: rgb(70, 25, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M58.56,40.65a5,5,0,0,0,1.08-2.19,11.48,11.48,0,0,0,1.39-2H59.82a10.51,10.51,0,0,0-2.23-6.85c-2.6-.25-5.71-.26-6.84.18-1.91.74-9.19,7.52-9.19,7.52l.22.27s5.73-2.32,7-2.61,3.85.4,4.68,0,3.11-1.28,4.06.58A10.74,10.74,0,0,1,58.56,40.65Z" style="fill: rgb(57, 15, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M9.5,25.41c-2.23.79-3.08.9-3.83,2.17s.75,1.55-.21,2.82S3,33.59,4.61,34.33s5.47-1.38,8.13.22,3.19,4.51,5.42,4.14,2.87-1.54,4.09-2.76,1.38-1.33,4.09-1.28,16.07-2.5,19.59-2.31,2.78,1,5.38,1.51,2.82-.79,5.21-.79,3.08,1.38,2.87,2.81-.11,2.29.69,2.39,2.07-3.29,1-5.47-.69-4.66-4-5.81S9.5,25.41,9.5,25.41Z" style="fill: rgb(227, 54, 13);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M47.3,32.47c2,.31,1.82,1,4,1.38,2.61.48,2.82-.79,5.21-.79s3.08,1.38,2.87,2.81-.11,2.29.69,2.39c.32.05.72-.48,1-1.26,0,0-.62.61-1.2.44s.82-2.65-.42-4-2-1.93-3.67-1.59c-1.48.3,2.47-1.36,3.57-3.26A4.44,4.44,0,0,0,57,27a22.54,22.54,0,0,0-3.88-.46c-1.36.7-3.3,1.88-3.89,3.16S47.67,31.58,47.3,32.47Z" style="fill: rgb(197, 48, 11);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M9.5,25.41c-2.23.79-3.08.9-3.83,2.17s.75,1.55-.21,2.82S3,33.59,4.61,34.33s5.47-1.38,8.13.22c0,0,.1-1.39-2-1.31s-4.23.72-5.05,0,.42-1.7.5-3-.29-2.44,1.54-1.86,7.36,4.52,9.75,6,3.32,2.56,2.82,3.23a1,1,0,0,0-.14.27,14.84,14.84,0,0,0,2.11-2A3.38,3.38,0,0,1,24,34.75c-.73-2.59-1.86-5.89-3.56-7.06-.87-.6-2-1.4-3.23-2.19Z" style="fill: rgb(197, 48, 11);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M11.71,12.79S2,22.25,2.25,23.63,30.73,40.74,33.69,40.84s28.94-13.6,27.65-16.36S51.22,13.21,51.22,13.21Z" style="fill: rgb(251, 189, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M11.71,12.79S2,22.25,2.25,23.63c0,.14.36.44.94.87,0,0,1-2.84,2.72-3.58s2,5.42,13,10,20.35,2.92,26.56.1S56.65,23.52,58,23.52c.83,0,1.74,1.51,1.43,3.59,1.41-1.16,2.18-2.1,1.93-2.63C60,21.72,51.23,13.21,51.23,13.21Z" style="fill: rgb(247, 169, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M5,24.93a1.94,1.94,0,0,1,.18-2.37c.64-.53,1.52.75,2.53,1.68s8.47,7.6,17.08,9.62a32,32,0,0,0,16.41-.11c2.45-.59-4.88,5.79-7.17,5.63S15.9,32.12,5,24.93Z" style="fill: rgb(253, 200, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M27,36.09s5.55,2.95,7.35,2.33,4.18-2.41,3.38-2.63-7.23.43-11.11-.53-7-2.81-6.77-2.41S27,36.09,27,36.09Z" style="fill: rgb(255, 213, 82);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M44.62,32.37a123.93,123.93,0,0,0,10.84-6.11c1.7-1.28,3.34-.69,1.27,1.38s-11.9,7.44-13.86,8S51.31,29.71,44.62,32.37Z" style="fill: rgb(253, 200, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M27.41,31.88C12.46,30-1.56,18.1,13,5.54,21-1.44,35-.4,41.8,1.09S58,8.94,57.78,17.25,44.51,33.51,27.41,31.88Z" style="fill: rgb(243, 150, 32);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M27.41,31.88C12.46,30-1.56,18.1,13,5.54A19.15,19.15,0,0,1,17.18,2.8c-21.55,12.43.35,23.84,19.26,22.45C53.76,24,59,13.58,51.54,5.87c3.63,2.9,6.37,6.85,6.24,11.38C57.53,25.56,44.51,33.51,27.41,31.88Z" style="fill: rgb(229, 133, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M27.41,31.88C16.23,30.47,5.58,23.47,7,14.77c-.07.62-.52,6.76,8,11.75,9,5.26,39.92,8.77,42.7-11.13a10.45,10.45,0,0,1,.11,1.86C57.53,25.56,44.51,33.51,27.41,31.88Z" style="fill: rgb(212, 120, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M14.09,8.88c-2,16.1,44,11.71,38.12-.2C47.65-.58,15.62-3.77,14.09,8.88Z" style="fill: rgb(245, 161, 60);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M26.88,4.53s-2.71.74-2.55,1.72S27.19,5.64,26.88,4.53Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M38.14,7.18s2.47,1.31,1.75,1.92S38.14,7.18,38.14,7.18Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M33.84,3.31s3,1.46,3.37.53S35,2.85,33.84,3.31Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M29.67,11.38s-.88,1.81-1.81,1.44S28.55,11.38,29.67,11.38Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M42.39,14.14s.32,1.25,1.09,1S43.11,14.09,42.39,14.14Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M45.26,8.78s.61-1.94,1.35-1.46S46,9,45.26,8.78Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M19.81,6s-2.39.69-2.1,1.67S19.81,6,19.81,6Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M20.31,10.69s-.87,2.07.14,2.26S20.31,10.69,20.31,10.69Z" style="fill: rgb(248, 180, 98);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M15.9,51.62s-3.08-2.23-2.5-3.18,2.55-.53,4.84-.38,2.07-.63,3.82,1a7.37,7.37,0,0,0,6.54,1.91c2.76-.42,5-2.12,8.13-1.86s10.46,1.28,10.36,3S40,55.4,32.53,55.34,22,54.33,15.9,51.62Z" style="fill: rgb(243, 150, 32);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M15.92,42c-.85-.53-.9-1.91.59-1.59s2,.8,3.4.21,2.82-1.47,4.75-.39,3,2.36,5.34,2.57,4.36.8,3,1.75-3.56,2.5-6.64,1.76S18.74,44.42,15.92,42Z" style="fill: rgb(101, 43, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M37.65,42.62c2.29-.53,2,.32,3.78-1s2.28-2.92,3.4-2.55.26,1.06,1.59,2.18,2.55,2.18-.11,2.81-4.3,1.49-7.17,1.55-1.81-1.86-3.08-2.4S36.22,42.3,37.65,42.62Z" style="fill: rgb(101, 43, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M49.34,38.15c2.39-.26,4-1.38,4.09,0s.75,1.7.22,2.77.21,2.18-1.49,1.64S47.75,37.94,49.34,38.15Z" style="fill: rgb(101, 43, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M7.53,32.33c-.85-.53.22.07-.09-1.3s1.21-1.27,5,.69,6.91,5.85,5.47,6S15.21,36.21,14.41,35s-1.73-2.33-3.14-2.41S8.51,32.89,7.53,32.33Z" style="fill: rgb(229, 57, 13);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M57.92,31.27a3.81,3.81,0,0,1,2,1.83c.56,1.31.16,2.85.56,2.95s1.3-1.14.61-2.17a7.63,7.63,0,0,1-1.22-2.56c-.14-.66.21-1.8-.54-1.46S57.55,31.06,57.92,31.27Z" style="fill: rgb(230, 63, 20);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M21.58,44.29c-1-.51-1.89-1-1.25-1.65s.13-1.65,1.17-1.38,1.83,1,3.13,1.41,3.54.37,3.25,1.43-1.09,1.22-2.66.93S21.58,44.29,21.58,44.29Z" style="fill: rgb(128, 63, 16);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M40.44,43.15c1.67-.3,2.26-.46,2.74-1s.74-1,1.56-.4,1.33,1.78-.53,2.23S38.71,43.44,40.44,43.15Z" style="fill: rgb(128, 63, 16);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M4.47,45.54c-.82-.59-2-.83-1.65-1.62S3.86,43,4,42.43s1.35-.77,2,0,2.21,1,3,1.47.47.9-.3,1a4.61,4.61,0,0,0-1.54.64A2.3,2.3,0,0,1,4.47,45.54Z" style="fill: rgb(130, 155, 19);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M12,44.59c.44.39,1.09,1.07,1.91,1a2.43,2.43,0,0,1,1.71.46c.44.24,1,.06,1,.42a1,1,0,0,1-.91.78c-.45,0-1.42.16-2,.19s-.64.23-.93-.35S12.59,46.32,12,46s-.73-.34-.9-.73S11.11,44,12,44.59Z" style="fill: rgb(130, 155, 19);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M57.75,48.4c.61,0,2.15-.39,2.12-1.19s.14-.59.22-1.2.85-1.3.24-1.91-.59-1-1.36-.8-1.73.19-1.67.88.79,1.33.13,2.13-.69,1.08-1.17,1.35-1.19.74-.69,1S56.82,48.38,57.75,48.4Z" style="fill: rgb(131, 157, 19);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M61.12,41.05c.19-.62.21-.67.72-.3s1.09.69,1.22,1.15.11,1.32-.58,1.06S61,41.9,61.12,41.05Z" style="fill: rgb(131, 157, 19);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M47.77,48c.3.25,1,.86,1.32.84s.8-.15,1.37-.22a2,2,0,0,1,1.3.15,2.51,2.51,0,0,0,1.28.85c.77.16.61-.15,1.1-.07s1.25.89.85,1-.53.05-1.17-.28A3.43,3.43,0,0,0,52,49.7a9.26,9.26,0,0,1-2.49.17c-.77-.13-1,0-1.31-.49S46.85,47.49,47.77,48Z" style="fill: rgb(131, 157, 19);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M71.07,45.7S61,44.89,58,44.15,46.28,43,46.28,43s-4,4.65-3.41,6.06a5.39,5.39,0,0,0,3.82,2.77c1.28.15,13,1.66,17.55,1.42s9.51-.22,10.18-.76,1.59-.94,1.21-1.92S69.86,47.11,71.07,45.7Z" style="fill: rgb(243, 150, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M69.51,45.57c-2.94-.26-9.22-.86-11.56-1.42C54.87,43.42,46.28,43,46.28,43s-4,4.65-3.41,6.06a5.39,5.39,0,0,0,3.82,2.77c1.28.15,13,1.66,17.55,1.42C67,53.05,70,53,72,52.86c.15-.9-.41-1.7-2.31-1.8-4.73-.26-7.78-1.44-6.08-3.33s5.87-2.16,5.87-2.16Z" style="fill: rgb(237, 134, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M54.06,43.57c-3.58-.39-7.78-.62-7.78-.62S43.58,46.12,43,48C45.84,49.22,54.06,43.57,54.06,43.57Z" style="fill: rgb(243, 150, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M42.84,48.44a1.07,1.07,0,0,0,0,.57,5.39,5.39,0,0,0,3.82,2.77c1.28.15,13,1.66,17.55,1.42s9.51-.22,10.18-.76,1.22-.77,1.29-1.39c-5.62.48-27.21-1.39-30-1.68A6.1,6.1,0,0,1,42.84,48.44Z" style="fill: rgb(226, 119, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M68,29.8s4.71,3.6,4.71,4.77.24,3-.56,3.8-15,13.91-17,16.23-5.49,5.81-6.13,5.59a20.61,20.61,0,0,1-3.51-1c-1-.55-2.57-1.4-2.43-2.09a15.47,15.47,0,0,1,2.32-4.5c.86-.86,12.19-11.51,14.5-14s5.29-5.83,6.33-6.8A15.65,15.65,0,0,0,68,29.8Z" style="fill: rgb(247, 171, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M64.69,45.39c-4.08,3.81-8.48,8-9.49,9.21-1.91,2.31-5.49,5.81-6.13,5.59a20.61,20.61,0,0,1-3.51-1c-1-.55-2.57-1.4-2.43-2.09a15.47,15.47,0,0,1,2.32-4.5c.61-.62,6.64-6.29,10.85-10.37-2,2.32-3.84,4.57-4.32,5.85-1.3,3.44,2.54,4.09,9.61-2.57C63.94,43.24,64.75,43.73,64.69,45.39Z" style="fill: rgb(245, 161, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M72.46,33.94a1.19,1.19,0,0,1,.26.63c0,1.16.24,3-.56,3.8s-15,13.91-17,16.23-5.49,5.81-6.13,5.59c-.47-.17-1.6-.35-2.57-.66l3-2.59c1.06-.91,9.6-9.34,12.34-11.65S68.64,40,70.61,38A5.84,5.84,0,0,0,72.46,33.94Z" style="fill: rgb(243, 150, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M62.89,47.08c-3.49,3.29-6.83,6.48-7.69,7.52-1.91,2.31-5.49,5.81-6.13,5.59-.47-.17-1.6-.35-2.57-.66.83-.73,2.24-2,3-2.59s4.35-4.17,7.64-7.32a.55.55,0,0,1,.13.29C57.54,51.75,61.28,48.55,62.89,47.08Z" style="fill: rgb(233, 138, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M67.45,32a12.93,12.93,0,0,1,2.74,2.36c.94.89,1.37.91-.59,2.69S59.47,46.39,56.82,47.56,52.68,46,55.54,43.05,67.45,32,67.45,32Z" style="fill: rgb(249, 182, 2);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M71.24,32.55s1.06,2.38.4,3.35a100.42,100.42,0,0,1-8.85,8.56c-3.22,2.78-9.66,9-9.84,9.15s15.24-13.25,16.69-14.3,3.11-4,3.08-4.74S71.24,32.55,71.24,32.55Z" style="fill: rgb(252, 201, 87);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M67.18,60.11s-12.89,1-18.72,1.25-9.17-.18-9.9-.78S35.51,58.75,35.35,58a20.28,20.28,0,0,1,.55-4.91c.19-.21,15.83.89,20.14.16s10-1.63,10.57-1,2,1.5,2.19,2.36S67.18,60.11,67.18,60.11Z" style="fill: rgb(247, 171, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M67.18,60.11s-12.89,1-18.72,1.25c-2.33.08-4.26.06-5.79,0,0,0,12.66-.48,15.83-1.4s3.55-4.54-7.28-4.23c-10,.28-.21-2-5.76-2.34A72.81,72.81,0,0,0,56,53.22c4.32-.72,10-1.63,10.57-1s2,1.5,2.19,2.36-1.62,5.57-1.62,5.57Zm-24-6.82.65,0h0Z" style="fill: rgb(245, 161, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M35.92,53.05c.53-.18,15.86.89,20.12.17s10-1.63,10.57-1,2,1.5,2.19,2.36a1,1,0,0,1,0,.17,5.14,5.14,0,0,0-3.22-.26C63,55,45.72,56,44.1,56.35s-3.05.69-3.92-.06C39.49,55.7,36.89,54,35.92,53.05Z" style="fill: rgb(249, 182, 2);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M43.18,53.29l.64,0-.64,0Zm2.28.08c5.55.39-4.27,2.62,5.76,2.34h0c5.65-.43,12.79-.94,14.36-1.26a5.14,5.14,0,0,1,3.22.26,1,1,0,0,0,0-.17c-.17-.86-1.65-1.78-2.19-2.36s-6.25.32-10.57,1A72.81,72.81,0,0,1,45.46,53.37Z" style="fill: rgb(247, 171, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M39.14,60.86a1.83,1.83,0,0,1-.58-.28c-.74-.6-3.05-1.83-3.21-2.61a20.28,20.28,0,0,1,.55-4.91,4.2,4.2,0,0,1,.89,0,14.87,14.87,0,0,1,3.61,3C40.87,56.76,39.71,59.5,39.14,60.86Z" style="fill: rgb(252, 196, 67);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M39.28,60.52a10.47,10.47,0,0,1,1.93-3.13c.89-.68,8.47-1.22,10.95-1.44s11.76-1.27,11.23-1.22-22.17,1.46-22.46,1.19-3.59-3.1-3.49-2.47,2.9,2.63,2.9,3.37A22.74,22.74,0,0,1,39.28,60.52Z" style="fill: rgb(253, 208, 107);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M74.43,50.62s-5.08,0-7.05-.27S62.74,48.71,65,47.58s5-1.86,5.08-.85S70.51,49.79,74.43,50.62Z" style="fill: rgb(245, 161, 0);"/&gt;&lt;/g&gt;&lt;g&gt;&lt;path d="M26.73,40.72a8,8,0,0,0,2.18,1.19,14.6,14.6,0,0,0,4.26.9c1.32.11,2.7-.63,3.47-.63a10.84,10.84,0,0,0,3.06-.4c1.11-.35,1.94-.91,1.91-1.28s-.74-.24-1.88.3-3.94.61-4.39.85A5.19,5.19,0,0,1,32,42.1C30,41.88,26.23,39.76,26.73,40.72Z" style="fill: rgb(128, 63, 16);"/&gt;&lt;/g&gt;&lt;/g&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/be174585-849c-40f9-90d0-43e0831afb8d_3b1a4cd088912317';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M28.26,57.24C13.31,55.36-.71,43.46,13.82,30.9A19.18,19.18,0,0,1,18,28.17C-3.52,40.59,18.39,52,37.29,50.61,54.61,49.34,59.85,39,52.4,31.23c3.62,2.9,6.37,6.85,6.23,11.38C58.39,50.92,45.36,58.87,28.26,57.24Z\" style=\"fill: rgb(229, 133, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M6.5,42.38a13.54,13.54,0,0,0,6.74,9.46c6.11,3.56,13.29,4.3,21.52,4.62S58.62,53,58.62,44.72,46.67,32.13,42.87,33,6.5,42.38,6.5,42.38Z\" style=\"fill: rgb(229, 133, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M6.5,42.38a13.54,13.54,0,0,0,6.74,9.46,32,32,0,0,0,11.25,3.75c-.19-.05-9.1-2.08-11.67-5.08s-3.72-5-2.71-5.53,1.06,1.54,3.45,1.7,1.06.59,3.24.06,1.7-1.86,3.83-.91,2.55,1.12,3.5,2.34.22,1.75,1.76,1.65,2.65-.06,3.82-1,5.69-3.61,6.86-2.71,1.17,2,2.55,1.7,2.44-2,4.51-1,2.39,2.39,4,2.45,5.63,3.18.3,5.17c5.75-1.88,10.65-5.1,10.65-9.74,0-5.77-5.79-9.6-10.59-11.13-1.4-.25-2.83-.5-4.27-.73a4.61,4.61,0,0,0-.89.09C39.07,33.77,6.5,42.38,6.5,42.38Z\" style=\"fill: rgb(219, 125, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M6.55,38.5c-.59.32-2.45.72-2.95,1.44S.69,40.46.48,41.31s-1,3.59.17,4,5.21,1.84,6.06,1.38,2.36-1.27,3.05-1.14.72,0,1,.35,1.27.4,1.38,1a1.6,1.6,0,0,0,1.06,1.39c.67.13,1.52.77,2.37.29s.72-1,1.49-1a12.54,12.54,0,0,0,3.29-.31c.74-.3,1.17-.54,1.91,0s.8.21,1.06.82-.26,1.52.3,1.84,1.48,0,1.91.66.58,1.54,1.54.88a4.36,4.36,0,0,0,1.54-1.46,3.09,3.09,0,0,1,1.14-1c.35-.27-.58-.59,2.18-1.07s2.92-.21,3.67-.05a3.92,3.92,0,0,0,2.12-.16c.48-.21,6.06-1.27,8-.42s1.28,1.8,2.18,2.44.16.64,1.81.64A16.24,16.24,0,0,0,52,50c.8,0,.53.16,1.65.58S55,51.78,55.91,51s-1.76-1.33,1.91-1.86,3.45-4.09,3.51-4.89,4-.79,3.34-2.49-3.4-3.19-5.79-4S13.51,37.39,6.55,38.5Z\" style=\"fill: rgb(117, 140, 18);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M40.21,47.14c1.89-.26,4.31-.43,5.44.08a3.46,3.46,0,0,1,2.88,1c.66.69.8.1,2.28-.16s1.57.82,2.18,1.16.8-.1.83-.9.74-.5,1.27-.74a3.14,3.14,0,0,0,1.38-1.36c.53-.79,0-.5-.24-1s-.13-.69.56-1.78,1.83-.63,1.91-.87,2,.55,2.4.4-.93-1.47-1.28-2,.8-.83,1.14-1.12,1,.58,1.78.61.8.61,1.22,1.17-.47,1.67-.47,1.67c.81-.31,1.48-.73,1.18-1.5-.63-1.7-3.4-3.19-5.79-4a27.16,27.16,0,0,0-4.57-.33c0,.3.08.55-.1.59-.63.13-4.06,1.67-4.83,1.84s-5,1.71-5,1.71l-4.88,4.07S39.84,46.39,40.21,47.14Z\" style=\"fill: rgb(100, 118, 13);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M42.11,46.94a15.13,15.13,0,0,1,2.12,0l1.94-.27a12.32,12.32,0,0,0,3.21-.53,3.43,3.43,0,0,1,2-.21c.85,0,1.11.45,1.83.34s.83-.55,1.54-1.27.53-1,.93-1.65,1.22-.66,2.1-1S59,42,59.1,41.6s-.34-.66.11-1.17a7.59,7.59,0,0,0,.87-2.17s0,0,0,0c-.4-.17-.81-.33-1.21-.47a13.16,13.16,0,0,0-2.39-.25c-3.11,1.13-10.72,3.89-11.33,4-.77.19-4.4,4-4.4,4a4.88,4.88,0,0,0,1.35,1.42Z\" style=\"fill: rgb(83, 98, 8);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M6.53,38.51c-.61.32-2.43.72-2.93,1.43S.69,40.46.48,41.31s-1,3.59.17,4a33.33,33.33,0,0,0,5.17,1.45l.89-.07A14.43,14.43,0,0,1,3,45.51C1.92,44.82,1.07,44,1.57,43.2s.16-.13.72-1a2.2,2.2,0,0,1,2-1.14c.8,0-.08,0,.61-.11a3.3,3.3,0,0,1,2.29.43c1,.5.66,1.14,2,1.41s2,.17,2.68,1,3.65,1.89,4.5,1.83,1.64,0,1.52.44-1.31,1.06-.4,1.05,2.06-.58,2.76-.61a2.52,2.52,0,0,1,1.69.2,4.65,4.65,0,0,0,2.47,1.1c1.91.4,1.83,0,2.84.85s.85.24,1.81-.1a3.35,3.35,0,0,1,.88-.18,5.6,5.6,0,0,1,1.91-.54c2.76-.48,2.92-.21,3.67-.05a3.92,3.92,0,0,0,2.12-.16,16,16,0,0,1,2.26-.46V44.29S25.24,39,23.4,38.48C22.42,38.21,14.1,38.33,6.53,38.51Z\" style=\"fill: rgb(100, 118, 13);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M6.47,31.09a22.61,22.61,0,0,0-1,5.05c0,1.86,0,2.39.69,3a25,25,0,0,0,5.37,3,39.39,39.39,0,0,0,16.07,5.23,53.4,53.4,0,0,0,20.07-1.92c7-1.29,11.32-3.76,12-7a11.48,11.48,0,0,0,1.39-2H59.82c0-4.58-2.43-7.94-4.32-8.24C53.38,27.9,6.47,31.09,6.47,31.09Z\" style=\"fill: rgb(85, 33, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M6.47,31.09a22.61,22.61,0,0,0-1,5.05c0,1.86,0,2.39.69,3a25,25,0,0,0,5.37,3A34.84,34.84,0,0,0,20,45.88s-3.65-1.67-5.19-2.52-1.49.43-1.92-1.7-.21-1.7-.47-2.6-.64-2,.21-2,.85,1.49,2.71,1.86a6.27,6.27,0,0,0,3.19.21c2.18-.15,1.86-1.27,3.29-1.06a43.54,43.54,0,0,1,4.41,1.28c2.18.58,4.09,2.33,6.7,2.23a10.84,10.84,0,0,0,4.51-.85c.75-.37,3.35-.21,4.57-1.33s2.87-2.55,4.41-2.55a29.06,29.06,0,0,0,5.15-.27,5.43,5.43,0,0,1,2.36-.38c1.1.07,1.41,2.45,1.2,4-.14,1,.15,2.12-.51,3.22,2.87-1.31,4.62-3,5-5a11.48,11.48,0,0,0,1.39-2H59.82c0-4.58-2.43-7.94-4.32-8.24C53.38,27.9,6.47,31.09,6.47,31.09Z\" style=\"fill: rgb(70, 25, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M58.56,40.65a5,5,0,0,0,1.08-2.19,11.48,11.48,0,0,0,1.39-2H59.82a10.51,10.51,0,0,0-2.23-6.85c-2.6-.25-5.71-.26-6.84.18-1.91.74-9.19,7.52-9.19,7.52l.22.27s5.73-2.32,7-2.61,3.85.4,4.68,0,3.11-1.28,4.06.58A10.74,10.74,0,0,1,58.56,40.65Z\" style=\"fill: rgb(57, 15, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M9.5,25.41c-2.23.79-3.08.9-3.83,2.17s.75,1.55-.21,2.82S3,33.59,4.61,34.33s5.47-1.38,8.13.22,3.19,4.51,5.42,4.14,2.87-1.54,4.09-2.76,1.38-1.33,4.09-1.28,16.07-2.5,19.59-2.31,2.78,1,5.38,1.51,2.82-.79,5.21-.79,3.08,1.38,2.87,2.81-.11,2.29.69,2.39,2.07-3.29,1-5.47-.69-4.66-4-5.81S9.5,25.41,9.5,25.41Z\" style=\"fill: rgb(227, 54, 13);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M47.3,32.47c2,.31,1.82,1,4,1.38,2.61.48,2.82-.79,5.21-.79s3.08,1.38,2.87,2.81-.11,2.29.69,2.39c.32.05.72-.48,1-1.26,0,0-.62.61-1.2.44s.82-2.65-.42-4-2-1.93-3.67-1.59c-1.48.3,2.47-1.36,3.57-3.26A4.44,4.44,0,0,0,57,27a22.54,22.54,0,0,0-3.88-.46c-1.36.7-3.3,1.88-3.89,3.16S47.67,31.58,47.3,32.47Z\" style=\"fill: rgb(197, 48, 11);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M9.5,25.41c-2.23.79-3.08.9-3.83,2.17s.75,1.55-.21,2.82S3,33.59,4.61,34.33s5.47-1.38,8.13.22c0,0,.1-1.39-2-1.31s-4.23.72-5.05,0,.42-1.7.5-3-.29-2.44,1.54-1.86,7.36,4.52,9.75,6,3.32,2.56,2.82,3.23a1,1,0,0,0-.14.27,14.84,14.84,0,0,0,2.11-2A3.38,3.38,0,0,1,24,34.75c-.73-2.59-1.86-5.89-3.56-7.06-.87-.6-2-1.4-3.23-2.19Z\" style=\"fill: rgb(197, 48, 11);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M11.71,12.79S2,22.25,2.25,23.63,30.73,40.74,33.69,40.84s28.94-13.6,27.65-16.36S51.22,13.21,51.22,13.21Z\" style=\"fill: rgb(251, 189, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M11.71,12.79S2,22.25,2.25,23.63c0,.14.36.44.94.87,0,0,1-2.84,2.72-3.58s2,5.42,13,10,20.35,2.92,26.56.1S56.65,23.52,58,23.52c.83,0,1.74,1.51,1.43,3.59,1.41-1.16,2.18-2.1,1.93-2.63C60,21.72,51.23,13.21,51.23,13.21Z\" style=\"fill: rgb(247, 169, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M5,24.93a1.94,1.94,0,0,1,.18-2.37c.64-.53,1.52.75,2.53,1.68s8.47,7.6,17.08,9.62a32,32,0,0,0,16.41-.11c2.45-.59-4.88,5.79-7.17,5.63S15.9,32.12,5,24.93Z\" style=\"fill: rgb(253, 200, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M27,36.09s5.55,2.95,7.35,2.33,4.18-2.41,3.38-2.63-7.23.43-11.11-.53-7-2.81-6.77-2.41S27,36.09,27,36.09Z\" style=\"fill: rgb(255, 213, 82);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M44.62,32.37a123.93,123.93,0,0,0,10.84-6.11c1.7-1.28,3.34-.69,1.27,1.38s-11.9,7.44-13.86,8S51.31,29.71,44.62,32.37Z\" style=\"fill: rgb(253, 200, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M27.41,31.88C12.46,30-1.56,18.1,13,5.54,21-1.44,35-.4,41.8,1.09S58,8.94,57.78,17.25,44.51,33.51,27.41,31.88Z\" style=\"fill: rgb(243, 150, 32);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M27.41,31.88C12.46,30-1.56,18.1,13,5.54A19.15,19.15,0,0,1,17.18,2.8c-21.55,12.43.35,23.84,19.26,22.45C53.76,24,59,13.58,51.54,5.87c3.63,2.9,6.37,6.85,6.24,11.38C57.53,25.56,44.51,33.51,27.41,31.88Z\" style=\"fill: rgb(229, 133, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M27.41,31.88C16.23,30.47,5.58,23.47,7,14.77c-.07.62-.52,6.76,8,11.75,9,5.26,39.92,8.77,42.7-11.13a10.45,10.45,0,0,1,.11,1.86C57.53,25.56,44.51,33.51,27.41,31.88Z\" style=\"fill: rgb(212, 120, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M14.09,8.88c-2,16.1,44,11.71,38.12-.2C47.65-.58,15.62-3.77,14.09,8.88Z\" style=\"fill: rgb(245, 161, 60);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M26.88,4.53s-2.71.74-2.55,1.72S27.19,5.64,26.88,4.53Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M38.14,7.18s2.47,1.31,1.75,1.92S38.14,7.18,38.14,7.18Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M33.84,3.31s3,1.46,3.37.53S35,2.85,33.84,3.31Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M29.67,11.38s-.88,1.81-1.81,1.44S28.55,11.38,29.67,11.38Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M42.39,14.14s.32,1.25,1.09,1S43.11,14.09,42.39,14.14Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M45.26,8.78s.61-1.94,1.35-1.46S46,9,45.26,8.78Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M19.81,6s-2.39.69-2.1,1.67S19.81,6,19.81,6Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M20.31,10.69s-.87,2.07.14,2.26S20.31,10.69,20.31,10.69Z\" style=\"fill: rgb(248, 180, 98);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M15.9,51.62s-3.08-2.23-2.5-3.18,2.55-.53,4.84-.38,2.07-.63,3.82,1a7.37,7.37,0,0,0,6.54,1.91c2.76-.42,5-2.12,8.13-1.86s10.46,1.28,10.36,3S40,55.4,32.53,55.34,22,54.33,15.9,51.62Z\" style=\"fill: rgb(243, 150, 32);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M15.92,42c-.85-.53-.9-1.91.59-1.59s2,.8,3.4.21,2.82-1.47,4.75-.39,3,2.36,5.34,2.57,4.36.8,3,1.75-3.56,2.5-6.64,1.76S18.74,44.42,15.92,42Z\" style=\"fill: rgb(101, 43, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M37.65,42.62c2.29-.53,2,.32,3.78-1s2.28-2.92,3.4-2.55.26,1.06,1.59,2.18,2.55,2.18-.11,2.81-4.3,1.49-7.17,1.55-1.81-1.86-3.08-2.4S36.22,42.3,37.65,42.62Z\" style=\"fill: rgb(101, 43, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M49.34,38.15c2.39-.26,4-1.38,4.09,0s.75,1.7.22,2.77.21,2.18-1.49,1.64S47.75,37.94,49.34,38.15Z\" style=\"fill: rgb(101, 43, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M7.53,32.33c-.85-.53.22.07-.09-1.3s1.21-1.27,5,.69,6.91,5.85,5.47,6S15.21,36.21,14.41,35s-1.73-2.33-3.14-2.41S8.51,32.89,7.53,32.33Z\" style=\"fill: rgb(229, 57, 13);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M57.92,31.27a3.81,3.81,0,0,1,2,1.83c.56,1.31.16,2.85.56,2.95s1.3-1.14.61-2.17a7.63,7.63,0,0,1-1.22-2.56c-.14-.66.21-1.8-.54-1.46S57.55,31.06,57.92,31.27Z\" style=\"fill: rgb(230, 63, 20);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M21.58,44.29c-1-.51-1.89-1-1.25-1.65s.13-1.65,1.17-1.38,1.83,1,3.13,1.41,3.54.37,3.25,1.43-1.09,1.22-2.66.93S21.58,44.29,21.58,44.29Z\" style=\"fill: rgb(128, 63, 16);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M40.44,43.15c1.67-.3,2.26-.46,2.74-1s.74-1,1.56-.4,1.33,1.78-.53,2.23S38.71,43.44,40.44,43.15Z\" style=\"fill: rgb(128, 63, 16);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M4.47,45.54c-.82-.59-2-.83-1.65-1.62S3.86,43,4,42.43s1.35-.77,2,0,2.21,1,3,1.47.47.9-.3,1a4.61,4.61,0,0,0-1.54.64A2.3,2.3,0,0,1,4.47,45.54Z\" style=\"fill: rgb(130, 155, 19);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M12,44.59c.44.39,1.09,1.07,1.91,1a2.43,2.43,0,0,1,1.71.46c.44.24,1,.06,1,.42a1,1,0,0,1-.91.78c-.45,0-1.42.16-2,.19s-.64.23-.93-.35S12.59,46.32,12,46s-.73-.34-.9-.73S11.11,44,12,44.59Z\" style=\"fill: rgb(130, 155, 19);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M57.75,48.4c.61,0,2.15-.39,2.12-1.19s.14-.59.22-1.2.85-1.3.24-1.91-.59-1-1.36-.8-1.73.19-1.67.88.79,1.33.13,2.13-.69,1.08-1.17,1.35-1.19.74-.69,1S56.82,48.38,57.75,48.4Z\" style=\"fill: rgb(131, 157, 19);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M61.12,41.05c.19-.62.21-.67.72-.3s1.09.69,1.22,1.15.11,1.32-.58,1.06S61,41.9,61.12,41.05Z\" style=\"fill: rgb(131, 157, 19);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M47.77,48c.3.25,1,.86,1.32.84s.8-.15,1.37-.22a2,2,0,0,1,1.3.15,2.51,2.51,0,0,0,1.28.85c.77.16.61-.15,1.1-.07s1.25.89.85,1-.53.05-1.17-.28A3.43,3.43,0,0,0,52,49.7a9.26,9.26,0,0,1-2.49.17c-.77-.13-1,0-1.31-.49S46.85,47.49,47.77,48Z\" style=\"fill: rgb(131, 157, 19);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M71.07,45.7S61,44.89,58,44.15,46.28,43,46.28,43s-4,4.65-3.41,6.06a5.39,5.39,0,0,0,3.82,2.77c1.28.15,13,1.66,17.55,1.42s9.51-.22,10.18-.76,1.59-.94,1.21-1.92S69.86,47.11,71.07,45.7Z\" style=\"fill: rgb(243, 150, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M69.51,45.57c-2.94-.26-9.22-.86-11.56-1.42C54.87,43.42,46.28,43,46.28,43s-4,4.65-3.41,6.06a5.39,5.39,0,0,0,3.82,2.77c1.28.15,13,1.66,17.55,1.42C67,53.05,70,53,72,52.86c.15-.9-.41-1.7-2.31-1.8-4.73-.26-7.78-1.44-6.08-3.33s5.87-2.16,5.87-2.16Z\" style=\"fill: rgb(237, 134, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M54.06,43.57c-3.58-.39-7.78-.62-7.78-.62S43.58,46.12,43,48C45.84,49.22,54.06,43.57,54.06,43.57Z\" style=\"fill: rgb(243, 150, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M42.84,48.44a1.07,1.07,0,0,0,0,.57,5.39,5.39,0,0,0,3.82,2.77c1.28.15,13,1.66,17.55,1.42s9.51-.22,10.18-.76,1.22-.77,1.29-1.39c-5.62.48-27.21-1.39-30-1.68A6.1,6.1,0,0,1,42.84,48.44Z\" style=\"fill: rgb(226, 119, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M68,29.8s4.71,3.6,4.71,4.77.24,3-.56,3.8-15,13.91-17,16.23-5.49,5.81-6.13,5.59a20.61,20.61,0,0,1-3.51-1c-1-.55-2.57-1.4-2.43-2.09a15.47,15.47,0,0,1,2.32-4.5c.86-.86,12.19-11.51,14.5-14s5.29-5.83,6.33-6.8A15.65,15.65,0,0,0,68,29.8Z\" style=\"fill: rgb(247, 171, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M64.69,45.39c-4.08,3.81-8.48,8-9.49,9.21-1.91,2.31-5.49,5.81-6.13,5.59a20.61,20.61,0,0,1-3.51-1c-1-.55-2.57-1.4-2.43-2.09a15.47,15.47,0,0,1,2.32-4.5c.61-.62,6.64-6.29,10.85-10.37-2,2.32-3.84,4.57-4.32,5.85-1.3,3.44,2.54,4.09,9.61-2.57C63.94,43.24,64.75,43.73,64.69,45.39Z\" style=\"fill: rgb(245, 161, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M72.46,33.94a1.19,1.19,0,0,1,.26.63c0,1.16.24,3-.56,3.8s-15,13.91-17,16.23-5.49,5.81-6.13,5.59c-.47-.17-1.6-.35-2.57-.66l3-2.59c1.06-.91,9.6-9.34,12.34-11.65S68.64,40,70.61,38A5.84,5.84,0,0,0,72.46,33.94Z\" style=\"fill: rgb(243, 150, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M62.89,47.08c-3.49,3.29-6.83,6.48-7.69,7.52-1.91,2.31-5.49,5.81-6.13,5.59-.47-.17-1.6-.35-2.57-.66.83-.73,2.24-2,3-2.59s4.35-4.17,7.64-7.32a.55.55,0,0,1,.13.29C57.54,51.75,61.28,48.55,62.89,47.08Z\" style=\"fill: rgb(233, 138, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M67.45,32a12.93,12.93,0,0,1,2.74,2.36c.94.89,1.37.91-.59,2.69S59.47,46.39,56.82,47.56,52.68,46,55.54,43.05,67.45,32,67.45,32Z\" style=\"fill: rgb(249, 182, 2);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M71.24,32.55s1.06,2.38.4,3.35a100.42,100.42,0,0,1-8.85,8.56c-3.22,2.78-9.66,9-9.84,9.15s15.24-13.25,16.69-14.3,3.11-4,3.08-4.74S71.24,32.55,71.24,32.55Z\" style=\"fill: rgb(252, 201, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M67.18,60.11s-12.89,1-18.72,1.25-9.17-.18-9.9-.78S35.51,58.75,35.35,58a20.28,20.28,0,0,1,.55-4.91c.19-.21,15.83.89,20.14.16s10-1.63,10.57-1,2,1.5,2.19,2.36S67.18,60.11,67.18,60.11Z\" style=\"fill: rgb(247, 171, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M67.18,60.11s-12.89,1-18.72,1.25c-2.33.08-4.26.06-5.79,0,0,0,12.66-.48,15.83-1.4s3.55-4.54-7.28-4.23c-10,.28-.21-2-5.76-2.34A72.81,72.81,0,0,0,56,53.22c4.32-.72,10-1.63,10.57-1s2,1.5,2.19,2.36-1.62,5.57-1.62,5.57Zm-24-6.82.65,0h0Z\" style=\"fill: rgb(245, 161, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M35.92,53.05c.53-.18,15.86.89,20.12.17s10-1.63,10.57-1,2,1.5,2.19,2.36a1,1,0,0,1,0,.17,5.14,5.14,0,0,0-3.22-.26C63,55,45.72,56,44.1,56.35s-3.05.69-3.92-.06C39.49,55.7,36.89,54,35.92,53.05Z\" style=\"fill: rgb(249, 182, 2);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M43.18,53.29l.64,0-.64,0Zm2.28.08c5.55.39-4.27,2.62,5.76,2.34h0c5.65-.43,12.79-.94,14.36-1.26a5.14,5.14,0,0,1,3.22.26,1,1,0,0,0,0-.17c-.17-.86-1.65-1.78-2.19-2.36s-6.25.32-10.57,1A72.81,72.81,0,0,1,45.46,53.37Z\" style=\"fill: rgb(247, 171, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M39.14,60.86a1.83,1.83,0,0,1-.58-.28c-.74-.6-3.05-1.83-3.21-2.61a20.28,20.28,0,0,1,.55-4.91,4.2,4.2,0,0,1,.89,0,14.87,14.87,0,0,1,3.61,3C40.87,56.76,39.71,59.5,39.14,60.86Z\" style=\"fill: rgb(252, 196, 67);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M39.28,60.52a10.47,10.47,0,0,1,1.93-3.13c.89-.68,8.47-1.22,10.95-1.44s11.76-1.27,11.23-1.22-22.17,1.46-22.46,1.19-3.59-3.1-3.49-2.47,2.9,2.63,2.9,3.37A22.74,22.74,0,0,1,39.28,60.52Z\" style=\"fill: rgb(253, 208, 107);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M74.43,50.62s-5.08,0-7.05-.27S62.74,48.71,65,47.58s5-1.86,5.08-.85S70.51,49.79,74.43,50.62Z\" style=\"fill: rgb(245, 161, 0);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M26.73,40.72a8,8,0,0,0,2.18,1.19,14.6,14.6,0,0,0,4.26.9c1.32.11,2.7-.63,3.47-.63a10.84,10.84,0,0,0,3.06-.4c1.11-.35,1.94-.91,1.91-1.28s-.74-.24-1.88.3-3.94.61-4.39.85A5.19,5.19,0,0,1,32,42.1C30,41.88,26.23,39.76,26.73,40.72Z\" style=\"fill: rgb(128, 63, 16);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

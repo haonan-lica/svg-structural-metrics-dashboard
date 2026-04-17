@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>f1c220ac-60c6-4c0c-8aff-5c007dac94d8_c34d92980757cb33 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>pink emblem with orange heart and "BIAS" text</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: complex | ID: f1c220ac-60c6-4c0c-8aff-5c007dac94d8_c34d92980757cb33 | 44 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.902</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.902</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.077</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.768</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.836</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.987</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/f1c220ac-60c6-4c0c-8aff-5c007dac94d8_c34d92980757cb33/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button><button class="view-btn" onclick="showElem(36)" id="btn-36">E36</button><button class="view-btn" onclick="showElem(37)" id="btn-37">E37</button><button class="view-btn" onclick="showElem(38)" id="btn-38">E38</button><button class="view-btn" onclick="showElem(39)" id="btn-39">E39</button><button class="view-btn" onclick="showElem(40)" id="btn-40">E40</button><button class="view-btn" onclick="showElem(41)" id="btn-41">E41</button><button class="view-btn" onclick="showElem(42)" id="btn-42">E42</button><button class="view-btn" onclick="showElem(43)" id="btn-43">E43</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">outer pink circular background</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(36)">36</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">inner white circular ring</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">top-right 'bias' text</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span> <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(37)">37</span></div><div style="margin:6px 0"><span style="color:#f39c12;font-weight:bold">small red heart at top-center</span>: <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(38)">38</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(39)">39</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(40)">40</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(41)">41</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(42)">42</span> <span style="background:#f39c1233;color:#f39c12;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(43)">43</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:60px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.607</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.999</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.025</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:49px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.621</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">inner white circular</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:96px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.961</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.976</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:3px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.039</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">inner white circular</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:94px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.945</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.996</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.994</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.999</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.998</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="36"
+            onmouseenter="showElem(36)" onmouseleave="showFull()"
+            onclick="toggleElem(36)">
+            <td>36</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">outer pink circular </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="37"
+            onmouseenter="showElem(37)" onmouseleave="showFull()"
+            onclick="toggleElem(37)">
+            <td>37</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#2ecc71">top-right 'bias' tex</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="38"
+            onmouseenter="showElem(38)" onmouseleave="showFull()"
+            onclick="toggleElem(38)">
+            <td>38</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">small red heart at t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:70px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.707</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:33px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="39"
+            onmouseenter="showElem(39)" onmouseleave="showFull()"
+            onclick="toggleElem(39)">
+            <td>39</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">small red heart at t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:82px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.821</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:17px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.195</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.898</span></div></td>
+        </tr><tr class="elem-row" data-idx="40"
+            onmouseenter="showElem(40)" onmouseleave="showFull()"
+            onclick="toggleElem(40)">
+            <td>40</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">small red heart at t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:69px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.693</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:35px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="41"
+            onmouseenter="showElem(41)" onmouseleave="showFull()"
+            onclick="toggleElem(41)">
+            <td>41</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">small red heart at t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.688</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:36px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.009</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="42"
+            onmouseenter="showElem(42)" onmouseleave="showFull()"
+            onclick="toggleElem(42)">
+            <td>42</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">small red heart at t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:74px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.741</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:28px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr><tr class="elem-row" data-idx="43"
+            onmouseenter="showElem(43)" onmouseleave="showFull()"
+            onclick="toggleElem(43)">
+            <td>43</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#f39c12">small red heart at t</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.739</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">outer pink c</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">inner white </span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">top-right 'b</span><div style="background:#2ecc71;width:28px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.007</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#f39c12">small red he</span><div style="background:#f39c12;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.020</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="0.0 0.0 338.4 335.8" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="10359" width="12.153377646057802px" height="12.064989444995566px"&gt;&lt;g id="__id51_s14zqc9bt"&gt;&lt;path clip-rule="evenodd" d="M338.4,167.9c0,92.7-75.8,167.9-169.2,167.9S0,260.6,0,167.9S75.8,0,169.2,0S338.4,75.2,338.4,167.9z" fill-rule="evenodd" style="fill: rgb(253, 169, 255);"/&gt;&lt;/g&gt;&lt;g id="__id52_s14zqc9bt"&gt;&lt;path d="M167,56.5c-59.2,0-107.4,49-107.4,109.3C59.6,226,107.8,275,167,275c59.2,0,107.4-49,107.4-109.3 C274.4,105.5,226.2,56.5,167,56.5z M167,269.3c-56.1,0-101.7-46.5-101.7-103.6S110.9,62.1,167,62.1c56.1,0,101.7,46.5,101.7,103.6 S223.1,269.3,167,269.3z" style="fill: rgb(255, 248, 237);"/&gt;&lt;/g&gt;&lt;g id="__id53_s14zqc9bt"&gt;&lt;path d="M74.3,66c0.1-0.4,0.1-0.9,0.1-1.4c0-1.5-0.5-3.7-3.1-5.6c-5.9-4.4-15.6,7.7-15.7,7.8c-0.5,0.7-0.5,1.7,0,2.4 c0.4,0.5,9,12.5,11.5,15.6c0.4,0.5,1,0.8,1.6,0.8c0.3,0,0.6-0.1,0.9-0.2c0.9-0.5,9.3-4.5,11.5-9c1.2-2.4,1-5.4-0.6-7.6 C79.1,66.7,76.8,65.7,74.3,66z M63.6,73.3c-1.5-2.1-3-4.1-3.8-5.3c2.6-2.9,7.7-7.1,9.2-5.9c1.3,1,1.5,1.9,1.5,2.4 c0,1.2-0.7,2.7-2.1,4.3c-0.6,0.6-1.2,1.2-1.8,1.8c-0.3,0.3-0.6,0.6-0.9,1C65,72.2,64.3,72.8,63.6,73.3z M77.5,74.6 c-1,2.1-5.1,4.8-8.2,6.4c-0.9-1.2-2.1-2.7-3.3-4.4c0.9-0.6,1.7-1.3,2.4-2.1c1-0.9,1.9-1.8,2.8-2.9c1-0.9,2.1-1.6,3.4-1.7 c1.4-0.2,2.2,0.5,2.6,1.1C77.9,72.1,78,73.4,77.5,74.6z M100.7,63c0.7,1,0.4,2.4-0.7,3.1c-0.4,0.2-0.8,0.3-1.2,0.3 c-0.7,0-1.5-0.4-1.9-1L85.3,47.1c-0.7-1-0.4-2.4,0.7-3.1c1-0.7,2.4-0.4,3.1,0.7L100.7,63z M123.7,37.4c-8.5-7.6-9.5-7.5-10.5-7.4 c-2,0.2-2.1,1.2-2.6,5.9c-0.2,2.3-0.5,5.3-0.8,8.3c-0.6,6-1.1,12.1-1.1,12.1c-0.1,1.3,0.9,2.5,2.2,2.6c0.1,0,0.1,0,0.2,0 c1.2,0,2.3-0.9,2.4-2.2c0.2-2.4,0.5-5.2,0.7-8.1c0.9-0.3,2.1-0.7,3.6-1.3c1.3-0.5,4.5-1.8,5.9-2.6c0.2-0.1,0.4-0.3,0.5-0.4 c2.4,2.3,4.5,4.3,5.1,5c0.8,1,2.3,1.2,3.3,0.4c1-0.8,1.2-2.3,0.4-3.3C131.8,44.9,127.4,40.7,123.7,37.4z M114.6,43.4 c0.2-2.6,0.5-5.1,0.7-6.9c1.5,1.2,3.3,2.8,5.2,4.5C119.1,41.6,116.5,42.7,114.6,43.4z M161.8,36.1c0.5,3.4-1.2,6.3-4.7,7.7 c-1.5,0.6-3.2,0.9-5,0.9c-3.4,0-6.9-1.1-8.8-3.6c-0.9-1.2-0.7-3,0.5-3.9c1.2-0.9,3-0.7,3.9,0.5c1,1.3,4.7,2,7.2,0.9 c1.5-0.6,1.4-1.4,1.3-1.8c-0.3-1.8-1.6-2.3-5.8-2.9c-3.5-0.5-8.4-1.3-9.1-6.3c-0.5-3.6,2.1-7.7,6-9.3c4-1.7,8.1-0.4,11,3.5 c0.9,1.2,0.7,3-0.6,3.9c-1.2,0.9-3,0.7-3.9-0.6c-1.4-1.8-2.9-2.4-4.4-1.7c-1.7,0.7-2.7,2.5-2.6,3.3c0.1,0.8,1.5,1.1,4.4,1.6 C155.1,29,160.9,29.8,161.8,36.1z M228.1,32.9c-0.8-0.2-1.7,0.1-2.2,0.9c-0.3,0.5-8.3,13-10.3,16.5c-0.5,0.8-0.3,1.8,0.4,2.5 c0.8,0.7,7.6,7,12.6,7.4c0.2,0,0.4,0,0.6,0c2.5,0,4.9-1.3,6.3-3.3c1.4-2.1,1.5-4.6,0.3-6.8c0.5-0.1,0.9-0.2,1.3-0.4 c1.4-0.6,3.3-1.9,4.1-4.9C243.2,37.5,228.3,32.9,228.1,32.9z M232.1,54.5c-0.7,1-1.9,1.6-3.2,1.5c-2.3-0.2-6.3-3-9-5.3 c0.8-1.3,1.8-2.9,2.9-4.7c0.9,0.6,1.8,1.1,2.8,1.5c1.1,0.6,2.4,1.1,3.7,1.6c1.2,0.6,2.3,1.4,2.9,2.6C232.8,53,232.5,53.9,232.1,54.5 z M237.3,43.6c-0.4,1.6-1.2,2-1.7,2.3c-1.1,0.4-2.8,0.3-4.8-0.4c-0.8-0.4-1.6-0.7-2.3-1c-0.4-0.2-0.8-0.3-1.2-0.5 c-0.7-0.4-1.5-0.8-2.3-1.3c1.4-2.2,2.7-4.2,3.5-5.5C232.1,38.5,237.8,41.7,237.3,43.6z M261,55.8l-12.7,17.6 c-0.4,0.6-1.1,0.9-1.8,0.9c-0.5,0-0.9-0.1-1.3-0.4c-1-0.7-1.2-2.1-0.5-3.1l12.7-17.6c0.7-1,2.1-1.2,3.1-0.5 C261.5,53.4,261.7,54.8,261,55.8z M258.8,82.9c2.3-0.7,5-1.5,7.8-2.3c0.6,0.7,1.4,1.7,2.5,2.9c1,1,3.3,3.6,4.5,4.5 c0.2,0.1,0.4,0.2,0.6,0.3c-1.2,3.1-2.3,5.7-2.8,6.6c-0.6,1.1-0.2,2.6,0.9,3.2c0.4,0.2,0.8,0.3,1.2,0.3c0.8,0,1.6-0.4,2.1-1.2 c0.9-1.6,3.2-7.3,4.9-11.9c4-10.7,3.5-11.6,3-12.5c-0.9-1.8-1.9-1.6-6.5-0.3c-2.2,0.6-5.1,1.5-8,2.3c-5.8,1.7-11.6,3.4-11.6,3.4 c-1.3,0.4-2,1.7-1.6,3C256.2,82.6,257.5,83.3,258.8,82.9z M278.3,77.2c-0.6,1.8-1.4,4.1-2.3,6.5c-1.1-1.1-3-3.1-4.4-4.6 C274.2,78.4,276.5,77.7,278.3,77.2z M284.2,105c0.8-1.3,2.5-1.8,3.8-1c1.3,0.8,1.8,2.5,1,3.8c-0.8,1.4-0.1,5.1,1.8,7 c1.1,1.2,1.8,0.8,2.1,0.6c1.6-0.9,1.5-2.3,0.6-6.4c-0.8-3.5-1.9-8.3,2.5-10.8c3.2-1.8,7.9-0.9,10.8,2.1c3,3.1,3.3,7.4,0.8,11.6 c-0.8,1.3-2.5,1.7-3.8,0.9c-1.3-0.8-1.7-2.5-0.9-3.8c1.2-1.9,1.2-3.5,0-4.8c-1.3-1.4-3.3-1.6-4.1-1.2c-0.7,0.4-0.5,1.8,0.2,4.7 c0.9,3.7,2.2,9.4-3.3,12.5c-1.1,0.7-2.3,1-3.5,1c-1.9,0-3.8-0.8-5.4-2.5C283.6,115.5,281.8,109.1,284.2,105z M314.7,170.3 c-0.1-0.9-0.8-1.6-1.7-1.7c-0.6-0.1-15.2-2.5-19.2-2.9c-0.9-0.1-1.8,0.4-2.1,1.3c-0.4,1-3.4,9.8-1.8,14.5c0.9,2.6,3.1,4.5,5.8,5 c2.4,0.4,4.8-0.5,6.4-2.4c0.3,0.4,0.5,0.7,0.9,1.1c0.9,0.9,2.5,1.9,4.9,1.9c0.4,0,0.8,0,1.3-0.1 C316.4,185.9,314.7,170.4,314.7,170.3z M300.2,177.8c-0.1,1.4-0.4,2.6-1.2,3.7c-0.9,1.1-1.9,1.2-2.6,1c-1.2-0.2-2.3-1.1-2.7-2.3 c-0.8-2.2,0.2-7,1.3-10.3c1.5,0.2,3.4,0.5,5.4,0.8c-0.2,1.1-0.3,2.1-0.3,3.2C300.1,175.1,300.1,176.4,300.2,177.8z M308.5,183 c-1.6,0.2-2.3-0.3-2.8-0.7c-0.8-0.8-1.4-2.4-1.6-4.5c0-0.9,0-1.7,0-2.5c0-0.4,0-0.9,0-1.3c0.1-0.8,0.1-1.7,0.3-2.6 c2.6,0.4,5,0.8,6.4,1C311,176.2,310.4,182.7,308.5,183z M309.3,207.8c-0.2,1-1.2,1.7-2.2,1.7c-0.2,0-0.3,0-0.5-0.1l-21.2-4.7 c-1.2-0.3-2-1.5-1.7-2.7c0.3-1.2,1.5-2,2.7-1.7l21.2,4.7C308.8,205.4,309.6,206.6,309.3,207.8z M292.3,226.3 c-3.5-4.9-7.1-9.8-7.1-9.8c-0.8-1.1-2.3-1.3-3.3-0.5c-1.1,0.8-1.3,2.3-0.5,3.3c1.4,2,3.1,4.3,4.8,6.6c-0.5,0.8-1.1,1.9-1.9,3.4 c-0.7,1.3-2.3,4.3-2.8,5.8c-0.1,0.2-0.1,0.4-0.1,0.6c-3.3-0.1-6.2-0.3-7.2-0.5c-1.3-0.2-2.5,0.6-2.8,1.9s0.6,2.5,1.9,2.8 c1.8,0.3,7.9,0.6,12.8,0.7c1.3,0,2.5,0,3.5,0c8,0,8.7-0.6,9.3-1.3c1.4-1.5,0.9-2.3-1.9-6.2C295.9,231.2,294.1,228.8,292.3,226.3z M286.3,235.8c0.6-1.4,1.9-3.9,2.9-5.7c1.5,2.2,3,4.1,4,5.7C291.4,235.9,288.9,235.9,286.3,235.8z M281.3,268 c-1.6,3.2-4.5,4.9-8.1,4.9c-0.8,0-1.7-0.1-2.6-0.3c-1.5-0.3-2.5-1.8-2.1-3.3c0.3-1.5,1.8-2.5,3.3-2.1c2.2,0.5,3.7-0.1,4.5-1.6 c0.8-1.7,0.4-3.7-0.2-4.2c-0.6-0.5-1.8,0.1-4.4,1.7c-3.2,2.1-8.1,5.2-12.9,1.1c-2.6-2.2-3.2-5.6-1.6-8.9c2-4.1,7.5-8,12.1-7.1 c1.5,0.3,2.5,1.8,2.2,3.3c-0.3,1.5-1.8,2.5-3.3,2.2c-1.6-0.3-4.9,1.6-6,4c-0.7,1.5-0.2,1.9,0.2,2.2c1.4,1.2,2.7,0.7,6.3-1.6 c3-1.9,7.2-4.6,11-1.3C282.5,259.5,283.2,264.3,281.3,268z M211.6,284.5c-0.2-0.9-1-1.5-1.9-1.5c0,0-0.1,0-0.1,0 c-1,0-10.3,0.5-14.1,3.8c-2,1.8-3,4.6-2.5,7.2c0.5,2.4,2.2,4.2,4.6,5c-0.3,0.4-0.5,0.8-0.7,1.2c-0.6,1.4-1,3.7,0.6,6.4 c1.1,1.9,3.2,2.6,5.5,2.6c5.3,0,12-3.6,12.1-3.6c0.8-0.4,1.1-1.3,1-2.2C216,302.8,212.7,288.4,211.6,284.5z M197,293.2 c-0.3-1.2,0.2-2.5,1.2-3.3c1.8-1.5,6.6-2.4,10.1-2.7c0.4,1.4,0.8,3.3,1.3,5.3c-1.1,0.2-2.1,0.5-3,0.9c-1.2,0.4-2.5,0.9-3.7,1.5 c-1.3,0.4-2.6,0.6-3.8,0.3C197.6,294.8,197.1,293.9,197,293.2z M201.1,304.6c-0.8-1.4-0.6-2.3-0.4-2.8c0.5-1.1,1.7-2.2,3.6-3.1 c0.8-0.3,1.6-0.6,2.4-1c0.4-0.2,0.8-0.4,1.2-0.5c0.8-0.3,1.6-0.5,2.5-0.7c0.6,2.5,1.1,4.9,1.5,6.3 C208.4,304.4,202.1,306.3,201.1,304.6z M177.7,292.1l1.9,20.3c0.1,1.3-0.8,2.4-2.1,2.5c-0.1,0-0.1,0-0.2,0c-1.2,0-2.2-0.9-2.3-2.1 l-1.9-20.3c-0.1-1.3,0.8-2.4,2.1-2.5C176.4,289.9,177.5,290.8,177.7,292.1z M159.6,291c-1.1-0.7-2.6-0.4-3.3,0.6 c-1.3,2-2.9,4.4-4.6,6.8c-0.9-0.2-2.2-0.4-3.8-0.6c-1.4-0.2-4.8-0.6-6.4-0.6c-0.2,0-0.4,0.1-0.6,0.1c-1-3.2-1.8-5.9-2-6.9 c-0.2-1.3-1.5-2.2-2.8-1.9c-1.3,0.2-2.2,1.5-1.9,2.8c0.3,1.8,2.2,7.7,3.8,12.3c3.7,10.7,4.7,11.2,5.6,11.6c0.4,0.2,0.8,0.3,1.1,0.3 c1.1,0,1.9-1.2,4-4.2c1.3-1.9,3-4.4,4.7-6.9c3.4-5,6.8-10,6.8-10C160.9,293.2,160.7,291.7,159.6,291z M144.8,308.5 c-0.7-1.7-1.6-4.1-2.4-6.5c1.6,0.1,4.3,0.4,6.3,0.8C147.3,304.9,145.9,306.9,144.8,308.5z M123.1,286.9c0.4,1.5-0.5,3-2,3.4 c-1.5,0.4-3-0.5-3.4-2c-0.4-1.6-3.6-3.7-6.3-3.7c0,0,0,0,0,0c-1.6,0-1.8,0.7-1.9,1.1c-0.5,1.8,0.6,2.7,4.1,4.9 c3.1,1.9,7.2,4.5,5.9,9.4c-0.9,3.5-4.9,6.2-9.1,6.2c0,0-0.1,0-0.1,0c-4.3,0-7.6-2.9-8.8-7.6c-0.4-1.5,0.5-3,2-3.4 c1.5-0.4,3,0.5,3.4,2c0.5,2.2,1.7,3.3,3.4,3.3c0,0,0,0,0,0c1.9,0,3.4-1.2,3.7-2c0.2-0.8-0.9-1.6-3.5-3.2c-3.3-2-8.2-5.1-6.6-11.1 c0.9-3.3,3.6-5.3,7.3-5.3c0,0,0,0,0,0C116,279.1,121.9,282.3,123.1,286.9z M58.1,228.1c-2.1-1.7-5-2.2-7.5-1.3 c-2.3,0.9-3.8,2.8-4.2,5.4c-0.4-0.2-0.8-0.4-1.3-0.5c-1.5-0.4-3.8-0.4-6.2,1.6c-5.8,4.7,3.7,17,3.8,17.2c0.4,0.5,1,0.7,1.6,0.7 c0.2,0,0.5,0,0.7-0.1c0.6-0.2,14.3-5.7,18-7.4c0.8-0.4,1.3-1.3,1.1-2.2C63.8,240.4,61.9,231.3,58.1,228.1z M44.9,246.8 c-2.2-3.2-5-9.1-3.5-10.4c0.9-0.7,1.6-0.9,2.1-0.9c0.2,0,0.4,0,0.6,0.1c1.1,0.3,2.4,1.4,3.7,3.1c0.4,0.8,0.9,1.5,1.3,2.2 c0.2,0.4,0.5,0.8,0.7,1.1c0.4,0.7,0.8,1.5,1.1,2.4C48.5,245.3,46.3,246.2,44.9,246.8z M54.7,242.8c-0.4-1-0.9-2-1.4-2.8 c-0.6-1.1-1.3-2.3-2.1-3.4c-0.6-1.2-1-2.4-0.9-3.8c0.2-1.4,1-2,1.7-2.2c1.1-0.4,2.5-0.2,3.5,0.6c1.8,1.5,3.4,6.1,4.2,9.5 C58.4,241.3,56.6,242,54.7,242.8z M51.3,210.1L30.7,217c-0.2,0.1-0.5,0.1-0.7,0.1c-0.9,0-1.8-0.6-2.1-1.5c-0.4-1.2,0.2-2.4,1.4-2.8 l20.6-6.9c1.2-0.4,2.4,0.2,2.8,1.4C53.1,208.4,52.5,209.7,51.3,210.1z M45.4,196.5c0.3,0.1,0.5,0.1,0.8,0.1c1,0,1.9-0.6,2.3-1.6 c0.4-1.2-0.2-2.6-1.5-3c-2.3-0.8-5-1.7-7.7-2.7c0-1-0.2-2.2-0.4-3.8c-0.2-1.4-0.6-4.8-1.1-6.3c-0.1-0.2-0.2-0.4-0.3-0.6 c2.8-1.8,5.2-3.3,6.1-3.7c1.2-0.6,1.7-2,1.2-3.2c-0.6-1.2-2-1.7-3.2-1.2c-1.7,0.8-6.9,4.1-10.9,6.8c-9.4,6.4-9.6,7.4-9.8,8.4 c-0.3,2,0.6,2.4,5.1,4c2.1,0.8,5,1.8,7.9,2.8C39.6,194.5,45.4,196.5,45.4,196.5z M33.4,181.3c0.3,1.5,0.7,4.3,0.9,6.3 c-2.5-0.9-4.8-1.7-6.5-2.3C29.2,184.1,31.3,182.7,33.4,181.3z M25.5,157.8c-3.6-0.4-6.9-3.9-7.6-8.1c-0.6-4.3,1.6-8,6.1-9.9 c1.4-0.6,3.1,0.1,3.7,1.5c0.6,1.4-0.1,3.1-1.5,3.7c-2.1,0.9-3,2.2-2.7,3.9c0.3,1.9,1.8,3.2,2.6,3.3c0.8,0.1,1.4-1.1,2.6-3.9 c1.5-3.6,3.7-8.9,9.9-8.3c3.4,0.3,5.8,2.7,6.4,6.4c0.7,4.5-1.6,10.8-5.9,12.7c-0.4,0.2-0.7,0.2-1.1,0.2c-1.1,0-2.1-0.6-2.6-1.7 c-0.6-1.4,0-3.1,1.4-3.7c1.5-0.6,3.1-4.1,2.6-6.8c-0.3-1.6-1-1.7-1.4-1.7c-1.8-0.2-2.6,1-4.2,4.9C32.5,153.8,30.6,158.3,25.5,157.8z" style="fill: rgb(255, 255, 255);"/&gt;&lt;/g&gt;&lt;g id="__id54_s14zqc9bt"&gt;&lt;path clip-rule="evenodd" d="M310.2,149c-1.2,2-4.1,2.5-7.3,1.2c-2.4-0.9-5.1-3.8-7-6.2c1-2.9,2.7-6.5,4.7-8.1c2.6-2.3,5.6-2.7,7.3-1.2 c1.8,1.6,2.3,5.1-0.3,7.4C310.8,143.4,311.4,146.9,310.2,149z M165.9,137c-11.5-22.5-34.5-22.5-46-11.3c-11.5,11.3-11.5,33.8,0,56.3 c8.1,16.9,28.8,33.8,46,45c17.3-11.3,38-28.2,46-45c11.5-22.5,11.5-45,0-56.3C200.4,114.5,177.4,114.5,165.9,137z M45.1,97.4 c-2.1,1-3.7,4.3-1.8,7.2c-3.5,0.4-5,3.6-4.5,5.9c0.6,2.3,3.2,3.5,6.7,3.2c2.6-0.2,6-2.2,8.5-4c-0.2-3.1-0.8-7-2.3-9.1 C49.9,97.7,47.2,96.4,45.1,97.4z M189.8,39.4c2.9-1.1,6.4-2.8,8-4.9c2.2-2.7,2.6-5.6,1-7.3c-1.6-1.7-5.2-2.2-7.4,0.4 c-1.4-3.2-5-3.7-7-2.5c-2,1.2-2.4,4.2-1,7.3C184.4,34.9,187.3,37.5,189.8,39.4z M73.7,264.2c-3.3,1.2-5.1,3.5-4.6,5.8 c0.5,2.3,3.3,4.5,6.6,3.3c-0.4,3.5,2.4,5.7,4.7,5.7c2.3,0,4.2-2.4,4.6-5.8c0.4-2.5-0.8-6.3-2-9.2C80,263.5,76,263.3,73.7,264.2z M247.6,279c-2-1.6-5.8-2.6-8.9-3c-2,2.3-4.3,5.6-4.7,8.1c-0.7,3.4,0.4,6.2,2.6,7c2.2,0.8,5.6-0.5,6.3-3.9c2.7,2.1,6.1,0.9,7.3-1.1 C251.4,283.9,250.3,281.2,247.6,279z" fill-rule="evenodd" style="fill: rgb(255, 92, 11);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/f1c220ac-60c6-4c0c-8aff-5c007dac94d8_c34d92980757cb33';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" clip-rule=\"evenodd\" d=\"M338.4,167.9c0,92.7-75.8,167.9-169.2,167.9S0,260.6,0,167.9S75.8,0,169.2,0S338.4,75.2,338.4,167.9z\" fill-rule=\"evenodd\" style=\"fill: rgb(253, 169, 255);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M167,56.5c-59.2,0-107.4,49-107.4,109.3C59.6,226,107.8,275,167,275c59.2,0,107.4-49,107.4-109.3 C274.4,105.5,226.2,56.5,167,56.5z M167,269.3c-56.1,0-101.7-46.5-101.7-103.6S110.9,62.1,167,62.1c56.1,0,101.7,46.5,101.7,103.6 S223.1,269.3,167,269.3z\" style=\"fill: rgb(255, 248, 237);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M74.3,66c0.1-0.4,0.1-0.9,0.1-1.4c0-1.5-0.5-3.7-3.1-5.6c-5.9-4.4-15.6,7.7-15.7,7.8c-0.5,0.7-0.5,1.7,0,2.4 c0.4,0.5,9,12.5,11.5,15.6c0.4,0.5,1,0.8,1.6,0.8c0.3,0,0.6-0.1,0.9-0.2c0.9-0.5,9.3-4.5,11.5-9c1.2-2.4,1-5.4-0.6-7.6 C79.1,66.7,76.8,65.7,74.3,66z M63.6,73.3c-1.5-2.1-3-4.1-3.8-5.3c2.6-2.9,7.7-7.1,9.2-5.9c1.3,1,1.5,1.9,1.5,2.4 c0,1.2-0.7,2.7-2.1,4.3c-0.6,0.6-1.2,1.2-1.8,1.8c-0.3,0.3-0.6,0.6-0.9,1C65,72.2,64.3,72.8,63.6,73.3z M77.5,74.6 c-1,2.1-5.1,4.8-8.2,6.4c-0.9-1.2-2.1-2.7-3.3-4.4c0.9-0.6,1.7-1.3,2.4-2.1c1-0.9,1.9-1.8,2.8-2.9c1-0.9,2.1-1.6,3.4-1.7 c1.4-0.2,2.2,0.5,2.6,1.1C77.9,72.1,78,73.4,77.5,74.6z M100.7,63c0.7,1,0.4,2.4-0.7,3.1c-0.4,0.2-0.8,0.3-1.2,0.3 c-0.7,0-1.5-0.4-1.9-1L85.3,47.1c-0.7-1-0.4-2.4,0.7-3.1c1-0.7,2.4-0.4,3.1,0.7L100.7,63z M123.7,37.4c-8.5-7.6-9.5-7.5-10.5-7.4 c-2,0.2-2.1,1.2-2.6,5.9c-0.2,2.3-0.5,5.3-0.8,8.3c-0.6,6-1.1,12.1-1.1,12.1c-0.1,1.3,0.9,2.5,2.2,2.6c0.1,0,0.1,0,0.2,0 c1.2,0,2.3-0.9,2.4-2.2c0.2-2.4,0.5-5.2,0.7-8.1c0.9-0.3,2.1-0.7,3.6-1.3c1.3-0.5,4.5-1.8,5.9-2.6c0.2-0.1,0.4-0.3,0.5-0.4 c2.4,2.3,4.5,4.3,5.1,5c0.8,1,2.3,1.2,3.3,0.4c1-0.8,1.2-2.3,0.4-3.3C131.8,44.9,127.4,40.7,123.7,37.4z M114.6,43.4 c0.2-2.6,0.5-5.1,0.7-6.9c1.5,1.2,3.3,2.8,5.2,4.5C119.1,41.6,116.5,42.7,114.6,43.4z M161.8,36.1c0.5,3.4-1.2,6.3-4.7,7.7 c-1.5,0.6-3.2,0.9-5,0.9c-3.4,0-6.9-1.1-8.8-3.6c-0.9-1.2-0.7-3,0.5-3.9c1.2-0.9,3-0.7,3.9,0.5c1,1.3,4.7,2,7.2,0.9 c1.5-0.6,1.4-1.4,1.3-1.8c-0.3-1.8-1.6-2.3-5.8-2.9c-3.5-0.5-8.4-1.3-9.1-6.3c-0.5-3.6,2.1-7.7,6-9.3c4-1.7,8.1-0.4,11,3.5 c0.9,1.2,0.7,3-0.6,3.9c-1.2,0.9-3,0.7-3.9-0.6c-1.4-1.8-2.9-2.4-4.4-1.7c-1.7,0.7-2.7,2.5-2.6,3.3c0.1,0.8,1.5,1.1,4.4,1.6 C155.1,29,160.9,29.8,161.8,36.1z M228.1,32.9c-0.8-0.2-1.7,0.1-2.2,0.9c-0.3,0.5-8.3,13-10.3,16.5c-0.5,0.8-0.3,1.8,0.4,2.5 c0.8,0.7,7.6,7,12.6,7.4c0.2,0,0.4,0,0.6,0c2.5,0,4.9-1.3,6.3-3.3c1.4-2.1,1.5-4.6,0.3-6.8c0.5-0.1,0.9-0.2,1.3-0.4 c1.4-0.6,3.3-1.9,4.1-4.9C243.2,37.5,228.3,32.9,228.1,32.9z M232.1,54.5c-0.7,1-1.9,1.6-3.2,1.5c-2.3-0.2-6.3-3-9-5.3 c0.8-1.3,1.8-2.9,2.9-4.7c0.9,0.6,1.8,1.1,2.8,1.5c1.1,0.6,2.4,1.1,3.7,1.6c1.2,0.6,2.3,1.4,2.9,2.6C232.8,53,232.5,53.9,232.1,54.5 z M237.3,43.6c-0.4,1.6-1.2,2-1.7,2.3c-1.1,0.4-2.8,0.3-4.8-0.4c-0.8-0.4-1.6-0.7-2.3-1c-0.4-0.2-0.8-0.3-1.2-0.5 c-0.7-0.4-1.5-0.8-2.3-1.3c1.4-2.2,2.7-4.2,3.5-5.5C232.1,38.5,237.8,41.7,237.3,43.6z M261,55.8l-12.7,17.6 c-0.4,0.6-1.1,0.9-1.8,0.9c-0.5,0-0.9-0.1-1.3-0.4c-1-0.7-1.2-2.1-0.5-3.1l12.7-17.6c0.7-1,2.1-1.2,3.1-0.5 C261.5,53.4,261.7,54.8,261,55.8z M258.8,82.9c2.3-0.7,5-1.5,7.8-2.3c0.6,0.7,1.4,1.7,2.5,2.9c1,1,3.3,3.6,4.5,4.5 c0.2,0.1,0.4,0.2,0.6,0.3c-1.2,3.1-2.3,5.7-2.8,6.6c-0.6,1.1-0.2,2.6,0.9,3.2c0.4,0.2,0.8,0.3,1.2,0.3c0.8,0,1.6-0.4,2.1-1.2 c0.9-1.6,3.2-7.3,4.9-11.9c4-10.7,3.5-11.6,3-12.5c-0.9-1.8-1.9-1.6-6.5-0.3c-2.2,0.6-5.1,1.5-8,2.3c-5.8,1.7-11.6,3.4-11.6,3.4 c-1.3,0.4-2,1.7-1.6,3C256.2,82.6,257.5,83.3,258.8,82.9z M278.3,77.2c-0.6,1.8-1.4,4.1-2.3,6.5c-1.1-1.1-3-3.1-4.4-4.6 C274.2,78.4,276.5,77.7,278.3,77.2z M284.2,105c0.8-1.3,2.5-1.8,3.8-1c1.3,0.8,1.8,2.5,1,3.8c-0.8,1.4-0.1,5.1,1.8,7 c1.1,1.2,1.8,0.8,2.1,0.6c1.6-0.9,1.5-2.3,0.6-6.4c-0.8-3.5-1.9-8.3,2.5-10.8c3.2-1.8,7.9-0.9,10.8,2.1c3,3.1,3.3,7.4,0.8,11.6 c-0.8,1.3-2.5,1.7-3.8,0.9c-1.3-0.8-1.7-2.5-0.9-3.8c1.2-1.9,1.2-3.5,0-4.8c-1.3-1.4-3.3-1.6-4.1-1.2c-0.7,0.4-0.5,1.8,0.2,4.7 c0.9,3.7,2.2,9.4-3.3,12.5c-1.1,0.7-2.3,1-3.5,1c-1.9,0-3.8-0.8-5.4-2.5C283.6,115.5,281.8,109.1,284.2,105z M314.7,170.3 c-0.1-0.9-0.8-1.6-1.7-1.7c-0.6-0.1-15.2-2.5-19.2-2.9c-0.9-0.1-1.8,0.4-2.1,1.3c-0.4,1-3.4,9.8-1.8,14.5c0.9,2.6,3.1,4.5,5.8,5 c2.4,0.4,4.8-0.5,6.4-2.4c0.3,0.4,0.5,0.7,0.9,1.1c0.9,0.9,2.5,1.9,4.9,1.9c0.4,0,0.8,0,1.3-0.1 C316.4,185.9,314.7,170.4,314.7,170.3z M300.2,177.8c-0.1,1.4-0.4,2.6-1.2,3.7c-0.9,1.1-1.9,1.2-2.6,1c-1.2-0.2-2.3-1.1-2.7-2.3 c-0.8-2.2,0.2-7,1.3-10.3c1.5,0.2,3.4,0.5,5.4,0.8c-0.2,1.1-0.3,2.1-0.3,3.2C300.1,175.1,300.1,176.4,300.2,177.8z M308.5,183 c-1.6,0.2-2.3-0.3-2.8-0.7c-0.8-0.8-1.4-2.4-1.6-4.5c0-0.9,0-1.7,0-2.5c0-0.4,0-0.9,0-1.3c0.1-0.8,0.1-1.7,0.3-2.6 c2.6,0.4,5,0.8,6.4,1C311,176.2,310.4,182.7,308.5,183z M309.3,207.8c-0.2,1-1.2,1.7-2.2,1.7c-0.2,0-0.3,0-0.5-0.1l-21.2-4.7 c-1.2-0.3-2-1.5-1.7-2.7c0.3-1.2,1.5-2,2.7-1.7l21.2,4.7C308.8,205.4,309.6,206.6,309.3,207.8z M292.3,226.3 c-3.5-4.9-7.1-9.8-7.1-9.8c-0.8-1.1-2.3-1.3-3.3-0.5c-1.1,0.8-1.3,2.3-0.5,3.3c1.4,2,3.1,4.3,4.8,6.6c-0.5,0.8-1.1,1.9-1.9,3.4 c-0.7,1.3-2.3,4.3-2.8,5.8c-0.1,0.2-0.1,0.4-0.1,0.6c-3.3-0.1-6.2-0.3-7.2-0.5c-1.3-0.2-2.5,0.6-2.8,1.9s0.6,2.5,1.9,2.8 c1.8,0.3,7.9,0.6,12.8,0.7c1.3,0,2.5,0,3.5,0c8,0,8.7-0.6,9.3-1.3c1.4-1.5,0.9-2.3-1.9-6.2C295.9,231.2,294.1,228.8,292.3,226.3z M286.3,235.8c0.6-1.4,1.9-3.9,2.9-5.7c1.5,2.2,3,4.1,4,5.7C291.4,235.9,288.9,235.9,286.3,235.8z M281.3,268 c-1.6,3.2-4.5,4.9-8.1,4.9c-0.8,0-1.7-0.1-2.6-0.3c-1.5-0.3-2.5-1.8-2.1-3.3c0.3-1.5,1.8-2.5,3.3-2.1c2.2,0.5,3.7-0.1,4.5-1.6 c0.8-1.7,0.4-3.7-0.2-4.2c-0.6-0.5-1.8,0.1-4.4,1.7c-3.2,2.1-8.1,5.2-12.9,1.1c-2.6-2.2-3.2-5.6-1.6-8.9c2-4.1,7.5-8,12.1-7.1 c1.5,0.3,2.5,1.8,2.2,3.3c-0.3,1.5-1.8,2.5-3.3,2.2c-1.6-0.3-4.9,1.6-6,4c-0.7,1.5-0.2,1.9,0.2,2.2c1.4,1.2,2.7,0.7,6.3-1.6 c3-1.9,7.2-4.6,11-1.3C282.5,259.5,283.2,264.3,281.3,268z M211.6,284.5c-0.2-0.9-1-1.5-1.9-1.5c0,0-0.1,0-0.1,0 c-1,0-10.3,0.5-14.1,3.8c-2,1.8-3,4.6-2.5,7.2c0.5,2.4,2.2,4.2,4.6,5c-0.3,0.4-0.5,0.8-0.7,1.2c-0.6,1.4-1,3.7,0.6,6.4 c1.1,1.9,3.2,2.6,5.5,2.6c5.3,0,12-3.6,12.1-3.6c0.8-0.4,1.1-1.3,1-2.2C216,302.8,212.7,288.4,211.6,284.5z M197,293.2 c-0.3-1.2,0.2-2.5,1.2-3.3c1.8-1.5,6.6-2.4,10.1-2.7c0.4,1.4,0.8,3.3,1.3,5.3c-1.1,0.2-2.1,0.5-3,0.9c-1.2,0.4-2.5,0.9-3.7,1.5 c-1.3,0.4-2.6,0.6-3.8,0.3C197.6,294.8,197.1,293.9,197,293.2z M201.1,304.6c-0.8-1.4-0.6-2.3-0.4-2.8c0.5-1.1,1.7-2.2,3.6-3.1 c0.8-0.3,1.6-0.6,2.4-1c0.4-0.2,0.8-0.4,1.2-0.5c0.8-0.3,1.6-0.5,2.5-0.7c0.6,2.5,1.1,4.9,1.5,6.3 C208.4,304.4,202.1,306.3,201.1,304.6z M177.7,292.1l1.9,20.3c0.1,1.3-0.8,2.4-2.1,2.5c-0.1,0-0.1,0-0.2,0c-1.2,0-2.2-0.9-2.3-2.1 l-1.9-20.3c-0.1-1.3,0.8-2.4,2.1-2.5C176.4,289.9,177.5,290.8,177.7,292.1z M159.6,291c-1.1-0.7-2.6-0.4-3.3,0.6 c-1.3,2-2.9,4.4-4.6,6.8c-0.9-0.2-2.2-0.4-3.8-0.6c-1.4-0.2-4.8-0.6-6.4-0.6c-0.2,0-0.4,0.1-0.6,0.1c-1-3.2-1.8-5.9-2-6.9 c-0.2-1.3-1.5-2.2-2.8-1.9c-1.3,0.2-2.2,1.5-1.9,2.8c0.3,1.8,2.2,7.7,3.8,12.3c3.7,10.7,4.7,11.2,5.6,11.6c0.4,0.2,0.8,0.3,1.1,0.3 c1.1,0,1.9-1.2,4-4.2c1.3-1.9,3-4.4,4.7-6.9c3.4-5,6.8-10,6.8-10C160.9,293.2,160.7,291.7,159.6,291z M144.8,308.5 c-0.7-1.7-1.6-4.1-2.4-6.5c1.6,0.1,4.3,0.4,6.3,0.8C147.3,304.9,145.9,306.9,144.8,308.5z M123.1,286.9c0.4,1.5-0.5,3-2,3.4 c-1.5,0.4-3-0.5-3.4-2c-0.4-1.6-3.6-3.7-6.3-3.7c0,0,0,0,0,0c-1.6,0-1.8,0.7-1.9,1.1c-0.5,1.8,0.6,2.7,4.1,4.9 c3.1,1.9,7.2,4.5,5.9,9.4c-0.9,3.5-4.9,6.2-9.1,6.2c0,0-0.1,0-0.1,0c-4.3,0-7.6-2.9-8.8-7.6c-0.4-1.5,0.5-3,2-3.4 c1.5-0.4,3,0.5,3.4,2c0.5,2.2,1.7,3.3,3.4,3.3c0,0,0,0,0,0c1.9,0,3.4-1.2,3.7-2c0.2-0.8-0.9-1.6-3.5-3.2c-3.3-2-8.2-5.1-6.6-11.1 c0.9-3.3,3.6-5.3,7.3-5.3c0,0,0,0,0,0C116,279.1,121.9,282.3,123.1,286.9z M58.1,228.1c-2.1-1.7-5-2.2-7.5-1.3 c-2.3,0.9-3.8,2.8-4.2,5.4c-0.4-0.2-0.8-0.4-1.3-0.5c-1.5-0.4-3.8-0.4-6.2,1.6c-5.8,4.7,3.7,17,3.8,17.2c0.4,0.5,1,0.7,1.6,0.7 c0.2,0,0.5,0,0.7-0.1c0.6-0.2,14.3-5.7,18-7.4c0.8-0.4,1.3-1.3,1.1-2.2C63.8,240.4,61.9,231.3,58.1,228.1z M44.9,246.8 c-2.2-3.2-5-9.1-3.5-10.4c0.9-0.7,1.6-0.9,2.1-0.9c0.2,0,0.4,0,0.6,0.1c1.1,0.3,2.4,1.4,3.7,3.1c0.4,0.8,0.9,1.5,1.3,2.2 c0.2,0.4,0.5,0.8,0.7,1.1c0.4,0.7,0.8,1.5,1.1,2.4C48.5,245.3,46.3,246.2,44.9,246.8z M54.7,242.8c-0.4-1-0.9-2-1.4-2.8 c-0.6-1.1-1.3-2.3-2.1-3.4c-0.6-1.2-1-2.4-0.9-3.8c0.2-1.4,1-2,1.7-2.2c1.1-0.4,2.5-0.2,3.5,0.6c1.8,1.5,3.4,6.1,4.2,9.5 C58.4,241.3,56.6,242,54.7,242.8z M51.3,210.1L30.7,217c-0.2,0.1-0.5,0.1-0.7,0.1c-0.9,0-1.8-0.6-2.1-1.5c-0.4-1.2,0.2-2.4,1.4-2.8 l20.6-6.9c1.2-0.4,2.4,0.2,2.8,1.4C53.1,208.4,52.5,209.7,51.3,210.1z M45.4,196.5c0.3,0.1,0.5,0.1,0.8,0.1c1,0,1.9-0.6,2.3-1.6 c0.4-1.2-0.2-2.6-1.5-3c-2.3-0.8-5-1.7-7.7-2.7c0-1-0.2-2.2-0.4-3.8c-0.2-1.4-0.6-4.8-1.1-6.3c-0.1-0.2-0.2-0.4-0.3-0.6 c2.8-1.8,5.2-3.3,6.1-3.7c1.2-0.6,1.7-2,1.2-3.2c-0.6-1.2-2-1.7-3.2-1.2c-1.7,0.8-6.9,4.1-10.9,6.8c-9.4,6.4-9.6,7.4-9.8,8.4 c-0.3,2,0.6,2.4,5.1,4c2.1,0.8,5,1.8,7.9,2.8C39.6,194.5,45.4,196.5,45.4,196.5z M33.4,181.3c0.3,1.5,0.7,4.3,0.9,6.3 c-2.5-0.9-4.8-1.7-6.5-2.3C29.2,184.1,31.3,182.7,33.4,181.3z M25.5,157.8c-3.6-0.4-6.9-3.9-7.6-8.1c-0.6-4.3,1.6-8,6.1-9.9 c1.4-0.6,3.1,0.1,3.7,1.5c0.6,1.4-0.1,3.1-1.5,3.7c-2.1,0.9-3,2.2-2.7,3.9c0.3,1.9,1.8,3.2,2.6,3.3c0.8,0.1,1.4-1.1,2.6-3.9 c1.5-3.6,3.7-8.9,9.9-8.3c3.4,0.3,5.8,2.7,6.4,6.4c0.7,4.5-1.6,10.8-5.9,12.7c-0.4,0.2-0.7,0.2-1.1,0.2c-1.1,0-2.1-0.6-2.6-1.7 c-0.6-1.4,0-3.1,1.4-3.7c1.5-0.6,3.1-4.1,2.6-6.8c-0.3-1.6-1-1.7-1.4-1.7c-1.8-0.2-2.6,1-4.2,4.9C32.5,153.8,30.6,158.3,25.5,157.8z\" style=\"fill: rgb(255, 255, 255);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" clip-rule=\"evenodd\" d=\"M310.2,149c-1.2,2-4.1,2.5-7.3,1.2c-2.4-0.9-5.1-3.8-7-6.2c1-2.9,2.7-6.5,4.7-8.1c2.6-2.3,5.6-2.7,7.3-1.2 c1.8,1.6,2.3,5.1-0.3,7.4C310.8,143.4,311.4,146.9,310.2,149z M165.9,137c-11.5-22.5-34.5-22.5-46-11.3c-11.5,11.3-11.5,33.8,0,56.3 c8.1,16.9,28.8,33.8,46,45c17.3-11.3,38-28.2,46-45c11.5-22.5,11.5-45,0-56.3C200.4,114.5,177.4,114.5,165.9,137z M45.1,97.4 c-2.1,1-3.7,4.3-1.8,7.2c-3.5,0.4-5,3.6-4.5,5.9c0.6,2.3,3.2,3.5,6.7,3.2c2.6-0.2,6-2.2,8.5-4c-0.2-3.1-0.8-7-2.3-9.1 C49.9,97.7,47.2,96.4,45.1,97.4z M189.8,39.4c2.9-1.1,6.4-2.8,8-4.9c2.2-2.7,2.6-5.6,1-7.3c-1.6-1.7-5.2-2.2-7.4,0.4 c-1.4-3.2-5-3.7-7-2.5c-2,1.2-2.4,4.2-1,7.3C184.4,34.9,187.3,37.5,189.8,39.4z M73.7,264.2c-3.3,1.2-5.1,3.5-4.6,5.8 c0.5,2.3,3.3,4.5,6.6,3.3c-0.4,3.5,2.4,5.7,4.7,5.7c2.3,0,4.2-2.4,4.6-5.8c0.4-2.5-0.8-6.3-2-9.2C80,263.5,76,263.3,73.7,264.2z M247.6,279c-2-1.6-5.8-2.6-8.9-3c-2,2.3-4.3,5.6-4.7,8.1c-0.7,3.4,0.4,6.2,2.6,7c2.2,0.8,5.6-0.5,6.3-3.9c2.7,2.1,6.1,0.9,7.3-1.1 C251.4,283.9,250.3,281.2,247.6,279z\" fill-rule=\"evenodd\" style=\"fill: rgb(255, 92, 11);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>48fb52e9-d309-4bec-8735-091663026e70_b4c1c91cb468eaa1 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>cream card with red scalloped border and yellow element</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt | Tier: complex | ID: 48fb52e9-d309-4bec-8735-091663026e70_b4c1c91cb468eaa1 | 6 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.998</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.998</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.001</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">1.000</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">1.000</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">0.767</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/48fb52e9-d309-4bec-8735-091663026e70_b4c1c91cb468eaa1/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">red scalloped right border</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">cream central rectangle</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">yellow scalloped bottom-right element</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">red scalloped right </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.997</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.998</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">cream centra</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">yellow scall</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.003</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">cream central rectan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:99px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.998</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">cream centra</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.998</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">yellow scall</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">red scalloped right </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:68px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.684</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">cream centra</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">yellow scall</span><div style="background:#2ecc71;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#2ecc71">yellow scalloped bot</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">cream centra</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">yellow scall</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.995</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">cream central rectan</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">cream centra</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">yellow scall</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">red scalloped right </span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">red scallope</span><div style="background:#e74c3c;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">cream centra</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">yellow scall</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" width="158.783" height="100.755" style="fill:#000" viewBox="0 0 453.8 287.5"&gt;&lt;path d="M433.73 154.6c4.36 4.84 6.4 11.64 4.89 18.5-1.51 6.85-6.23 12.16-12.22 14.72 4.36 4.84 6.4 11.65 4.89 18.5s-6.23 12.16-12.22 14.72c4.36 4.84 6.4 11.65 4.89 18.5s-6.23 12.16-12.22 14.72c4.36 4.84 6.4 11.65 4.89 18.5-1.52 6.86-6.25 12.17-12.26 14.71-1.78-7.57-7.57-14.05-15.67-15.84-7.56-1.67-15.08.99-19.94 6.32-.35.38-.69.79-1.01 1.2-.03-.13-.07-.26-.1-.39-1.9-7.4-7.77-13.49-15.75-15.26-7.55-1.67-15.04.98-19.92 6.3-.36.39-.71.8-1.04 1.22-.03-.13-.06-.27-.11-.4-1.89-7.4-7.78-13.48-15.74-15.24-7.55-1.67-15.07.99-19.93 6.32-.35.38-.69.79-1.01 1.2-.03-.13-.06-.27-.11-.4-1.9-7.39-7.78-13.48-15.74-15.24-7.55-1.67-15.04.99-19.91 6.32-.36.4-.72.82-1.07 1.26-.03-.14-.06-.28-.09-.43-.04-.16-.08-.34-.12-.51-.19-.65-.4-1.31-.65-1.94-.25-.64-.52-1.27-.83-1.87-.32-.61-.65-1.22-1.02-1.79-.38-.57-.78-1.15-1.2-1.68-.43-.52-.88-1.04-1.35-1.55-.48-.48-.98-.95-1.49-1.4a21.2 21.2 0 0 0-3.36-2.34c-.58-.34-1.2-.65-1.82-.92-.63-.27-1.27-.52-1.92-.74-.65-.21-1.32-.39-1.99-.54-.65-.14-1.34-.25-2.01-.34-.68-.07-1.37-.12-2.05-.14s-1.37 0-2.04.07c-.68.05-1.36.14-2.04.26-.66.11-1.33.27-1.99.45-.65.19-1.31.4-1.93.64-.64.26-1.27.54-1.87.84-.62.3-1.22.65-1.79 1.02q-.855.555-1.68 1.2c-.53.42-1.04.88-1.54 1.35-.32.31-.64.63-.94.96-.16.17-.31.35-.46.52-.44.53-.86 1.07-1.25 1.62-.39.56-.76 1.14-1.1 1.74-.32.58-.64 1.2-.9 1.82-.28.63-.53 1.28-.75 1.92-.21.65-.39 1.32-.54 1.98-.14.65-.26 1.35-.34 2.02a24 24 0 0 0-.13 2.05c-.03.68 0 1.37.05 2.05.06.67.15 1.35.27 2.03.12.67.27 1.34.45 1.99s.4 1.31.65 1.94c.25.65.52 1.27.83 1.87a20 20 0 0 0 2.22 3.48c.3.37.62.72.94 1.08l-.17.2a21.5 21.5 0 0 1-3.01 3.1c-4.79 4.03-11.35 5.87-17.94 4.41-8.1-1.79-14.06-8.06-15.85-15.65-4.79 6.13-12.84 9.31-20.95 7.52-8.09-1.79-14.06-8.06-15.83-15.64-4.81 6.13-12.85 9.31-20.96 7.52-8.1-1.79-14.06-8.07-15.84-15.64-4.8 6.12-12.85 9.31-20.95 7.52s-14.07-8.07-15.84-15.64c-4.81 6.12-12.85 9.31-20.96 7.52-8.12-1.79-14.07-8.11-15.84-15.7-.19.26-.38.51-.59.76-.44.51-.91 1.02-1.4 1.48-.49.47-1.01.94-1.54 1.35-.54.42-1.11.83-1.68 1.2-.58.36-1.18.71-1.8 1.02q-.9.45-1.86.84c-.64.24-1.29.45-1.94.64-.65.18-1.33.34-1.99.45-.67.12-1.36.21-2.03.27-.68.06-1.37.08-2.05.06-.68-.01-1.37-.07-2.05-.14-.68-.09-1.36-.2-2.03-.35-.65-.14-1.32-.33-1.97-.54-.65-.22-1.29-.46-1.92-.74-.63-.27-1.24-.58-1.84-.92-.59-.34-1.17-.71-1.73-1.1-.55-.38-1.09-.8-1.62-1.25-.51-.44-1.02-.91-1.48-1.39-.47-.5-.92-1.02-1.35-1.55-.43-.54-.83-1.11-1.2-1.68s-.71-1.18-1.02-1.79c-.31-.6-.58-1.23-.84-1.87-.24-.63-.45-1.29-.64-1.93-.18-.66-.34-1.33-.45-1.99-.12-.67-.21-1.36-.27-2.05-.06-.67-.08-1.36-.06-2.03.02-.69.07-1.38.14-2.06.09-.68.2-1.36.34-2.02.14-.65.33-1.33.54-1.98.22-.65.47-1.29.74-1.92s.58-1.24.92-1.84c.33-.58.71-1.16 1.1-1.72.38-.56.81-1.1 1.25-1.62s.91-1.02 1.4-1.49c.5-.47 1.01-.92 1.55-1.35.53-.42 1.1-.82 1.68-1.2.57-.37 1.17-.7 1.79-1.02.43-.21.87-.39 1.3-.57-4.38-4.85-6.44-11.65-4.93-18.51 1.51-6.85 6.23-12.17 12.23-14.73-4.37-4.85-6.41-11.66-4.9-18.5 1.51-6.85 6.23-12.16 12.23-14.72-4.37-4.85-6.41-11.66-4.9-18.5 1.51-6.85 6.23-12.16 12.23-14.72-4.37-4.85-6.41-11.66-4.9-18.5 1.51-6.85 6.23-12.16 12.23-14.72-4.37-4.85-6.41-11.66-4.9-18.5 1.52-6.86 6.25-12.17 12.26-14.71-.32-.36-.64-.71-.94-1.08q-.645-.825-1.2-1.68-.54-.87-1.02-1.8c-.31-.6-.58-1.22-.84-1.87-.24-.63-.46-1.28-.64-1.93s-.34-1.32-.45-1.99c-.12-.67-.21-1.36-.27-2.03-.06-.68-.08-1.37-.06-2.05s.07-1.37.14-2.05c.09-.67.2-1.36.34-2.02.15-.66.33-1.33.54-1.99.22-.64.47-1.29.74-1.92.27-.62.58-1.23.92-1.83.34-.59.71-1.17 1.1-1.73.38-.55.8-1.09 1.25-1.62.44-.51.91-1.02 1.39-1.48.5-.47 1.02-.93 1.55-1.35.54-.42 1.11-.83 1.68-1.2s1.17-.71 1.79-1.02c.61-.3 1.23-.58 1.87-.84.63-.24 1.29-.45 1.93-.64.67-.19 1.33-.34 2-.46.67-.11 1.37-.2 2.03-.26.68-.06 1.37-.08 2.05-.06.68.01 1.37.07 2.05.14 1.36.17 2.7.46 4 .88.65.22 1.29.46 1.92.74.63.27 1.24.58 1.84.92.58.33 1.16.71 1.73 1.09.55.39 1.1.81 1.62 1.26.52.44 1.02.91 1.48 1.39.48.51.93 1.02 1.35 1.55.43.54.83 1.11 1.2 1.68.38.57.71 1.18 1.03 1.79.31.6.58 1.23.83 1.87.25.63.46 1.29.65 1.94.08.32.15.63.21.94 4.8-6.15 12.85-9.37 20.98-7.57 8.11 1.79 14.06 8.07 15.85 15.65 4.79-6.12 12.85-9.31 20.95-7.52s14.06 8.06 15.84 15.64c4.8-6.13 12.85-9.31 20.95-7.52 8.11 1.79 14.06 8.06 15.85 15.65 4.79-6.13 12.85-9.31 20.94-7.52 8.11 1.79 14.07 8.07 15.85 15.65 4.8-6.12 12.85-9.31 20.95-7.52s14.06 8.07 15.84 15.64c4.8-6.12 12.85-9.31 20.95-7.52s14.07 8.06 15.84 15.64c4.81-6.13 12.85-9.31 20.96-7.52 8.1 1.79 14.06 8.07 15.84 15.64 4.8-6.12 12.85-9.31 20.96-7.52 8.09 1.79 14.06 8.07 15.83 15.64 4.81-6.12 12.85-9.31 20.96-7.52 8.12 1.79 14.07 8.11 15.84 15.7.19-.26.38-.51.59-.76.44-.51.91-1.02 1.4-1.48.49-.47 1.01-.94 1.54-1.35.54-.42 1.11-.83 1.68-1.2.58-.36 1.19-.71 1.79-1.02.61-.3 1.24-.59 1.87-.84.64-.24 1.29-.45 1.94-.64.66-.19 1.33-.34 2-.46.67-.11 1.36-.2 2.03-.26s1.36-.08 2.04-.06c.68.01 1.37.07 2.05.14 1.36.17 2.7.46 4 .88.65.22 1.29.46 1.92.74.63.27 1.24.58 1.83.92s1.17.71 1.75 1.09a21.69 21.69 0 0 1 3.1 2.65c.47.49.92 1.02 1.35 1.55.43.54.83 1.11 1.2 1.68s.7 1.18 1.02 1.79c.31.6.58 1.23.83 1.87.25.63.46 1.29.65 1.94.18.66.33 1.33.45 1.99.12.67.21 1.36.27 2.05.05.67.08 1.36.05 2.03-.01.69-.06 1.38-.13 2.06-.09.68-.2 1.36-.34 2.02-.15.67-.34 1.34-.54 1.98-.22.65-.47 1.29-.75 1.91-.26.63-.58 1.24-.91 1.84-.33.58-.71 1.16-1.1 1.72s-.81 1.1-1.25 1.62-.91 1.02-1.4 1.48c-.5.48-1.01.94-1.54 1.35q-.825.645-1.68 1.2c-.57.38-1.17.71-1.79 1.03-.43.21-.87.39-1.31.58 4.38 4.84 6.44 11.64 4.93 18.51-1.53 6.84-6.25 12.16-12.25 14.72" opacity=".8" style="fill:#bd5252"/&gt;&lt;path d="m423.72 106.21-36.47 165.15c-7.07-1.06-13.96 1.59-18.51 6.58-.35.38-.69.79-1.01 1.2-.03-.13-.07-.26-.1-.39-1.9-7.4-7.77-13.49-15.75-15.26-7.55-1.67-15.04.98-19.92 6.3-.36.39-.71.8-1.04 1.22-.03-.13-.06-.27-.11-.4-1.89-7.4-7.78-13.48-15.74-15.24-7.55-1.67-15.07.99-19.93 6.32-.35.38-.69.79-1.01 1.2-.03-.13-.06-.27-.11-.4-1.9-7.39-7.78-13.48-15.74-15.24-7.55-1.67-15.04.99-19.91 6.32-.36.4-.72.82-1.07 1.26-.03-.14-.06-.28-.09-.43v-.01c-.17-.74-.4-1.47-.67-2.18-.28-.72-.58-1.45-.92-2.13-.32-.61-.65-1.22-1.02-1.79-.38-.57-.78-1.15-1.2-1.68-.43-.52-.88-1.04-1.35-1.55-.48-.48-.98-.95-1.49-1.4a21.2 21.2 0 0 0-3.36-2.34c-.58-.34-1.2-.65-1.82-.92-.63-.27-1.27-.52-1.92-.74-.65-.21-1.32-.39-1.99-.54-.65-.14-1.34-.25-2.01-.34-.68-.07-1.37-.12-2.05-.14s-1.37 0-2.04.07c-.68.05-1.36.14-2.04.26q-.885.15-1.77.39c-.96.25-1.89.57-2.8.97q-.63.27-1.23.57c-.62.3-1.22.65-1.79 1.02q-.855.555-1.68 1.2c-.53.42-1.04.88-1.54 1.35-.32.31-.64.63-.94.96-.16.17-.31.35-.46.52-.44.53-.86 1.07-1.25 1.62-.39.56-.76 1.14-1.1 1.74-.32.58-.64 1.2-.9 1.82-.28.63-.53 1.28-.75 1.92-.21.65-.39 1.32-.54 1.98-.14.65-.26 1.35-.34 2.02v.02c-.1.94-.99 1.59-1.91 1.38L31.25 218.02a1.56 1.56 0 0 1-1.19-1.87L71.51 28.43a1.56 1.56 0 0 1 1.87-1.19l349.15 77.1c.85.19 1.38 1.03 1.19 1.87" style="fill:#fff6d7"/&gt;&lt;path d="m221.5 273.53-.17.2a21.5 21.5 0 0 1-3.01 3.1l-.62-.04c-.32-.36-.64-.71-.94-1.08q-.645-.825-1.2-1.68-.54-.87-1.02-1.8c-.31-.6-.58-1.22-.83-1.87-.25-.63-.46-1.28-.65-1.94-.18-.65-.33-1.32-.45-1.99s-.21-1.36-.27-2.03c-.05-.68-.08-1.37-.05-2.05.01-.68.06-1.37.13-2.05.09-.68.2-1.37.34-2.02.15-.66.33-1.33.54-1.98q.33-.975.75-1.92c.26-.62.58-1.23.9-1.82a22 22 0 0 1 2.35-3.36c.44-.51.91-1.02 1.4-1.48.49-.47 1.01-.94 1.54-1.35.42-.33.86-.65 1.32-.95-.16.17-.31.35-.46.52-.44.53-.86 1.07-1.25 1.62-.39.56-.76 1.14-1.1 1.74-.32.58-.64 1.2-.9 1.82-.28.63-.53 1.28-.75 1.92-.21.65-.39 1.32-.54 1.98-.14.65-.26 1.35-.34 2.02a24 24 0 0 0-.13 2.05c-.03.68 0 1.37.05 2.05.06.67.15 1.35.27 2.03.12.67.27 1.34.45 1.99s.4 1.31.65 1.94c.25.65.52 1.27.83 1.87a20 20 0 0 0 2.22 3.48c.29.38.62.72.94 1.08" opacity=".4" style="fill:#4b34eb"/&gt;&lt;path d="m404.35 287.47-4.99-.39-15.32-1.17-69.22-5.27-93.32-7.11c-.32-.36-.64-.71-.94-1.08q-.645-.825-1.2-1.68-.54-.87-1.02-1.8c-.31-.6-.58-1.22-.83-1.87-.25-.63-.46-1.28-.65-1.94-.18-.65-.33-1.32-.45-1.99s-.21-1.36-.27-2.03c-.05-.68-.08-1.37-.05-2.05 0-.08.01-.17.01-.25.01-.6.05-1.2.11-1.8.09-.68.2-1.37.34-2.02.15-.66.33-1.33.54-1.98q.33-.975.75-1.92c.26-.62.58-1.23.9-1.82a22 22 0 0 1 2.35-3.36c.15-.17.3-.35.46-.52.3-.33.62-.65.94-.96.49-.47 1.01-.94 1.54-1.35.54-.42 1.11-.83 1.68-1.2s1.17-.71 1.79-1.02c.61-.3 1.23-.58 1.87-.84.63-.24 1.29-.45 1.93-.64.66-.18 1.33-.34 1.99-.45.68-.12 1.37-.21 2.04-.26.67-.07 1.36-.09 2.04-.07s1.37.07 2.05.14c.68.09 1.36.2 2.01.34.67.15 1.34.34 1.99.54.65.22 1.29.47 1.92.74s1.24.58 1.82.92a21 21 0 0 1 4.85 3.74c.47.5.92 1.02 1.35 1.55.42.53.82 1.1 1.2 1.68.37.57.7 1.18 1.02 1.79.31.6.58 1.23.83 1.87.25.63.46 1.29.65 1.94.04.17.09.35.12.51.03.15.06.29.09.43.34-.44.7-.86 1.07-1.26 4.87-5.32 12.36-7.98 19.91-6.32 7.97 1.76 13.84 7.85 15.74 15.24.04.13.07.27.11.4.33-.41.66-.82 1.01-1.2 4.86-5.33 12.38-7.99 19.93-6.32 7.97 1.76 13.85 7.84 15.74 15.24.04.13.07.27.11.4.33-.42.67-.82 1.04-1.22 4.88-5.32 12.37-7.97 19.92-6.3 7.98 1.76 13.85 7.85 15.75 15.26.03.13.07.26.1.39.33-.41.66-.82 1.01-1.2 4.55-5 11.45-7.64 18.51-6.58.48.07.95.16 1.43.26 8.13 1.81 13.92 8.29 15.7 15.86" opacity=".71" style="fill:#ebd70b"/&gt;&lt;path d="M259.73 90.02c-.03-.02-.01-.06.02-.04 3.26 1.3 40.9 16.24 56.53 19.68 15.48 3.4 46.42 19.09 49.64 20.74.03.01.01.06-.02.05-4.04-1.29-49.18-15.61-63.04-18.42-13.8-2.8-40.54-20.3-43.13-22.01m78.45 17.48c6.15 1.57 26.23 9.45 28.03 10.15.01.01.02-.02.01-.03-1.44-.89-15.23-9.42-22.11-11.31-6.94-1.92-23.7-10.08-25.15-10.79-.01-.01-.02.01-.01.02 1.16.93 13.11 10.39 19.23 11.96" opacity=".17" style="fill:#4b34eb"/&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt/48fb52e9-d309-4bec-8735-091663026e70_b4c1c91cb468eaa1';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M433.73 154.6c4.36 4.84 6.4 11.64 4.89 18.5-1.51 6.85-6.23 12.16-12.22 14.72 4.36 4.84 6.4 11.65 4.89 18.5s-6.23 12.16-12.22 14.72c4.36 4.84 6.4 11.65 4.89 18.5s-6.23 12.16-12.22 14.72c4.36 4.84 6.4 11.65 4.89 18.5-1.52 6.86-6.25 12.17-12.26 14.71-1.78-7.57-7.57-14.05-15.67-15.84-7.56-1.67-15.08.99-19.94 6.32-.35.38-.69.79-1.01 1.2-.03-.13-.07-.26-.1-.39-1.9-7.4-7.77-13.49-15.75-15.26-7.55-1.67-15.04.98-19.92 6.3-.36.39-.71.8-1.04 1.22-.03-.13-.06-.27-.11-.4-1.89-7.4-7.78-13.48-15.74-15.24-7.55-1.67-15.07.99-19.93 6.32-.35.38-.69.79-1.01 1.2-.03-.13-.06-.27-.11-.4-1.9-7.39-7.78-13.48-15.74-15.24-7.55-1.67-15.04.99-19.91 6.32-.36.4-.72.82-1.07 1.26-.03-.14-.06-.28-.09-.43-.04-.16-.08-.34-.12-.51-.19-.65-.4-1.31-.65-1.94-.25-.64-.52-1.27-.83-1.87-.32-.61-.65-1.22-1.02-1.79-.38-.57-.78-1.15-1.2-1.68-.43-.52-.88-1.04-1.35-1.55-.48-.48-.98-.95-1.49-1.4a21.2 21.2 0 0 0-3.36-2.34c-.58-.34-1.2-.65-1.82-.92-.63-.27-1.27-.52-1.92-.74-.65-.21-1.32-.39-1.99-.54-.65-.14-1.34-.25-2.01-.34-.68-.07-1.37-.12-2.05-.14s-1.37 0-2.04.07c-.68.05-1.36.14-2.04.26-.66.11-1.33.27-1.99.45-.65.19-1.31.4-1.93.64-.64.26-1.27.54-1.87.84-.62.3-1.22.65-1.79 1.02q-.855.555-1.68 1.2c-.53.42-1.04.88-1.54 1.35-.32.31-.64.63-.94.96-.16.17-.31.35-.46.52-.44.53-.86 1.07-1.25 1.62-.39.56-.76 1.14-1.1 1.74-.32.58-.64 1.2-.9 1.82-.28.63-.53 1.28-.75 1.92-.21.65-.39 1.32-.54 1.98-.14.65-.26 1.35-.34 2.02a24 24 0 0 0-.13 2.05c-.03.68 0 1.37.05 2.05.06.67.15 1.35.27 2.03.12.67.27 1.34.45 1.99s.4 1.31.65 1.94c.25.65.52 1.27.83 1.87a20 20 0 0 0 2.22 3.48c.3.37.62.72.94 1.08l-.17.2a21.5 21.5 0 0 1-3.01 3.1c-4.79 4.03-11.35 5.87-17.94 4.41-8.1-1.79-14.06-8.06-15.85-15.65-4.79 6.13-12.84 9.31-20.95 7.52-8.09-1.79-14.06-8.06-15.83-15.64-4.81 6.13-12.85 9.31-20.96 7.52-8.1-1.79-14.06-8.07-15.84-15.64-4.8 6.12-12.85 9.31-20.95 7.52s-14.07-8.07-15.84-15.64c-4.81 6.12-12.85 9.31-20.96 7.52-8.12-1.79-14.07-8.11-15.84-15.7-.19.26-.38.51-.59.76-.44.51-.91 1.02-1.4 1.48-.49.47-1.01.94-1.54 1.35-.54.42-1.11.83-1.68 1.2-.58.36-1.18.71-1.8 1.02q-.9.45-1.86.84c-.64.24-1.29.45-1.94.64-.65.18-1.33.34-1.99.45-.67.12-1.36.21-2.03.27-.68.06-1.37.08-2.05.06-.68-.01-1.37-.07-2.05-.14-.68-.09-1.36-.2-2.03-.35-.65-.14-1.32-.33-1.97-.54-.65-.22-1.29-.46-1.92-.74-.63-.27-1.24-.58-1.84-.92-.59-.34-1.17-.71-1.73-1.1-.55-.38-1.09-.8-1.62-1.25-.51-.44-1.02-.91-1.48-1.39-.47-.5-.92-1.02-1.35-1.55-.43-.54-.83-1.11-1.2-1.68s-.71-1.18-1.02-1.79c-.31-.6-.58-1.23-.84-1.87-.24-.63-.45-1.29-.64-1.93-.18-.66-.34-1.33-.45-1.99-.12-.67-.21-1.36-.27-2.05-.06-.67-.08-1.36-.06-2.03.02-.69.07-1.38.14-2.06.09-.68.2-1.36.34-2.02.14-.65.33-1.33.54-1.98.22-.65.47-1.29.74-1.92s.58-1.24.92-1.84c.33-.58.71-1.16 1.1-1.72.38-.56.81-1.1 1.25-1.62s.91-1.02 1.4-1.49c.5-.47 1.01-.92 1.55-1.35.53-.42 1.1-.82 1.68-1.2.57-.37 1.17-.7 1.79-1.02.43-.21.87-.39 1.3-.57-4.38-4.85-6.44-11.65-4.93-18.51 1.51-6.85 6.23-12.17 12.23-14.73-4.37-4.85-6.41-11.66-4.9-18.5 1.51-6.85 6.23-12.16 12.23-14.72-4.37-4.85-6.41-11.66-4.9-18.5 1.51-6.85 6.23-12.16 12.23-14.72-4.37-4.85-6.41-11.66-4.9-18.5 1.51-6.85 6.23-12.16 12.23-14.72-4.37-4.85-6.41-11.66-4.9-18.5 1.52-6.86 6.25-12.17 12.26-14.71-.32-.36-.64-.71-.94-1.08q-.645-.825-1.2-1.68-.54-.87-1.02-1.8c-.31-.6-.58-1.22-.84-1.87-.24-.63-.46-1.28-.64-1.93s-.34-1.32-.45-1.99c-.12-.67-.21-1.36-.27-2.03-.06-.68-.08-1.37-.06-2.05s.07-1.37.14-2.05c.09-.67.2-1.36.34-2.02.15-.66.33-1.33.54-1.99.22-.64.47-1.29.74-1.92.27-.62.58-1.23.92-1.83.34-.59.71-1.17 1.1-1.73.38-.55.8-1.09 1.25-1.62.44-.51.91-1.02 1.39-1.48.5-.47 1.02-.93 1.55-1.35.54-.42 1.11-.83 1.68-1.2s1.17-.71 1.79-1.02c.61-.3 1.23-.58 1.87-.84.63-.24 1.29-.45 1.93-.64.67-.19 1.33-.34 2-.46.67-.11 1.37-.2 2.03-.26.68-.06 1.37-.08 2.05-.06.68.01 1.37.07 2.05.14 1.36.17 2.7.46 4 .88.65.22 1.29.46 1.92.74.63.27 1.24.58 1.84.92.58.33 1.16.71 1.73 1.09.55.39 1.1.81 1.62 1.26.52.44 1.02.91 1.48 1.39.48.51.93 1.02 1.35 1.55.43.54.83 1.11 1.2 1.68.38.57.71 1.18 1.03 1.79.31.6.58 1.23.83 1.87.25.63.46 1.29.65 1.94.08.32.15.63.21.94 4.8-6.15 12.85-9.37 20.98-7.57 8.11 1.79 14.06 8.07 15.85 15.65 4.79-6.12 12.85-9.31 20.95-7.52s14.06 8.06 15.84 15.64c4.8-6.13 12.85-9.31 20.95-7.52 8.11 1.79 14.06 8.06 15.85 15.65 4.79-6.13 12.85-9.31 20.94-7.52 8.11 1.79 14.07 8.07 15.85 15.65 4.8-6.12 12.85-9.31 20.95-7.52s14.06 8.07 15.84 15.64c4.8-6.12 12.85-9.31 20.95-7.52s14.07 8.06 15.84 15.64c4.81-6.13 12.85-9.31 20.96-7.52 8.1 1.79 14.06 8.07 15.84 15.64 4.8-6.12 12.85-9.31 20.96-7.52 8.09 1.79 14.06 8.07 15.83 15.64 4.81-6.12 12.85-9.31 20.96-7.52 8.12 1.79 14.07 8.11 15.84 15.7.19-.26.38-.51.59-.76.44-.51.91-1.02 1.4-1.48.49-.47 1.01-.94 1.54-1.35.54-.42 1.11-.83 1.68-1.2.58-.36 1.19-.71 1.79-1.02.61-.3 1.24-.59 1.87-.84.64-.24 1.29-.45 1.94-.64.66-.19 1.33-.34 2-.46.67-.11 1.36-.2 2.03-.26s1.36-.08 2.04-.06c.68.01 1.37.07 2.05.14 1.36.17 2.7.46 4 .88.65.22 1.29.46 1.92.74.63.27 1.24.58 1.83.92s1.17.71 1.75 1.09a21.69 21.69 0 0 1 3.1 2.65c.47.49.92 1.02 1.35 1.55.43.54.83 1.11 1.2 1.68s.7 1.18 1.02 1.79c.31.6.58 1.23.83 1.87.25.63.46 1.29.65 1.94.18.66.33 1.33.45 1.99.12.67.21 1.36.27 2.05.05.67.08 1.36.05 2.03-.01.69-.06 1.38-.13 2.06-.09.68-.2 1.36-.34 2.02-.15.67-.34 1.34-.54 1.98-.22.65-.47 1.29-.75 1.91-.26.63-.58 1.24-.91 1.84-.33.58-.71 1.16-1.1 1.72s-.81 1.1-1.25 1.62-.91 1.02-1.4 1.48c-.5.48-1.01.94-1.54 1.35q-.825.645-1.68 1.2c-.57.38-1.17.71-1.79 1.03-.43.21-.87.39-1.31.58 4.38 4.84 6.44 11.64 4.93 18.51-1.53 6.84-6.25 12.16-12.25 14.72\" opacity=\".8\" style=\"fill:#bd5252\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"m423.72 106.21-36.47 165.15c-7.07-1.06-13.96 1.59-18.51 6.58-.35.38-.69.79-1.01 1.2-.03-.13-.07-.26-.1-.39-1.9-7.4-7.77-13.49-15.75-15.26-7.55-1.67-15.04.98-19.92 6.3-.36.39-.71.8-1.04 1.22-.03-.13-.06-.27-.11-.4-1.89-7.4-7.78-13.48-15.74-15.24-7.55-1.67-15.07.99-19.93 6.32-.35.38-.69.79-1.01 1.2-.03-.13-.06-.27-.11-.4-1.9-7.39-7.78-13.48-15.74-15.24-7.55-1.67-15.04.99-19.91 6.32-.36.4-.72.82-1.07 1.26-.03-.14-.06-.28-.09-.43v-.01c-.17-.74-.4-1.47-.67-2.18-.28-.72-.58-1.45-.92-2.13-.32-.61-.65-1.22-1.02-1.79-.38-.57-.78-1.15-1.2-1.68-.43-.52-.88-1.04-1.35-1.55-.48-.48-.98-.95-1.49-1.4a21.2 21.2 0 0 0-3.36-2.34c-.58-.34-1.2-.65-1.82-.92-.63-.27-1.27-.52-1.92-.74-.65-.21-1.32-.39-1.99-.54-.65-.14-1.34-.25-2.01-.34-.68-.07-1.37-.12-2.05-.14s-1.37 0-2.04.07c-.68.05-1.36.14-2.04.26q-.885.15-1.77.39c-.96.25-1.89.57-2.8.97q-.63.27-1.23.57c-.62.3-1.22.65-1.79 1.02q-.855.555-1.68 1.2c-.53.42-1.04.88-1.54 1.35-.32.31-.64.63-.94.96-.16.17-.31.35-.46.52-.44.53-.86 1.07-1.25 1.62-.39.56-.76 1.14-1.1 1.74-.32.58-.64 1.2-.9 1.82-.28.63-.53 1.28-.75 1.92-.21.65-.39 1.32-.54 1.98-.14.65-.26 1.35-.34 2.02v.02c-.1.94-.99 1.59-1.91 1.38L31.25 218.02a1.56 1.56 0 0 1-1.19-1.87L71.51 28.43a1.56 1.56 0 0 1 1.87-1.19l349.15 77.1c.85.19 1.38 1.03 1.19 1.87\" style=\"fill:#fff6d7\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"m221.5 273.53-.17.2a21.5 21.5 0 0 1-3.01 3.1l-.62-.04c-.32-.36-.64-.71-.94-1.08q-.645-.825-1.2-1.68-.54-.87-1.02-1.8c-.31-.6-.58-1.22-.83-1.87-.25-.63-.46-1.28-.65-1.94-.18-.65-.33-1.32-.45-1.99s-.21-1.36-.27-2.03c-.05-.68-.08-1.37-.05-2.05.01-.68.06-1.37.13-2.05.09-.68.2-1.37.34-2.02.15-.66.33-1.33.54-1.98q.33-.975.75-1.92c.26-.62.58-1.23.9-1.82a22 22 0 0 1 2.35-3.36c.44-.51.91-1.02 1.4-1.48.49-.47 1.01-.94 1.54-1.35.42-.33.86-.65 1.32-.95-.16.17-.31.35-.46.52-.44.53-.86 1.07-1.25 1.62-.39.56-.76 1.14-1.1 1.74-.32.58-.64 1.2-.9 1.82-.28.63-.53 1.28-.75 1.92-.21.65-.39 1.32-.54 1.98-.14.65-.26 1.35-.34 2.02a24 24 0 0 0-.13 2.05c-.03.68 0 1.37.05 2.05.06.67.15 1.35.27 2.03.12.67.27 1.34.45 1.99s.4 1.31.65 1.94c.25.65.52 1.27.83 1.87a20 20 0 0 0 2.22 3.48c.29.38.62.72.94 1.08\" opacity=\".4\" style=\"fill:#4b34eb\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"m404.35 287.47-4.99-.39-15.32-1.17-69.22-5.27-93.32-7.11c-.32-.36-.64-.71-.94-1.08q-.645-.825-1.2-1.68-.54-.87-1.02-1.8c-.31-.6-.58-1.22-.83-1.87-.25-.63-.46-1.28-.65-1.94-.18-.65-.33-1.32-.45-1.99s-.21-1.36-.27-2.03c-.05-.68-.08-1.37-.05-2.05 0-.08.01-.17.01-.25.01-.6.05-1.2.11-1.8.09-.68.2-1.37.34-2.02.15-.66.33-1.33.54-1.98q.33-.975.75-1.92c.26-.62.58-1.23.9-1.82a22 22 0 0 1 2.35-3.36c.15-.17.3-.35.46-.52.3-.33.62-.65.94-.96.49-.47 1.01-.94 1.54-1.35.54-.42 1.11-.83 1.68-1.2s1.17-.71 1.79-1.02c.61-.3 1.23-.58 1.87-.84.63-.24 1.29-.45 1.93-.64.66-.18 1.33-.34 1.99-.45.68-.12 1.37-.21 2.04-.26.67-.07 1.36-.09 2.04-.07s1.37.07 2.05.14c.68.09 1.36.2 2.01.34.67.15 1.34.34 1.99.54.65.22 1.29.47 1.92.74s1.24.58 1.82.92a21 21 0 0 1 4.85 3.74c.47.5.92 1.02 1.35 1.55.42.53.82 1.1 1.2 1.68.37.57.7 1.18 1.02 1.79.31.6.58 1.23.83 1.87.25.63.46 1.29.65 1.94.04.17.09.35.12.51.03.15.06.29.09.43.34-.44.7-.86 1.07-1.26 4.87-5.32 12.36-7.98 19.91-6.32 7.97 1.76 13.84 7.85 15.74 15.24.04.13.07.27.11.4.33-.41.66-.82 1.01-1.2 4.86-5.33 12.38-7.99 19.93-6.32 7.97 1.76 13.85 7.84 15.74 15.24.04.13.07.27.11.4.33-.42.67-.82 1.04-1.22 4.88-5.32 12.37-7.97 19.92-6.3 7.98 1.76 13.85 7.85 15.75 15.26.03.13.07.26.1.39.33-.41.66-.82 1.01-1.2 4.55-5 11.45-7.64 18.51-6.58.48.07.95.16 1.43.26 8.13 1.81 13.92 8.29 15.7 15.86\" opacity=\".71\" style=\"fill:#ebd70b\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M259.73 90.02c-.03-.02-.01-.06.02-.04 3.26 1.3 40.9 16.24 56.53 19.68 15.48 3.4 46.42 19.09 49.64 20.74.03.01.01.06-.02.05-4.04-1.29-49.18-15.61-63.04-18.42-13.8-2.8-40.54-20.3-43.13-22.01m78.45 17.48c6.15 1.57 26.23 9.45 28.03 10.15.01.01.02-.02.01-.03-1.44-.89-15.23-9.42-22.11-11.31-6.94-1.92-23.7-10.08-25.15-10.79-.01-.01-.02.01-.01.02 1.16.93 13.11 10.39 19.23 11.96\" opacity=\".17\" style=\"fill:#4b34eb\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

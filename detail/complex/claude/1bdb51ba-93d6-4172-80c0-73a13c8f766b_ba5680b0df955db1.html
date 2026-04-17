@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>Islamic geometric pattern, octagons and stars</h1>
+<p style="color:#8b949e;font-size:12px">Model: claude | Tier: complex | ID: 1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1 | 14 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.604</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.604</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.338</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.692</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.957</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/claude/1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">islamic geometric pattern</span>: </div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">octagons</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span></div><div style="margin:6px 0"><span style="color:#2ecc71;font-weight:bold">stars</span>: <span style="background:#2ecc7133;color:#2ecc71;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>rect</code></td>
+            <td><span style="color:#2ecc71">stars</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:37px;height:10px;background:#f85149;border-radius:2px"></div>
+                <span>0.379</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.898</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:58px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.735</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.998</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:69px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.695</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:34px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.053</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.123</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.738</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:27px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.045</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.131</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>path</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:77px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.774</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:23px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.005</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:66px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.664</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:70px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.706</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:72px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.730</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:73px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.732</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:26px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:74px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.740</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:77px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.773</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:75px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.754</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:26px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:79px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.798</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:56px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:77px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.770</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>ellipse</code></td>
+            <td><span style="color:#3498db">octagons</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:79px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.792</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">islamic geom</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">octagons</span><div style="background:#3498db;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#2ecc71">stars</span><div style="background:#2ecc71;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400"&gt;
+  &lt;defs&gt;
+    &lt;!-- Islamic geometric pattern tile --&gt;
+    &lt;pattern id="islamicPattern" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse"&gt;
+      &lt;!-- Background --&gt;
+      &lt;rect width="80" height="80" fill="#8fa387"/&gt;
+      
+      &lt;!-- Eight-pointed star center --&gt;
+      &lt;polygon points="40,10 45,25 60,25 48,35 52,50 40,42 28,50 32,35 20,25 35,25" fill="#f5f5f0" stroke="#c5d4b8" stroke-width="1"/&gt;
+      
+      &lt;!-- Octagon shapes at corners --&gt;
+      &lt;polygon points="0,0 15,0 20,5 20,15 15,20 5,20 0,15 0,5" fill="#c5d4b8" stroke="#f5f5f0" stroke-width="0.5"/&gt;
+      &lt;polygon points="80,0 80,5 75,20 65,20 60,15 60,5 65,0" fill="#c5d4b8" stroke="#f5f5f0" stroke-width="0.5"/&gt;
+      &lt;polygon points="0,80 5,80 20,75 20,65 15,60 5,60 0,65" fill="#c5d4b8" stroke="#f5f5f0" stroke-width="0.5"/&gt;
+      &lt;polygon points="80,80 65,80 60,75 60,65 65,60 75,60 80,65 80,75" fill="#c5d4b8" stroke="#f5f5f0" stroke-width="0.5"/&gt;
+      
+      &lt;!-- Connecting geometric lines --&gt;
+      &lt;line x1="20" y1="10" x2="35" y2="25" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      &lt;line x1="60" y1="10" x2="45" y2="25" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      &lt;line x1="20" y1="70" x2="35" y2="55" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      &lt;line x1="60" y1="70" x2="45" y2="55" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      &lt;line x1="10" y1="20" x2="25" y2="35" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      &lt;line x1="70" y1="20" x2="55" y2="35" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      &lt;line x1="10" y1="60" x2="25" y2="45" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      &lt;line x1="70" y1="60" x2="55" y2="45" stroke="#f5f5f0" stroke-width="1.5"/&gt;
+      
+      &lt;!-- Small decorative elements --&gt;
+      &lt;circle cx="40" cy="40" r="3" fill="#8fa387" stroke="#f5f5f0" stroke-width="1"/&gt;
+      &lt;circle cx="0" cy="40" r="4" fill="#f5f5f0"/&gt;
+      &lt;circle cx="80" cy="40" r="4" fill="#f5f5f0"/&gt;
+      &lt;circle cx="40" cy="0" r="4" fill="#f5f5f0"/&gt;
+      &lt;circle cx="40" cy="80" r="4" fill="#f5f5f0"/&gt;
+    &lt;/pattern&gt;
+    
+    &lt;!-- Clip path for the main pattern area --&gt;
+    &lt;clipPath id="patternClip"&gt;
+      &lt;rect x="0" y="0" width="360" height="360"/&gt;
+    &lt;/clipPath&gt;
+  &lt;/defs&gt;
+  
+  &lt;!-- Main pattern area --&gt;
+  &lt;rect x="20" y="20" width="340" height="340" fill="url(#islamicPattern)" clip-path="url(#patternClip)"/&gt;
+  
+  &lt;!-- Decorative brown border - bottom edge --&gt;
+  &lt;path d="M20,360 
+           L20,370 
+           Q20,380 30,380 
+           L50,380 
+           L50,375 
+           L70,375 
+           L70,385 
+           L90,385 
+           Q95,385 95,390 
+           L95,400 
+           L115,400 
+           L115,385 
+           Q115,380 120,380 
+           L140,380 
+           L140,390 
+           L160,390 
+           L160,380 
+           L180,380 
+           Q185,380 185,385 
+           L185,400 
+           L205,400 
+           L205,385 
+           L225,385 
+           L225,395 
+           L245,395 
+           L245,380 
+           Q245,375 250,375 
+           L270,375 
+           L270,390 
+           L290,390 
+           L290,380 
+           L310,380 
+           L310,395 
+           L330,395 
+           L330,385 
+           Q330,380 335,380 
+           L360,380 
+           L360,360 
+           Z" 
+        fill="#6b4423" stroke="#4a2f17" stroke-width="2"/&gt;
+  
+  &lt;!-- Decorative brown border - right edge --&gt;
+  &lt;path d="M360,360 
+           L370,360 
+           Q380,360 380,350 
+           L380,330 
+           L375,330 
+           L375,310 
+           L385,310 
+           L385,290 
+           Q385,285 390,285 
+           L400,285 
+           L400,265 
+           L385,265 
+           Q380,265 380,260 
+           L380,240 
+           L390,240 
+           L390,220 
+           L380,220 
+           L380,200 
+           Q380,195 385,195 
+           L400,195 
+           L400,175 
+           L385,175 
+           L385,155 
+           L395,155 
+           L395,135 
+           L380,135 
+           Q375,135 375,130 
+           L375,110 
+           L390,110 
+           L390,90 
+           L380,90 
+           L380,70 
+           L395,70 
+           L395,50 
+           L385,50 
+           Q380,50 380,45 
+           L380,20 
+           L360,20 
+           Z" 
+        fill="#6b4423" stroke="#4a2f17" stroke-width="2"/&gt;
+  
+  &lt;!-- Corner piece --&gt;
+  &lt;path d="M360,360 
+           Q370,360 380,370 
+           Q385,380 380,390 
+           L400,400 
+           L400,385 
+           Q395,375 385,370 
+           Q375,365 370,360 
+           Z" 
+        fill="#5a3a1d" stroke="#4a2f17" stroke-width="1"/&gt;
+  
+  &lt;!-- Additional decorative curves on border --&gt;
+  &lt;ellipse cx="55" cy="377" rx="8" ry="4" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="125" cy="382" rx="8" ry="4" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="195" cy="385" rx="8" ry="4" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="265" cy="382" rx="8" ry="4" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="335" cy="377" rx="8" ry="4" fill="#8b5a2b"/&gt;
+  
+  &lt;ellipse cx="377" cy="55" rx="4" ry="8" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="382" cy="125" rx="4" ry="8" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="385" cy="195" rx="4" ry="8" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="382" cy="265" rx="4" ry="8" fill="#8b5a2b"/&gt;
+  &lt;ellipse cx="377" cy="335" rx="4" ry="8" fill="#8b5a2b"/&gt;
+&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/claude/1bdb51ba-93d6-4172-80c0-73a13c8f766b_ba5680b0df955db1';
+const elemCodes = ["<rect xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" fill=\"#8fa387\"/>", "<polygon xmlns=\"http://www.w3.org/2000/svg\" points=\"40,10 45,25 60,25 48,35 52,50 40,42 28,50 32,35 20,25 35,25\" fill=\"#f5f5f0\" stroke=\"#c5d4b8\" stroke-width=\"1\"/>", "<polygon xmlns=\"http://www.w3.org/2000/svg\" points=\"0,0 15,0 20,5 20,15 15,20 5,20 0,15 0,5\" fill=\"#c5d4b8\" stroke=\"#f5f5f0\" stroke-width=\"0.5\"/>", "<polygon xmlns=\"http://www.w3.org/2000/svg\" points=\"80,0 80,5 75,20 65,20 60,15 60,5 65,0\" fill=\"#c5d4b8\" stroke=\"#f5f5f0\" stroke-width=\"0.5\"/>", "<polygon xmlns=\"http://www.w3.org/2000/svg\" points=\"0,80 5,80 20,75 20,65 15,60 5,60 0,65\" fill=\"#c5d4b8\" stroke=\"#f5f5f0\" stroke-width=\"0.5\"/>", "<polygon xmlns=\"http://www.w3.org/2000/svg\" points=\"80,80 65,80 60,75 60,65 65,60 75,60 80,65 80,75\" fill=\"#c5d4b8\" stroke=\"#f5f5f0\" stroke-width=\"0.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"20\" y1=\"10\" x2=\"35\" y2=\"25\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"60\" y1=\"10\" x2=\"45\" y2=\"25\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"20\" y1=\"70\" x2=\"35\" y2=\"55\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"60\" y1=\"70\" x2=\"45\" y2=\"55\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"10\" y1=\"20\" x2=\"25\" y2=\"35\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"70\" y1=\"20\" x2=\"55\" y2=\"35\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"10\" y1=\"60\" x2=\"25\" y2=\"45\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<line xmlns=\"http://www.w3.org/2000/svg\" x1=\"70\" y1=\"60\" x2=\"55\" y2=\"45\" stroke=\"#f5f5f0\" stroke-width=\"1.5\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"40\" cy=\"40\" r=\"3\" fill=\"#8fa387\" stroke=\"#f5f5f0\" stroke-width=\"1\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"0\" cy=\"40\" r=\"4\" fill=\"#f5f5f0\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"80\" cy=\"40\" r=\"4\" fill=\"#f5f5f0\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"40\" cy=\"0\" r=\"4\" fill=\"#f5f5f0\"/>", "<circle xmlns=\"http://www.w3.org/2000/svg\" cx=\"40\" cy=\"80\" r=\"4\" fill=\"#f5f5f0\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"0\" y=\"0\" width=\"360\" height=\"360\"/>", "<rect xmlns=\"http://www.w3.org/2000/svg\" x=\"20\" y=\"20\" width=\"340\" height=\"340\" fill=\"url(#islamicPattern)\" clip-path=\"url(#patternClip)\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M20,360             L20,370             Q20,380 30,380             L50,380             L50,375             L70,375             L70,385             L90,385             Q95,385 95,390             L95,400             L115,400             L115,385             Q115,380 120,380             L140,380             L140,390             L160,390             L160,380             L180,380             Q185,380 185,385             L185,400             L205,400             L205,385             L225,385             L225,395             L245,395             L245,380             Q245,375 250,375             L270,375             L270,390             L290,390             L290,380             L310,380             L310,395             L330,395             L330,385             Q330,380 335,380             L360,380             L360,360             Z\" fill=\"#6b4423\" stroke=\"#4a2f17\" stroke-width=\"2\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M360,360             L370,360             Q380,360 380,350             L380,330             L375,330             L375,310             L385,310             L385,290             Q385,285 390,285             L400,285             L400,265             L385,265             Q380,265 380,260             L380,240             L390,240             L390,220             L380,220             L380,200             Q380,195 385,195             L400,195             L400,175             L385,175             L385,155             L395,155             L395,135             L380,135             Q375,135 375,130             L375,110             L390,110             L390,90             L380,90             L380,70             L395,70             L395,50             L385,50             Q380,50 380,45             L380,20             L360,20             Z\" fill=\"#6b4423\" stroke=\"#4a2f17\" stroke-width=\"2\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" d=\"M360,360             Q370,360 380,370             Q385,380 380,390             L400,400             L400,385             Q395,375 385,370             Q375,365 370,360             Z\" fill=\"#5a3a1d\" stroke=\"#4a2f17\" stroke-width=\"1\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"55\" cy=\"377\" rx=\"8\" ry=\"4\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"125\" cy=\"382\" rx=\"8\" ry=\"4\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"195\" cy=\"385\" rx=\"8\" ry=\"4\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"265\" cy=\"382\" rx=\"8\" ry=\"4\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"335\" cy=\"377\" rx=\"8\" ry=\"4\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"377\" cy=\"55\" rx=\"4\" ry=\"8\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"382\" cy=\"125\" rx=\"4\" ry=\"8\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"385\" cy=\"195\" rx=\"4\" ry=\"8\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"382\" cy=\"265\" rx=\"4\" ry=\"8\" fill=\"#8b5a2b\"/>", "<ellipse xmlns=\"http://www.w3.org/2000/svg\" cx=\"377\" cy=\"335\" rx=\"4\" ry=\"8\" fill=\"#8b5a2b\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>

@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>cb63e12e-0505-45ee-8154-a16ad5cce957_fd9f12289b603c06 — Editability Detail</title>
+<style>
+* { box-sizing: border-box; }
+body { font-family: -apple-system, monospace; background: #0d1117; color: #c9d1d9; padding: 20px; max-width: 1400px; margin: auto; }
+h1 { color: #58a6ff; font-size: 18px; }
+h2 { color: #58a6ff; font-size: 15px; margin: 16px 0 8px; }
+a { color: #58a6ff; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: 5px 8px; border: 1px solid #21262d; font-size: 12px; }
+th { background: #161b22; color: #58a6ff; }
+.elem-row { cursor: pointer; transition: background 0.15s; }
+.elem-row:hover { background: #161b22; }
+.elem-row.active { background: #1c2333; border-left: 3px solid #58a6ff; }
+code { background: #21262d; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+.metric-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 12px 0; }
+.metric-box { background: #161b22; border-radius: 6px; padding: 10px; text-align: center; }
+.metric-val { font-size: 20px; font-weight: bold; }
+.metric-lbl { font-size: 10px; color: #8b949e; }
+.main-grid { display: grid; grid-template-columns: 300px 1fr; gap: 16px; }
+.img-panel { position: sticky; top: 20px; align-self: start; }
+.img-panel img { width: 100%; border-radius: 6px; background: #fff; }
+.view-btns { display: flex; gap: 4px; margin: 8px 0; flex-wrap: wrap; }
+.view-btn { padding: 3px 8px; font-size: 11px; border: 1px solid #30363d; background: #21262d;
+             color: #8b949e; border-radius: 4px; cursor: pointer; }
+.view-btn.active { background: #1c2333; color: #58a6ff; border-color: #58a6ff; }
+.svg-code { background: #0d1117; border: 1px solid #21262d; border-radius: 6px; padding: 10px;
+             font-size: 10px; max-height: 300px; overflow: auto; white-space: pre-wrap;
+             word-break: break-all; font-family: monospace; }
+.back { display: inline-block; padding: 4px 10px; background: #21262d; border: 1px solid #30363d;
+         border-radius: 4px; color: #58a6ff; font-size: 12px; margin-bottom: 12px; }
+</style></head><body>
+<a class="back" href="../../../index.html">← Back to dashboard</a>
+<h1>woman applying white mask, coral headband</h1>
+<p style="color:#8b949e;font-size:12px">Model: gt_raw | Tier: complex | ID: cb63e12e-0505-45ee-8154-a16ad5cce957_fd9f12289b603c06 | 36 elements</p>
+
+<div class="metric-grid">
+    <div class="metric-box"><div class="metric-val" style="color:#3fb950">0.938</div><div class="metric-lbl">Editability</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#58a6ff">1.000</div><div class="metric-lbl">Coverage</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d2a8ff">0.938</div><div class="metric-lbl">Purity</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#f85149">0.035</div><div class="metric-lbl">Crosstalk</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#d29922">0.617</div><div class="metric-lbl">Compact</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#1abc9c">0.982</div><div class="metric-lbl">Locality</div></div>
+    <div class="metric-box"><div class="metric-val" style="color:#8b949e">1.000</div><div class="metric-lbl">Contiguity</div></div>
+</div>
+
+<div class="main-grid">
+<div class="img-panel">
+    <img id="main-img" src="https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/cb63e12e-0505-45ee-8154-a16ad5cce957_fd9f12289b603c06/full.png" alt="full">
+    <div class="view-btns">
+        <button class="view-btn active" onclick="showFull()" id="btn-full">Full</button>
+        <button class="view-btn" onclick="showElem(0)" id="btn-0">E0</button><button class="view-btn" onclick="showElem(1)" id="btn-1">E1</button><button class="view-btn" onclick="showElem(2)" id="btn-2">E2</button><button class="view-btn" onclick="showElem(3)" id="btn-3">E3</button><button class="view-btn" onclick="showElem(4)" id="btn-4">E4</button><button class="view-btn" onclick="showElem(5)" id="btn-5">E5</button><button class="view-btn" onclick="showElem(6)" id="btn-6">E6</button><button class="view-btn" onclick="showElem(7)" id="btn-7">E7</button><button class="view-btn" onclick="showElem(8)" id="btn-8">E8</button><button class="view-btn" onclick="showElem(9)" id="btn-9">E9</button><button class="view-btn" onclick="showElem(10)" id="btn-10">E10</button><button class="view-btn" onclick="showElem(11)" id="btn-11">E11</button><button class="view-btn" onclick="showElem(12)" id="btn-12">E12</button><button class="view-btn" onclick="showElem(13)" id="btn-13">E13</button><button class="view-btn" onclick="showElem(14)" id="btn-14">E14</button><button class="view-btn" onclick="showElem(15)" id="btn-15">E15</button><button class="view-btn" onclick="showElem(16)" id="btn-16">E16</button><button class="view-btn" onclick="showElem(17)" id="btn-17">E17</button><button class="view-btn" onclick="showElem(18)" id="btn-18">E18</button><button class="view-btn" onclick="showElem(19)" id="btn-19">E19</button><button class="view-btn" onclick="showElem(20)" id="btn-20">E20</button><button class="view-btn" onclick="showElem(21)" id="btn-21">E21</button><button class="view-btn" onclick="showElem(22)" id="btn-22">E22</button><button class="view-btn" onclick="showElem(23)" id="btn-23">E23</button><button class="view-btn" onclick="showElem(24)" id="btn-24">E24</button><button class="view-btn" onclick="showElem(25)" id="btn-25">E25</button><button class="view-btn" onclick="showElem(26)" id="btn-26">E26</button><button class="view-btn" onclick="showElem(27)" id="btn-27">E27</button><button class="view-btn" onclick="showElem(28)" id="btn-28">E28</button><button class="view-btn" onclick="showElem(29)" id="btn-29">E29</button><button class="view-btn" onclick="showElem(30)" id="btn-30">E30</button><button class="view-btn" onclick="showElem(31)" id="btn-31">E31</button><button class="view-btn" onclick="showElem(32)" id="btn-32">E32</button><button class="view-btn" onclick="showElem(33)" id="btn-33">E33</button><button class="view-btn" onclick="showElem(34)" id="btn-34">E34</button><button class="view-btn" onclick="showElem(35)" id="btn-35">E35</button>
+    </div>
+    <div id="view-label" style="font-size:11px;color:#8b949e;margin-top:4px">Showing: full SVG</div>
+    <div style="margin-top:8px">
+        <button class="view-btn" id="btn-mode-highlight" onclick="setMode('highlight')" style="background:#1c2333;color:#58a6ff">Highlight</button>
+        <button class="view-btn" id="btn-mode-solo" onclick="setMode('solo')">Solo</button>
+        <button class="view-btn" id="btn-mode-loo" onclick="setMode('loo')">LOO (without)</button>
+    </div>
+</div>
+
+<div>
+    <h2>Concept Groups</h2>
+    <div style="margin:6px 0"><span style="color:#e74c3c;font-weight:bold">woman applying white mask</span>: <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(0)">0</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(1)">1</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(2)">2</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(4)">4</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(5)">5</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(6)">6</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(7)">7</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(8)">8</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(9)">9</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(10)">10</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(11)">11</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(12)">12</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(13)">13</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(14)">14</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(15)">15</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(16)">16</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(17)">17</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(18)">18</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(19)">19</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(20)">20</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(21)">21</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(22)">22</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(23)">23</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(24)">24</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(25)">25</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(26)">26</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(27)">27</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(28)">28</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(29)">29</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(30)">30</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(31)">31</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(32)">32</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(33)">33</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(34)">34</span> <span style="background:#e74c3c33;color:#e74c3c;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(35)">35</span></div><div style="margin:6px 0"><span style="color:#3498db;font-weight:bold">coral headband</span>: <span style="background:#3498db33;color:#3498db;padding:1px 6px;border-radius:3px;font-size:11px;cursor:pointer" onclick="showElem(3)">3</span></div>
+
+    <h2>Elements — click to highlight</h2>
+    <table>
+        <thead><tr><th>#</th><th>Tag</th><th>Concept</th><th>Purity</th><th>Contributions</th></tr></thead>
+        <tbody><tr class="elem-row" data-idx="0"
+            onmouseenter="showElem(0)" onmouseleave="showFull()"
+            onclick="toggleElem(0)">
+            <td>0</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:64px;height:10px;background:#d29922;border-radius:2px"></div>
+                <span>0.641</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.015</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:44px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.008</span></div></td>
+        </tr><tr class="elem-row" data-idx="1"
+            onmouseenter="showElem(1)" onmouseleave="showFull()"
+            onclick="toggleElem(1)">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.478</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="2"
+            onmouseenter="showElem(2)" onmouseleave="showFull()"
+            onclick="toggleElem(2)">
+            <td>2</td>
+            <td><code>path</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:96px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.969</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.407</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:2px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.013</span></div></td>
+        </tr><tr class="elem-row" data-idx="3"
+            onmouseenter="showElem(3)" onmouseleave="showFull()"
+            onclick="toggleElem(3)">
+            <td>3</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#3498db">coral headband</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:95px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>0.955</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:3px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.046</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.979</span></div></td>
+        </tr><tr class="elem-row" data-idx="4"
+            onmouseenter="showElem(4)" onmouseleave="showFull()"
+            onclick="toggleElem(4)">
+            <td>4</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="5"
+            onmouseenter="showElem(5)" onmouseleave="showFull()"
+            onclick="toggleElem(5)">
+            <td>5</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="6"
+            onmouseenter="showElem(6)" onmouseleave="showFull()"
+            onclick="toggleElem(6)">
+            <td>6</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.010</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="7"
+            onmouseenter="showElem(7)" onmouseleave="showFull()"
+            onclick="toggleElem(7)">
+            <td>7</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="8"
+            onmouseenter="showElem(8)" onmouseleave="showFull()"
+            onclick="toggleElem(8)">
+            <td>8</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.004</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="9"
+            onmouseenter="showElem(9)" onmouseleave="showFull()"
+            onclick="toggleElem(9)">
+            <td>9</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.006</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="10"
+            onmouseenter="showElem(10)" onmouseleave="showFull()"
+            onclick="toggleElem(10)">
+            <td>10</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="11"
+            onmouseenter="showElem(11)" onmouseleave="showFull()"
+            onclick="toggleElem(11)">
+            <td>11</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="12"
+            onmouseenter="showElem(12)" onmouseleave="showFull()"
+            onclick="toggleElem(12)">
+            <td>12</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="13"
+            onmouseenter="showElem(13)" onmouseleave="showFull()"
+            onclick="toggleElem(13)">
+            <td>13</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="14"
+            onmouseenter="showElem(14)" onmouseleave="showFull()"
+            onclick="toggleElem(14)">
+            <td>14</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="15"
+            onmouseenter="showElem(15)" onmouseleave="showFull()"
+            onclick="toggleElem(15)">
+            <td>15</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:72px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="16"
+            onmouseenter="showElem(16)" onmouseleave="showFull()"
+            onclick="toggleElem(16)">
+            <td>16</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:48px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="17"
+            onmouseenter="showElem(17)" onmouseleave="showFull()"
+            onclick="toggleElem(17)">
+            <td>17</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="18"
+            onmouseenter="showElem(18)" onmouseleave="showFull()"
+            onclick="toggleElem(18)">
+            <td>18</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="19"
+            onmouseenter="showElem(19)" onmouseleave="showFull()"
+            onclick="toggleElem(19)">
+            <td>19</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="20"
+            onmouseenter="showElem(20)" onmouseleave="showFull()"
+            onclick="toggleElem(20)">
+            <td>20</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="21"
+            onmouseenter="showElem(21)" onmouseleave="showFull()"
+            onclick="toggleElem(21)">
+            <td>21</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="22"
+            onmouseenter="showElem(22)" onmouseleave="showFull()"
+            onclick="toggleElem(22)">
+            <td>22</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:40px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.001</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="23"
+            onmouseenter="showElem(23)" onmouseleave="showFull()"
+            onclick="toggleElem(23)">
+            <td>23</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="24"
+            onmouseenter="showElem(24)" onmouseleave="showFull()"
+            onclick="toggleElem(24)">
+            <td>24</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="25"
+            onmouseenter="showElem(25)" onmouseleave="showFull()"
+            onclick="toggleElem(25)">
+            <td>25</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="26"
+            onmouseenter="showElem(26)" onmouseleave="showFull()"
+            onclick="toggleElem(26)">
+            <td>26</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:8px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="27"
+            onmouseenter="showElem(27)" onmouseleave="showFull()"
+            onclick="toggleElem(27)">
+            <td>27</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="28"
+            onmouseenter="showElem(28)" onmouseleave="showFull()"
+            onclick="toggleElem(28)">
+            <td>28</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="29"
+            onmouseenter="showElem(29)" onmouseleave="showFull()"
+            onclick="toggleElem(29)">
+            <td>29</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="30"
+            onmouseenter="showElem(30)" onmouseleave="showFull()"
+            onclick="toggleElem(30)">
+            <td>30</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:16px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="31"
+            onmouseenter="showElem(31)" onmouseleave="showFull()"
+            onclick="toggleElem(31)">
+            <td>31</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:80px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.002</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="32"
+            onmouseenter="showElem(32)" onmouseleave="showFull()"
+            onclick="toggleElem(32)">
+            <td>32</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="33"
+            onmouseenter="showElem(33)" onmouseleave="showFull()"
+            onclick="toggleElem(33)">
+            <td>33</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="34"
+            onmouseenter="showElem(34)" onmouseleave="showFull()"
+            onclick="toggleElem(34)">
+            <td>34</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:24px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr><tr class="elem-row" data-idx="35"
+            onmouseenter="showElem(35)" onmouseleave="showFull()"
+            onclick="toggleElem(35)">
+            <td>35</td>
+            <td><code>subpath</code></td>
+            <td><span style="color:#e74c3c">woman applying white</span></td>
+            <td><div style="display:flex;align-items:center;gap:4px">
+                <div style="width:100px;height:10px;background:#3fb950;border-radius:2px"></div>
+                <span>1.000</span>
+            </div></td>
+            <td style="min-width:180px"><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#e74c3c">woman applyi</span><div style="background:#e74c3c;width:32px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div><div style="display:flex;align-items:center;gap:4px;margin:1px 0"><span style="width:70px;font-size:10px;text-align:right;overflow:hidden;white-space:nowrap;color:#3498db">coral headba</span><div style="background:#3498db;width:1px;height:8px;border-radius:2px;opacity:0.8"></div><span style="font-size:10px;color:#8b949e">0.000</span></div></td>
+        </tr></tbody>
+    </table>
+
+    <div id="elem-code-panel" style="display:none;margin-top:12px">
+        <h2>Element Code <button onclick="navigator.clipboard.writeText(document.getElementById('elem-code-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+        <div class="svg-code" id="elem-code-src" style="max-height:200px;border-color:#58a6ff"></div>
+    </div>
+
+    <h2>SVG Code <button onclick="navigator.clipboard.writeText(document.getElementById('svg-src').textContent)" style="font-size:10px;padding:2px 6px;cursor:pointer;background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:3px">Copy</button></h2>
+    <div class="svg-code" id="svg-src">&lt;svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid meet" version="1.0" viewBox="-0.1 -4.3 356.1 475.9" zoomAndPan="magnify" style="fill: rgb(0, 0, 0);" original_string_length="16009" width="233.10532761792965px" height="311.18429657733327px"&gt;&lt;g id="__id0_ss5a72ducl"&gt;&lt;path d="M355.88,414.06c0.12,11.39-6.54,21.6-16.96,26.01c-11.92,5.04-30.77,11.85-53.23,15.95l2.11,15.54H68.09 l2.12-15.56c-22.58-4.13-41.35-10.91-53.24-15.94C6.54,435.66-0.12,425.45,0,414.06c0.22-20.71,4.58-48.99,11.65-75.67 c5.01-18.88,19.21-56.02,31.74-88.78c8.28-21.66,16.11-42.11,19.48-52.73c3.44-10.83,6.78-27.9,10.23-46.9 c-0.16-1.67-0.29-3.2-0.4-4.47c-0.16-1.81-0.27-3.14-0.35-3.7c-0.35-2.29,0.22-7.47,3.23-11.59c0.38-0.51,0.87-1.22,1.43-2.07 c3.65-20.39,7.43-40.76,11.47-55.68c8.88-32.81,24.55-55.29,46.57-66.82c19.09-10,39.65-3.91,42.89-2.84 c3.24-1.07,23.8-7.16,42.89,2.84c22.01,11.53,37.68,34.01,46.57,66.82c4.04,14.92,7.82,35.29,11.47,55.68 c0.56,0.85,1.05,1.56,1.43,2.07c3.02,4.12,3.59,9.31,3.24,11.61c-0.08,0.54-0.19,1.86-0.35,3.66c-0.11,1.28-0.25,2.82-0.41,4.49 c3.45,19.01,6.79,36.07,10.23,46.9c3.37,10.61,11.19,31.07,19.48,52.73c12.53,32.76,26.74,69.9,31.74,88.78 C351.31,365.07,355.66,393.36,355.88,414.06z" style="fill: rgb(28, 28, 28);"/&gt;&lt;/g&gt;&lt;g id="__id1_ss5a72ducl"&gt;&lt;path d="M327.8,413.12c-8.16,6.83-29.41,21.14-43.33,22.01c-0.29,0.12-0.86,0.34-1.55,0.54l4.88,35.9H68.09 l4.88-35.9c-0.69-0.2-1.26-0.42-1.56-0.54c-13.92-0.86-35.17-15.17-43.33-22.01c-7.26-6.08-5.52-15.06-2.9-28.66 c0.81-4.17,1.72-8.91,2.47-14.1c1.24-8.61,2.77-21.41,4.39-34.96c2.41-20.19,5.14-43.07,7.58-57.45 c3.86-22.69,20.96-37.67,52.28-45.81c27.6-7.17,65.27-17.17,65.65-17.27l0.31-0.04l40.45,0.04c0.38,0.1,38.05,10.1,65.65,17.27 c31.32,8.13,48.42,23.11,52.28,45.81c2.44,14.38,5.17,37.26,7.58,57.45c1.62,13.55,3.14,26.35,4.39,34.96 c0.75,5.19,1.67,9.92,2.47,14.1C333.32,398.05,335.06,407.04,327.8,413.12z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id2_ss5a72ducl"&gt;&lt;path d="M309.83,376.57l-0.01,0.31c-1.12,32.02-9.91,46.53-17.09,53.06c-6.74,6.13-13.17,6.52-14.7,6.52 c-0.19,0-0.3,0-0.33-0.01c-9.28,0.2-17.74-3.47-25.15-10.85c-30.71-30.57-37.06-118.47-38.19-165.71 c-16.42,10.03-33.91,10.39-36.15,10.39c-0.11,0-0.18,0-0.21,0h-0.25c-2.03,0-19.75-0.33-36.21-10.46 c-1.13,47.23-7.47,135.21-38.19,165.78c-7.41,7.38-15.94,11.07-25.25,10.85c-0.02,0-0.12,0.01-0.3,0.01 c-1.44,0-7.88-0.38-14.64-6.53c-7.18-6.53-15.97-21.04-17.09-53.06l-0.01-0.31l0.14-0.28c8.1-16.4,19.72-30.3,22.23-33.21 c0.81-2.48,1.7-5.01,2.63-7.51l0.1-0.29c0.49-1.33,1.01-2.65,1.52-3.98c0.55-1.44,1.08-2.85,1.64-4.24l0.12-0.27 c0.53-1.34,1.07-2.68,1.62-4.03c0.56-1.41,1.15-2.81,1.74-4.21c0.76-1.79,1.52-3.58,2.28-5.34c2.37-5.49,4.76-10.82,7-15.82 l2.89-6.48c0.31-0.68,0.61-1.34,0.9-1.99l3.36-7.69c0.06-0.2,0.19-0.49,0.32-0.77l0.12-0.28c0.45-1.12,0.89-2.22,1.31-3.27 c0.19-0.45,0.34-0.85,0.5-1.25c9.25-23.89,12.2-46.11,11.85-48.82c-0.46-2.35-14.28-22.64-20.93-32.39 c-2.19-3.21-4.06-5.96-5.28-7.78c-5.23-7.84-5.61-13.05-5.62-14.3c-1.01-2.88-1.14-5.97-1.15-6.1c-1.29-5.34-2.17-15.38-2.65-20.77 c-0.16-1.81-0.27-3.14-0.35-3.69c-0.35-2.29,0.22-7.47,3.23-11.59c1.55-2.09,4.93-7.5,7.92-12.28c2.21-3.54,4.31-6.88,5.46-8.58 c2.88-4.23,5.34-6.85,7.98-5.89c0.98,0.35,1.94,1.26,2.95,2.77c0.11,0.16,0.22,0.32,0.31,0.48c0.61-0.48,1.3-0.79,2.06-0.66 c2.79,0.45,6.91,3.55,6.81,10.23c-0.08,5.43-2.87,11.99-3.9,14.21c1.98,2.26,2.48,5.42,1.62,10.09c-0.85,4.72-4.64,11.3-7.66,15.98 c-0.8,1.24-0.5,2.92,0.67,3.82c0.61,0.46,1.25,0.96,1.97,1.5c0.75-2.8,2.73-7.66,7.56-8.34c1.73-0.24,3.34,0.3,4.66,1.58 c3.55,3.44,4.48,11.61,3.85,18.45l0.64,0.46c1.86,1.32,3.86,2.75,6.02,4.27c14.35,10.14,17.29,28.77,17.59,40.65l7.44-1.95 c0.72-6.67,0.7-15.42-1.48-25.84c-1.21-0.93-2.43-1.91-3.64-3.01c-18.55-16.86-27.96-47.23-27.96-90.29 c0-33.94,27.61-61.54,61.54-61.54s61.55,27.61,61.55,61.54c0,43.05-9.41,73.43-27.96,90.29c-1.21,1.1-2.43,2.09-3.64,3.01 c-2.18,10.42-2.2,19.18-1.48,25.84c2.12,0.56,4.59,1.21,7.31,1.93c0.3-11.88,3.24-30.5,17.59-40.64c2.06-1.45,3.97-2.81,5.75-4.08 l0.91-0.65c-0.64-6.84,0.29-15.01,3.84-18.45c1.32-1.28,2.93-1.82,4.66-1.58c4.83,0.69,6.81,5.55,7.56,8.34 c0.71-0.53,1.32-1,1.87-1.41c1.28-0.98,1.58-2.66,0.78-3.91c-3.02-4.68-6.81-11.26-7.66-15.98c-0.86-4.66-0.36-7.82,1.63-10.09 c-1.02-2.23-3.81-8.78-3.9-14.21c-0.1-6.68,4.03-9.77,6.83-10.23c0.76-0.14,1.44,0.18,2.05,0.66c0.1-0.16,0.21-0.32,0.32-0.49 c1.01-1.52,1.95-2.4,2.94-2.76c2.65-0.95,5.1,1.67,7.98,5.89c1.16,1.7,3.25,5.04,5.46,8.58c2.99,4.77,6.37,10.19,7.92,12.27 c3.02,4.12,3.59,9.31,3.24,11.61c-0.08,0.54-0.19,1.86-0.35,3.66c-0.47,5.4-1.35,15.44-2.68,21.03c0,0,0,0,0,0 c0.02,0-0.12,3.03-1.11,5.87c-0.01,1.25-0.38,6.46-5.62,14.3c-1.22,1.82-3.08,4.56-5.28,7.78c-6.64,9.75-20.47,30.03-20.93,32.41 c-0.35,2.68,2.61,24.91,11.82,48.7c0.17,0.43,0.33,0.86,0.53,1.31c0.42,1.07,0.86,2.17,1.33,3.32l0.12,0.27 c0.12,0.28,0.25,0.56,0.35,0.86l3.32,7.59c0.29,0.65,0.58,1.31,0.89,1.97l2.9,6.49c2.24,5.01,4.63,10.34,7,15.83 c0.75,1.74,1.49,3.49,2.24,5.25c0.63,1.5,1.22,2.9,1.79,4.33c0.55,1.34,1.09,2.69,1.63,4.05l0.1,0.23c0.56,1.39,1.1,2.81,1.64,4.22 c0.53,1.35,1.04,2.68,1.53,4.01c0.08,0.24,0.12,0.33,0.14,0.43c0.89,2.37,1.77,4.9,2.59,7.4c2.9,3.37,14.27,17.07,22.22,33.18 L309.83,376.57z" style="fill: rgb(255, 188, 161);"/&gt;&lt;/g&gt;&lt;g id="__id3_ss5a72ducl"&gt;&lt;path d="M240.53,118.43l-2.5,7.31l0.11-7.72c0.34-22.87-6.08-42.2-18.07-54.42c-10.35-10.54-24.52-15.92-42.14-15.98 c-17.61,0.06-31.78,5.44-42.13,15.98c-11.99,12.22-18.41,31.55-18.07,54.42l0.11,7.72l-2.5-7.31c-3.63-10.62-13.69-47.36,9.11-74.27 c21.64-25.53,53.23-24.54,53.53-24.52c0.22-0.02,31.8-1.01,53.43,24.52C254.22,71.06,244.16,107.81,240.53,118.43z M164.24,87.39 l-33.99,4.31C130.26,91.7,155.33,64.9,164.24,87.39z M191.77,87.39l33.99,4.31C225.76,91.7,200.69,64.9,191.77,87.39z" style="fill: rgb(255, 87, 87);"/&gt;&lt;/g&gt;&lt;g id="__id4_ss5a72ducl"&gt;&lt;path d="M214.93,276.13c-16.39,8.29-35.13,8.49-36.85,8.49h-0.44l-0.83-0.02c-4.62-0.12-21.21-1.08-35.84-8.51 c0.29-6.46,0.49-12.48,0.61-17.93c17.15,11.13,36.19,10.91,36.41,10.91c1.08,0.05,19.57,0,36.33-10.81 C214.44,263.68,214.63,269.7,214.93,276.13z M211.75,70.77c1.35-1.32,2.02-3.14,1.98-5.42c-0.12-6.34-9.15-7.43-14.55-8.09 c-0.8-0.1-1.53-0.19-2.15-0.28c-1.88-0.29-4.18-1.31-6.61-2.39c-3.36-1.49-6.8-3.02-9.84-2.89c-4.71,0.24-11.24,2.42-12,2.68 c-0.65,0.15-6.44,1.46-11.32,2.12c-4.03,0.55-7.07,4.31-7.58,7.48c-0.4,2.49,0.62,4.53,2.8,5.6c2.38,1.17,5.33,1.44,7.93,1.68 c2.56,0.24,5.22,0.48,5.72,1.56c0.29,0.63,0.46,2.07,0.63,3.58c0.53,4.61,1.4,12.23,8.37,12.23c0.18,0,0.37-0.01,0.56-0.02 c8.45-0.47,10.86-5.9,12.62-9.86c0.19-0.44,0.38-0.86,0.57-1.27c0.23-0.49,0.43-0.93,0.61-1.34c1.22-2.76,1.41-3.18,6.24-3.1 c0.84,0.01,1.75,0.06,2.71,0.11C203.28,73.41,208.76,73.67,211.75,70.77z M147.19,144.27c1.44-2.39,3.28-9.66,1.03-15.59 c-1.41-3.73-4.11-6.26-8.04-7.5c-5.4-1.72-9-1.62-11.31,0.32c-2.61,2.19-3.3,6.38-2.29,13.99c0.06,0.9,0.82,11.89,3.66,19.64 c1.76,4.8,4.5,9.49,6.7,13.25c1.46,2.5,2.73,4.66,3.36,6.25c1.02,2.56,2.58,4.19,4.5,4.72c0.38,0.11,0.84,0.18,1.36,0.18 c1.15,0,2.62-0.38,4.28-1.64c0.85-0.64,1.36-1.64,1.53-2.97c0.62-4.92-3.83-14.03-6.46-17.34 C143.04,154.45,145.01,147.91,147.19,144.27z M225.21,125.21c-2.27-2.4-5.53-3.58-9.67-3.49c-7.3,0.14-11.49,3.63-13.71,6.53 c-3.17,4.14-4.36,9.83-3.11,14.85c0.9,3.6,2.53,6.08,3.84,8.07c1.88,2.86,3.12,4.75,1.77,8.44c-2.51,6.86-3.33,14.78,0.53,17.04 c1.27,0.74,2.73,1.13,4.17,1.13c0.76,0,1.5-0.11,2.21-0.32c1.67-0.51,2.99-1.62,3.8-3.29c1.41-2.93,3.77-7.83,8.37-13.34 c4.93-5.92,5.34-19.86,5.36-20.83C228.97,137.42,229.51,129.75,225.21,125.21z" style="fill: rgb(248, 244, 241);"/&gt;&lt;/g&gt;&lt;g id="__id5_ss5a72ducl"&gt;&lt;path d="M191.66,118.48c2.07-3.35,4.51-5.5,7.06-7.29c2.57-1.74,5.27-3.01,8.11-3.87c2.83-0.86,5.79-1.31,8.89-1.3 c3.11,0.06,6.34,0.48,9.92,2.08l0.21,0.7c-5.57,2.03-11.26,3.68-16.89,5.54c-5.7,1.6-11.34,3.41-17.1,4.84L191.66,118.48z M47.19,418.4c-3.07-1.82-5.31-4.89-6.67-8.23c-1.28-3.4-1.96-6.98-1.66-10.72c0.71-7.18,2.96-14.07,5.83-20.6 c3-6.49,6.51-12.66,10.45-18.56c3.96-5.88,8.17-11.6,12.98-16.79c-1.99,2.92-3.97,5.84-5.82,8.84c-1.92,2.95-3.77,5.94-5.54,8.97 c-3.54,6.06-6.95,12.22-9.85,18.54c-2.85,6.34-5.1,13-6.2,19.82c-0.49,3.27-0.05,6.85,0.93,10.11c0.49,1.65,1.18,3.24,2.09,4.72 C44.67,415.94,45.84,417.24,47.19,418.4z M62.79,257.33c3.76,6.07,6.85,12.44,9.77,18.89c2.85,6.48,5.53,13.03,7.53,19.88 c-3.77-6.07-6.85-12.44-9.77-18.89C67.48,270.73,64.8,264.18,62.79,257.33z M56.64,264.99c3.27,3.13,5.92,6.68,8.42,10.33 c2.44,3.69,4.73,7.48,6.39,11.69c-3.27-3.13-5.92-6.68-8.42-10.33C60.59,272.99,58.3,269.19,56.64,264.99z M287.76,343.49 c2.38,2.62,4.58,5.39,6.74,8.19c2.17,2.8,4.24,5.68,6.19,8.63c3.93,5.9,7.62,11.97,10.66,18.45c2.99,6.51,5.06,13.46,5.95,20.62 c0.4,3.79-0.23,7.44-1.62,10.87c-0.72,1.69-1.64,3.31-2.78,4.74c-1.23,1.37-2.63,2.56-4.21,3.39c5.21-4.9,6.69-12.2,6.2-18.73 c-0.84-6.86-2.84-13.6-5.58-19.99c-2.88-6.34-6.21-12.57-9.86-18.58C295.77,355.12,291.95,349.19,287.76,343.49z M293.09,257.33 c-2,6.85-4.69,13.41-7.53,19.88c-2.91,6.45-6,12.82-9.77,18.89c2-6.86,4.68-13.41,7.53-19.88 C286.25,269.77,289.33,263.4,293.09,257.33z M299.25,264.99c-1.67,4.21-3.95,8-6.39,11.69c-2.5,3.65-5.14,7.2-8.42,10.33 c1.66-4.21,3.95-8,6.39-11.69C293.33,271.67,295.98,268.12,299.25,264.99z M222.1,381.06c-6.14,6.45-13.64,11.44-21.26,16 c-7.66,4.56-15.77,8.29-23.99,11.67c-8.23,3.39-16.7,6.13-25.24,8.57c-4.29,1.16-8.61,2.19-12.9,3.28 c-4.36,0.85-8.7,1.77-13.06,2.54c4.24-1.31,8.51-2.46,12.76-3.7c4.22-1.32,8.46-2.55,12.66-3.92c8.36-2.85,16.74-5.62,24.87-9.03 c8.17-3.29,16.21-6.91,24-11.04l5.79-3.19c1.87-1.15,3.8-2.23,5.63-3.45C215.11,386.47,218.72,383.93,222.1,381.06z M215.11,398.86 c-2.35,3.98-5.43,7.42-8.73,10.57c-3.32,3.14-6.9,6.02-10.74,8.5c-3.83,2.5-7.87,4.69-12.1,6.43c-4.19,1.82-8.61,3.12-13.14,3.86 c3.79-2.63,7.64-4.86,11.39-7.25c3.78-2.31,7.47-4.74,11.17-7.13C200.38,409.04,207.54,403.99,215.11,398.86z M164.14,119.18 c-5.76-1.43-11.4-3.23-17.1-4.84c-5.63-1.85-11.31-3.51-16.89-5.54l0.21-0.7c3.59-1.61,6.81-2.02,9.92-2.08 c3.1-0.01,6.06,0.45,8.89,1.3c2.84,0.85,5.54,2.13,8.11,3.87c2.55,1.79,4.99,3.94,7.06,7.29L164.14,119.18z" style="fill: rgb(28, 28, 28);"/&gt;&lt;/g&gt;&lt;g id="__id6_ss5a72ducl"&gt;&lt;path d="M202.95,157.93c0.09,0.82-1.4,1.66-3.33,1.88c-1.66,0.19-3.1-0.14-3.53-0.76c-3.22,0.35-6.44,0.62-9.67,0.69 c-4.01,0.13-8.03,0.04-12.04-0.17c-4.01-0.27-8.02-0.66-11.99-1.36c-3.24-0.59-6.51-1.33-9.57-2.58c-0.59,0.47-1.97,0.52-3.5,0.02 c-1.85-0.59-3.15-1.71-2.89-2.49s1.95-0.94,3.8-0.34c1.78,0.57,3.03,1.62,2.9,2.39c1.03,0.18,2.07,0.34,3.11,0.46l9.24-6.72 c1.93-1.41,4.52-1.49,6.55-0.23l2.79,1.75c1.5,0.94,3.35,1.11,5,0.45l4.34-1.73c2.57-1.02,5.5-0.11,7.04,2.19l4.79,7.18 c0,0,0,0,0.01,0c0.09-0.77,1.5-1.52,3.31-1.73C201.22,156.63,202.86,157.12,202.95,157.93z M176.85,174.9 c1.67,0.03,3.33-0.24,4.92-0.99c1.59-0.69,3.12-1.74,4.45-3.63l-0.06-0.49c-3.07,0.16-6.12,0.37-9.18,0.21 c-1.53-0.02-3.05-0.1-4.57-0.26c-1.51-0.19-3.03-0.39-4.5-0.73l-0.16,0.46c1.04,2.13,2.59,3.32,4.16,4.14 C173.51,174.48,175.19,174.85,176.85,174.9z M188.15,198.21c-1.68,0.28-3.37,0.47-5.05,0.61c-1.67,0.1-3.41,0.16-4.97,0.05 l-0.09-0.01l-0.14,0.01c-1.95,0.09-4.11-0.02-6.16-0.27c-2.07-0.27-4.15-0.59-6.19-1.1c-2.04-0.5-4.09-1.06-6.08-1.78 c-2.04-0.64-3.98-1.52-5.99-2.34c1.71,1.32,3.55,2.49,5.48,3.52c1.92,1.04,3.97,1.84,6.05,2.55c2.09,0.67,4.24,1.19,6.43,1.5 c2.2,0.3,4.35,0.49,6.68,0.31c1.82,0.09,3.5-0.01,5.21-0.24c1.77-0.22,3.51-0.58,5.22-1.06c1.7-0.49,3.38-1.05,4.99-1.79 c1.61-0.72,3.17-1.52,4.65-2.46c-1.68,0.49-3.31,1.06-5,1.44C191.5,197.59,189.82,197.9,188.15,198.21z M125.78,104.91 c-0.97-0.7-1.91-1.45-3.41-2.2c-0.18,1.7,0.69,3.15,1.94,4.15c1.25,0.96,3.18,1.38,4.61,0.4l-1.72-1.27 C126.71,105.6,126.24,105.29,125.78,104.91z M123.01,113.46c-0.66,0.38-1.35,0.78-2.08,1.4c1.71,0.77,3.55,0.5,5.14-0.29 c0.77-0.44,1.5-1,2.03-1.75c0.52-0.73,0.91-1.62,0.81-2.58c-1.57,0.93-2.72,1.51-3.99,2.18 C124.31,112.76,123.66,113.06,123.01,113.46z M231.71,106.86c1.24-1,2.12-2.44,1.94-4.15c-1.5,0.74-2.44,1.49-3.41,2.2 c-0.46,0.38-0.93,0.69-1.41,1.08l-1.72,1.27C228.53,108.24,230.46,107.82,231.71,106.86z M231.09,112.41 c-1.27-0.67-2.41-1.25-3.99-2.18c-0.1,0.96,0.29,1.85,0.81,2.58c0.52,0.75,1.25,1.31,2.03,1.75c1.59,0.79,3.43,1.06,5.14,0.29 c-0.73-0.62-1.41-1.02-2.08-1.4C232.35,113.06,231.7,112.76,231.09,112.41z M164.33,123.33c0.45,1.8,0.84,3.62,1.44,5.47 c0.83-3.79,0.51-7.7-0.38-11.43c-0.51-1.86-1.14-3.68-2.02-5.4c-0.87-1.71-1.92-3.37-3.34-4.71c1.1,3.69,2.09,7.16,2.99,10.71 L164.33,123.33z M105.3,130.72c-0.38-0.61-0.9-1.13-1.5-1.54c-0.31-0.19-0.63-0.41-1.07-0.39c-0.38,0.02-0.75,0.12-1.09,0.25 c-1.39,0.55-2.56,1.44-3.7,2.33c-2.27,1.81-4.23,3.94-6.19,6.04c-3.93,4.22-7.33,8.81-10.88,13.31c-0.95,1.32-1.9,2.72-2.64,4.26 c0.27-4.05,0.56-8.09,0.97-12.09c0.1-0.89,0.2-1.79,0.34-2.64c0.07-0.41,0.15-0.86,0.25-1.18c0.02-0.16,0.26-0.53,0.5-0.89 c0.97-1.41,2.17-2.83,3.28-4.27c2.25-2.89,4.47-5.83,6.49-8.91c2.05-3.05,3.94-6.25,5.61-9.5l2.42-4.93 c0.41-0.81,0.82-1.62,1.29-2.4c0.47-0.71,0.91-1.71,1.85-1.8c-0.98-0.03-1.58,0.95-2.15,1.6c-0.56,0.74-1.05,1.52-1.54,2.29 l-2.89,4.66c-1.89,3.12-3.89,6.12-6.1,9.01c-2.21,2.88-4.43,5.75-6.77,8.54c-1.16,1.41-2.33,2.79-3.45,4.37 c-0.26,0.4-0.58,0.78-0.82,1.5c-0.18,0.56-0.25,1.01-0.35,1.5c-0.17,0.94-0.28,1.87-0.39,2.79c-0.72,7.35-0.99,14.65-1.07,21.97 l-0.01,1.37c0,0.6,0.07,0.99,0.13,1.49c0.12,0.94,0.3,1.87,0.54,2.79c0.46,1.8,1.22,3.73,2.54,5.13c2.43,2.74,4.78,5.54,7.26,8.23 c-2.05-3.04-4.21-5.98-6.32-8.97c-1.12-1.37-1.63-2.99-1.98-4.73c-0.17-0.86-0.28-1.74-0.34-2.62c-0.03-0.42-0.06-0.93-0.03-1.25 l0.09-1.36c0.05-0.64,0.09-1.28,0.13-1.92c0.19,0.36,0.41,0.7,0.68,1.01l2.95,3.15c1.92,2.09,3.78,4.25,5.64,6.41 c1.92,2.11,3.76,4.3,5.72,6.4c-3.04-4.86-6.35-9.52-9.88-14.06c-0.83-1.11-1.92-2.32-2.72-3.26c-0.7-0.93-0.94-2.03-0.78-3.22 c0.31-2.42,1.9-4.81,3.51-7.02l10.28-13.62c1.74-2.24,3.58-4.4,5.52-6.44c0.98-1,2.01-1.99,3.21-2.66 C103.06,128.47,104.43,129.7,105.3,130.72z M110.84,167.41c-1.25-0.98-2.52-1.94-3.88-2.8c-1.35-0.86-2.77-1.67-4.35-2.23 c1.94,2.69,4.22,4.9,6.71,6.93c2.52,1.97,5.21,3.77,8.37,4.85C115.66,171.53,113.3,169.43,110.84,167.41z M245.04,167.41 c-2.46,2.02-4.82,4.11-6.84,6.76c3.16-1.07,5.85-2.88,8.37-4.85c2.49-2.03,4.76-4.24,6.71-6.93c-1.58,0.56-3,1.37-4.35,2.23 C247.56,165.47,246.3,166.44,245.04,167.41z M279.11,142.63c-0.11-0.92-0.22-1.84-0.39-2.79c-0.09-0.48-0.17-0.94-0.35-1.5 c-0.24-0.72-0.55-1.1-0.82-1.5c-1.13-1.58-2.29-2.96-3.45-4.37c-2.34-2.79-4.55-5.66-6.77-8.54c-2.22-2.88-4.21-5.89-6.1-9.01 l-2.89-4.66c-0.49-0.77-0.98-1.55-1.54-2.29c-0.57-0.65-1.17-1.63-2.15-1.6c0.94,0.09,1.38,1.09,1.85,1.8 c0.46,0.78,0.88,1.59,1.29,2.4l2.42,4.93c1.68,3.26,3.56,6.45,5.61,9.5c2.01,3.07,4.24,6.01,6.49,8.91 c1.11,1.45,2.31,2.86,3.28,4.27c0.24,0.35,0.48,0.73,0.5,0.89c0.1,0.31,0.18,0.76,0.25,1.18c0.14,0.86,0.24,1.75,0.34,2.64 c0.42,4.01,0.71,8.07,0.98,12.13c-0.74-1.56-1.69-2.97-2.64-4.31c-3.54-4.51-6.94-9.09-10.84-13.34c-1.95-2.11-3.94-4.21-6.17-6.07 c-1.16-0.88-2.32-1.79-3.73-2.35c-0.35-0.13-0.76-0.19-1.12-0.27c-0.49-0.03-0.82,0.22-1.12,0.41c-0.6,0.44-1.1,0.99-1.45,1.61 c0.46-0.55,1.03-0.99,1.65-1.3c0.3-0.15,0.65-0.3,0.87-0.22c0.31,0.13,0.62,0.2,0.92,0.36c1.19,0.66,2.2,1.67,3.19,2.64 c1.99,1.98,3.79,4.17,5.54,6.4c3.49,4.45,6.85,9.08,10.31,13.58c1.64,2.2,3.18,4.6,3.52,7.01c0.19,1.2-0.09,2.3-0.79,3.22 c-0.78,0.96-1.87,2.17-2.7,3.28c-3.54,4.53-6.84,9.19-9.9,14.04l11.33-12.83c0.98-1.1,1.89-1.94,2.94-3.16 c0.27-0.32,0.51-0.67,0.7-1.04c0.04,0.66,0.09,1.31,0.13,1.97l0.09,1.36c0.03,0.32-0.01,0.83-0.03,1.25 c-0.06,0.88-0.17,1.76-0.34,2.62c-0.35,1.74-0.86,3.36-1.98,4.73c-2.1,2.99-4.27,5.93-6.32,8.97c2.48-2.69,4.84-5.49,7.26-8.23 c1.32-1.4,2.08-3.33,2.54-5.13c0.24-0.92,0.41-1.85,0.54-2.79c0.06-0.49,0.13-0.89,0.12-1.49l-0.01-1.37 C280.1,157.28,279.83,149.99,279.11,142.63z M62.86,379.39c0.66-6.11,1.26-12.06,2.2-18c0.87-5.95,2.08-11.82,3.07-17.9 c-2.83,5.47-4.52,11.46-5.49,17.53C61.75,367.1,61.57,373.36,62.86,379.39z M293.25,361.02c-0.96-6.07-2.66-12.06-5.49-17.53 c0.99,6.07,2.2,11.94,3.07,17.9c0.93,5.95,1.54,11.89,2.2,18C294.31,373.36,294.14,367.1,293.25,361.02z M140.56,238.84 c-0.02,5.76,0.13,11.53,1.04,17.29c1.03-5.72,1.31-11.44,1.4-17.18c0.02-5.74-0.14-11.48-1.04-17.29 C140.94,227.34,140.66,233.09,140.56,238.84z M213.74,220.19c-0.82,5.99-0.9,11.99-0.8,17.98c0.18,5.99,0.54,11.99,1.65,17.96 c0.83-6.01,0.9-12,0.8-17.98C215.21,232.16,214.85,226.18,213.74,220.19z" style="fill: rgb(171, 83, 61);"/&gt;&lt;/g&gt;&lt;/svg&gt;</div>
+</div>
+</div>
+
+<script>
+const assetBase = 'https://storage.googleapis.com/lica-ml/editability-dashboard/complex_assets/gt_raw/cb63e12e-0505-45ee-8154-a16ad5cce957_fd9f12289b603c06';
+const elemCodes = ["<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M355.88,414.06c0.12,11.39-6.54,21.6-16.96,26.01c-11.92,5.04-30.77,11.85-53.23,15.95l2.11,15.54H68.09 l2.12-15.56c-22.58-4.13-41.35-10.91-53.24-15.94C6.54,435.66-0.12,425.45,0,414.06c0.22-20.71,4.58-48.99,11.65-75.67 c5.01-18.88,19.21-56.02,31.74-88.78c8.28-21.66,16.11-42.11,19.48-52.73c3.44-10.83,6.78-27.9,10.23-46.9 c-0.16-1.67-0.29-3.2-0.4-4.47c-0.16-1.81-0.27-3.14-0.35-3.7c-0.35-2.29,0.22-7.47,3.23-11.59c0.38-0.51,0.87-1.22,1.43-2.07 c3.65-20.39,7.43-40.76,11.47-55.68c8.88-32.81,24.55-55.29,46.57-66.82c19.09-10,39.65-3.91,42.89-2.84 c3.24-1.07,23.8-7.16,42.89,2.84c22.01,11.53,37.68,34.01,46.57,66.82c4.04,14.92,7.82,35.29,11.47,55.68 c0.56,0.85,1.05,1.56,1.43,2.07c3.02,4.12,3.59,9.31,3.24,11.61c-0.08,0.54-0.19,1.86-0.35,3.66c-0.11,1.28-0.25,2.82-0.41,4.49 c3.45,19.01,6.79,36.07,10.23,46.9c3.37,10.61,11.19,31.07,19.48,52.73c12.53,32.76,26.74,69.9,31.74,88.78 C351.31,365.07,355.66,393.36,355.88,414.06z\" style=\"fill: rgb(28, 28, 28);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M327.8,413.12c-8.16,6.83-29.41,21.14-43.33,22.01c-0.29,0.12-0.86,0.34-1.55,0.54l4.88,35.9H68.09 l4.88-35.9c-0.69-0.2-1.26-0.42-1.56-0.54c-13.92-0.86-35.17-15.17-43.33-22.01c-7.26-6.08-5.52-15.06-2.9-28.66 c0.81-4.17,1.72-8.91,2.47-14.1c1.24-8.61,2.77-21.41,4.39-34.96c2.41-20.19,5.14-43.07,7.58-57.45 c3.86-22.69,20.96-37.67,52.28-45.81c27.6-7.17,65.27-17.17,65.65-17.27l0.31-0.04l40.45,0.04c0.38,0.1,38.05,10.1,65.65,17.27 c31.32,8.13,48.42,23.11,52.28,45.81c2.44,14.38,5.17,37.26,7.58,57.45c1.62,13.55,3.14,26.35,4.39,34.96 c0.75,5.19,1.67,9.92,2.47,14.1C333.32,398.05,335.06,407.04,327.8,413.12z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M309.83,376.57l-0.01,0.31c-1.12,32.02-9.91,46.53-17.09,53.06c-6.74,6.13-13.17,6.52-14.7,6.52 c-0.19,0-0.3,0-0.33-0.01c-9.28,0.2-17.74-3.47-25.15-10.85c-30.71-30.57-37.06-118.47-38.19-165.71 c-16.42,10.03-33.91,10.39-36.15,10.39c-0.11,0-0.18,0-0.21,0h-0.25c-2.03,0-19.75-0.33-36.21-10.46 c-1.13,47.23-7.47,135.21-38.19,165.78c-7.41,7.38-15.94,11.07-25.25,10.85c-0.02,0-0.12,0.01-0.3,0.01 c-1.44,0-7.88-0.38-14.64-6.53c-7.18-6.53-15.97-21.04-17.09-53.06l-0.01-0.31l0.14-0.28c8.1-16.4,19.72-30.3,22.23-33.21 c0.81-2.48,1.7-5.01,2.63-7.51l0.1-0.29c0.49-1.33,1.01-2.65,1.52-3.98c0.55-1.44,1.08-2.85,1.64-4.24l0.12-0.27 c0.53-1.34,1.07-2.68,1.62-4.03c0.56-1.41,1.15-2.81,1.74-4.21c0.76-1.79,1.52-3.58,2.28-5.34c2.37-5.49,4.76-10.82,7-15.82 l2.89-6.48c0.31-0.68,0.61-1.34,0.9-1.99l3.36-7.69c0.06-0.2,0.19-0.49,0.32-0.77l0.12-0.28c0.45-1.12,0.89-2.22,1.31-3.27 c0.19-0.45,0.34-0.85,0.5-1.25c9.25-23.89,12.2-46.11,11.85-48.82c-0.46-2.35-14.28-22.64-20.93-32.39 c-2.19-3.21-4.06-5.96-5.28-7.78c-5.23-7.84-5.61-13.05-5.62-14.3c-1.01-2.88-1.14-5.97-1.15-6.1c-1.29-5.34-2.17-15.38-2.65-20.77 c-0.16-1.81-0.27-3.14-0.35-3.69c-0.35-2.29,0.22-7.47,3.23-11.59c1.55-2.09,4.93-7.5,7.92-12.28c2.21-3.54,4.31-6.88,5.46-8.58 c2.88-4.23,5.34-6.85,7.98-5.89c0.98,0.35,1.94,1.26,2.95,2.77c0.11,0.16,0.22,0.32,0.31,0.48c0.61-0.48,1.3-0.79,2.06-0.66 c2.79,0.45,6.91,3.55,6.81,10.23c-0.08,5.43-2.87,11.99-3.9,14.21c1.98,2.26,2.48,5.42,1.62,10.09c-0.85,4.72-4.64,11.3-7.66,15.98 c-0.8,1.24-0.5,2.92,0.67,3.82c0.61,0.46,1.25,0.96,1.97,1.5c0.75-2.8,2.73-7.66,7.56-8.34c1.73-0.24,3.34,0.3,4.66,1.58 c3.55,3.44,4.48,11.61,3.85,18.45l0.64,0.46c1.86,1.32,3.86,2.75,6.02,4.27c14.35,10.14,17.29,28.77,17.59,40.65l7.44-1.95 c0.72-6.67,0.7-15.42-1.48-25.84c-1.21-0.93-2.43-1.91-3.64-3.01c-18.55-16.86-27.96-47.23-27.96-90.29 c0-33.94,27.61-61.54,61.54-61.54s61.55,27.61,61.55,61.54c0,43.05-9.41,73.43-27.96,90.29c-1.21,1.1-2.43,2.09-3.64,3.01 c-2.18,10.42-2.2,19.18-1.48,25.84c2.12,0.56,4.59,1.21,7.31,1.93c0.3-11.88,3.24-30.5,17.59-40.64c2.06-1.45,3.97-2.81,5.75-4.08 l0.91-0.65c-0.64-6.84,0.29-15.01,3.84-18.45c1.32-1.28,2.93-1.82,4.66-1.58c4.83,0.69,6.81,5.55,7.56,8.34 c0.71-0.53,1.32-1,1.87-1.41c1.28-0.98,1.58-2.66,0.78-3.91c-3.02-4.68-6.81-11.26-7.66-15.98c-0.86-4.66-0.36-7.82,1.63-10.09 c-1.02-2.23-3.81-8.78-3.9-14.21c-0.1-6.68,4.03-9.77,6.83-10.23c0.76-0.14,1.44,0.18,2.05,0.66c0.1-0.16,0.21-0.32,0.32-0.49 c1.01-1.52,1.95-2.4,2.94-2.76c2.65-0.95,5.1,1.67,7.98,5.89c1.16,1.7,3.25,5.04,5.46,8.58c2.99,4.77,6.37,10.19,7.92,12.27 c3.02,4.12,3.59,9.31,3.24,11.61c-0.08,0.54-0.19,1.86-0.35,3.66c-0.47,5.4-1.35,15.44-2.68,21.03c0,0,0,0,0,0 c0.02,0-0.12,3.03-1.11,5.87c-0.01,1.25-0.38,6.46-5.62,14.3c-1.22,1.82-3.08,4.56-5.28,7.78c-6.64,9.75-20.47,30.03-20.93,32.41 c-0.35,2.68,2.61,24.91,11.82,48.7c0.17,0.43,0.33,0.86,0.53,1.31c0.42,1.07,0.86,2.17,1.33,3.32l0.12,0.27 c0.12,0.28,0.25,0.56,0.35,0.86l3.32,7.59c0.29,0.65,0.58,1.31,0.89,1.97l2.9,6.49c2.24,5.01,4.63,10.34,7,15.83 c0.75,1.74,1.49,3.49,2.24,5.25c0.63,1.5,1.22,2.9,1.79,4.33c0.55,1.34,1.09,2.69,1.63,4.05l0.1,0.23c0.56,1.39,1.1,2.81,1.64,4.22 c0.53,1.35,1.04,2.68,1.53,4.01c0.08,0.24,0.12,0.33,0.14,0.43c0.89,2.37,1.77,4.9,2.59,7.4c2.9,3.37,14.27,17.07,22.22,33.18 L309.83,376.57z\" style=\"fill: rgb(255, 188, 161);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M240.53,118.43l-2.5,7.31l0.11-7.72c0.34-22.87-6.08-42.2-18.07-54.42c-10.35-10.54-24.52-15.92-42.14-15.98 c-17.61,0.06-31.78,5.44-42.13,15.98c-11.99,12.22-18.41,31.55-18.07,54.42l0.11,7.72l-2.5-7.31c-3.63-10.62-13.69-47.36,9.11-74.27 c21.64-25.53,53.23-24.54,53.53-24.52c0.22-0.02,31.8-1.01,53.43,24.52C254.22,71.06,244.16,107.81,240.53,118.43z M164.24,87.39 l-33.99,4.31C130.26,91.7,155.33,64.9,164.24,87.39z M191.77,87.39l33.99,4.31C225.76,91.7,200.69,64.9,191.77,87.39z\" style=\"fill: rgb(255, 87, 87);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M214.93,276.13c-16.39,8.29-35.13,8.49-36.85,8.49h-0.44l-0.83-0.02c-4.62-0.12-21.21-1.08-35.84-8.51 c0.29-6.46,0.49-12.48,0.61-17.93c17.15,11.13,36.19,10.91,36.41,10.91c1.08,0.05,19.57,0,36.33-10.81 C214.44,263.68,214.63,269.7,214.93,276.13z M211.75,70.77c1.35-1.32,2.02-3.14,1.98-5.42c-0.12-6.34-9.15-7.43-14.55-8.09 c-0.8-0.1-1.53-0.19-2.15-0.28c-1.88-0.29-4.18-1.31-6.61-2.39c-3.36-1.49-6.8-3.02-9.84-2.89c-4.71,0.24-11.24,2.42-12,2.68 c-0.65,0.15-6.44,1.46-11.32,2.12c-4.03,0.55-7.07,4.31-7.58,7.48c-0.4,2.49,0.62,4.53,2.8,5.6c2.38,1.17,5.33,1.44,7.93,1.68 c2.56,0.24,5.22,0.48,5.72,1.56c0.29,0.63,0.46,2.07,0.63,3.58c0.53,4.61,1.4,12.23,8.37,12.23c0.18,0,0.37-0.01,0.56-0.02 c8.45-0.47,10.86-5.9,12.62-9.86c0.19-0.44,0.38-0.86,0.57-1.27c0.23-0.49,0.43-0.93,0.61-1.34c1.22-2.76,1.41-3.18,6.24-3.1 c0.84,0.01,1.75,0.06,2.71,0.11C203.28,73.41,208.76,73.67,211.75,70.77z M147.19,144.27c1.44-2.39,3.28-9.66,1.03-15.59 c-1.41-3.73-4.11-6.26-8.04-7.5c-5.4-1.72-9-1.62-11.31,0.32c-2.61,2.19-3.3,6.38-2.29,13.99c0.06,0.9,0.82,11.89,3.66,19.64 c1.76,4.8,4.5,9.49,6.7,13.25c1.46,2.5,2.73,4.66,3.36,6.25c1.02,2.56,2.58,4.19,4.5,4.72c0.38,0.11,0.84,0.18,1.36,0.18 c1.15,0,2.62-0.38,4.28-1.64c0.85-0.64,1.36-1.64,1.53-2.97c0.62-4.92-3.83-14.03-6.46-17.34 C143.04,154.45,145.01,147.91,147.19,144.27z M225.21,125.21c-2.27-2.4-5.53-3.58-9.67-3.49c-7.3,0.14-11.49,3.63-13.71,6.53 c-3.17,4.14-4.36,9.83-3.11,14.85c0.9,3.6,2.53,6.08,3.84,8.07c1.88,2.86,3.12,4.75,1.77,8.44c-2.51,6.86-3.33,14.78,0.53,17.04 c1.27,0.74,2.73,1.13,4.17,1.13c0.76,0,1.5-0.11,2.21-0.32c1.67-0.51,2.99-1.62,3.8-3.29c1.41-2.93,3.77-7.83,8.37-13.34 c4.93-5.92,5.34-19.86,5.36-20.83C228.97,137.42,229.51,129.75,225.21,125.21z\" style=\"fill: rgb(248, 244, 241);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M191.66,118.48c2.07-3.35,4.51-5.5,7.06-7.29c2.57-1.74,5.27-3.01,8.11-3.87c2.83-0.86,5.79-1.31,8.89-1.3 c3.11,0.06,6.34,0.48,9.92,2.08l0.21,0.7c-5.57,2.03-11.26,3.68-16.89,5.54c-5.7,1.6-11.34,3.41-17.1,4.84L191.66,118.48z M47.19,418.4c-3.07-1.82-5.31-4.89-6.67-8.23c-1.28-3.4-1.96-6.98-1.66-10.72c0.71-7.18,2.96-14.07,5.83-20.6 c3-6.49,6.51-12.66,10.45-18.56c3.96-5.88,8.17-11.6,12.98-16.79c-1.99,2.92-3.97,5.84-5.82,8.84c-1.92,2.95-3.77,5.94-5.54,8.97 c-3.54,6.06-6.95,12.22-9.85,18.54c-2.85,6.34-5.1,13-6.2,19.82c-0.49,3.27-0.05,6.85,0.93,10.11c0.49,1.65,1.18,3.24,2.09,4.72 C44.67,415.94,45.84,417.24,47.19,418.4z M62.79,257.33c3.76,6.07,6.85,12.44,9.77,18.89c2.85,6.48,5.53,13.03,7.53,19.88 c-3.77-6.07-6.85-12.44-9.77-18.89C67.48,270.73,64.8,264.18,62.79,257.33z M56.64,264.99c3.27,3.13,5.92,6.68,8.42,10.33 c2.44,3.69,4.73,7.48,6.39,11.69c-3.27-3.13-5.92-6.68-8.42-10.33C60.59,272.99,58.3,269.19,56.64,264.99z M287.76,343.49 c2.38,2.62,4.58,5.39,6.74,8.19c2.17,2.8,4.24,5.68,6.19,8.63c3.93,5.9,7.62,11.97,10.66,18.45c2.99,6.51,5.06,13.46,5.95,20.62 c0.4,3.79-0.23,7.44-1.62,10.87c-0.72,1.69-1.64,3.31-2.78,4.74c-1.23,1.37-2.63,2.56-4.21,3.39c5.21-4.9,6.69-12.2,6.2-18.73 c-0.84-6.86-2.84-13.6-5.58-19.99c-2.88-6.34-6.21-12.57-9.86-18.58C295.77,355.12,291.95,349.19,287.76,343.49z M293.09,257.33 c-2,6.85-4.69,13.41-7.53,19.88c-2.91,6.45-6,12.82-9.77,18.89c2-6.86,4.68-13.41,7.53-19.88 C286.25,269.77,289.33,263.4,293.09,257.33z M299.25,264.99c-1.67,4.21-3.95,8-6.39,11.69c-2.5,3.65-5.14,7.2-8.42,10.33 c1.66-4.21,3.95-8,6.39-11.69C293.33,271.67,295.98,268.12,299.25,264.99z M222.1,381.06c-6.14,6.45-13.64,11.44-21.26,16 c-7.66,4.56-15.77,8.29-23.99,11.67c-8.23,3.39-16.7,6.13-25.24,8.57c-4.29,1.16-8.61,2.19-12.9,3.28 c-4.36,0.85-8.7,1.77-13.06,2.54c4.24-1.31,8.51-2.46,12.76-3.7c4.22-1.32,8.46-2.55,12.66-3.92c8.36-2.85,16.74-5.62,24.87-9.03 c8.17-3.29,16.21-6.91,24-11.04l5.79-3.19c1.87-1.15,3.8-2.23,5.63-3.45C215.11,386.47,218.72,383.93,222.1,381.06z M215.11,398.86 c-2.35,3.98-5.43,7.42-8.73,10.57c-3.32,3.14-6.9,6.02-10.74,8.5c-3.83,2.5-7.87,4.69-12.1,6.43c-4.19,1.82-8.61,3.12-13.14,3.86 c3.79-2.63,7.64-4.86,11.39-7.25c3.78-2.31,7.47-4.74,11.17-7.13C200.38,409.04,207.54,403.99,215.11,398.86z M164.14,119.18 c-5.76-1.43-11.4-3.23-17.1-4.84c-5.63-1.85-11.31-3.51-16.89-5.54l0.21-0.7c3.59-1.61,6.81-2.02,9.92-2.08 c3.1-0.01,6.06,0.45,8.89,1.3c2.84,0.85,5.54,2.13,8.11,3.87c2.55,1.79,4.99,3.94,7.06,7.29L164.14,119.18z\" style=\"fill: rgb(28, 28, 28);\"/>", "<path xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" d=\"M202.95,157.93c0.09,0.82-1.4,1.66-3.33,1.88c-1.66,0.19-3.1-0.14-3.53-0.76c-3.22,0.35-6.44,0.62-9.67,0.69 c-4.01,0.13-8.03,0.04-12.04-0.17c-4.01-0.27-8.02-0.66-11.99-1.36c-3.24-0.59-6.51-1.33-9.57-2.58c-0.59,0.47-1.97,0.52-3.5,0.02 c-1.85-0.59-3.15-1.71-2.89-2.49s1.95-0.94,3.8-0.34c1.78,0.57,3.03,1.62,2.9,2.39c1.03,0.18,2.07,0.34,3.11,0.46l9.24-6.72 c1.93-1.41,4.52-1.49,6.55-0.23l2.79,1.75c1.5,0.94,3.35,1.11,5,0.45l4.34-1.73c2.57-1.02,5.5-0.11,7.04,2.19l4.79,7.18 c0,0,0,0,0.01,0c0.09-0.77,1.5-1.52,3.31-1.73C201.22,156.63,202.86,157.12,202.95,157.93z M176.85,174.9 c1.67,0.03,3.33-0.24,4.92-0.99c1.59-0.69,3.12-1.74,4.45-3.63l-0.06-0.49c-3.07,0.16-6.12,0.37-9.18,0.21 c-1.53-0.02-3.05-0.1-4.57-0.26c-1.51-0.19-3.03-0.39-4.5-0.73l-0.16,0.46c1.04,2.13,2.59,3.32,4.16,4.14 C173.51,174.48,175.19,174.85,176.85,174.9z M188.15,198.21c-1.68,0.28-3.37,0.47-5.05,0.61c-1.67,0.1-3.41,0.16-4.97,0.05 l-0.09-0.01l-0.14,0.01c-1.95,0.09-4.11-0.02-6.16-0.27c-2.07-0.27-4.15-0.59-6.19-1.1c-2.04-0.5-4.09-1.06-6.08-1.78 c-2.04-0.64-3.98-1.52-5.99-2.34c1.71,1.32,3.55,2.49,5.48,3.52c1.92,1.04,3.97,1.84,6.05,2.55c2.09,0.67,4.24,1.19,6.43,1.5 c2.2,0.3,4.35,0.49,6.68,0.31c1.82,0.09,3.5-0.01,5.21-0.24c1.77-0.22,3.51-0.58,5.22-1.06c1.7-0.49,3.38-1.05,4.99-1.79 c1.61-0.72,3.17-1.52,4.65-2.46c-1.68,0.49-3.31,1.06-5,1.44C191.5,197.59,189.82,197.9,188.15,198.21z M125.78,104.91 c-0.97-0.7-1.91-1.45-3.41-2.2c-0.18,1.7,0.69,3.15,1.94,4.15c1.25,0.96,3.18,1.38,4.61,0.4l-1.72-1.27 C126.71,105.6,126.24,105.29,125.78,104.91z M123.01,113.46c-0.66,0.38-1.35,0.78-2.08,1.4c1.71,0.77,3.55,0.5,5.14-0.29 c0.77-0.44,1.5-1,2.03-1.75c0.52-0.73,0.91-1.62,0.81-2.58c-1.57,0.93-2.72,1.51-3.99,2.18 C124.31,112.76,123.66,113.06,123.01,113.46z M231.71,106.86c1.24-1,2.12-2.44,1.94-4.15c-1.5,0.74-2.44,1.49-3.41,2.2 c-0.46,0.38-0.93,0.69-1.41,1.08l-1.72,1.27C228.53,108.24,230.46,107.82,231.71,106.86z M231.09,112.41 c-1.27-0.67-2.41-1.25-3.99-2.18c-0.1,0.96,0.29,1.85,0.81,2.58c0.52,0.75,1.25,1.31,2.03,1.75c1.59,0.79,3.43,1.06,5.14,0.29 c-0.73-0.62-1.41-1.02-2.08-1.4C232.35,113.06,231.7,112.76,231.09,112.41z M164.33,123.33c0.45,1.8,0.84,3.62,1.44,5.47 c0.83-3.79,0.51-7.7-0.38-11.43c-0.51-1.86-1.14-3.68-2.02-5.4c-0.87-1.71-1.92-3.37-3.34-4.71c1.1,3.69,2.09,7.16,2.99,10.71 L164.33,123.33z M105.3,130.72c-0.38-0.61-0.9-1.13-1.5-1.54c-0.31-0.19-0.63-0.41-1.07-0.39c-0.38,0.02-0.75,0.12-1.09,0.25 c-1.39,0.55-2.56,1.44-3.7,2.33c-2.27,1.81-4.23,3.94-6.19,6.04c-3.93,4.22-7.33,8.81-10.88,13.31c-0.95,1.32-1.9,2.72-2.64,4.26 c0.27-4.05,0.56-8.09,0.97-12.09c0.1-0.89,0.2-1.79,0.34-2.64c0.07-0.41,0.15-0.86,0.25-1.18c0.02-0.16,0.26-0.53,0.5-0.89 c0.97-1.41,2.17-2.83,3.28-4.27c2.25-2.89,4.47-5.83,6.49-8.91c2.05-3.05,3.94-6.25,5.61-9.5l2.42-4.93 c0.41-0.81,0.82-1.62,1.29-2.4c0.47-0.71,0.91-1.71,1.85-1.8c-0.98-0.03-1.58,0.95-2.15,1.6c-0.56,0.74-1.05,1.52-1.54,2.29 l-2.89,4.66c-1.89,3.12-3.89,6.12-6.1,9.01c-2.21,2.88-4.43,5.75-6.77,8.54c-1.16,1.41-2.33,2.79-3.45,4.37 c-0.26,0.4-0.58,0.78-0.82,1.5c-0.18,0.56-0.25,1.01-0.35,1.5c-0.17,0.94-0.28,1.87-0.39,2.79c-0.72,7.35-0.99,14.65-1.07,21.97 l-0.01,1.37c0,0.6,0.07,0.99,0.13,1.49c0.12,0.94,0.3,1.87,0.54,2.79c0.46,1.8,1.22,3.73,2.54,5.13c2.43,2.74,4.78,5.54,7.26,8.23 c-2.05-3.04-4.21-5.98-6.32-8.97c-1.12-1.37-1.63-2.99-1.98-4.73c-0.17-0.86-0.28-1.74-0.34-2.62c-0.03-0.42-0.06-0.93-0.03-1.25 l0.09-1.36c0.05-0.64,0.09-1.28,0.13-1.92c0.19,0.36,0.41,0.7,0.68,1.01l2.95,3.15c1.92,2.09,3.78,4.25,5.64,6.41 c1.92,2.11,3.76,4.3,5.72,6.4c-3.04-4.86-6.35-9.52-9.88-14.06c-0.83-1.11-1.92-2.32-2.72-3.26c-0.7-0.93-0.94-2.03-0.78-3.22 c0.31-2.42,1.9-4.81,3.51-7.02l10.28-13.62c1.74-2.24,3.58-4.4,5.52-6.44c0.98-1,2.01-1.99,3.21-2.66 C103.06,128.47,104.43,129.7,105.3,130.72z M110.84,167.41c-1.25-0.98-2.52-1.94-3.88-2.8c-1.35-0.86-2.77-1.67-4.35-2.23 c1.94,2.69,4.22,4.9,6.71,6.93c2.52,1.97,5.21,3.77,8.37,4.85C115.66,171.53,113.3,169.43,110.84,167.41z M245.04,167.41 c-2.46,2.02-4.82,4.11-6.84,6.76c3.16-1.07,5.85-2.88,8.37-4.85c2.49-2.03,4.76-4.24,6.71-6.93c-1.58,0.56-3,1.37-4.35,2.23 C247.56,165.47,246.3,166.44,245.04,167.41z M279.11,142.63c-0.11-0.92-0.22-1.84-0.39-2.79c-0.09-0.48-0.17-0.94-0.35-1.5 c-0.24-0.72-0.55-1.1-0.82-1.5c-1.13-1.58-2.29-2.96-3.45-4.37c-2.34-2.79-4.55-5.66-6.77-8.54c-2.22-2.88-4.21-5.89-6.1-9.01 l-2.89-4.66c-0.49-0.77-0.98-1.55-1.54-2.29c-0.57-0.65-1.17-1.63-2.15-1.6c0.94,0.09,1.38,1.09,1.85,1.8 c0.46,0.78,0.88,1.59,1.29,2.4l2.42,4.93c1.68,3.26,3.56,6.45,5.61,9.5c2.01,3.07,4.24,6.01,6.49,8.91 c1.11,1.45,2.31,2.86,3.28,4.27c0.24,0.35,0.48,0.73,0.5,0.89c0.1,0.31,0.18,0.76,0.25,1.18c0.14,0.86,0.24,1.75,0.34,2.64 c0.42,4.01,0.71,8.07,0.98,12.13c-0.74-1.56-1.69-2.97-2.64-4.31c-3.54-4.51-6.94-9.09-10.84-13.34c-1.95-2.11-3.94-4.21-6.17-6.07 c-1.16-0.88-2.32-1.79-3.73-2.35c-0.35-0.13-0.76-0.19-1.12-0.27c-0.49-0.03-0.82,0.22-1.12,0.41c-0.6,0.44-1.1,0.99-1.45,1.61 c0.46-0.55,1.03-0.99,1.65-1.3c0.3-0.15,0.65-0.3,0.87-0.22c0.31,0.13,0.62,0.2,0.92,0.36c1.19,0.66,2.2,1.67,3.19,2.64 c1.99,1.98,3.79,4.17,5.54,6.4c3.49,4.45,6.85,9.08,10.31,13.58c1.64,2.2,3.18,4.6,3.52,7.01c0.19,1.2-0.09,2.3-0.79,3.22 c-0.78,0.96-1.87,2.17-2.7,3.28c-3.54,4.53-6.84,9.19-9.9,14.04l11.33-12.83c0.98-1.1,1.89-1.94,2.94-3.16 c0.27-0.32,0.51-0.67,0.7-1.04c0.04,0.66,0.09,1.31,0.13,1.97l0.09,1.36c0.03,0.32-0.01,0.83-0.03,1.25 c-0.06,0.88-0.17,1.76-0.34,2.62c-0.35,1.74-0.86,3.36-1.98,4.73c-2.1,2.99-4.27,5.93-6.32,8.97c2.48-2.69,4.84-5.49,7.26-8.23 c1.32-1.4,2.08-3.33,2.54-5.13c0.24-0.92,0.41-1.85,0.54-2.79c0.06-0.49,0.13-0.89,0.12-1.49l-0.01-1.37 C280.1,157.28,279.83,149.99,279.11,142.63z M62.86,379.39c0.66-6.11,1.26-12.06,2.2-18c0.87-5.95,2.08-11.82,3.07-17.9 c-2.83,5.47-4.52,11.46-5.49,17.53C61.75,367.1,61.57,373.36,62.86,379.39z M293.25,361.02c-0.96-6.07-2.66-12.06-5.49-17.53 c0.99,6.07,2.2,11.94,3.07,17.9c0.93,5.95,1.54,11.89,2.2,18C294.31,373.36,294.14,367.1,293.25,361.02z M140.56,238.84 c-0.02,5.76,0.13,11.53,1.04,17.29c1.03-5.72,1.31-11.44,1.4-17.18c0.02-5.74-0.14-11.48-1.04-17.29 C140.94,227.34,140.66,233.09,140.56,238.84z M213.74,220.19c-0.82,5.99-0.9,11.99-0.8,17.98c0.18,5.99,0.54,11.99,1.65,17.96 c0.83-6.01,0.9-12,0.8-17.98C215.21,232.16,214.85,226.18,213.74,220.19z\" style=\"fill: rgb(171, 83, 61);\"/>"];
+let currentMode = 'highlight'; // 'highlight', 'solo', 'loo'
+let activeElem = -1;
+
+function setMode(mode) {
+    currentMode = mode;
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.background = '#21262d');
+    document.querySelectorAll('[id^="btn-mode-"]').forEach(b => b.style.color = '#8b949e');
+    document.getElementById('btn-mode-' + mode).style.background = '#1c2333';
+    document.getElementById('btn-mode-' + mode).style.color = '#58a6ff';
+    if (activeElem >= 0) showElem(activeElem);
+}
+
+function showElem(idx) {
+    activeElem = idx;
+    const prefix = currentMode === 'solo' ? 'solo' : currentMode === 'loo' ? 'loo' : 'elem';
+    document.getElementById('main-img').src = assetBase + '/' + prefix + '_' + idx + '.png';
+    document.getElementById('view-label').textContent = 'Element ' + idx + ' (' + currentMode + ')';
+    // Highlight row
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    const row = document.querySelector('[data-idx="' + idx + '"]');
+    if (row) row.classList.add('active');
+    // Highlight button
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (b.id === 'btn-' + idx) b.classList.add('active');
+        else if (b.id.startsWith('btn-') && !b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.remove('active');
+    // Show element code
+    const panel = document.getElementById('elem-code-panel');
+    const src = document.getElementById('elem-code-src');
+    if (elemCodes[idx]) {
+        src.textContent = elemCodes[idx];
+        panel.style.display = 'block';
+    } else {
+        panel.style.display = 'none';
+    }
+}
+
+function showFull() {
+    activeElem = -1;
+    document.getElementById('main-img').src = assetBase + '/full.png';
+    document.getElementById('view-label').textContent = 'Showing: full SVG';
+    document.querySelectorAll('.elem-row').forEach(r => r.classList.remove('active'));
+    document.querySelectorAll('.view-btn').forEach(b => {
+        if (!b.id.startsWith('btn-mode')) b.classList.remove('active');
+    });
+    document.getElementById('btn-full').classList.add('active');
+    document.getElementById('elem-code-panel').style.display = 'none';
+}
+
+function toggleElem(idx) {
+    if (activeElem === idx) showFull();
+    else showElem(idx);
+}
+</script>
+</body></html>
