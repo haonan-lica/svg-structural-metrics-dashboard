@@ -1,47 +1,25 @@
-# Editability Autopilot — Interactive Dashboard
+# Structural Evaluation Metrics for SVG Generation via Leave-One-Out Analysis
 
-Static site for exploring per-sample SVG structural metrics across models and
-tiers (simple / medium / complex).
+Interactive dashboard accompanying the paper.
 
-## Live site
+- **Paper:** [arXiv:2604.08809](https://arxiv.org/abs/2604.08809)
+- **Authors:** Haonan Zhu, Adrienne Deganutti, Elad Hirsch, Purvanshi Mehta
+- **Dashboard:** https://haonan-lica.github.io/svg-structural-metrics-dashboard/
 
-Once this repo is pushed and GitHub Pages is enabled, the dashboard lives at
-`https://<github-username>.github.io/<repo-name>/`.
+Browse per-sample leave-one-out scores — Coverage, Purity, Crosstalk,
+Compactness, Locality, and Contiguity — across *simple* / *medium* / *complex*
+tiers and multiple SVG generation models, with element-level visualizations
+(Highlight / Solo / LOO) for each sample.
 
-## Viewing locally
+## Citation
 
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000/
-```
-
-## Asset hosting
-
-The HTML in this repo links to ~80k image assets (~530 MB) hosted on Google
-Cloud Storage at:
-
-```
-https://storage.googleapis.com/lica-ml/editability-dashboard/
-```
-
-Keeping the assets outside git makes this repo small (~92 MB, HTML only) and
-clones fast. To rebuild or re-upload, sync `simple_assets/`, `medium_assets/`,
-and `complex_assets/` from the source dashboard into the bucket, preserving
-paths.
-
-## Enabling GitHub Pages
-
-1. Push this repo to GitHub.
-2. Repo **Settings → Pages**.
-3. **Source**: Deploy from a branch → `main` / root (`/`).
-4. Save. First build takes ~1 minute.
-
-The `.nojekyll` file disables Jekyll processing (needed so underscore-prefixed
-paths are served verbatim).
-
-## Structure
-
-```
-index.html                   # main dashboard
-detail/<tier>/<model>/*.html # per-sample detail pages
+```bibtex
+@misc{zhu2026structural,
+  title={Structural Evaluation Metrics for SVG Generation via Leave-One-Out Analysis},
+  author={Zhu, Haonan and Deganutti, Adrienne and Hirsch, Elad and Mehta, Purvanshi},
+  year={2026},
+  eprint={2604.08809},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG}
+}
 ```
